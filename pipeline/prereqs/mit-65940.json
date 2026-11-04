@@ -1,0 +1,22 @@
+{
+ "course": "mit-65940",
+ "prereqs": [
+  {
+   "code": "6.191",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "Prerequisites: Both 6.191 Computation Structures and 6.390 Intro to Machine Learning.",
+   "source": "https://hanlab.mit.edu/courses/2026-fall-65940"
+  },
+  {
+   "code": "6.390",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: Both 6.191 Computation Structures and 6.390 Intro to Machine Learning.",
+   "source": "https://hanlab.mit.edu/courses/2026-fall-65940"
+  }
+ ],
+ "notes": "course page; 6.191 is the renumbered 6.004"
+}

@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs189",
+ "prereqs": [
+  {
+   "code": "MATH 53",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Multivariable calculus: MATH 53.",
+   "source": "https://eecs189.org/"
+  },
+  {
+   "code": "MATH 54",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Linear algebra: MATH 54 or equivalent.",
+   "source": "https://eecs189.org/"
+  },
+  {
+   "code": "COMPSCI 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "Probability and discrete mathematics: COMPSCI 70 or equivalent.",
+   "source": "https://eecs189.org/"
+  }
+ ],
+ "notes": ""
+}

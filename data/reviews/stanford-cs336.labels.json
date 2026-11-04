@@ -3,8 +3,6 @@
  "labels": [
   {
    "id": "50320652",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good self-study resource"
    ],
@@ -13,12 +11,12 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "if you really want to go crazy, Stanford's \"CS336: Language Modeling from Scratch\" is online"
+   "quote": "if you really want to go crazy, Stanford's \"CS336: Language Modeling from Scratch\" is online",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "49425391",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good lecture notes",
     "builds intuition"
@@ -26,18 +24,21 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I'd recommend trying it for those who are curious."
+   "quote": "I'd recommend trying it for those who are curious.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "47758980",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "47758980 is ambiguous and possibly sarcastic; labeled mention."
+ "notes": "47758980 is ambiguous and possibly sarcastic; labeled mention.",
+ "scheme": "v2"
 }

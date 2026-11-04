@@ -1,0 +1,30 @@
+{
+ "course": "cmu-11766",
+ "prereqs": [
+  {
+   "code": "11-667",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We expect students to have already taken 11-667, 11-711, 10-423, or another class that teaches language mod",
+   "source": "https://cmu-llms.org/syllabus/"
+  },
+  {
+   "code": "11-711",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We expect students to have already taken 11-667, 11-711, 10-423, or another class that teaches language mod",
+   "source": "https://cmu-llms.org/syllabus/"
+  },
+  {
+   "code": "10-423",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We expect students to have already taken 11-667, 11-711, 10-423, or another class that teaches language mod",
+   "source": "https://cmu-llms.org/syllabus/"
+  }
+ ],
+ "notes": "11-667 is listed as former code of cmu-11766 in catalog but here is a different prerequisite course; left unlinked"
+}

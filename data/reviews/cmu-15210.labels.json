@@ -3,40 +3,38 @@
  "labels": [
   {
    "id": "45540961",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Parallel algorithms taught well"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I recommend taking a look at the CMU approach to teaching algorithms [1]."
+   "quote": "I recommend taking a look at the CMU approach to teaching algorithms [1].",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "43470150",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43310942",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40392067",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "Sold on parallelism"
    ],
@@ -45,62 +43,84 @@
    ],
    "hours": null,
    "background": "Took it ten years ago",
-   "quote": "Even the language we used for class (SML) wasn't parallel"
+   "quote": "Even the language we used for class (SML) wasn't parallel",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "25846536",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "18731798",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "Took course last semester",
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17045361",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17042732",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9666367",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7002359",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "3484425",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "5814134",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -108,9 +128,51 @@
    "quote": null
   },
   {
-   "id": "3484425",
-   "label": "mention",
-   "strong": false,
+   "id": "12146987",
+   "stance": "reference",
+   "why": "Suggests glancing at the 15-210 schedule to see the order of topics.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13895656",
+   "stance": "rec",
+   "why": "Points to the CMU parallel algorithms course and its free book as good.",
+   "liked": [
+    "free book"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Another good book is CMU's parallel data structures and algorithms course"
+  },
+  {
+   "id": "15800680",
+   "stance": "reference",
+   "why": "Names 15-210 as the course the parallel algorithms book was developed for.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15975743",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17705735",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -118,5 +180,6 @@
    "quote": null
   }
  ],
- "notes": "43470150, 43310942 and 25846536 only match the number 15210 (a game ID, a URL, an AnandTech URL). Others are mostly mentions of the course as a requirement or SML/parallelism example."
+ "notes": "43470150, 43310942 and 25846536 only match the number 15210 (a game ID, a URL, an AnandTech URL). Others are mostly mentions of the course as a requirement or SML/parallelism example.",
+ "scheme": "v2"
 }

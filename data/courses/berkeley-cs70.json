@@ -3,7 +3,7 @@
  "code": "CS 70",
  "name": "Discrete Mathematics and Probability Theory",
  "school": "University of California, Berkeley",
- "schoolShort": "UC Berkeley",
+ "schoolShort": "Berkeley",
  "topic": "Math for CS",
  "term": "Fall 2026",
  "termStart": "2026-08-27",
@@ -482,14 +482,15 @@
    "title": "Secret Sharing & Error-Correcting Codes",
    "date": "2026-09-24",
    "lecturer": null,
-   "youtube": "RQ9gKzOpy_4",
+   "youtube": null,
    "playlist": null,
-   "videoTerm": "Fall 2025",
+   "videoTerm": null,
    "slides": "https://www.eecs70.org/assets/lec/lecture9.pdf",
    "notes": "https://www.eecs70.org/assets/pdf/notes/n9.pdf",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": []
   },
   "l10": {
    "num": 10,
@@ -629,7 +630,8 @@
    "notes": "https://www.eecs70.org/assets/pdf/notes/n19.pdf",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -713,7 +715,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l26": {
    "num": 26,
@@ -810,9 +813,19 @@
  "color": "#117A65",
  "stats": {
   "lectures": 27,
-  "videos": 3,
-  "olderVideos": 3,
+  "videos": 2,
+  "olderVideos": 2,
   "slides": 7,
   "assignments": 10
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intro",
+  "workload": "Moderate: weekly proof-based homework",
+  "bestFor": "CS students building proof and probability skills",
+  "topics": [
+   "Math for CS",
+   "Algorithms & Theory"
+  ]
  }
 }

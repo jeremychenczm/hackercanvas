@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15440",
+ "whyHN": "Reviewers call it a favorite class, citing a great professor, well-written lecture notes and a solid grounding in distributed systems, with projects in Go.",
+ "level": "Advanced",
+ "workload": "Heavy: Go projects and homeworks",
+ "bestFor": "engineers learning distributed systems fundamentals",
+ "topics": [
+  "Distributed Systems",
+  "Networks"
+ ]
+}

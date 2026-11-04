@@ -1,0 +1,10 @@
+{
+ "course": "berkeley-cs161",
+ "whyHN": "Reviewers recommend it for digestible modules, great lectures and notes, and a good grounding in security principles; it is demanding with a strict late policy.",
+ "level": "Intermediate",
+ "workload": "Heavy: projects, homeworks and quizzes",
+ "bestFor": "a principled start in security",
+ "topics": [
+  "Security"
+ ]
+}

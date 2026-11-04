@@ -2,3 +2,4 @@
 pipeline/cache/
 __pycache__/
 /*.png
+.venv/

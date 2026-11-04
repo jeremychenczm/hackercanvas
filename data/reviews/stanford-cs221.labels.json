@@ -3,38 +3,36 @@
  "labels": [
   {
    "id": "48360469",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "46752233",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40084477",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34592158",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturers",
     "practical and up to date"
@@ -42,150 +40,150 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Both professors are great lecturers."
+   "quote": "Both professors are great lecturers.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33373614",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "exercises build skill"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Stanford grad courses are excellent. Just following the exercises will get you very far:"
+   "quote": "Stanford grad courses are excellent. Just following the exercises will get you very far:",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32654771",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "useful course notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Highly recommend the Stanford course notes on AI. I've found these useful:"
+   "quote": "Highly recommend the Stanford course notes on AI. I've found these useful:",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "30631789",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30619736",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "slides and homeworks online"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "These courses have all been through the test of time and are specifically designed to provide an in-depth education"
+   "quote": "These courses have all been through the test of time and are specifically designed to provide an in-depth education",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "30085899",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "22016379",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "rigorous coursework"
    ],
    "caveats": [],
    "hours": null,
    "background": "AI graduate certificate student",
-   "quote": "The level of rigor in instruction and course work is far better than any online MOOC course I've taken."
+   "quote": "The level of rigor in instruction and course work is far better than any online MOOC course I've taken.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18120723",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16497498",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "15030666",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13798578",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13537454",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11977627",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4255072",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4204817",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "broad AI coverage"
    ],
@@ -194,32 +192,32 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "one of the (formerly) greatest classes in not only the CS department, but all of Stanford"
+   "quote": "one of the (formerly) greatest classes in not only the CS department, but all of Stanford",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "4185933",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4059885",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3748472",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "challenging midterm"
    ],
@@ -228,12 +226,12 @@
    ],
    "hours": null,
    "background": "SCPD distance student",
-   "quote": "they produced superior results mainly because they covered more material"
+   "quote": "they produced superior results mainly because they covered more material",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "3401722",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "fun AI introduction"
    ],
@@ -242,98 +240,98 @@
    ],
    "hours": null,
    "background": "Stanford MS CS student",
-   "quote": "Yes, the class was a fun introduction to AI."
+   "quote": "Yes, the class was a fun introduction to AI.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "3401597",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3354793",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad introduction"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It is an introductory, broad based course, and it does the job well (imo)"
+   "quote": "It is an introductory, broad based course, and it does the job well (imo)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2961737",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2943329",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2942786",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2942732",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2922709",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great instructor"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it was a real pleasure taking CS 221 from you, I hope everyone can be so lucky in the future"
+   "quote": "it was a real pleasure taking CS 221 from you, I hope everyone can be so lucky in the future",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2842252",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "useful concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "so it definitely presents useful materials and concepts."
+   "quote": "so it definitely presents useful materials and concepts.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2824944",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "enjoyable",
     "ties theory to practice"
@@ -341,28 +339,31 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I definitely found it very enjoyable."
+   "quote": "I definitely found it very enjoyable.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1833592",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "457775",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "Many comments concern older editions (Ng 2006, Norvig/Thrun 2011 ai-class era), counted as CS221. Udacity cs221 (a discrete math course, #4255072) and link-only mentions in other topics are other."
+ "notes": "Many comments concern older editions (Ng 2006, Norvig/Thrun 2011 ai-class era), counted as CS221. Udacity cs221 (a discrete math course, #4255072) and link-only mentions in other topics are other.",
+ "scheme": "v2"
 }

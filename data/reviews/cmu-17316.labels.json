@@ -3,74 +3,125 @@
  "labels": [
   {
    "id": "46765987",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "46765751",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "46659443",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "46511017",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44849868",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44200278",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41760038",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "23915083",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "25353861",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "30570624",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "34006475",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "48182051",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "All comments just contain the phrase 'AI tools for software development'; none is about the CMU course."
+ "notes": "All comments just contain the phrase 'AI tools for software development'; none is about the CMU course.",
+ "scheme": "v2"
 }

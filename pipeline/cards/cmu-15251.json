@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15251",
+ "whyHN": "Commenters call it a great lecture series with a rigorous, solid theory foundation that builds problem-solving resilience, though some note it is demanding and weeder-like.",
+ "level": "Advanced",
+ "workload": "Heavy: proof-based problem sets",
+ "bestFor": "strong students wanting theoretical CS rigor",
+ "topics": [
+  "Algorithms & Theory",
+  "Math for CS"
+ ]
+}

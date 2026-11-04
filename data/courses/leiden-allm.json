@@ -425,5 +425,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 4
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Moderate: four Python case studies",
+  "bestFor": "engineers learning agentic LLM design",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ]
  }
 }

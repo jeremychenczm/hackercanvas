@@ -1,23 +1,32 @@
 {
  "course": "leiden-allm",
- "generated": "2026-11-03",
- "scanned": 1,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 1,
+  "mentionPeople": 1,
+  "mentionMonths": 1,
+  "labeled": 1,
+  "people": 0,
+  "reviewMonths": 0,
+  "strong_rec": 0,
+  "rec": 0,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 0.0,
+ "recMonths": 0,
+ "strongMonths": 0,
  "score": 0,
  "grade": null,
- "counts": {
-  "people": 0,
-  "recommend": 0,
-  "mixed": 0,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 0,
-  "mention": 0,
-  "other": 1
- },
  "liked": [],
  "caveats": [],
  "hours": [],
  "hoursMedian": null,
- "byYear": {},
+ "byYear": {
+  "2026": 1
+ },
  "reviews": []
 }

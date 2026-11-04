@@ -3,142 +3,143 @@
  "labels": [
   {
    "id": "38783776",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38610490",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "33077201",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Stanford CS144 (taught by McKeown and Levis) is excellent"
+   "quote": "Stanford CS144 (taught by McKeown and Levis) is excellent",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32162207",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent intro to networking"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS 144 from Stanford is excellent at introducing this level of networking"
+   "quote": "CS 144 from Stanford is excellent at introducing this level of networking",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "24783662",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "extensive coding assignments"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "come with extensive coding assignments that include tests and have been crafted by talented TAs over many years"
+   "quote": "come with extensive coding assignments that include tests and have been crafted by talented TAs over many years",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23724019",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "21794999",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21794752",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "flipped video lectures"
    ],
    "hours": null,
    "background": null,
-   "quote": "I would be miffed and feel short changed to be told to watch youtube lectures on my own time"
+   "quote": "I would be miffed and feel short changed to be told to watch youtube lectures on my own time",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "13301422",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6011371",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5274751",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4497437",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3276906",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Caltech CS144 (3276906) and Stanford CS244 (4497437) are other. 21794752 is a hypothetical complaint about the video-week format by someone not enrolled."
+ "notes": "Caltech CS144 (3276906) and Stanford CS244 (4497437) are other. 21794752 is a hypothetical complaint about the video-week format by someone not enrolled.",
+ "scheme": "v2"
 }

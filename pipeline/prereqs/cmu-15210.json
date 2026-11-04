@@ -1,0 +1,22 @@
+{
+ "course": "cmu-15210",
+ "prereqs": [
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "The course follows up on material learned in 15-122 and 15-150",
+   "source": "https://www.cs.cmu.edu/~15210/"
+  },
+  {
+   "code": "15-150",
+   "school": "CMU",
+   "catalogId": "cmu-15150",
+   "kind": "recommended",
+   "quote": "The course follows up on material learned in 15-122 and 15-150",
+   "source": "https://www.cs.cmu.edu/~15210/"
+  }
+ ],
+ "notes": ""
+}

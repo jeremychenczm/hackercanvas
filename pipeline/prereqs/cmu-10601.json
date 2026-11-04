@@ -1,0 +1,22 @@
+{
+ "course": "cmu-10601",
+ "prereqs": [
+  {
+   "code": "15-121",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "by having passed 15-121 or 15-122 with a grade of",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10601/"
+  },
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "by having passed 15-121 or 15-122 with a grade of",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10601/"
+  }
+ ],
+ "notes": "programming/probability/math requirements; courses named are examples (\"or comparable\")"
+}

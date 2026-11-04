@@ -3,192 +3,193 @@
  "labels": [
   {
    "id": "48402901",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48402848",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48393242",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "44862047",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "44578222",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41271928",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41270164",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40987251",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36088210",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35958951",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22951531",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent lecture notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS70 has a wonderful set of notes which should be a book."
+   "quote": "CS70 has a wonderful set of notes which should be a book.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18075865",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16783666",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14769292",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14633304",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent lecture notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The notes for CS 70 are awesome"
+   "quote": "The notes for CS 70 are awesome",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13869574",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent lecture notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS 70 should make the list but the lecture notes are enough."
+   "quote": "CS 70 should make the list but the lecture notes are enough.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "10722393",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "makes better programmers"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Discrete math is the branch that is most likely to make you a better programmer."
+   "quote": "Discrete math is the branch that is most likely to make you a better programmer.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3370716",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "Most comments name CS 70 as a prerequisite or in course lists; only a few evaluate it, mostly praising the lecture notes."
+ "notes": "Most comments name CS 70 as a prerequisite or in course lists; only a few evaluate it, mostly praising the lecture notes.",
+ "scheme": "v2"
 }

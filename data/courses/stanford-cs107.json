@@ -544,5 +544,15 @@
   "olderVideos": 0,
   "slides": 18,
   "assignments": 11
+ },
+ "card": {
+  "whyHN": "Reviewers like Jerry Cain's lectures and say it teaches C well, with free online materials. One complains the instructor knew little.",
+  "level": "Intermediate",
+  "workload": "Heavy: weekly C and assembly assignments",
+  "bestFor": "self-taught engineers filling systems gaps",
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ]
  }
 }

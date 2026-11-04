@@ -3,154 +3,152 @@
  "labels": [
   {
    "id": "35824682",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22841983",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17042231",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11578058",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11395300",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10638911",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9901287",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9682802",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8698142",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good grounding in material"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I took it spring of 2013 and thought it gave me a really good grounding in the material."
+   "quote": "I took it spring of 2013 and thought it gave me a really good grounding in the material.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8002388",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7829149",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great professor"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This Prof is awesome."
+   "quote": "This Prof is awesome.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "7828912",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7370105",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "well-written lecture notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "They're very descriptive and written really well."
+   "quote": "They're very descriptive and written really well.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6235232",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5212003",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "favorite class",
     "taught in Go"
@@ -158,42 +156,42 @@
    "caveats": [],
    "hours": null,
    "background": "CMU alumnus",
-   "quote": "15-440 with Andersen and Bryant was one of my favorite classes I took at CMU."
+   "quote": "15-440 with Andersen and Bryant was one of my favorite classes I took at CMU.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "5194164",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5193545",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3123052",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2290709",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great course",
     "public lecture notes"
@@ -201,8 +199,61 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This was a great course, and the lecture notes are public"
+   "quote": "This was a great course, and the lecture notes are public",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "3653930",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15387888",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27401504",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32526479",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33938431",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
   }
  ],
- "notes": "Many comments are readings/lecture-note links from older editions (Andersen, Garrod, Bryant); counted as this course."
+ "notes": "Many comments are readings/lecture-note links from older editions (Andersen, Garrod, Bryant); counted as this course.",
+ "scheme": "v2"
 }

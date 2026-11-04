@@ -1,0 +1,10 @@
+{
+ "course": "berkeley-cs169",
+ "whyHN": "Commenters rate it as a high-return software engineering course covering Rails, BDD and TDD, with good video lectures; the materials are outdated and time-consuming.",
+ "level": "Intermediate",
+ "workload": "Moderate: weekly CHIPS exercises, team project",
+ "bestFor": "learning agile software engineering practice",
+ "topics": [
+  "Programming & SWE"
+ ]
+}

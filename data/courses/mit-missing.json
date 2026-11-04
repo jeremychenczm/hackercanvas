@@ -95,7 +95,8 @@
    "notes": "https://missing.csail.mit.edu/2026/course-shell/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -109,7 +110,8 @@
    "notes": "https://missing.csail.mit.edu/2026/command-line-environment/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -123,7 +125,8 @@
    "notes": "https://missing.csail.mit.edu/2026/development-environment/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -137,7 +140,8 @@
    "notes": "https://missing.csail.mit.edu/2026/debugging-profiling/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -151,7 +155,8 @@
    "notes": "https://missing.csail.mit.edu/2026/version-control/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -165,7 +170,8 @@
    "notes": "https://missing.csail.mit.edu/2026/shipping-code/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -179,7 +185,8 @@
    "notes": "https://missing.csail.mit.edu/2026/agentic-coding/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -193,7 +200,8 @@
    "notes": "https://missing.csail.mit.edu/2026/beyond-code/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -207,7 +215,8 @@
    "notes": "https://missing.csail.mit.edu/2026/code-quality/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [],
@@ -219,5 +228,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": "Recommended as the course that fills a curriculum gap, teaching practical everyday tools like git and the shell in a beginner-friendly way. A few note technical inaccuracies and shallow coverage.",
+  "level": "Intro",
+  "workload": "Light: short lectures, no graded work",
+  "bestFor": "students lacking shell and git skills",
+  "topics": [
+   "Tools",
+   "Programming & SWE"
+  ]
  }
 }

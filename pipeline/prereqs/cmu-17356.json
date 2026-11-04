@@ -1,0 +1,22 @@
+{
+ "course": "cmu-17356",
+ "prereqs": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "15-214/17-214 or 15-213, or equivalent.",
+   "source": "https://cmu-17-356.github.io/syllabus/"
+  },
+  {
+   "code": "15-214",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "15-214/17-214 or 15-213, or equivalent.",
+   "source": "https://cmu-17-356.github.io/syllabus/"
+  }
+ ],
+ "notes": ""
+}

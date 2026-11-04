@@ -1,0 +1,22 @@
+{
+ "course": "mit-6041",
+ "prereqs": [
+  {
+   "code": "18.01",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this course are 18.01 Single Variable Calculus and 18.02 Multivariable Calculus",
+   "source": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/syllabus/"
+  },
+  {
+   "code": "18.02",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this course are 18.01 Single Variable Calculus and 18.02 Multivariable Calculus",
+   "source": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW syllabus"
+}

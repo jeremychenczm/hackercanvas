@@ -1,0 +1,186 @@
+{
+ "berkeley-cs61a": [
+  {
+   "id": "berkeley-cs61b",
+   "shared": 5
+  },
+  {
+   "id": "berkeley-cs61c",
+   "shared": 2
+  }
+ ],
+ "berkeley-cs61b": [
+  {
+   "id": "berkeley-cs61a",
+   "shared": 5
+  }
+ ],
+ "berkeley-cs61c": [
+  {
+   "id": "berkeley-cs61a",
+   "shared": 2
+  }
+ ],
+ "caltech-cs156": [
+  {
+   "id": "mit-6004",
+   "shared": 2
+  },
+  {
+   "id": "mit-6042j",
+   "shared": 2
+  }
+ ],
+ "mit-6004": [
+  {
+   "id": "mit-61800",
+   "shared": 5
+  },
+  {
+   "id": "caltech-cs156",
+   "shared": 2
+  },
+  {
+   "id": "mit-6006",
+   "shared": 2
+  },
+  {
+   "id": "mit-6042j",
+   "shared": 2
+  }
+ ],
+ "mit-6042j": [
+  {
+   "id": "caltech-cs156",
+   "shared": 2
+  },
+  {
+   "id": "mit-6004",
+   "shared": 2
+  },
+  {
+   "id": "mit-6006",
+   "shared": 2
+  }
+ ],
+ "mit-1806": [
+  {
+   "id": "stanford-cs231n",
+   "shared": 2
+  }
+ ],
+ "stanford-cs231n": [
+  {
+   "id": "stanford-cs224n",
+   "shared": 7
+  },
+  {
+   "id": "oxford-ml2015",
+   "shared": 3
+  },
+  {
+   "id": "mit-1806",
+   "shared": 2
+  },
+  {
+   "id": "stanford-cs229",
+   "shared": 2
+  }
+ ],
+ "mit-6006": [
+  {
+   "id": "mit-6004",
+   "shared": 2
+  },
+  {
+   "id": "mit-6042j",
+   "shared": 2
+  },
+  {
+   "id": "mit-6046j",
+   "shared": 2
+  }
+ ],
+ "mit-61800": [
+  {
+   "id": "mit-6004",
+   "shared": 5
+  }
+ ],
+ "mit-6046j": [
+  {
+   "id": "mit-6006",
+   "shared": 2
+  }
+ ],
+ "mit-61810": [
+  {
+   "id": "mit-65840",
+   "shared": 4
+  },
+  {
+   "id": "mit-65660",
+   "shared": 2
+  }
+ ],
+ "mit-65660": [
+  {
+   "id": "mit-61810",
+   "shared": 2
+  }
+ ],
+ "mit-65840": [
+  {
+   "id": "mit-61810",
+   "shared": 4
+  }
+ ],
+ "oxford-ml2015": [
+  {
+   "id": "stanford-cs231n",
+   "shared": 3
+  }
+ ],
+ "stanford-cs106a": [
+  {
+   "id": "stanford-cs106b",
+   "shared": 3
+  }
+ ],
+ "stanford-cs106b": [
+  {
+   "id": "stanford-cs106a",
+   "shared": 3
+  }
+ ],
+ "stanford-cs221": [
+  {
+   "id": "stanford-cs229",
+   "shared": 2
+  }
+ ],
+ "stanford-cs229": [
+  {
+   "id": "stanford-cs221",
+   "shared": 2
+  },
+  {
+   "id": "stanford-cs224n",
+   "shared": 2
+  },
+  {
+   "id": "stanford-cs231n",
+   "shared": 2
+  }
+ ],
+ "stanford-cs224n": [
+  {
+   "id": "stanford-cs231n",
+   "shared": 7
+  },
+  {
+   "id": "stanford-cs229",
+   "shared": 2
+  }
+ ]
+}

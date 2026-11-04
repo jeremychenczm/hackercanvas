@@ -1,0 +1,11 @@
+{
+ "course": "hkust-comp4901b",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Moderate: unclear assignments, hands-on LLM use",
+ "bestFor": "ML-literate students learning LLM fundamentals",
+ "topics": [
+  "NLP & LLMs",
+  "Deep Learning"
+ ]
+}

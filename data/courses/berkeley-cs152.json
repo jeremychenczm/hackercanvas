@@ -3,7 +3,7 @@
  "code": "CS 152/252A",
  "name": "Computer Architecture and Engineering",
  "school": "University of California, Berkeley",
- "schoolShort": "UCB",
+ "schoolShort": "Berkeley",
  "topic": "Architecture",
  "term": "Fall 2026",
  "termStart": "2026-08-27",
@@ -817,5 +817,14 @@
   "olderVideos": 0,
   "slides": 16,
   "assignments": 11
+ },
+ "card": {
+  "whyHN": "Commenters point to it as a good follow-up to 61C, with great lecture decks and a solid resource for CPU design.",
+  "level": "Advanced",
+  "workload": "Heavy: labs and homeworks on processor design",
+  "bestFor": "going deeper into CPU design",
+  "topics": [
+   "Architecture"
+  ]
  }
 }

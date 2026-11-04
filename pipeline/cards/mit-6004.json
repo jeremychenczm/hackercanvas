@@ -1,0 +1,11 @@
+{
+ "course": "mit-6004",
+ "whyHN": "Reviewers love that it builds a CPU from the ground up, and several call it a favorite class that steered them into systems. One finds the slides weak without the lecturer.",
+ "level": "Intermediate",
+ "workload": "Moderate: weekly labs, build a Beta CPU",
+ "bestFor": "learning how computers work bottom-up",
+ "topics": [
+  "Architecture",
+  "Systems & OS"
+ ]
+}

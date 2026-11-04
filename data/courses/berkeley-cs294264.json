@@ -2,7 +2,7 @@
  "id": "berkeley-cs294264",
  "code": "CS294-264",
  "name": "Disrupting Systems Research with AI",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "ML Systems",
  "term": "Fall 2025",
@@ -489,5 +489,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 1
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: paper talks, labs, big final project",
+  "bestFor": "systems researchers curious about AI-driven discovery",
+  "topics": [
+   "Systems & OS",
+   "AI Agents"
+  ]
  }
 }

@@ -254,7 +254,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -269,7 +270,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -284,7 +286,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -299,7 +302,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -314,7 +318,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -329,7 +334,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -344,7 +350,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -359,7 +366,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -374,7 +382,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l10": {
    "num": 10,
@@ -389,7 +398,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l11": {
    "num": 11,
@@ -404,7 +414,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l12": {
    "num": 12,
@@ -419,7 +430,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l13": {
    "num": 13,
@@ -434,7 +446,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l14": {
    "num": 14,
@@ -449,7 +462,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l16": {
    "num": 16,
@@ -464,7 +478,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l18": {
    "num": 18,
@@ -479,7 +494,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "The YouTube title repeats Lecture 10's topic (GMM (EM), PCA); the real topic is not listed publicly."
+   "description": "The YouTube title repeats Lecture 10's topic (GMM (EM), PCA); the real topic is not listed publicly.",
+   "embed": false
   },
   "l20": {
    "num": 20,
@@ -494,7 +510,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "The YouTube title repeats Lecture 10's topic (GMM (EM), PCA); the real topic is not listed publicly."
+   "description": "The YouTube title repeats Lecture 10's topic (GMM (EM), PCA); the real topic is not listed publicly.",
+   "embed": false
   },
   "f01": {
    "num": 1,
@@ -983,5 +1000,15 @@
   "olderVideos": 0,
   "slides": 5,
   "assignments": 5
+ },
+ "card": {
+  "whyHN": "Heavily recommended for rigorous math depth and excellent free notes and lectures; commenters warn it is very math-heavy and needs strong prerequisites.",
+  "level": "Intermediate",
+  "workload": "Heavy: problem sets with math and code",
+  "bestFor": "rigorous grounding in machine learning theory",
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ]
  }
 }

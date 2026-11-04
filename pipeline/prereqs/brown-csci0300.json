@@ -1,0 +1,38 @@
+{
+ "course": "brown-csci0300",
+ "prereqs": [
+  {
+   "code": "CSCI 0160",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  },
+  {
+   "code": "CSCI 0180",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  },
+  {
+   "code": "CSCI 0190",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  },
+  {
+   "code": "CSCI 0200",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  }
+ ],
+ "notes": "any one of the intro courses; none in catalog"
+}

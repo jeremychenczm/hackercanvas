@@ -1,0 +1,10 @@
+{
+ "course": "mit-61810",
+ "whyHN": "Recommended for its hands-on xv6 labs and open materials, called a staple of OS learning. Reviewers warn it is very difficult and has poor video quality.",
+ "level": "Advanced",
+ "workload": "Heavy: xv6 kernel labs in C",
+ "bestFor": "building real OS kernel skills",
+ "topics": [
+  "Systems & OS"
+ ]
+}

@@ -3,150 +3,148 @@
  "labels": [
   {
    "id": "49667078",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "47155065",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "47017023",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "46295161",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "37856700",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37856395",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37855202",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "modern computational style"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "is taught in a modern style that makes use of computation and randomization"
+   "quote": "is taught in a modern style that makes use of computation and randomization",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36477093",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "35715255",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31386301",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24026223",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23788770",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21559810",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19755871",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18904328",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "well put together"
    ],
@@ -155,28 +153,155 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "the course looks well put together"
+   "quote": "the course looks well put together",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "17806204",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16769999",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "11653042",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Links the Foundations of Data Science course from Jordan talk."
+  },
+  {
+   "id": "12283625",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Comments on the textbook discussing Snow cholera map; mild praise."
+  },
+  {
+   "id": "14629342",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Laments Data8 lecture videos are no longer public."
+  },
+  {
+   "id": "16769935",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Links an alternative resource, unsure how it compares to the course."
+  },
+  {
+   "id": "16788006",
+   "liked": [
+    "Good intro for beginners"
+   ],
+   "caveats": [
+    "May feel like enough"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Right now, I find it a good introduction for someone who has no knowledge of code and statistics.",
+   "stance": "mixed",
+   "why": "Good intro for novices, but may leave learners overconfident."
+  },
+  {
+   "id": "24179653",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "26040452",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "27971387",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "28193924",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "30671852",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "37898228",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "41516908",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Data 8 text/book links count as mentions; several comments only contain the digit 8 or are unrelated."
+ "notes": "Data 8 text/book links count as mentions; several comments only contain the digit 8 or are unrelated.",
+ "scheme": "v2"
 }

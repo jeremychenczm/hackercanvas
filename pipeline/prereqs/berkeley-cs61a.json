@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs61a",
+ "prereqs": [
+  {
+   "code": "MATH 1A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61A/"
+  },
+  {
+   "code": "MATH 10A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61A/"
+  },
+  {
+   "code": "MATH 16A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61A/"
+  }
+ ],
+ "notes": "Math course may be taken concurrently"
+}

@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs294",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: weekly lectures, agent competition project",
+ "bestFor": "grad students exploring LLM agents",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs"
+ ]
+}

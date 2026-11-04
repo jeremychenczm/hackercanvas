@@ -3,118 +3,221 @@
  "labels": [
   {
    "id": "33192190",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "30338570",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": "Princeton alum",
-   "quote": "A lot of people took COS 126 (the introductory class"
+   "quote": "A lot of people took COS 126 (the introductory class",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29197060",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13252329",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12579661",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10279048",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9384248",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7776953",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6621901",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6111539",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4026632",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "nice intro course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Robert Sedgewick has a nice \"Introduction to programming\" course"
+   "quote": "Robert Sedgewick has a nice \"Introduction to programming\" course",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "2083915",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "2472432",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "3371167",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "12382736",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "15744362",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "17743511",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "17917081",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "27232405",
+   "liked": [
+    "nice intro course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This seems to be a good textbook. I really like that there's a part with a virtual machine [1].",
+   "stance": "rec",
+   "why": "Likes the Interdisciplinary Approach textbook, especially its virtual machine part."
+  },
+  {
+   "id": "28476605",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "31801775",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Mostly links to COS 126 lecture/booksite pages to explain topics (mention). Sedgewick introcs course/book treated as the COS 126 material."
+ "notes": "Mostly links to COS 126 lecture/booksite pages to explain topics (mention). Sedgewick introcs course/book treated as the COS 126 material.",
+ "scheme": "v2"
 }

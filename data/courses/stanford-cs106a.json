@@ -535,5 +535,14 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 9
+ },
+ "card": {
+  "whyHN": "Commonly recommended as an outstanding beginner course, with a great lecturer, engaging assignments such as Karel, and free materials.",
+  "level": "Intro",
+  "workload": "Moderate: weekly Python assignments",
+  "bestFor": "first-time programmers, especially in Python",
+  "topics": [
+   "Intro CS"
+  ]
  }
 }

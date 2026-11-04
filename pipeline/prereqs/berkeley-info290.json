@@ -1,0 +1,14 @@
+{
+ "course": "berkeley-info290",
+ "prereqs": [
+  {
+   "code": "INFO 206 A/B",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Proficiency in Python programming, equivalent to INFO 206 A/B",
+   "source": "https://corneliailin.github.io/website-info290-genai-spring2026/"
+  }
+ ],
+ "notes": "also graduate student status"
+}

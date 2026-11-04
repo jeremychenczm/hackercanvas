@@ -1,0 +1,22 @@
+{
+ "course": "stanford-cs329a",
+ "prereqs": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
+   "source": "https://bulletin.stanford.edu/courses/2263721"
+  },
+  {
+   "code": "CS 229S",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
+   "source": "https://bulletin.stanford.edu/courses/2263721"
+  }
+ ],
+ "notes": "Stanford Bulletin (CS224N or CS229S)"
+}

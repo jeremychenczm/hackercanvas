@@ -3,18 +3,16 @@
  "labels": [
   {
    "id": "39447022",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36810871",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great professor and TA",
     "good first algorithms course"
@@ -22,22 +20,22 @@
    "caveats": [],
    "hours": null,
    "background": "self-taught programmer",
-   "quote": "MIT's 6.006 is amazing, both professor and TA"
+   "quote": "MIT's 6.006 is amazing, both professor and TA",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "34963737",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34592147",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "clear instructor",
     "easy to review examples"
@@ -45,250 +43,250 @@
    "caveats": [],
    "hours": null,
    "background": "CS grad filling knowledge gaps",
-   "quote": "He's much better than any instructor I had at San Jose state university and I've learned things better."
+   "quote": "He's much better than any instructor I had at San Jose state university and I've learned things better.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34498007",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "pairs well with LeetCode"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I found it considerably beneficial to do the two in tandem and made some pretty significant progress with my understanding of data structures and algorithms."
+   "quote": "I found it considerably beneficial to do the two in tandem and made some pretty significant progress with my understanding of data structures and algorithms.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32882808",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "hard, many complaints"
    ],
    "hours": null,
    "background": null,
-   "quote": "You can do a search on twitter and will see multiple 6.006 complaints."
+   "quote": "You can do a search on twitter and will see multiple 6.006 complaints.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "31687348",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29424417",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29332964",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29055453",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26789729",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "25568197",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "24783662",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24088078",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": "taught an algorithms course",
-   "quote": "Erik's 6.006 and 6.046 lectures were one of my main sources for lesson plans and other inspiration."
+   "quote": "Erik's 6.006 and 6.046 lectures were one of my main sources for lesson plans and other inspiration.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23922158",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If I had to recommend online courses, here are the ones I would recommend."
+   "quote": "If I had to recommend online courses, here are the ones I would recommend.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23066660",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "22287184",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21022510",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "covers DP in depth"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "MIT 6.006 online is also good."
+   "quote": "MIT 6.006 online is also good.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20771160",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "20046662",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19751658",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19396458",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16797197",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16588706",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13660526",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13441312",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13346955",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13015868",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "builds intuition for complexity",
     "helps with interviews"
@@ -296,22 +294,22 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I highly recommend MIT's 6.006 for a good intro to data structures and algorithms."
+   "quote": "I highly recommend MIT's 6.006 for a good intro to data structures and algorithms.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "12875240",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12874408",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturers",
     "clear explanations",
@@ -320,150 +318,150 @@
    "caveats": [],
    "hours": null,
    "background": "brushing up before an interview",
-   "quote": "I've learned so much and am really impressed with their depth of knowledge and how they are able to convey complex ideas in a very easy to understand way"
+   "quote": "I've learned so much and am really impressed with their depth of knowledge and how they are able to convey complex ideas in a very easy to understand way",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "12260483",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "helps with interviews"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "OCW 6.006 as listed above would be good too."
+   "quote": "OCW 6.006 as listed above would be good too.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "11882449",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8113432",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5536135",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "helps with interviews"
    ],
    "caveats": [],
    "hours": null,
    "background": "MIT alum",
-   "quote": "Take some version of those classes (maybe OCW, edX, or Coursera) and you will be good to go"
+   "quote": "Take some version of those classes (maybe OCW, edX, or Coursera) and you will be good to go",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3748280",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good basic-intermediate algorithms"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If you want basic-intermediate algorithms, take 6.006."
+   "quote": "If you want basic-intermediate algorithms, take 6.006.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3516723",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3340763",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2865932",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2730929",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2729550",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "1957115",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "builds theory background"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "dig into a couple data structures and algorithms classes (like 6.006) to build up your theoretical background"
+   "quote": "dig into a couple data structures and algorithms classes (like 6.006) to build up your theoretical background",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "603203",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603154",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "602730",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "great predecessor course"
    ],
@@ -472,20 +470,35 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I've heard mediocre things about 6.006."
+   "quote": "I've heard mediocre things about 6.006.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "602468",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "taught in Python"
    ],
    "hours": null,
    "background": null,
-   "quote": "6.006 (intro to algorithms) in Python"
+   "quote": "6.006 (intro to algorithms) in Python",
+   "stance": "critical",
+   "why": null
+  },
+  {
+   "id": "35695084",
+   "stance": "rec",
+   "why": "Cites MIT 6006 as better algorithms material than college classes.",
+   "liked": [
+    "great lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6006 & Reducible for algorithms"
   }
  ],
- "notes": "Many comments only link or list 6.006 in passing (mention). #29424417 is unsure whether the class was 6.006 or 6.046 so left as mention; 2009 comments treat 6.006 as the renamed/new version of 6.046."
+ "notes": "Many comments only link or list 6.006 in passing (mention). #29424417 is unsure whether the class was 6.006 or 6.046 so left as mention; 2009 comments treat 6.006 as the renamed/new version of 6.046.",
+ "scheme": "v2"
 }

@@ -1,0 +1,22 @@
+{
+ "course": "wisconsin-cs537",
+ "prereqs": [
+  {
+   "code": "CS 354",
+   "school": "Wisconsin",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "basic computer organization (e.g., processors, memory, and I/O devices as covered in CS354)",
+   "source": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/"
+  },
+  {
+   "code": "CS 367",
+   "school": "Wisconsin",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "data structures (e.g., stacks and hash tables as covered in CS367)",
+   "source": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

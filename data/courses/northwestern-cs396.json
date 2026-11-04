@@ -427,5 +427,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: paper-heavy seminar",
+  "bestFor": "researchers studying LLM reasoning and agents",
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ]
  }
 }

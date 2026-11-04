@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15213",
+ "whyHN": "HN commenters repeatedly name it an excellent course, with hands-on labs (bomb, attack, malloc) and free lectures that deepen understanding of how systems work.",
+ "level": "Intermediate",
+ "workload": "Heavy: nine C labs",
+ "bestFor": "self-taught engineers filling systems gaps",
+ "topics": [
+  "Systems & OS",
+  "Architecture"
+ ]
+}

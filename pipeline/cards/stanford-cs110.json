@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs110",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Heavy: C++ systems programming assignments",
+ "bestFor": "systems programmers after CS107",
+ "topics": [
+  "Systems & OS",
+  "Networks"
+ ]
+}

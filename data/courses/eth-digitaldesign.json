@@ -451,7 +451,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -480,7 +481,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -509,7 +511,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -538,7 +541,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -581,7 +585,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -610,7 +615,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -639,7 +645,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -653,7 +660,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -682,7 +690,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -711,7 +720,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -740,7 +750,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -754,7 +765,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -783,7 +795,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -812,7 +825,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -841,7 +855,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -855,7 +870,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -884,7 +900,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -913,7 +930,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -927,7 +945,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -956,7 +975,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -970,7 +990,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -999,7 +1020,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -1028,7 +1050,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -1071,7 +1094,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l27": {
    "num": 27,
@@ -1100,7 +1124,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l28": {
    "num": 28,
@@ -1129,7 +1154,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l29": {
    "num": 29,
@@ -1158,7 +1184,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l30": {
    "num": 30,
@@ -1187,7 +1214,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l31": {
    "num": 31,
@@ -1230,7 +1258,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l33": {
    "num": 33,
@@ -1259,7 +1288,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l34": {
    "num": 34,
@@ -1288,7 +1318,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l35": {
    "num": 35,
@@ -1302,7 +1333,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l36": {
    "num": 36,
@@ -1331,7 +1363,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l37": {
    "num": 37,
@@ -1360,7 +1393,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l38": {
    "num": 38,
@@ -1389,7 +1423,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l39": {
    "num": 39,
@@ -1403,7 +1438,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l40": {
    "num": 40,
@@ -1432,7 +1468,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l41": {
    "num": 41,
@@ -1446,7 +1483,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l42": {
    "num": 42,
@@ -1475,7 +1513,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l43": {
    "num": 43,
@@ -1504,7 +1543,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l44": {
    "num": 44,
@@ -1547,7 +1587,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l46": {
    "num": 46,
@@ -1570,7 +1611,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l47": {
    "num": 47,
@@ -1599,7 +1641,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l48": {
    "num": 48,
@@ -1642,7 +1685,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l50": {
    "num": 50,
@@ -1662,7 +1706,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l51": {
    "num": 51,
@@ -1676,7 +1721,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l52": {
    "num": 52,
@@ -1696,7 +1742,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l53": {
    "num": 53,
@@ -1716,7 +1763,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l54": {
    "num": 54,
@@ -1736,7 +1784,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l55": {
    "num": 55,
@@ -1756,7 +1805,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l56": {
    "num": 56,
@@ -1776,7 +1826,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -1849,5 +1900,15 @@
   "olderVideos": 0,
   "slides": 42,
   "assignments": 10
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intro",
+  "workload": "Heavy: ten FPGA and Verilog labs",
+  "bestFor": "self-taught engineers learning hardware bottom-up",
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ]
  }
 }

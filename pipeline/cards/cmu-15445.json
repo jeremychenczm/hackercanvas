@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15445",
+ "whyHN": "Commenters rave about Andy Pavlo's free lecture videos, in-depth coverage of database internals and the hands-on BusTub projects; some say it helped them in interviews.",
+ "level": "Advanced",
+ "workload": "Heavy: four C++ BusTub projects",
+ "bestFor": "engineers wanting database internals depth",
+ "topics": [
+  "Databases",
+  "Systems & OS"
+ ]
+}

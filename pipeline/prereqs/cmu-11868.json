@@ -1,0 +1,14 @@
+{
+ "course": "cmu-11868",
+ "prereqs": [
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "programming skills in Python and C, C++, or Java (15122 or equivalent)",
+   "source": "https://llmsystem.github.io/llmsystem2026fall/docs/Logistics"
+  }
+ ],
+ "notes": ""
+}

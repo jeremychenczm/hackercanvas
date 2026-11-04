@@ -838,5 +838,15 @@
   "olderVideos": 0,
   "slides": 20,
   "assignments": 14
+ },
+ "card": {
+  "whyHN": "Commenters like it as a fast, comprehensive survey of data mining with good homeworks, but warn its topic choice is idiosyncratic and not a good ML intro.",
+  "level": "Graduate",
+  "workload": "Heavy: many Colabs and homeworks",
+  "bestFor": "big-data and data-mining algorithms learners",
+  "topics": [
+   "Data Science",
+   "Algorithms & Theory"
+  ]
  }
 }

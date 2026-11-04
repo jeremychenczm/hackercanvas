@@ -277,7 +277,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec1/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -291,7 +292,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec2/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -305,7 +307,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec3/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -319,7 +322,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec4/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -333,7 +337,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec5/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -347,7 +352,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec6/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -361,7 +367,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec7/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -375,7 +382,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec8/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -389,7 +397,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec9/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -403,7 +412,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec10/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -417,7 +427,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec11/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -431,7 +442,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec12/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -445,7 +457,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec13/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -459,7 +472,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec14/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -473,7 +487,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec15/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -487,7 +502,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec16/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -501,7 +517,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec17/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -515,7 +532,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec18_pdf/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -529,7 +547,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec19/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -543,7 +562,8 @@
    "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec20/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -557,7 +577,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -624,5 +645,14 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 9
+ },
+ "card": {
+  "whyHN": "Recommended as a good first algorithms course with clear lecturers, useful for interview prep. Some report it is hard and dislike the Python-based problem sets.",
+  "level": "Intermediate",
+  "workload": "Heavy: weekly problem sets",
+  "bestFor": "first algorithms course, interview prep",
+  "topics": [
+   "Algorithms & Theory"
+  ]
  }
 }

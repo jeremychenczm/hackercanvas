@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cme295",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Light: lectures only, midterm and final",
+ "bestFor": "getting a conceptual map of LLMs",
+ "topics": [
+  "NLP & LLMs",
+  "Deep Learning"
+ ]
+}

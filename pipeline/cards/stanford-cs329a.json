@@ -1,0 +1,12 @@
+{
+ "course": "stanford-cs329a",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: three homeworks and a project",
+ "bestFor": "researchers building self-improving LLM agents",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs",
+  "Robotics & RL"
+ ]
+}

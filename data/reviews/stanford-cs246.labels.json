@@ -3,68 +3,66 @@
  "labels": [
   {
    "id": "40880090",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39585421",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35229623",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34117837",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34107544",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33125262",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33077201",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "comprehensive data-mining survey"
    ],
@@ -73,94 +71,94 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "Mining Massive Datasets (by Jure Leskovic): very fast-paced but comprehensive  survey of data-mining techniques."
+   "quote": "Mining Massive Datasets (by Jure Leskovic): very fast-paced but comprehensive  survey of data-mining techniques.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29308142",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "28913898",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "28678144",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "27615041",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "27614865",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "27261718",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26772478",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "25273789",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong advanced CS course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Mining Massive DataSets (MMDS) from Stanford professors."
+   "quote": "Mining Massive DataSets (MMDS) from Stanford professors.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22272871",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "not a good ML intro",
@@ -168,164 +166,164 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I agree that MMDS is probably not a good introduction for ML- pretty idiosyncratic choice of topics for that."
+   "quote": "I agree that MMDS is probably not a good introduction for ML- pretty idiosyncratic choice of topics for that.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "22263557",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22266526",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22260334",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "20756589",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17895990",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17817745",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "16904934",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "16067926",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16067030",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "13068449",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "12547704",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "12391846",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "covers MapReduce and PageRank"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Coursera used to have a course named \"Mining massive datasets\" that covers some of the topics I saw you mentioning in your comments (MapReduce, HDFS, PageRank etc)."
+   "quote": "Coursera used to have a course named \"Mining massive datasets\" that covers some of the topics I saw you mentioning in your comments (MapReduce, HDFS, PageRank etc).",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "11884713",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11606943",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11313240",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10649370",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "enjoyed the material"
    ],
@@ -334,106 +332,106 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I enjoyed MMDS, but the lectures given by Ulman were painful to sit through."
+   "quote": "I enjoyed MMDS, but the lectures given by Ulman were painful to sit through.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "10649325",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "favorite online course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "MMDS: Mining Massive Datasets by Stanford professors Jure Leskovec, Anand Rajaraman,Jeff Ullman"
+   "quote": "MMDS: Mining Massive Datasets by Stanford professors Jure Leskovec, Anand Rajaraman,Jeff Ullman",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "10252030",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10192433",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10190973",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9968813",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9950117",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8864488",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8622247",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "thorough on data mining topics"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If you're looking for a more thorough understanding of these topics (& other algorithms related to mining data) checkout the course - Mining Massive DataSets at Coursera"
+   "quote": "If you're looking for a more thorough understanding of these topics (& other algorithms related to mining data) checkout the course - Mining Massive DataSets at Coursera",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8552307",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8551683",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent faculty",
     "relevant for data mining",
@@ -444,164 +442,164 @@
    ],
    "hours": null,
    "background": "Coursera student, halfway through",
-   "quote": "the enthusiasm of the faculty is infectious and their expertise with the material is markedly evident."
+   "quote": "the enthusiasm of the faculty is infectious and their expertise with the material is markedly evident.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8551315",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8441686",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "taught by esteemed faculty"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "do sign-up for the Mining Massive DataSets[0] course on Coursera."
+   "quote": "do sign-up for the Mining Massive DataSets[0] course on Coursera.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8127441",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8127268",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7786806",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7761427",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7757158",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7337993",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7193378",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7098191",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6877988",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6733433",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6163072",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5797570",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5782518",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4372345",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "videos available free"
    ],
@@ -610,52 +608,52 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "cs246 videos are available at http://snap.stanford.edu/class/cs246-videos/, but the quality is horrible."
+   "quote": "cs246 videos are available at http://snap.stanford.edu/class/cs246-videos/, but the quality is horrible.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "4371167",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3617564",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3362408",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3200941",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3014856",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "interesting slides and homeworks"
    ],
@@ -664,60 +662,133 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "Some interesting material in the presentations and the homeworks as well, although the bulk of the content is definitely in the textbook."
+   "quote": "Some interesting material in the presentations and the homeworks as well, although the bulk of the content is definitely in the textbook.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "2656192",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2623731",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2622455",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "1757626",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "954762",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "interesting slides and homeworks"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "just browse through the slides they are pretty good."
+   "quote": "just browse through the slides they are pretty good.",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "3233390",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "4992475",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "6839963",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "10980185",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "12965496",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Notes the Mining of Massive Datasets course moved to Lagunita."
+  },
+  {
+   "id": "25256031",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "27815065",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Many comments only cite the MMDS book (Leskovec/Rajaraman/Ullman) or the unrelated MMDS workshop/downconverter; labeled other since they do not discuss the course. Coursera MMDS counted as this course. cs345a counted as former number."
+ "notes": "Many comments only cite the MMDS book (Leskovec/Rajaraman/Ullman) or the unrelated MMDS workshop/downconverter; labeled other since they do not discuss the course. Coursera MMDS counted as this course. cs345a counted as former number.",
+ "scheme": "v2"
 }

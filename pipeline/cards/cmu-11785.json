@@ -1,0 +1,11 @@
+{
+ "course": "cmu-11785",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: four multi-part PyTorch homeworks, Kaggle",
+ "bestFor": "ML students going deep on deep learning",
+ "topics": [
+  "Deep Learning",
+  "Machine Learning"
+ ]
+}

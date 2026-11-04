@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15150",
+ "whyHN": "Reviewers praise the clear progression of topics, strong lecture notes and exposure to many programming paradigms.",
+ "level": "Intermediate",
+ "workload": "Heavy: frequent labs and homeworks in SML",
+ "bestFor": "those wanting to learn functional programming",
+ "topics": [
+  "PL & Compilers",
+  "Programming & SWE"
+ ]
+}

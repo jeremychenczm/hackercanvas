@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15112",
+ "whyHN": null,
+ "level": "Intro",
+ "workload": "Heavy: weekly homework and labs, term project",
+ "bestFor": "complete beginners learning Python rigorously",
+ "topics": [
+  "Intro CS",
+  "Programming & SWE"
+ ]
+}

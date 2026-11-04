@@ -27,7 +27,7 @@
   "OSTEP",
   "Wisconsin operating systems course"
  ],
- "hnMatch": "\\bcs ?537\\b|ostep",
+ "hnMatch": "\\bcs ?537\\b|\\bostep\\b.{0,60}\\b(course|class|wisconsin|lectures?)\\b|\\b(remzi|arpaci)\\b.{0,60}\\b(course|class|lectures?)\\b|wisconsin.{0,40}operating systems",
  "video": {
   "status": "none",
   "term": null,
@@ -896,5 +896,14 @@
   "olderVideos": 0,
   "slides": 27,
   "assignments": 6
+ },
+ "card": {
+  "whyHN": "Reviewers strongly recommend it, mostly because Remzi is a fantastic teacher who made the OS class fun and challenging, and the OSTEP-based labs are praised.",
+  "level": "Intermediate",
+  "workload": "Heavy: five systems projects",
+  "bestFor": "learning OS with the OSTEP book",
+  "topics": [
+   "Systems & OS"
+  ]
  }
 }

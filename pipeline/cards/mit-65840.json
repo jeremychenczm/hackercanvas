@@ -1,0 +1,11 @@
+{
+ "course": "mit-65840",
+ "whyHN": "Very widely recommended for its hands-on labs, free lectures and classic papers, with autograded tests. Reviewers warn that the labs are very challenging and frustrating.",
+ "level": "Graduate",
+ "workload": "Heavy: Raft and key/value labs in Go",
+ "bestFor": "engineers who want to build Raft",
+ "topics": [
+  "Distributed Systems",
+  "Systems & OS"
+ ]
+}

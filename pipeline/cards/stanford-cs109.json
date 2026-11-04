@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs109",
+ "whyHN": "Few reviewers, but they praise it as well taught, with a free reader and solid theory behind ML. One finds the statistics shallow.",
+ "level": "Intermediate",
+ "workload": "Moderate: five problem sets plus challenge",
+ "bestFor": "probability with an ML bent for programmers",
+ "topics": [
+  "Math for CS",
+  "Machine Learning"
+ ]
+}

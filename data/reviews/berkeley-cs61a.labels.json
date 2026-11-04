@@ -3,20 +3,18 @@
  "labels": [
   {
    "id": "50278162",
-   "label": "mixed",
-   "strong": false,
    "liked": [],
    "caveats": [
     "Python replaced Scheme"
    ],
    "hours": null,
    "background": null,
-   "quote": "the normal CS61A curriculum was based on scheme, but instead we had a guest lecturer from Google who did it on Python"
+   "quote": "the normal CS61A curriculum was based on scheme, but instead we had a guest lecturer from Google who did it on Python",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "50270991",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "caring instructors",
     "great lectures and notes"
@@ -24,140 +22,140 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It was very fun and rewarding; the course notes and assignments were great."
+   "quote": "It was very fun and rewarding; the course notes and assignments were great.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "50233856",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48393310",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48393242",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48396860",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48393737",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "47051626",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "also true of Scheme based 6.001 and CS61A and HtDP"
+   "quote": "also true of Scheme based 6.001 and CS61A and HtDP",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "47042340",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "caring instructors"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You could tell he really cared about his students and loved teaching computer science"
+   "quote": "You could tell he really cared about his students and loved teaching computer science",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "46583959",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45719284",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If you need to really nail DS/ Algorithms do the courses from Berkley"
+   "quote": "If you need to really nail DS/ Algorithms do the courses from Berkley",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "44687743",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "Scheme rarely used later"
    ],
    "hours": null,
    "background": null,
-   "quote": "my complaint about Scheme in 61a was that after the class, the department never used it again"
+   "quote": "my complaint about Scheme in 61a was that after the class, the department never used it again",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "42165248",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Same book, same level of mind=blown"
+   "quote": "Same book, same level of mind=blown",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "42159874",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": "former TA, now quant developer",
-   "quote": "I still think it's the basis of me as a developer."
+   "quote": "I still think it's the basis of me as a developer.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "41627143",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Scheme interpreter project",
     "good projects"
@@ -165,22 +163,22 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "was a great small project to show case recursion, trees"
+   "quote": "was a great small project to show case recursion, trees",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "41421546",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40704624",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
@@ -189,90 +187,90 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "it took me two weeks to be able to write even the simplest recursive function"
+   "quote": "it took me two weeks to be able to write even the simplest recursive function",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "40702045",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "concepts over syntax"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I loved the course and I actually spent very little time learning the syntax and most of the time learning the concepts."
+   "quote": "I loved the course and I actually spent very little time learning the syntax and most of the time learning the concepts.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "40700691",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "Scheme confusing"
    ],
    "hours": null,
    "background": "former CS 61A TA",
-   "quote": "You do not spend the rest of the semester on ideas, you spend the rest of the semester on the students being very confused."
+   "quote": "You do not spend the rest of the semester on ideas, you spend the rest of the semester on the students being very confused.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "40445152",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Scheme interpreter project"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Learning what a y-combinator was with Structure and Interpretation of Computer Programs, and building my own scheme compiler with scheme."
+   "quote": "Learning what a y-combinator was with Structure and Interpretation of Computer Programs, and building my own scheme compiler with scheme.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37600745",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37594593",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37344219",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": "no prior programming experience",
-   "quote": "my relationship with my brain changed entirely"
+   "quote": "my relationship with my brain changed entirely",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "37343209",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37342493",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "broad coverage"
    ],
@@ -282,22 +280,22 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "61A is a tasting menu of computer science"
+   "quote": "61A is a tasting menu of computer science",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "37340874",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37340639",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "changes how you think"
    ],
@@ -306,24 +304,24 @@
    ],
    "hours": null,
    "background": "industry experience several years",
-   "quote": "Definitely made me a better programmer."
+   "quote": "Definitely made me a better programmer.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37339479",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "approachable from basics"
    ],
    "caveats": [],
    "hours": null,
    "background": "little programming background",
-   "quote": "Truly enjoyed CS61A and how simply it worked up from primitives"
+   "quote": "Truly enjoyed CS61A and how simply it worked up from primitives",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37337557",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
@@ -332,12 +330,12 @@
    ],
    "hours": null,
    "background": "former CS61A lecturer",
-   "quote": "I thought that we covered very valuable content, but also did not think that it was appropriate for new programmers."
+   "quote": "I thought that we covered very valuable content, but also did not think that it was appropriate for new programmers.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "37336873",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
@@ -346,68 +344,68 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "CS 61 abc absolutely transformed by foundational understanding of computer science"
+   "quote": "CS 61 abc absolutely transformed by foundational understanding of computer science",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37336797",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS61A was great when they taught via LISP (Scheme)."
+   "quote": "CS61A was great when they taught via LISP (Scheme).",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37336033",
-   "label": "mixed",
-   "strong": false,
    "liked": [],
    "caveats": [
     "hard for beginners"
    ],
    "hours": null,
    "background": "knew C++ and Python already",
-   "quote": "CS61A was awful for me and made me hate computer science."
+   "quote": "CS61A was awful for me and made me hate computer science.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "37334212",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS61A in particular is important for understanding the nuts and bolts of how programming works."
+   "quote": "CS61A in particular is important for understanding the nuts and bolts of how programming works.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37334111",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "37340032",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": "experienced programmer before college",
-   "quote": "CS 61A completely changed my perspective on how to think about code"
+   "quote": "CS 61A completely changed my perspective on how to think about code",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "37340014",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
@@ -416,72 +414,72 @@
    ],
    "hours": null,
    "background": "experienced programmer before college",
-   "quote": "I personally had a blast and absolutely incredible time in both CS 61A and 61B."
+   "quote": "I personally had a blast and absolutely incredible time in both CS 61A and 61B.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "36803475",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36612339",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36482525",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36481746",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36478279",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36469922",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36322035",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
@@ -490,278 +488,278 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I might hesitate a little bit at teaching higher-order functions to first-time programmers in the second week"
+   "quote": "I might hesitate a little bit at teaching higher-order functions to first-time programmers in the second week",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "36321579",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36148230",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I consider myself very fortunate not to have been previously indoctrinated into imperative / stateful programming."
+   "quote": "I consider myself very fortunate not to have been previously indoctrinated into imperative / stateful programming.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "35966589",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35965327",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "one of the most enjoyable and enlightening experiences of my college academic career"
+   "quote": "one of the most enjoyable and enlightening experiences of my college academic career",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "35965271",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35964923",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "Scheme confusing"
    ],
    "hours": null,
    "background": "1997/98 student",
-   "quote": "I still have nightmares from CS61A which was taught in Scheme back then."
+   "quote": "I still have nightmares from CS61A which was taught in Scheme back then.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "35962170",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35817860",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35101038",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34766722",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It's an embarrassment compared to Berkeley's CS61A."
+   "quote": "It's an embarrassment compared to Berkeley's CS61A.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34474859",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34346786",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "33743138",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32786373",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32747183",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32747281",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32672680",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You can now go build whatever you want"
+   "quote": "You can now go build whatever you want",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32518116",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C."
+   "quote": "Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32189187",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32050856",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "32046136",
-   "label": "mixed",
-   "strong": false,
    "liked": [],
    "caveats": [
     "hard for beginners"
    ],
    "hours": null,
    "background": "most recent instructor of 61A",
-   "quote": "I don't recommend 61A for folks new to programming, it's better as a second course."
+   "quote": "I don't recommend 61A for folks new to programming, it's better as a second course.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "32050352",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32044852",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad coverage"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "recommend CS 61a/b/c from UC Berkeley."
+   "quote": "recommend CS 61a/b/c from UC Berkeley.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "31972725",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "former CS61A TA",
-   "quote": "Frankly, I do not recommend it."
+   "quote": "Frankly, I do not recommend it.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "31476595",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31476251",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31475956",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "weeder reputation",
@@ -769,190 +767,190 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "CS61A is a monster of a weeder course lol."
+   "quote": "CS61A is a monster of a weeder course lol.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "31215095",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30042663",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [
     "heavy workload"
    ],
    "hours": null,
    "background": "early Brian Harvey student",
-   "quote": "It's still my favorite class, and although it was challenging"
+   "quote": "It's still my favorite class, and although it was challenging",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "28060875",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27392978",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26637010",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "26420298",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You could check out Berkeley's CS 61A for example"
+   "quote": "You could check out Berkeley's CS 61A for example",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26319998",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "25042899",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "24786388",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Learning Scheme and SiCP from him in CS61A was my best experience in college."
+   "quote": "Learning Scheme and SiCP from him in CS61A was my best experience in college.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "24288469",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The first programming language I learned was Scheme, as taught in CS61A at UC Berkeley. It opened my eyes to the beauty of programming."
+   "quote": "The first programming language I learned was Scheme, as taught in CS61A at UC Berkeley. It opened my eyes to the beauty of programming.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "23999108",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23686080",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "23601320",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lectures and notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "He does a good job teaching you the book as well as the content in the book"
+   "quote": "He does a good job teaching you the book as well as the content in the book",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23152684",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "23152594",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "23010406",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "non-programming background",
-   "quote": "CS61A was a really enjoyable course overall and was part of the reason I decided to switch majors to Computer Science."
+   "quote": "CS61A was a really enjoyable course overall and was part of the reason I decided to switch majors to Computer Science.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "23008313",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": "took the Python-era course",
-   "quote": "this new CS61A does a really good job of covering the same material as the original SICP"
+   "quote": "this new CS61A does a really good job of covering the same material as the original SICP",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23005151",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "Scheme interpreter project"
    ],
@@ -961,118 +959,118 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "It was truly mind blowing when they had us implement a Scheme interpreter in Scheme"
+   "quote": "It was truly mind blowing when they had us implement a Scheme interpreter in Scheme",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "23004406",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22951531",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22943950",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22845175",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great teaching infrastructure"
    ],
    "caveats": [],
    "hours": null,
    "background": "TA for the intro course",
-   "quote": "Full time staff allocated to building teaching infrastructure"
+   "quote": "Full time staff allocated to building teaching infrastructure",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22806110",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22287614",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "you can check out CS61A from Berkeley"
+   "quote": "you can check out CS61A from Berkeley",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22088928",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21945675",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "For anyone who has some programming experience (whatever language), I think CS61A is a better course."
+   "quote": "For anyone who has some programming experience (whatever language), I think CS61A is a better course.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "21925060",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lectures and notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Highly recommended and then read The Little Schemer"
+   "quote": "Highly recommended and then read The Little Schemer",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "21919698",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "higher-order functions too early"
    ],
    "hours": null,
    "background": "took CMU 15-112",
-   "quote": "The 61A assignment forces higher order functions way too early, and it's often discouraging to people just starting out"
+   "quote": "The 61A assignment forces higher order functions way too early, and it's often discouraging to people just starting out",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "21603873",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts",
     "Scheme interpreter project"
@@ -1080,42 +1078,42 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it will teach you to write an interpreter, more importantly, through it you will learn the most powerful idea of software engineering :abstraction."
+   "quote": "it will teach you to write an interpreter, more importantly, through it you will learn the most powerful idea of software engineering :abstraction.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20731227",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "For CS theory, I would rather suggest you to focus on classic CS courses, here's my list"
+   "quote": "For CS theory, I would rather suggest you to focus on classic CS courses, here's my list",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20590554",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18902512",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18901930",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good projects",
     "Scheme interpreter project"
@@ -1123,12 +1121,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "There are some neat projects (students build a Scheme interpreter and implement game logic as part of the projects)"
+   "quote": "There are some neat projects (students build a Scheme interpreter and implement game logic as part of the projects)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18893738",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts",
     "great lectures and notes"
@@ -1136,12 +1134,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Those concepts were and remain a foundation for how I think about programming"
+   "quote": "Those concepts were and remain a foundation for how I think about programming",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18892293",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "elegant Scheme"
    ],
@@ -1150,264 +1148,264 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "The curriculum is too artificial and disjoint from the rest of their CS degree."
+   "quote": "The curriculum is too artificial and disjoint from the rest of their CS degree.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "18782263",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18310308",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18270222",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18257231",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS61A and the original SICP course by the Wizards are good and still relevant examples."
+   "quote": "CS61A and the original SICP course by the Wizards are good and still relevant examples.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18075865",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17653415",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17415823",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17177562",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "16770586",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16769999",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16598402",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Years later and I am now thinking how wrong I was!"
+   "quote": "Years later and I am now thinking how wrong I was!",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "16426759",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It was a good book. One of the few CS textbooks I actually read."
+   "quote": "It was a good book. One of the few CS textbooks I actually read.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "16098032",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "15145538",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14847104",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "influenced how I approach abstraction"
+   "quote": "influenced how I approach abstraction",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "14711269",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14682917",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14629911",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14629211",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14609572",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14282147",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14171478",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14170505",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14170482",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14169603",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14168625",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "elegant Scheme"
    ],
@@ -1416,84 +1414,84 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I like Scheme; it was elegant."
+   "quote": "I like Scheme; it was elegant.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "14106086",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "13874753",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13862811",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "no prior programming",
-   "quote": "phenomenal learning experience that made me fall in love with CS"
+   "quote": "phenomenal learning experience that made me fall in love with CS",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "13514835",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "really good courses and extraordinary teachers, like old-school scheme-based Berkeley CS61A"
+   "quote": "really good courses and extraordinary teachers, like old-school scheme-based Berkeley CS61A",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "12781421",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12416975",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12034313",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Brian Harvey's CS61A is a gold standard."
+   "quote": "Brian Harvey's CS61A is a gold standard.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "11958756",
-   "label": "mixed",
-   "strong": false,
    "liked": [],
    "caveats": [
     "hard for beginners",
@@ -1501,74 +1499,74 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "it aint easy, and these were bright light 18 year olds"
+   "quote": "it aint easy, and these were bright light 18 year olds",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "11633606",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11630656",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11467765",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11467482",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "mutation and linked lists"
    ],
    "hours": null,
    "background": null,
-   "quote": "would drive me away from both functional programming and Python"
+   "quote": "would drive me away from both functional programming and Python",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "11467376",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11466433",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11465536",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good projects",
     "Scheme interpreter project"
@@ -1576,126 +1574,126 @@
    "caveats": [],
    "hours": null,
    "background": "current CS61A TA",
-   "quote": "There are some neat projects (students are working on building a Scheme interpreter now)"
+   "quote": "There are some neat projects (students are working on building a Scheme interpreter now)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "11465439",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the classic CS61a by Prof. Brian Harvey is a gold standard. It teaches the most important big ideas"
+   "quote": "the classic CS61a by Prof. Brian Harvey is a gold standard. It teaches the most important big ideas",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "11467698",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11399042",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11194569",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11183874",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10931729",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10572940",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9995084",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9979290",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9973876",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "improves later learning"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "after passing the classic CS61A in Scheme"
+   "quote": "after passing the classic CS61A in Scheme",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9973313",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9844181",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
@@ -1704,32 +1702,32 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "But The old 61A, which used Scheme, did just that."
+   "quote": "But The old 61A, which used Scheme, did just that.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "9843820",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9843311",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9843053",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "elegant Scheme"
    ],
@@ -1739,12 +1737,12 @@
    ],
    "hours": null,
    "background": "61A TA, co-built Python version",
-   "quote": "CS61A in scheme was truly beautiful."
+   "quote": "CS61A in scheme was truly beautiful.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "9844149",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "broad coverage",
     "caring instructors"
@@ -1752,578 +1750,578 @@
    "caveats": [],
    "hours": null,
    "background": "community college student",
-   "quote": "I can confidently say that it is the best class I have taken in my academic career."
+   "quote": "I can confidently say that it is the best class I have taken in my academic career.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "9842858",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9841661",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I do think the class is top-notch."
+   "quote": "I do think the class is top-notch.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9840872",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "improves later learning"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "helped me much more for my career/future"
+   "quote": "helped me much more for my career/future",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9840694",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9842709",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lectures and notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the SICP lectures from Brian Harvey are highly recommended"
+   "quote": "the SICP lectures from Brian Harvey are highly recommended",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9733005",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9735726",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9666589",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9642645",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Here are the materials from his excellent SICP course"
+   "quote": "Here are the materials from his excellent SICP course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8904455",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8872987",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8865197",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8810352",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8711782",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8686259",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8645332",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8644266",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8644228",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8643320",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8642650",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This brings back fond memories of my 1 year at UC Berkeley back in 2005-2006"
+   "quote": "This brings back fond memories of my 1 year at UC Berkeley back in 2005-2006",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8594636",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8376094",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "my favorite CS61A by Brian Harvey"
+   "quote": "my favorite CS61A by Brian Harvey",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8182115",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8011722",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8008163",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8004736",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Show me a sane person who succeeded to grasp these few big ideas behind SICP after Berkeley CS61A"
+   "quote": "Show me a sane person who succeeded to grasp these few big ideas behind SICP after Berkeley CS61A",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8000567",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I'm going through it now, on my own, and it's an awesome course."
+   "quote": "I'm going through it now, on my own, and it's an awesome course.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "7612953",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "all the great ideas behind Scheme - SICP, Brian Harvey's course"
+   "quote": "all the great ideas behind Scheme - SICP, Brian Harvey's course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7278842",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7278586",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7278022",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7165538",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Scheme shall be the language for serious introductory courses, like classic Berkeley CS61a was"
+   "quote": "Scheme shall be the language for serious introductory courses, like classic Berkeley CS61a was",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7056990",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I suggest to take CS61A by prof. Brian Harvey"
+   "quote": "I suggest to take CS61A by prof. Brian Harvey",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6853062",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "SICP based course CS 61A by Brian Harvey (Youtube)"
+   "quote": "SICP based course CS 61A by Brian Harvey (Youtube)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6597805",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "There is CS61A for that, not even a specialized course of algorithms and data-structures."
+   "quote": "There is CS61A for that, not even a specialized course of algorithms and data-structures.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6300294",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6193424",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "changes how you think"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The old CS61A course, of which I am huge fan"
+   "quote": "The old CS61A course, of which I am huge fan",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "6190983",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6190666",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6145685",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6116690",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6097805",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lectures and notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS61A is one of the best courses I took in college and Brian Harvey was one of the best lecturers I had."
+   "quote": "CS61A is one of the best courses I took in college and Brian Harvey was one of the best lecturers I had.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "6095145",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6094195",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6095060",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5636379",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5635546",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5635069",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5632540",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5370724",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I did the cs61A course online and it was much more illuminating"
+   "quote": "I did the cs61A course online and it was much more illuminating",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5265370",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS61A probably the best introductory course."
+   "quote": "CS61A probably the best introductory course.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5020499",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "To understand programming you need CS61A (because it teach you whys)"
+   "quote": "To understand programming you need CS61A (because it teach you whys)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5020455",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "So, Berkeley's CS61A by Brian Harvey is where to start."
+   "quote": "So, Berkeley's CS61A by Brian Harvey is where to start.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5011862",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "A good alternative (apparently - I'm yet to go through it) to 6.001 is CS61A from UC Berkeley."
+   "quote": "A good alternative (apparently - I'm yet to go through it) to 6.001 is CS61A from UC Berkeley.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4860530",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think his CS61A is the best intro course available"
+   "quote": "I think his CS61A is the best intro course available",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "4787137",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "foundational concepts"
    ],
@@ -2332,12 +2330,94 @@
    ],
    "hours": null,
    "background": "former CS61A TA and lecturer",
-   "quote": "I hated CS61A when I was in it, and I thought nothing was practical"
+   "quote": "I hated CS61A when I was in it, and I thought nothing was practical",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "4786406",
-   "label": "other",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "4786101",
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Brian Harvey student",
+   "quote": "in retrospect CS61A one of my favorite and most important courses",
+   "stance": "strong_rec",
+   "why": null
+  },
+  {
+   "id": "21948",
+   "stance": "rec",
+   "why": "Learned Common Lisp fast after taking Berkeley SICP-based course.",
+   "liked": [
+    "improves later learning"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "once you've had your mind expanded enough by SICP, learning the rest of CL is a snap"
+  },
+  {
+   "id": "297321",
+   "stance": "rec",
+   "why": "Recommends Berkeley CS 61A/B/C as good self-study video courses.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd recommend MIT 6.046J (Introduction to Algorithms), and the Berkeley CS 61A/B/C and CS162"
+  },
+  {
+   "id": "1485424",
+   "stance": "rec",
+   "why": "Berkeley SICP lectures are more current than the old MIT ones.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley's version of SICP has lectures that are much more up to date."
+  },
+  {
+   "id": "2103949",
+   "stance": "strong_rec",
+   "why": "Great beginner course with all materials free online; highly recommended.",
+   "liked": [
+    "great lectures and notes",
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend it if you are remotely interested in programming."
+  },
+  {
+   "id": "2548657",
+   "stance": "rec",
+   "why": "Scheme takes a lecture or two; writing an interpreter was a major part.",
+   "liked": [
+    "Scheme interpreter project",
+    "concepts over syntax"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's not a language course; it's a computer science course."
+  },
+  {
+   "id": "3248026",
+   "stance": "reference",
+   "why": "Mentions being shown call/cc briefly in CS 61A.",
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -2345,17 +2425,56 @@
    "quote": null
   },
   {
-   "id": "4786101",
-   "label": "recommend",
-   "strong": true,
+   "id": "3491578",
+   "stance": "rec",
+   "why": "Class showed how few primitives build a powerful language, via Scheme evaluator.",
    "liked": [
+    "changes how you think",
+    "Scheme interpreter project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I learned how powerful a first-class function is from that class."
+  },
+  {
+   "id": "3718608",
+   "stance": "rec",
+   "why": "Laments Berkeley dropping Scheme; calls the old Scheme-based lectures awesome.",
+   "liked": [
+    "great lectures and notes"
+   ],
+   "caveats": [
+    "Python replaced Scheme"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "go watch the old Scheme-based lectures on Berkeley's webcast; they're awesome."
+  },
+  {
+   "id": "4785821",
+   "stance": "strong_rec",
+   "why": "Harvey was a wonderful teacher; most later CS learning was an addendum.",
+   "liked": [
+    "caring instructors",
     "foundational concepts"
    ],
    "caveats": [],
    "hours": null,
-   "background": "Brian Harvey student",
-   "quote": "in retrospect CS61A one of my favorite and most important courses"
+   "background": null,
+   "quote": "Most of what I have learned in CS since has been more-or-less an addendum to his version of CS61A."
+  },
+  {
+   "id": "6857405",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
   }
  ],
- "notes": "Many comments concern the Scheme-era Brian Harvey version and are counted here. Comments about CMU CS61A (computer architecture) and the bomb lab are not this course."
+ "notes": "Many comments concern the Scheme-era Brian Harvey version and are counted here. Comments about CMU CS61A (computer architecture) and the bomb lab are not this course.",
+ "scheme": "v2"
 }

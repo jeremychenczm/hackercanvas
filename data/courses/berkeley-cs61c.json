@@ -3,7 +3,7 @@
  "code": "CS 61C",
  "name": "Great Ideas in Computer Architecture (Machine Structures)",
  "school": "University of California, Berkeley",
- "schoolShort": "UCB",
+ "schoolShort": "Berkeley",
  "topic": "Architecture",
  "term": "Fall 2026",
  "termStart": "2026-08-26",
@@ -1455,5 +1455,15 @@
   "olderVideos": 0,
   "slides": 30,
   "assignments": 18
+ },
+ "card": {
+  "whyHN": "Commenters call the 61A/B/C series the best intro sequence, praising project-based learning and the way it shows what the machine actually does.",
+  "level": "Intermediate",
+  "workload": "Heavy: C and RISC-V labs and projects",
+  "bestFor": "understanding how hardware runs software",
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ]
  }
 }

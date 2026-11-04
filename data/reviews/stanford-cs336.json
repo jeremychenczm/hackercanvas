@@ -1,30 +1,37 @@
 {
  "course": "stanford-cs336",
- "generated": "2026-11-03",
- "scanned": 3,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 3,
+  "mentionPeople": 3,
+  "mentionMonths": 3,
+  "labeled": 3,
+  "people": 2,
+  "reviewMonths": 2,
+  "strong_rec": 0,
+  "rec": 2,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 1
+ },
+ "hnScore": 2.0,
+ "recMonths": 2,
+ "strongMonths": 0,
  "score": 0.75,
  "grade": null,
- "counts": {
-  "people": 2,
-  "recommend": 2,
-  "mixed": 0,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 2,
-  "mention": 1,
-  "other": 0
- },
  "liked": [
   {
    "phrase": "good self-study resource",
    "count": 1
   },
   {
-   "phrase": "good lecture notes",
+   "phrase": "builds intuition",
    "count": 1
   },
   {
-   "phrase": "builds intuition",
+   "phrase": "good lecture notes",
    "count": 1
   }
  ],
@@ -37,7 +44,7 @@
  "hours": [],
  "hoursMedian": null,
  "byYear": {
-  "2026": 2
+  "2026": 3
  },
  "reviews": [
   {
@@ -45,10 +52,12 @@
    "author": "antonvs",
    "date": "2026-10-31",
    "story": "Show HN: A working Nintendo in ~1GB of Qwen weights",
+   "storyId": 50306442,
    "url": "https://news.ycombinator.com/item?id=50320652",
    "text": "Glad it was helpful. If you have time for some extracurricular study, I'd highly recommend implementing an LLM. Implementing a toy version is really not that difficult, and can be very illuminating.\n\nThere are quite a few resources on the web that can help with this. One good one is Andrej Karpathy's \"Let's build GPT: from scratch, in code, spelled out.\": https://www.youtube.com/watch?v=kCc8FmEb1nY\n\nA somewhat more intensive one is \"Build a Large Language Model (From Scratch)\" by Sebastian Raschka: https://www.sebastianraschka.com/llms-from-scratch/\n\nAnd if you really want to go crazy, Stanford's \"CS336: Language Modeling from Scratch\" is online: https://cs336.stanford.edu/\n\n(The last one is a full graduate-level course, so don't let it detract from your actual master's program!)",
-   "label": "recommend",
-   "strong": false,
+   "ownChars": 669,
+   "stance": "rec",
+   "why": null,
    "liked": [
     "good self-study resource"
    ],
@@ -64,10 +73,12 @@
    "author": "danbrooks",
    "date": "2026-08-24",
    "story": "I were 17, I'd learn how to build LLMs from scratch",
+   "storyId": 49412396,
    "url": "https://news.ycombinator.com/item?id=49425391",
    "text": "I had the same inspiration!\n\nI spent a days reviewing the lecture notes for CS336: Language Modeling from Scratch - and then trained a nanoGPT-esque model in PyTorch.\n\nI'd recommend trying it for those who are curious. Computational bottlenecks become much more intuitive when you've looked at the overall process.",
-   "label": "recommend",
-   "strong": false,
+   "ownChars": 314,
+   "stance": "rec",
+   "why": null,
    "liked": [
     "good lecture notes",
     "builds intuition"
@@ -81,11 +92,13 @@
    "id": "47758980",
    "author": "fg137",
    "date": "2026-04-13",
-   "story": "Stanford report highlights growing disconnect between AI insiders and everyone",
    "url": "https://news.ycombinator.com/item?id=47758980",
-   "text": "Meanwhile Stanford's CS336 (Language Modeling from Scratch) requires an application for enrollment.\n\nhttps://web.archive.org/web/20260316042004/https://cs336.sta...\n\nStudents don't enroll in a class for various reasons, but most likely because it's useless (or at least people perceive it as useless). At top universities, even notoriously challenging courses have a decent class size.",
-   "label": "mention",
-   "strong": false,
+   "text": "Meanwhile Stanford's CS336 (Language Modeling from Scratch) requires an application for enrollment.\n\n[LINK]\n\nStudents don't enroll in a class for various reasons, but most likely because it's useless (or at least people perceive it as useless). At top universities, even notoriously challenging courses have a decent class size.",
+   "ownChars": 323,
+   "storyId": 47758028,
+   "story": "Stanford report highlights growing disconnect between AI insiders and everyone",
+   "stance": "reference",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,

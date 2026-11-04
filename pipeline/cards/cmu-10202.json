@@ -1,0 +1,11 @@
+{
+ "course": "cmu-10202",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Heavy: eight programming assignments, build chatbot",
+ "bestFor": "CMU students wanting to understand modern AI",
+ "topics": [
+  "Machine Learning",
+  "NLP & LLMs"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs161",
+ "prereqs": [
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "code": "CS 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

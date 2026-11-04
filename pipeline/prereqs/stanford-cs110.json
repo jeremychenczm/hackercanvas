@@ -1,0 +1,14 @@
+{
+ "course": "stanford-cs110",
+ "prereqs": [
+  {
+   "code": "CS 107",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "Formally, the prerequisite for the course is CS 107.",
+   "source": "https://web.stanford.edu/class/cs110/summer-2021/handouts/course-information"
+  }
+ ],
+ "notes": "from Summer 2021 course handout (current homepage states none)"
+}

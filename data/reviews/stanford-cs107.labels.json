@@ -3,450 +3,448 @@
  "labels": [
   {
    "id": "49662857",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "46098742",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "43167987",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41943521",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39829932",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33926165",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "32788710",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32069326",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You can also refer to Stanford CS107 lectures taught be Jerry Cain"
+   "quote": "You can also refer to Stanford CS107 lectures taught be Jerry Cain",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "31916149",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30673474",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "here's an alternative that looks like a nice intro"
+   "quote": "here's an alternative that looks like a nice intro",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "27389017",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26199438",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Learn C well"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the way I learned C was by taking this class many years ago"
+   "quote": "the way I learned C was by taking this class many years ago",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "24715106",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24023172",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "21659685",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "Instructor knew little"
    ],
    "hours": null,
    "background": null,
-   "quote": "He knew nothing about programming except that he thought it was cool, and often taught us a lot of incorrect information."
+   "quote": "He knew nothing about programming except that he thought it was cool, and often taught us a lot of incorrect information.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "19590709",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "15480419",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14187315",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9927385",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9927114",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9927002",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9926940",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9926781",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8943305",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8703858",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8478538",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8476303",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8356639",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Free online materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "checkout the CS107 videos on youtube which are C based"
+   "quote": "checkout the CS107 videos on youtube which are C based",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8332132",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4735413",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3578851",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3578784",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I'd suggest following a university course (like stanford's cs106/cs107 etc) and doing the weekly assignments"
+   "quote": "I'd suggest following a university course (like stanford's cs106/cs107 etc) and doing the weekly assignments",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3034951",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2746244",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2556369",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2481123",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2446689",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2443918",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Well taught"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "these classes are all exceptionally well taught and administered"
+   "quote": "these classes are all exceptionally well taught and administered",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1524498",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Free online materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "do Stanford's CS107 course"
+   "quote": "do Stanford's CS107 course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1138151",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "807502",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "604360",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603303",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I thought it was great"
+   "quote": "I thought it was great",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "580685",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great lecturer",
     "Learn C well"
@@ -454,34 +452,34 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I became incredibly comfortable with C"
+   "quote": "I became incredibly comfortable with C",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "580525",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "580493",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Learn C well"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS107 is the class that made C and assembly finally click for me"
+   "quote": "CS107 is the class that made C and assembly finally click for me",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "580375",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Great lecturer",
     "Free online materials"
@@ -489,8 +487,11 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Jerry Cain is a great lecturer"
+   "quote": "Jerry Cain is a great lecturer",
+   "stance": "rec",
+   "why": null
   }
  ],
- "notes": "Many comments are only prerequisites or enrollment talk. Comments span eras (SEE videos, 2000s paradigms version, recent offerings). 26 (kx.com cs107) is not Stanford's."
+ "notes": "Many comments are only prerequisites or enrollment talk. Comments span eras (SEE videos, 2000s paradigms version, recent offerings). 26 (kx.com cs107) is not Stanford's.",
+ "scheme": "v2"
 }

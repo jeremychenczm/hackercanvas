@@ -2,7 +2,7 @@
  "id": "berkeley-cs294194280",
  "code": "CS294/194-280",
  "name": "Advanced Large Language Model Agents",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "AI Agents",
  "term": "Spring 2025",
@@ -220,7 +220,8 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -243,7 +244,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -266,7 +268,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -289,7 +292,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -308,7 +312,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -335,7 +340,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -354,7 +360,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -381,7 +388,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -404,7 +412,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -431,7 +440,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -450,7 +460,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -477,7 +488,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [],
@@ -489,5 +501,15 @@
   "olderVideos": 0,
   "slides": 12,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: reading summaries, optional lab and project",
+  "bestFor": "ML students studying advanced LLM agents",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ]
  }
 }

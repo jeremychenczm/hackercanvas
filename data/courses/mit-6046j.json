@@ -235,7 +235,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-1-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -249,7 +250,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-2-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -263,7 +265,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-3-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -277,7 +280,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-4-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -291,7 +295,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-5-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -305,7 +310,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-6-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -319,7 +325,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-7-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -333,7 +340,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-8-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -347,7 +355,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-9-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -361,7 +370,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-10-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -375,7 +385,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-11-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -389,7 +400,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-12-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -403,7 +415,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-13-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -417,7 +430,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-14a-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -431,7 +445,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-15-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -445,7 +460,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-16-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -459,7 +475,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-17-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -473,7 +490,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-18-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -487,7 +505,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-19-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -501,7 +520,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-20-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -515,7 +535,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-21-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -529,7 +550,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-22-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -543,7 +565,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-23-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -557,7 +580,8 @@
    "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-24-notes/",
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -630,5 +654,14 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 10
+ },
+ "card": {
+  "whyHN": "Recommended as a good follow-up to 6.006, with Demaine's lectures useful for self-learners without formal CS training and for interview prep.",
+  "level": "Advanced",
+  "workload": "Heavy: ten proof-based problem sets",
+  "bestFor": "self-learners going deeper into algorithms",
+  "topics": [
+   "Algorithms & Theory"
+  ]
  }
 }

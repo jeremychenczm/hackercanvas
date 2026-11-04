@@ -803,5 +803,15 @@
   "olderVideos": 0,
   "slides": 18,
   "assignments": 4
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Moderate: four programming assignments",
+  "bestFor": "learners moving from ML to NLP and LLMs",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ]
  }
 }

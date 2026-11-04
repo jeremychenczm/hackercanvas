@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs294",
+ "prereqs": [
+  {
+   "code": "CS 182",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+  },
+  {
+   "code": "CS 188",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs188",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+  },
+  {
+   "code": "CS 189",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs189",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+  }
+ ],
+ "notes": "strongly encouraged ML/DL background, CS182 not in catalog"
+}

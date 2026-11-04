@@ -280,7 +280,8 @@
    "videoParts": [
     "BYh36cb92JQ",
     "Ufww5pzc_N0"
-   ]
+   ],
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -300,7 +301,8 @@
     "ppN5ORNrMos",
     "kLuJK6wDmEM",
     "awfrsjYnJmw"
-   ]
+   ],
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -342,7 +344,8 @@
     "eG9-F4r5k70",
     "dFqoGAyofUQ",
     "hfj9mS3nTLU"
-   ]
+   ],
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -374,7 +377,8 @@
     "KZd508qGFt0",
     "QRLDAQbWc78",
     "PEzuojy8lVo"
-   ]
+   ],
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -394,7 +398,8 @@
     "7C2DSdXX-kQ",
     "quRjnkj-MA0",
     "A99gFMZPw7w"
-   ]
+   ],
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -419,7 +424,8 @@
     "QUbuBEY12u0",
     "Mz7XweEMCVI",
     "9bOurz4aCbA"
-   ]
+   ],
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -440,7 +446,8 @@
     "oMUSn1eRm7A",
     "Q-Qwjz8Zmh0",
     "cmGSnu-PIwU"
-   ]
+   ],
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -465,7 +472,8 @@
     "LtAt5M_a0dI",
     "WuPauZgX7BM",
     "QWnpF0FaKL4"
-   ]
+   ],
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -505,7 +513,8 @@
     "VWb0ZywWpqc",
     "4LuA5m5Hsxc",
     "_W2eVLi8rQA"
-   ]
+   ],
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -546,7 +555,8 @@
     "PAvT1Ypvmm4",
     "LyG1lLf1BQc",
     "QYY94MXgmnc"
-   ]
+   ],
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -564,7 +574,8 @@
    "videoParts": [
     "_CHrLrzTptg",
     "UZS9jJUn8xo"
-   ]
+   ],
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -590,7 +601,8 @@
     "zKiyNUSLGbQ",
     "7OjR-DSS7dM",
     "2EWicx9uP1Q"
-   ]
+   ],
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -609,7 +621,8 @@
     "2POKgmzPAto",
     "JnHoKjSvLjs",
     "y2WXOeZ_tvc"
-   ]
+   ],
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -633,7 +646,8 @@
    "videoParts": [
     "9HrN6nHoxD8",
     "YNritd36FB0"
-   ]
+   ],
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -652,7 +666,8 @@
     "tKXMLG4FKpI",
     "KG1MsrGlPwQ",
     "0MBLPA4gZPA"
-   ]
+   ],
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -679,7 +694,8 @@
     "85_0i1Ug1kg",
     "9Y9lHFgiJZ0",
     "40-_EclzZ5Q"
-   ]
+   ],
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -696,7 +712,8 @@
    "description": null,
    "videoParts": [
     "C0vnW9wkZRc"
-   ]
+   ],
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -745,7 +762,8 @@
     "FxzreFYUkxo",
     "N9I0jstOWCc",
     "9O3GMntSL80"
-   ]
+   ],
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -765,7 +783,8 @@
     "zRfEYSduARc",
     "D6LGzeXK1_8",
     "NgSMFMcT2Q4"
-   ]
+   ],
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -782,7 +801,8 @@
    "description": null,
    "videoParts": [
     "K0sYKeM_3Is"
-   ]
+   ],
+   "embed": true
   },
   "r01": {
    "num": 1,
@@ -802,7 +822,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r02": {
    "num": 2,
@@ -821,7 +842,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r03": {
    "num": 3,
@@ -836,7 +858,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r04": {
    "num": 4,
@@ -851,7 +874,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r05": {
    "num": 5,
@@ -866,7 +890,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r06": {
    "num": 6,
@@ -881,7 +906,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -924,5 +950,15 @@
   "olderVideos": 26,
   "slides": 25,
   "assignments": 5
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Heavy: five RL programming homeworks, project",
+  "bestFor": "ML students entering deep reinforcement learning",
+  "topics": [
+   "Robotics & RL",
+   "Deep Learning"
+  ]
  }
 }

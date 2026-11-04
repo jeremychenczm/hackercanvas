@@ -1,0 +1,11 @@
+{
+ "course": "brown-csci0300",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Heavy: C and OS projects every few weeks",
+ "bestFor": "CS1 graduates learning how systems work",
+ "topics": [
+  "Systems & OS",
+  "Architecture"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "course": "stanford-cs106b",
+ "prereqs": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "The prerequisite for CS106B is completion of CS106A and readiness to move on to advanced programming topics.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1264/course/syllabus"
+  }
+ ],
+ "notes": "prerequisite stated"
+}

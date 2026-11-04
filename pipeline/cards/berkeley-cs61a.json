@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs61a",
+ "whyHN": "Very widely recommended for teaching foundational ideas that change how you think about programming, with great lectures and notes; common cautions are that it is hard for beginners and Python replaced Scheme.",
+ "level": "Intro",
+ "workload": "Heavy: weekly labs, homeworks, four projects",
+ "bestFor": "first CS course with deep foundations",
+ "topics": [
+  "Intro CS",
+  "Programming & SWE"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs184",
+ "prereqs": [
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  },
+  {
+   "code": "MATH 54",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  },
+  {
+   "code": "MATH 110",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  }
+ ],
+ "notes": "MATH 54 or MATH 110"
+}

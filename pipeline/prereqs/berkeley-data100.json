@@ -1,0 +1,70 @@
+{
+ "course": "berkeley-data100",
+ "prereqs": [
+  {
+   "code": "Data 8",
+   "school": "Berkeley",
+   "catalogId": "berkeley-data8",
+   "kind": "required",
+   "quote": "Foundations of Data Science: Data 8 covers much of the material in Data 100 but at an introductory level",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "Data 88C",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "MATH 54",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "EECS 16A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "MATH 56",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "MATH 110",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "STAT 89A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  }
+ ],
+ "notes": "alternatives within each group; prerequisites enforced per syllabus"
+}

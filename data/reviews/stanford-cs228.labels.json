@@ -3,18 +3,16 @@
  "labels": [
   {
    "id": "20302362",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19634556",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "excellent lecture notes",
     "rigorous math"
@@ -22,44 +20,44 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think this is an excellent self-contained resource."
+   "quote": "I think this is an excellent self-contained resource.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "15031287",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14179882",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14179464",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "flaws in notes"
    ],
    "hours": null,
    "background": null,
-   "quote": "The \"complete description\" part"
+   "quote": "The \"complete description\" part",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "13537751",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "rigorous curriculum"
    ],
@@ -68,12 +66,12 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "The toughest curriculum in any AI related MOOC I've seen so far."
+   "quote": "The toughest curriculum in any AI related MOOC I've seen so far.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3946232",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "learned a lot"
    ],
@@ -83,12 +81,34 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I probably used every curse I know while working on the 5th PGM assignment, but I am the first to admit that I did learn a lot"
+   "quote": "I probably used every curse I know while working on the 5th PGM assignment, but I am the first to admit that I did learn a lot",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "2313414",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "2091234",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "2101439",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -96,9 +116,29 @@
    "quote": null
   },
   {
-   "id": "2091234",
-   "label": "mention",
-   "strong": false,
+   "id": "23466106",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46167187",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48820779",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -106,5 +146,6 @@
    "quote": null
   }
  ],
- "notes": "Includes comments about the 2012 Coursera PGM class and Daphne Koller era (older editions); several are about the ermongroup course notes."
+ "notes": "Includes comments about the 2012 Coursera PGM class and Daphne Koller era (older editions); several are about the ermongroup course notes.",
+ "scheme": "v2"
 }

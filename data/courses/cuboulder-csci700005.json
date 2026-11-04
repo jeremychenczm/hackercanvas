@@ -775,5 +775,15 @@
   "olderVideos": 0,
   "slides": 4,
   "assignments": 6
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: paper presentations, team project",
+  "bestFor": "grad students building LLM agent systems",
+  "topics": [
+   "AI Agents",
+   "Programming & SWE"
+  ]
  }
 }

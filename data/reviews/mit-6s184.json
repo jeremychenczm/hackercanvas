@@ -1,19 +1,26 @@
 {
  "course": "mit-6s184",
- "generated": "2026-11-03",
- "scanned": 5,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 4,
+  "mentionPeople": 4,
+  "mentionMonths": 4,
+  "labeled": 4,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
  "score": 0.6667,
  "grade": null,
- "counts": {
-  "people": 1,
-  "recommend": 1,
-  "mixed": 0,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 1,
-  "mention": 0,
-  "other": 4
- },
  "liked": [
   {
    "phrase": "beginner friendly",
@@ -28,6 +35,8 @@
  "hours": [],
  "hoursMedian": null,
  "byYear": {
+  "2013": 1,
+  "2014": 2,
   "2025": 1
  },
  "reviews": [
@@ -35,11 +44,13 @@
    "id": "43238894",
    "author": "__rito__",
    "date": "2025-03-03",
-   "story": "MIT 6.S184: Introduction to Flow Matching and Diffusion Models",
    "url": "https://news.ycombinator.com/item?id=43238894",
-   "text": "Our MIT class “6.S184: Introduction to Flow Matching and Diffusion Models” is now available on YouTube!\n\nWe teach state-of-the-art generative AI algorithms for images, videos, proteins, etc. together with the mathematical tools to understand them.\n\nFlow and diffusion models are mathematically demanding subjects - which is why many lectures restrict themselves to teaching high level intuition. Here, we give a mathematically rigorous and self-contained introduction yet aimed at beginners in AI. We hope you will like it!\n\nFrom: https://x.com/peholderrieth",
-   "label": "recommend",
-   "strong": false,
+   "text": "Our MIT class “6.S184: Introduction to Flow Matching and Diffusion Models” is now available on YouTube!\n\nWe teach state-of-the-art generative AI algorithms for images, videos, proteins, etc. together with the mathematical tools to understand them.\n\nFlow and diffusion models are mathematically demanding subjects - which is why many lectures restrict themselves to teaching high level intuition. Here, we give a mathematically rigorous and self-contained introduction yet aimed at beginners in AI. We hope you will like it!\n\nFrom: [LINK]",
+   "ownChars": 530,
+   "storyId": 43238893,
+   "story": "MIT 6.S184: Introduction to Flow Matching and Diffusion Models",
+   "stance": "rec",
+   "why": null,
    "liked": [
     "mathematically rigorous",
     "beginner friendly"

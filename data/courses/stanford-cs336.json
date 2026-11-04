@@ -615,5 +615,16 @@
   "olderVideos": 0,
   "slides": 8,
   "assignments": 5
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Heavy: five from-scratch LLM assignments",
+  "bestFor": "building language models end to end",
+  "topics": [
+   "NLP & LLMs",
+   "ML Systems",
+   "Deep Learning"
+  ]
  }
 }

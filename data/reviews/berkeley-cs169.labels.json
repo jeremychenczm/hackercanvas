@@ -3,18 +3,16 @@
  "labels": [
   {
    "id": "45413516",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "42367803",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "best ROI",
     "automated grading"
@@ -25,174 +23,174 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "had some of the all-time best ROI regarding time and effort"
+   "quote": "had some of the all-time best ROI regarding time and effort",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "42368185",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31476251",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18893738",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "valuable software engineering"
    ],
    "caveats": [],
    "hours": null,
    "background": "Berkeley alum",
-   "quote": "CS169) which was far more valuable and important for those skills at that higher level"
+   "quote": "CS169) which was far more valuable and important for those skills at that higher level",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13869356",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "valuable software engineering"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS169: Software Engineering (with Armando Fox, also available on EdX)"
+   "quote": "CS169: Software Engineering (with Armando Fox, also available on EdX)",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "10647698",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10342932",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10237228",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8771997",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I've learned a lot of interesting concepts from video lectures like \"Software as a Service\""
+   "quote": "I've learned a lot of interesting concepts from video lectures like \"Software as a Service\"",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8002673",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "teaching a great SaaS-class on Coursera"
+   "quote": "teaching a great SaaS-class on Coursera",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7853041",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7459286",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good Rails intro"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I would recommend the free \"Engineering Software as a Service\" course"
+   "quote": "I would recommend the free \"Engineering Software as a Service\" course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7215260",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "cool assignments"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "are really cool assignments to boot"
+   "quote": "are really cool assignments to boot",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6992390",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6730499",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6730487",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6607968",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good Rails intro"
    ],
@@ -201,34 +199,34 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "It is a good mix of theory, practice and homeworks"
+   "quote": "It is a good mix of theory, practice and homeworks",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6591945",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "explains underlying principles"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "For Rails I highly recommend this course"
+   "quote": "For Rails I highly recommend this course",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "6522059",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5777530",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "modern practices",
     "BDD and TDD"
@@ -236,34 +234,34 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I would highly recommend the following course"
+   "quote": "I would highly recommend the following course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5290519",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good Rails intro"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "haven't found it to be painful at all"
+   "quote": "haven't found it to be painful at all",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5033175",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4708921",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "BDD and TDD"
    ],
@@ -272,38 +270,51 @@
    ],
    "hours": null,
    "background": "edX student (quoted)",
-   "quote": "I will consistently have a \"less than elegant\" solution that the auto grader accepts but that I feel is sub-par"
+   "quote": "I will consistently have a \"less than elegant\" solution that the auto grader accepts but that I feel is sub-par",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "3560773",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3370716",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2100792",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "16964183",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Mentions courses on how real-world apps are made, with a link and no opinion."
   }
  ],
- "notes": "Brown CS169 (10237228) is a different course (other). edX CS169.1x/2x and Fox/Patterson ESaaS treated as this course. Quoted TA comment about 169A staffing treated as mention."
+ "notes": "Brown CS169 (10237228) is a different course (other). edX CS169.1x/2x and Fox/Patterson ESaaS treated as this course. Quoted TA comment about 169A staffing treated as mention.",
+ "scheme": "v2"
 }

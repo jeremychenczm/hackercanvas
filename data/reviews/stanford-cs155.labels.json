@@ -3,170 +3,171 @@
  "labels": [
   {
    "id": "39149025",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36088731",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27936342",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "25231390",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24318764",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21801908",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17898601",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11529218",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11351803",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9560017",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7390590",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7390454",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7390008",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good projects"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The Buffer Overflow #1 and #2 projects might also be worth checking out"
+   "quote": "The Buffer Overflow #1 and #2 projects might also be worth checking out",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4121208",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good buffer overflow assignment"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I highly recommend going through Stanford's CS 155 practice assignment on the subject"
+   "quote": "I highly recommend going through Stanford's CS 155 practice assignment on the subject",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1436502",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "952687",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great intro to security"
    ],
    "caveats": [],
    "hours": null,
    "background": "CS155 TA",
-   "quote": "There is a separate great intro to security class cs155"
+   "quote": "There is a separate great intro to security class cs155",
+   "stance": "rec",
+   "why": null
   }
  ],
- "notes": "Many comments only link cs155.stanford.edu papers (other). Caltech CS155 (Yisong Yue, machine learning) comments are other."
+ "notes": "Many comments only link cs155.stanford.edu papers (other). Caltech CS155 (Yisong Yue, machine learning) comments are other.",
+ "scheme": "v2"
 }

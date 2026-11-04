@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs229",
+ "whyHN": "Heavily recommended for rigorous math depth and excellent free notes and lectures; commenters warn it is very math-heavy and needs strong prerequisites.",
+ "level": "Intermediate",
+ "workload": "Heavy: problem sets with math and code",
+ "bestFor": "rigorous grounding in machine learning theory",
+ "topics": [
+  "Machine Learning",
+  "Math for CS"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "course": "mit-1806",
+ "prereqs": [
+  {
+   "code": "18.02",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Multivariable Calculus (18.02)",
+   "source": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW syllabus lists 18.02 only"
+}

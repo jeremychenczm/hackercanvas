@@ -1,0 +1,14 @@
+{
+ "course": "cmu-15440",
+ "prereqs": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "or higher in 15-213/15-523",
+   "source": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/syllabus/"
+  }
+ ],
+ "notes": ""
+}

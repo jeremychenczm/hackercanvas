@@ -1,0 +1,11 @@
+{
+ "course": "ucsd-dsc291",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: three programming assignments",
+ "bestFor": "engineers learning ML systems internals",
+ "topics": [
+  "ML Systems",
+  "Deep Learning"
+ ]
+}

@@ -3,7 +3,7 @@
  "code": "CS 61A",
  "name": "Structure and Interpretation of Computer Programs",
  "school": "University of California, Berkeley",
- "schoolShort": "UCB",
+ "schoolShort": "Berkeley",
  "topic": "Intro CS",
  "term": "Fall 2026",
  "termStart": "2026-08-26",
@@ -522,7 +522,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -547,7 +548,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -572,7 +574,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -592,7 +595,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -617,7 +621,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -637,7 +642,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -687,7 +693,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -712,7 +719,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -737,7 +745,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -762,7 +771,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -787,7 +797,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -812,7 +823,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -837,7 +849,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -902,7 +915,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -927,7 +941,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -952,7 +967,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -977,7 +993,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -1002,7 +1019,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -1027,7 +1045,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -1052,7 +1071,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -1077,7 +1097,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l26": {
    "num": 26,
@@ -1127,7 +1148,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l28": {
    "num": 28,
@@ -1152,7 +1174,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l29": {
    "num": 29,
@@ -1177,7 +1200,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l30": {
    "num": 30,
@@ -1191,7 +1215,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l31": {
    "num": 31,
@@ -1247,7 +1272,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l35": {
    "num": 35,
@@ -1261,7 +1287,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l36": {
    "num": 36,
@@ -1275,7 +1302,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l37": {
    "num": 37,
@@ -1458,5 +1486,15 @@
   "olderVideos": 0,
   "slides": 29,
   "assignments": 19
+ },
+ "card": {
+  "whyHN": "Very widely recommended for teaching foundational ideas that change how you think about programming, with great lectures and notes; common cautions are that it is hard for beginners and Python replaced Scheme.",
+  "level": "Intro",
+  "workload": "Heavy: weekly labs, homeworks, four projects",
+  "bestFor": "first CS course with deep foundations",
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ]
  }
 }

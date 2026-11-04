@@ -1,0 +1,1900 @@
+{
+ "constellations": [
+  "Foundations",
+  "Systems",
+  "Machine Learning",
+  "LLMs & Agents"
+ ],
+ "nodes": [
+  {
+   "id": "leiden-allm",
+   "code": "TBD",
+   "school": "Leiden",
+   "name": "Agentic Large Language Models",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs329z",
+   "code": "CS329Z",
+   "school": "Stanford",
+   "name": "Engineering AI Agents",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs294265",
+   "code": "CS294-265",
+   "school": "Berkeley",
+   "name": "Building Real-World Systems with AI from Scratch",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "berkeley-info290",
+   "code": "INFO 290",
+   "school": "Berkeley",
+   "name": "Fundamentals of Generative AI",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-10202",
+   "code": "10-202",
+   "school": "CMU",
+   "name": "Introduction to Modern AI",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 19
+  },
+  {
+   "id": "cmu-11766",
+   "code": "11-766",
+   "school": "CMU",
+   "name": "Large Language Model Applications",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-15442",
+   "code": "15-442/642",
+   "school": "CMU",
+   "name": "Machine Learning Systems",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cuboulder-csci700005",
+   "code": "CSCI 7000-05",
+   "school": "CU Boulder",
+   "name": "Building AI Agents",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "umn-csci8980",
+   "code": "CSCI 8980",
+   "school": "UMN",
+   "name": "Special Topics in Large Language Models",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs294264",
+   "code": "CS294-264",
+   "school": "Berkeley",
+   "name": "Disrupting Systems Research with AI",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "hkust-comp4901b",
+   "code": "COMP 4901B",
+   "school": "HKUST",
+   "name": "Large Language Models",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs329a",
+   "code": "CS329A",
+   "school": "Stanford",
+   "name": "Self-Improving AI Agents",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 9
+  },
+  {
+   "id": "utaustin-cs395t",
+   "code": "CS395T",
+   "school": "UT Austin",
+   "name": "Foundations of Machine Learning for Systems Researchers",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-17316",
+   "code": "17-316/616",
+   "school": "CMU",
+   "name": "AI Tools for Software Development",
+   "topic": "Programming & SWE",
+   "group": "Foundations",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-mass60",
+   "code": "MAS.S60",
+   "school": "MIT",
+   "name": "How to AI (Almost) Anything",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 12
+  },
+  {
+   "id": "berkeley-cs294194280",
+   "code": "CS294/194-280",
+   "school": "Berkeley",
+   "name": "Advanced Large Language Model Agents",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 12
+  },
+  {
+   "id": "cmu-17356",
+   "code": "17-356",
+   "school": "CMU",
+   "name": "Software Engineering for Startups",
+   "topic": "Programming & SWE",
+   "group": "Foundations",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-6s184",
+   "code": "6.S184",
+   "school": "MIT",
+   "name": "Flow Matching and Diffusion Models",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2025,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 6
+  },
+  {
+   "id": "northwestern-cs396",
+   "code": "COMP_SCI 396",
+   "school": "Northwestern",
+   "name": "Reasoning and Planning in the Foundation Model Era",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cme295",
+   "code": "CME 295",
+   "school": "Stanford",
+   "name": "Transformers & Large Language Models",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 9
+  },
+  {
+   "id": "berkeley-cs294",
+   "code": "CS294/194-196",
+   "school": "Berkeley",
+   "name": "Agentic AI",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 12
+  },
+  {
+   "id": "berkeley-cs294277",
+   "code": "CS 294-277",
+   "school": "Berkeley",
+   "name": "Robots That Learn",
+   "topic": "Robotics & RL",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 11
+  },
+  {
+   "id": "cmu-11868",
+   "code": "11-868",
+   "school": "CMU",
+   "name": "Large Language Model Systems",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs336",
+   "code": "CS336",
+   "school": "Stanford",
+   "name": "Language Modeling from Scratch",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 2.0,
+   "grade": null,
+   "videos": 19
+  },
+  {
+   "id": "ucsd-dsc291",
+   "code": "CSE 234",
+   "school": "UCSD",
+   "name": "Data Systems for Machine Learning",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "uva-csgenaioverview",
+   "code": "CS GenAI-Overview",
+   "school": "UVA",
+   "name": "GenAI Agents Overview",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "washu-cse5610",
+   "code": "CSE 5610",
+   "school": "WashU",
+   "name": "Large Language Models",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-65940",
+   "code": "6.5940",
+   "school": "MIT",
+   "name": "TinyML and Efficient Deep Learning Computing",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2022,
+   "hnScore": 1.5,
+   "grade": null,
+   "videos": 14
+  },
+  {
+   "id": "mit-missing",
+   "code": "Missing Semester",
+   "school": "MIT",
+   "name": "The Missing Semester of Your CS Education",
+   "topic": "Tools",
+   "group": "Foundations",
+   "firstOfferedYear": 2020,
+   "hnScore": 35.0,
+   "grade": "B-",
+   "videos": 9
+  },
+  {
+   "id": "princeton-cos484",
+   "code": "COS 484",
+   "school": "Princeton",
+   "name": "Natural Language Processing",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2019,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-18065",
+   "code": "18.065",
+   "school": "MIT",
+   "name": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 2018,
+   "hnScore": 6.5,
+   "grade": "B-",
+   "videos": 34
+  },
+  {
+   "id": "stanford-cs140e",
+   "code": "CS 140E",
+   "school": "Stanford",
+   "name": "Embedded Operating Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 2018,
+   "hnScore": 4.5,
+   "grade": "B-",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs224w",
+   "code": "CS224W",
+   "school": "Stanford",
+   "name": "Machine Learning with Graphs",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2018,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 21
+  },
+  {
+   "id": "berkeley-cs285",
+   "code": "CS 185/285",
+   "school": "Berkeley",
+   "name": "Deep Reinforcement Learning",
+   "topic": "Robotics & RL",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2017,
+   "hnScore": 2.0,
+   "grade": null,
+   "videos": 26
+  },
+  {
+   "id": "brown-csci0300",
+   "code": "CSCI 0300",
+   "school": "Brown",
+   "name": "Fundamentals of Computer Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 2017,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs230",
+   "code": "CS230",
+   "school": "Stanford",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2017,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 9
+  },
+  {
+   "id": "berkeley-data100",
+   "code": "Data 100",
+   "school": "Berkeley",
+   "name": "Principles and Techniques of Data Science",
+   "topic": "Data Science",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2017,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 18
+  },
+  {
+   "id": "cmu-11785",
+   "code": "11-785",
+   "school": "CMU",
+   "name": "Introduction to Deep Learning",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2017,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 19
+  },
+  {
+   "id": "stanford-cs224n",
+   "code": "CS224N",
+   "school": "Stanford",
+   "name": "Natural Language Processing with Deep Learning",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2017,
+   "hnScore": 19.0,
+   "grade": "A-",
+   "videos": 23
+  },
+  {
+   "id": "berkeley-data8",
+   "code": "Data 8",
+   "school": "Berkeley",
+   "name": "The Foundations of Data Science",
+   "topic": "Data Science",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2015,
+   "hnScore": 1.0,
+   "grade": "F",
+   "videos": 41
+  },
+  {
+   "id": "eth-digitaldesign",
+   "code": "227-0003-10V",
+   "school": "ETH",
+   "name": "Digital Design and Computer Architecture",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 2015,
+   "hnScore": 2.0,
+   "grade": null,
+   "videos": 51
+  },
+  {
+   "id": "oxford-ml2015",
+   "code": "ML 2014-15",
+   "school": "Oxford",
+   "name": "Machine Learning",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2015,
+   "hnScore": 7.5,
+   "grade": "A-",
+   "videos": 14
+  },
+  {
+   "id": "stanford-cs231n",
+   "code": "CS231n",
+   "school": "Stanford",
+   "name": "Deep Learning for Computer Vision",
+   "topic": "Computer Vision",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2015,
+   "hnScore": 66.0,
+   "grade": "A",
+   "videos": 18
+  },
+  {
+   "id": "stanford-cs251",
+   "code": "CS 251",
+   "school": "Stanford",
+   "name": "Blockchain Technologies",
+   "topic": "Security",
+   "group": "Systems",
+   "firstOfferedYear": 2015,
+   "hnScore": 2.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "caltech-cs156",
+   "code": "CS 156",
+   "school": "Caltech",
+   "name": "Learning From Data",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2012,
+   "hnScore": 44.5,
+   "grade": "A",
+   "videos": 18
+  },
+  {
+   "id": "cmu-15150",
+   "code": "15-150",
+   "school": "CMU",
+   "name": "Principles of Functional Programming",
+   "topic": "PL & Compilers",
+   "group": "Systems",
+   "firstOfferedYear": 2011,
+   "hnScore": 4.0,
+   "grade": "B",
+   "videos": 22
+  },
+  {
+   "id": "stanford-cs221",
+   "code": "CS221",
+   "school": "Stanford",
+   "name": "Artificial Intelligence: Principles and Techniques",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2010,
+   "hnScore": 8.5,
+   "grade": "C+",
+   "videos": 20
+  },
+  {
+   "id": "cmu-15210",
+   "code": "15-210",
+   "school": "CMU",
+   "name": "Parallel and Sequential Data Structures and Algorithms",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 2010,
+   "hnScore": 2.0,
+   "grade": "C-",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs110",
+   "code": "CS 110",
+   "school": "Stanford",
+   "name": "Principles of Computer Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 2010,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs228",
+   "code": "CS 228",
+   "school": "Stanford",
+   "name": "Probabilistic Graphical Models",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2010,
+   "hnScore": 2.5,
+   "grade": "F",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs246",
+   "code": "CS246",
+   "school": "Stanford",
+   "name": "Mining Massive Data Sets",
+   "topic": "Data Science",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2010,
+   "hnScore": 6.0,
+   "grade": "C-",
+   "videos": 0
+  },
+  {
+   "id": "mit-6172",
+   "code": "6.172",
+   "school": "MIT",
+   "name": "Performance Engineering of Software Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 2009,
+   "hnScore": 5.0,
+   "grade": "B",
+   "videos": 23
+  },
+  {
+   "id": "cmu-15112",
+   "code": "15-112",
+   "school": "CMU",
+   "name": "Fundamentals of Programming and Computer Science",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 2006,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-60001",
+   "code": "6.0001",
+   "school": "MIT",
+   "name": "Introduction to Computer Science and Programming in Python",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 2006,
+   "hnScore": 15.0,
+   "grade": "C-",
+   "videos": 12
+  },
+  {
+   "id": "cmu-10601",
+   "code": "10-301/601",
+   "school": "CMU",
+   "name": "Introduction to Machine Learning",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2005,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-6006",
+   "code": "6.006",
+   "school": "MIT",
+   "name": "Introduction to Algorithms",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 2005,
+   "hnScore": 12.0,
+   "grade": "B",
+   "videos": 21
+  },
+  {
+   "id": "mit-6046j",
+   "code": "6.046J",
+   "school": "MIT",
+   "name": "Design and Analysis of Algorithms",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 2005,
+   "hnScore": 9.0,
+   "grade": "B-",
+   "videos": 24
+  },
+  {
+   "id": "stanford-cs103",
+   "code": "CS 103",
+   "school": "Stanford",
+   "name": "Mathematical Foundations of Computing",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 2005,
+   "hnScore": 5.0,
+   "grade": "B-",
+   "videos": 0
+  },
+  {
+   "id": "mit-65660",
+   "code": "6.5660",
+   "school": "MIT",
+   "name": "Computer Systems Security",
+   "topic": "Security",
+   "group": "Systems",
+   "firstOfferedYear": 2004,
+   "hnScore": 4.5,
+   "grade": "B-",
+   "videos": 22
+  },
+  {
+   "id": "stanford-cs109",
+   "code": "CS109",
+   "school": "Stanford",
+   "name": "Probability for Computer Scientists",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 2004,
+   "hnScore": 2.5,
+   "grade": "F",
+   "videos": 27
+  },
+  {
+   "id": "mit-6042j",
+   "code": "6.042J",
+   "school": "MIT",
+   "name": "Mathematics for Computer Science",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 2002,
+   "hnScore": 14.0,
+   "grade": "B+",
+   "videos": 35
+  },
+  {
+   "id": "mit-61810",
+   "code": "6.1810",
+   "school": "MIT",
+   "name": "Operating System Engineering",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 2002,
+   "hnScore": 26.5,
+   "grade": "A-",
+   "videos": 23
+  },
+  {
+   "id": "berkeley-cs189",
+   "code": "CS 189/289A",
+   "school": "Berkeley",
+   "name": "Introduction to Machine Learning",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2002,
+   "hnScore": 4.0,
+   "grade": "B+",
+   "videos": 24
+  },
+  {
+   "id": "wisconsin-cs537",
+   "code": "CS 537",
+   "school": "Wisconsin",
+   "name": "Introduction to Operating Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 2001,
+   "hnScore": 7.5,
+   "grade": "B+",
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs161",
+   "code": "CS 161",
+   "school": "Berkeley",
+   "name": "Computer Security",
+   "topic": "Security",
+   "group": "Systems",
+   "firstOfferedYear": 2000,
+   "hnScore": 4.5,
+   "grade": "C-",
+   "videos": 27
+  },
+  {
+   "id": "berkeley-cs184",
+   "code": "CS 184/284A",
+   "school": "Berkeley",
+   "name": "Foundations of Computer Graphics",
+   "topic": "Graphics",
+   "group": "Systems",
+   "firstOfferedYear": 2000,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-15251",
+   "code": "15-251",
+   "school": "CMU",
+   "name": "Great Ideas in Theoretical Computer Science",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 2000,
+   "hnScore": 7.0,
+   "grade": "C-",
+   "videos": 11
+  },
+  {
+   "id": "cmu-15440",
+   "code": "15-440/640",
+   "school": "CMU",
+   "name": "Distributed Systems",
+   "topic": "Distributed Systems",
+   "group": "Systems",
+   "firstOfferedYear": 2000,
+   "hnScore": 6.0,
+   "grade": "B-",
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs169",
+   "code": "CS 169A",
+   "school": "Berkeley",
+   "name": "Introduction to Software Engineering",
+   "topic": "Programming & SWE",
+   "group": "Foundations",
+   "firstOfferedYear": 2000,
+   "hnScore": 11.5,
+   "grade": "B+",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs144",
+   "code": "CS 144",
+   "school": "Stanford",
+   "name": "Introduction to Computer Networking",
+   "topic": "Networks",
+   "group": "Systems",
+   "firstOfferedYear": 2000,
+   "hnScore": 2.0,
+   "grade": "F",
+   "videos": 3
+  },
+  {
+   "id": "stanford-cs155",
+   "code": "CS 155",
+   "school": "Stanford",
+   "name": "Computer and Network Security",
+   "topic": "Security",
+   "group": "Systems",
+   "firstOfferedYear": 2000,
+   "hnScore": 3.0,
+   "grade": "B-",
+   "videos": 0
+  },
+  {
+   "id": "mit-61800",
+   "code": "6.1800",
+   "school": "MIT",
+   "name": "Computer Systems Engineering",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 1999,
+   "hnScore": 14.5,
+   "grade": "B",
+   "videos": 22
+  },
+  {
+   "id": "mit-65840",
+   "code": "6.5840",
+   "school": "MIT",
+   "name": "Distributed Systems",
+   "topic": "Distributed Systems",
+   "group": "Systems",
+   "firstOfferedYear": 1999,
+   "hnScore": 33.5,
+   "grade": "A-",
+   "videos": 14
+  },
+  {
+   "id": "stanford-cs229",
+   "code": "CS229",
+   "school": "Stanford",
+   "name": "Machine Learning",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 1999,
+   "hnScore": 40.5,
+   "grade": "A",
+   "videos": 17
+  },
+  {
+   "id": "cmu-15213",
+   "code": "15-213/15-513/14-513",
+   "school": "CMU",
+   "name": "Introduction to Computer Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 1998,
+   "hnScore": 35.0,
+   "grade": "A",
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs188",
+   "code": "CS188",
+   "school": "Berkeley",
+   "name": "Introduction to Artificial Intelligence",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 1995,
+   "hnScore": 23.0,
+   "grade": "A-",
+   "videos": 22
+  },
+  {
+   "id": "cmu-15445",
+   "code": "15-445/645",
+   "school": "CMU",
+   "name": "Database Systems",
+   "topic": "Databases",
+   "group": "Systems",
+   "firstOfferedYear": 1995,
+   "hnScore": 27.5,
+   "grade": "A",
+   "videos": 25
+  },
+  {
+   "id": "princeton-cos126",
+   "code": "COS 126",
+   "school": "Princeton",
+   "name": "Computer Science: An Interdisciplinary Approach",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1995,
+   "hnScore": 3.0,
+   "grade": "B-",
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs61c",
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "name": "Great Ideas in Computer Architecture (Machine Structures)",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 1993,
+   "hnScore": 10.0,
+   "grade": "C+",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs107",
+   "code": "CS 107",
+   "school": "Stanford",
+   "name": "Computer Organization and Systems",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 1992,
+   "hnScore": 9.5,
+   "grade": "B",
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs162",
+   "code": "CS 162",
+   "school": "Berkeley",
+   "name": "Operating Systems and System Programming",
+   "topic": "Systems & OS",
+   "group": "Systems",
+   "firstOfferedYear": 1990,
+   "hnScore": 9.5,
+   "grade": "C-",
+   "videos": 0
+  },
+  {
+   "id": "berkeley-cs70",
+   "code": "CS 70",
+   "school": "Berkeley",
+   "name": "Discrete Mathematics and Probability Theory",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1990,
+   "hnScore": 4.0,
+   "grade": null,
+   "videos": 2
+  },
+  {
+   "id": "mit-6004",
+   "code": "6.004",
+   "school": "MIT",
+   "name": "Computation Structures",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 1990,
+   "hnScore": 25.5,
+   "grade": "B+",
+   "videos": 21
+  },
+  {
+   "id": "mit-6041",
+   "code": "6.041",
+   "school": "MIT",
+   "name": "Probabilistic Systems Analysis and Applied Probability",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1990,
+   "hnScore": 10.0,
+   "grade": "A-",
+   "videos": 25
+  },
+  {
+   "id": "berkeley-cs152",
+   "code": "CS 152/252A",
+   "school": "Berkeley",
+   "name": "Computer Architecture and Engineering",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 1990,
+   "hnScore": 3.0,
+   "grade": "B-",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs106b",
+   "code": "CS 106B",
+   "school": "Stanford",
+   "name": "Programming Abstractions",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1990,
+   "hnScore": 6.0,
+   "grade": "B",
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs143",
+   "code": "CS 143",
+   "school": "Stanford",
+   "name": "Compilers",
+   "topic": "PL & Compilers",
+   "group": "Systems",
+   "firstOfferedYear": 1990,
+   "hnScore": 2.5,
+   "grade": "D",
+   "videos": 0
+  },
+  {
+   "id": "harvard-cs50x",
+   "code": "CS50x",
+   "school": "Harvard",
+   "name": "CS50's Introduction to Computer Science",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1989,
+   "hnScore": 80.5,
+   "grade": "A-",
+   "videos": 11
+  },
+  {
+   "id": "berkeley-cs61a",
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "name": "Structure and Interpretation of Computer Programs",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1986,
+   "hnScore": 67.5,
+   "grade": "B",
+   "videos": 28
+  },
+  {
+   "id": "berkeley-cs61b",
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "name": "Data Structures",
+   "topic": "Programming & SWE",
+   "group": "Foundations",
+   "firstOfferedYear": 1986,
+   "hnScore": 10.5,
+   "grade": "C-",
+   "videos": 26
+  },
+  {
+   "id": "stanford-cs106a",
+   "code": "CS 106A",
+   "school": "Stanford",
+   "name": "Programming Methodology",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1980,
+   "hnScore": 24.5,
+   "grade": "A",
+   "videos": 0
+  },
+  {
+   "id": "mit-1806",
+   "code": "18.06",
+   "school": "MIT",
+   "name": "Linear Algebra",
+   "topic": "Math for CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1970,
+   "hnScore": 49.5,
+   "grade": "A",
+   "videos": 35
+  },
+  {
+   "id": "mit-6034",
+   "code": "6.034",
+   "school": "MIT",
+   "name": "Artificial Intelligence",
+   "topic": "Machine Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 1970,
+   "hnScore": 11.0,
+   "grade": "A-",
+   "videos": 22
+  }
+ ],
+ "edges": [
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61c",
+   "target": "berkeley-cs152",
+   "kind": "required",
+   "quote": "Prerequisites: 61C.",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS152/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61b",
+   "target": "berkeley-cs161",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61c",
+   "target": "berkeley-cs161",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs70",
+   "target": "berkeley-cs161",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs162",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "url": "https://cs162.org/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61b",
+   "target": "berkeley-cs162",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "url": "https://cs162.org/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61c",
+   "target": "berkeley-cs162",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "url": "https://cs162.org/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs70",
+   "target": "berkeley-cs162",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "url": "https://cs162.org/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs169",
+   "kind": "required",
+   "quote": "UC Berkeley CS 61A & CS 61B, or equivalent knowledge",
+   "url": "https://cs169.org/fa26/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61b",
+   "target": "berkeley-cs169",
+   "kind": "required",
+   "quote": "UC Berkeley CS 61A & CS 61B, or equivalent knowledge",
+   "url": "https://cs169.org/fa26/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61b",
+   "target": "berkeley-cs184",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs188",
+   "kind": "required",
+   "quote": "CS 61A or 61B: Prior computer programming experience is expected",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61b",
+   "target": "berkeley-cs188",
+   "kind": "required",
+   "quote": "CS 61A or 61B: Prior computer programming experience is expected",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs70",
+   "target": "berkeley-cs188",
+   "kind": "required",
+   "quote": "CS 70 or Math 55: Familiarity with basic concepts of propositional logic and probability are expected",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs70",
+   "target": "berkeley-cs189",
+   "kind": "required",
+   "quote": "Probability and discrete mathematics: COMPSCI 70 or equivalent.",
+   "url": "https://eecs189.org/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs189",
+   "target": "berkeley-cs285",
+   "kind": "required",
+   "quote": "CS189 or equivalent is a prerequisite for the course.",
+   "url": "https://rail.eecs.berkeley.edu/deeprlcourse/syllabus"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs188",
+   "target": "berkeley-cs294",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "url": "https://rdi.berkeley.edu/agentic-ai/f25"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs189",
+   "target": "berkeley-cs294",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "url": "https://rdi.berkeley.edu/agentic-ai/f25"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs188",
+   "target": "berkeley-cs294194280",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "url": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs189",
+   "target": "berkeley-cs294194280",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "url": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61b",
+   "target": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-data8",
+   "target": "berkeley-data100",
+   "kind": "required",
+   "quote": "Foundations of Data Science: Data 8 covers much of the material in Data 100 but at an introductory level",
+   "url": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-data100",
+   "kind": "required",
+   "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
+   "url": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15112",
+   "target": "cmu-10202",
+   "kind": "required",
+   "quote": "Programming: 15-112 or 15-122.",
+   "url": "https://modernaicourse.org/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15112",
+   "target": "cmu-15150",
+   "kind": "required",
+   "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
+   "url": "https://www.cs.cmu.edu/~15150/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15150",
+   "target": "cmu-15210",
+   "kind": "recommended",
+   "quote": "The course follows up on material learned in 15-122 and 15-150",
+   "url": "https://www.cs.cmu.edu/~15210/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15213",
+   "target": "cmu-15440",
+   "kind": "required",
+   "quote": "or higher in 15-213/15-523",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15213",
+   "target": "cmu-15442",
+   "kind": "required",
+   "quote": "systems programming (15-213);",
+   "url": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15213",
+   "target": "cmu-15445",
+   "kind": "required",
+   "quote": "Pre-requisites: CMU 15-213/513",
+   "url": "https://15445.courses.cs.cmu.edu/fall2026/syllabus.html"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15213",
+   "target": "cmu-17356",
+   "kind": "required",
+   "quote": "15-214/17-214 or 15-213, or equivalent.",
+   "url": "https://cmu-17-356.github.io/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-1806",
+   "target": "mit-18065",
+   "kind": "required",
+   "quote": "18.06 Linear Algebra",
+   "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-60001",
+   "target": "mit-6006",
+   "kind": "required",
+   "quote": "6.0001 Introduction to Computer Science and Programming in Python",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6042j",
+   "target": "mit-6006",
+   "kind": "required",
+   "quote": "6.042J Mathematics for Computer Science",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6006",
+   "target": "mit-6046j",
+   "kind": "required",
+   "quote": "You are expected, and strongly encouraged, to have taken: 6.006 Introduction to Algorithms",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6042j",
+   "target": "mit-6046j",
+   "kind": "required",
+   "quote": "6.042J / 18.062J Mathematics for Computer Science",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6004",
+   "target": "mit-6172",
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6006",
+   "target": "mit-6172",
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6004",
+   "target": "mit-61800",
+   "kind": "required",
+   "quote": "We enforce the 6.1910 in 6.1800.",
+   "url": "https://web.mit.edu/6.1800/www/faq.shtml"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6004",
+   "target": "mit-61810",
+   "kind": "required",
+   "quote": "Prereq: 6.1910",
+   "url": "https://catalog.mit.edu/search/?P=6.1810"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-61800",
+   "target": "mit-65660",
+   "kind": "required",
+   "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
+   "url": "https://catalog.mit.edu/search/?P=6.5660"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-61810",
+   "target": "mit-65660",
+   "kind": "required",
+   "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
+   "url": "https://catalog.mit.edu/search/?P=6.5660"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6004",
+   "target": "mit-65840",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "url": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-61800",
+   "target": "mit-65840",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "url": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-61810",
+   "target": "mit-65840",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "url": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6004",
+   "target": "mit-65940",
+   "kind": "required",
+   "quote": "Prerequisites: Both 6.191 Computation Structures and 6.390 Intro to Machine Learning.",
+   "url": "https://hanlab.mit.edu/courses/2026-fall-65940"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106b",
+   "target": "stanford-cs103",
+   "kind": "required",
+   "quote": "CS103 has CS106B as a prerequisite or corequisite.",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106a",
+   "target": "stanford-cs106b",
+   "kind": "required",
+   "quote": "The prerequisite for CS106B is completion of CS106A and readiness to move on to advanced programming topics.",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1264/course/syllabus"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106b",
+   "target": "stanford-cs107",
+   "kind": "required",
+   "quote": "The prerequisite for CS107 is CS106B (or equivalent).",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/syllabus.html"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106b",
+   "target": "stanford-cs109",
+   "kind": "required",
+   "quote": "The prerequisites for this course are CS106B and calculus at the level of MATH 21 or equivalent.",
+   "url": "http://web.stanford.edu/class/cs109/handouts/syllabus.html"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs110",
+   "kind": "required",
+   "quote": "Formally, the prerequisite for the course is CS 107.",
+   "url": "https://web.stanford.edu/class/cs110/summer-2021/handouts/course-information"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs103",
+   "target": "stanford-cs143",
+   "kind": "required",
+   "quote": "Prerequisites: 103 or 103B, 107 equivalent, or consent from instructor.",
+   "url": "https://bulletin.stanford.edu/courses/1056721"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs143",
+   "kind": "required",
+   "quote": "Prerequisites: 103 or 103B, 107 equivalent, or consent from instructor.",
+   "url": "https://bulletin.stanford.edu/courses/1056721"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs110",
+   "target": "stanford-cs144",
+   "kind": "required",
+   "quote": "Prerequisite: CS110.",
+   "url": "https://bulletin.stanford.edu/courses/2075241"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs110",
+   "target": "stanford-cs155",
+   "kind": "required",
+   "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
+   "url": "https://cs155.stanford.edu/info.html"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106a",
+   "target": "stanford-cs221",
+   "kind": "required",
+   "quote": "(Required) Programming CS 106A, CS 106B",
+   "url": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106b",
+   "target": "stanford-cs221",
+   "kind": "required",
+   "quote": "(Required) Programming CS 106A, CS 106B",
+   "url": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs103",
+   "target": "stanford-cs221",
+   "kind": "required",
+   "quote": "(Required) Discrete math, mathematical rigor: CS 103",
+   "url": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs221",
+   "kind": "required",
+   "quote": "(Required) Probability: CS 109",
+   "url": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs221",
+   "kind": "recommended",
+   "quote": "(Recommended) Systems: CS 107",
+   "url": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Basic Probability and Statistics (e.g. CS 109 or equivalent)",
+   "url": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs221",
+   "target": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "url": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs229",
+   "target": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "url": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs230",
+   "target": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "url": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs224w",
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "url": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs224w",
+   "kind": "required",
+   "quote": "Familiarity with the basic probability theory (CS109 or Stat116 are sufficient but not necessary)",
+   "url": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106a",
+   "target": "stanford-cs229",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "url": "https://cs229.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106b",
+   "target": "stanford-cs229",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "url": "https://cs229.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs229",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "url": "https://cs229.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs230",
+   "kind": "required",
+   "quote": "Familiarity with the probability theory (CS 109 or STATS 116).",
+   "url": "https://cs230.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs246",
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "url": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs246",
+   "kind": "required",
+   "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
+   "url": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs103",
+   "target": "stanford-cs246",
+   "kind": "required",
+   "quote": "Familiarity with writing rigorous proofs (at a minimum, at the level of CS 103).",
+   "url": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs251",
+   "kind": "required",
+   "quote": "CS107 (Computer Organization) or equivalent is required.",
+   "url": "https://cs251.stanford.edu/info.html"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs329a",
+   "kind": "required",
+   "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
+   "url": "https://bulletin.stanford.edu/courses/2263721"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs329z",
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs336",
+   "target": "stanford-cs329z",
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs336",
+   "kind": "required",
+   "quote": "Basic Probability and Statistics (e.g. CS 109 or equivalent)",
+   "url": "https://cs336.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs221",
+   "target": "stanford-cs336",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "url": "https://cs336.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs229",
+   "target": "stanford-cs336",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "url": "https://cs336.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs230",
+   "target": "stanford-cs336",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "url": "https://cs336.stanford.edu/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs336",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "url": "https://cs336.stanford.edu/"
+  },
+  {
+   "type": "related",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs61b",
+   "shared": 5
+  },
+  {
+   "type": "related",
+   "source": "berkeley-cs61a",
+   "target": "berkeley-cs61c",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "caltech-cs156",
+   "target": "mit-6004",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "caltech-cs156",
+   "target": "mit-6042j",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-6004",
+   "target": "mit-61800",
+   "shared": 5
+  },
+  {
+   "type": "related",
+   "source": "mit-6004",
+   "target": "mit-6006",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-6004",
+   "target": "mit-6042j",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-6006",
+   "target": "mit-6042j",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-1806",
+   "target": "stanford-cs231n",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs231n",
+   "shared": 7
+  },
+  {
+   "type": "related",
+   "source": "oxford-ml2015",
+   "target": "stanford-cs231n",
+   "shared": 3
+  },
+  {
+   "type": "related",
+   "source": "stanford-cs229",
+   "target": "stanford-cs231n",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-6006",
+   "target": "mit-6046j",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-61810",
+   "target": "mit-65840",
+   "shared": 4
+  },
+  {
+   "type": "related",
+   "source": "mit-61810",
+   "target": "mit-65660",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "stanford-cs106a",
+   "target": "stanford-cs106b",
+   "shared": 3
+  },
+  {
+   "type": "related",
+   "source": "stanford-cs221",
+   "target": "stanford-cs229",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs229",
+   "shared": 2
+  }
+ ]
+}

@@ -27,7 +27,7 @@
   "Pavlo",
   "CMU Intro to Database Systems"
  ],
- "hnMatch": "\\b15-?445\\b|bustub|pavlo",
+ "hnMatch": "\\b15-?445\\b|bustub|pavlo.{0,40}\\b(database|db|course|class|lectures?|cmu|youtube|videos?)\\b|\\b(cmu|carnegie mellon)\\b.{0,40}database (course|class|lectures?)",
  "video": {
   "status": "older",
   "term": "Fall 2025",
@@ -308,7 +308,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -333,7 +334,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -358,7 +360,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -383,7 +386,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -408,7 +412,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -433,7 +438,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -458,7 +464,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -483,7 +490,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -508,7 +516,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -533,7 +542,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -558,7 +568,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -597,7 +608,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -622,7 +634,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -647,7 +660,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -672,7 +686,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -697,7 +712,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -716,7 +732,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -735,7 +752,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -754,7 +772,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -773,7 +792,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -792,7 +812,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -811,7 +832,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -830,7 +852,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -858,7 +881,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r02": {
    "num": 2,
@@ -872,7 +896,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -933,5 +958,15 @@
   "olderVideos": 25,
   "slides": 16,
   "assignments": 8
+ },
+ "card": {
+  "whyHN": "Commenters rave about Andy Pavlo's free lecture videos, in-depth coverage of database internals and the hands-on BusTub projects; some say it helped them in interviews.",
+  "level": "Advanced",
+  "workload": "Heavy: four C++ BusTub projects",
+  "bestFor": "engineers wanting database internals depth",
+  "topics": [
+   "Databases",
+   "Systems & OS"
+  ]
  }
 }

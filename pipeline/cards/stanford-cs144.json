@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs144",
+ "whyHN": "Reviewers praise it as an excellent networking course with extensive, well-tested coding labs built by TAs over many years; one dislikes the flipped video-lecture format.",
+ "level": "Intermediate",
+ "workload": "Heavy: build TCP in C++",
+ "bestFor": "engineers wanting hands-on TCP and networking",
+ "topics": [
+  "Networks",
+  "Systems & OS"
+ ]
+}

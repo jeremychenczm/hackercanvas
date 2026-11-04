@@ -1,0 +1,11 @@
+{
+ "course": "uva-csgenaioverview",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: seminar with course project",
+ "bestFor": "getting oriented in LLM agents research",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs"
+ ]
+}

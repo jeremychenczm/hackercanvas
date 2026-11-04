@@ -3,36 +3,37 @@
  "labels": [
   {
    "id": "43528767",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "42539430",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "inspiring"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "this course was a nice source of inspiration - https://efficientml.ai/ - and i highly recommend looking into this"
+   "quote": "this course was a nice source of inspiration - https://efficientml.ai/ - and i highly recommend looking into this",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "37748414",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "43528767 is a generic TinyML remark, not the course."
+ "notes": "43528767 is a generic TinyML remark, not the course.",
+ "scheme": "v2"
 }

@@ -1,19 +1,26 @@
 {
  "course": "cmu-10202",
- "generated": "2026-11-03",
- "scanned": 2,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 2,
+  "mentionPeople": 2,
+  "mentionMonths": 2,
+  "labeled": 2,
+  "people": 2,
+  "reviewMonths": 2,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 1,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
  "score": 0.625,
  "grade": null,
- "counts": {
-  "people": 2,
-  "recommend": 1,
-  "mixed": 1,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 2,
-  "mention": 0,
-  "other": 0
- },
  "liked": [
   {
    "phrase": "revisit math",
@@ -41,10 +48,12 @@
    "author": "coolThingsFirst",
    "date": "2026-09-14",
    "story": "Ask HN: What are you working on? (September 2026)",
+   "storyId": 49686380,
    "url": "https://news.ycombinator.com/item?id=49691978",
    "text": "I'm working through: https://modernaicourse.org/.\n\nI appreciate that it makes me revisit some math which i've forgotten like directional derivative and why gradient points to highest ascent.\n\nInteresting but hard as well.",
-   "label": "mixed",
-   "strong": false,
+   "ownChars": 193,
+   "stance": "mixed",
+   "why": null,
    "liked": [
     "revisit math"
    ],
@@ -60,10 +69,12 @@
    "author": "alun",
    "date": "2026-08-26",
    "story": "I were 17, I'd learn how to build LLMs from scratch",
+   "storyId": 49412396,
    "url": "https://news.ycombinator.com/item?id=49450025",
    "text": "I had the same thought as PG (although I'm considerably older than 17). The playing field in software development has been leveled by AI, which led me to wonder how you can get ahead of the curve. My current answer is to understand both AI and data intensive systems at a deeper level than 90%+ of people.\n\nFor the AI part, I recently started working through this CMU course on Modern AI which teaches you how to build an LLM from scratch. It was posted on HN a few months ago and has been great:\nhttps://modernaicourse.org/\n\nIf anyone has other recommendations for beginners, please share them!",
-   "label": "recommend",
-   "strong": false,
+   "ownChars": 568,
+   "stance": "rec",
+   "why": null,
    "liked": [
     "great"
    ],

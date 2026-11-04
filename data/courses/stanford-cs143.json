@@ -27,7 +27,7 @@
   "Stanford compilers course",
   "COOL compiler"
  ],
- "hnMatch": "\\bcs ?143\\b|\\bcool compiler",
+ "hnMatch": "\\bcs ?143\\b|classroom object.oriented language",
  "video": {
   "status": "none",
   "term": null,
@@ -525,5 +525,14 @@
   "olderVideos": 0,
   "slides": 17,
   "assignments": 9
+ },
+ "card": {
+  "whyHN": "HN readers find the compiler theory approachable and the Cool compiler projects satisfying, though some note tooling setup is tedious and the projects skip optimizations.",
+  "level": "Intermediate",
+  "workload": "Heavy: five compiler programming assignments",
+  "bestFor": "learning to build a compiler",
+  "topics": [
+   "PL & Compilers"
+  ]
  }
 }

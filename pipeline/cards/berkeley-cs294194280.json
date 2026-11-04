@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs294194280",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: reading summaries, optional lab and project",
+ "bestFor": "ML students studying advanced LLM agents",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs188",
+ "whyHN": "Pac-Man projects, a good AI intro and an engaging lecturer; commenters call it practical for learning search with a low math bar, though one finds it not very useful and notes the online version has half the material.",
+ "level": "Intermediate",
+ "workload": "Moderate: Pac-Man projects, weekly homework",
+ "bestFor": "students wanting a hands-on AI survey",
+ "topics": [
+  "Machine Learning",
+  "Algorithms & Theory"
+ ]
+}

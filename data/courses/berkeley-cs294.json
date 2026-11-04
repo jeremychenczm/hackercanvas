@@ -2,7 +2,7 @@
  "id": "berkeley-cs294",
  "code": "CS294/194-196",
  "name": "Agentic AI",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "AI Agents",
  "term": "Fall 2025",
@@ -222,7 +222,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -236,7 +237,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -259,7 +261,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -278,7 +281,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -292,7 +296,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -306,7 +311,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -325,7 +331,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -348,7 +355,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -371,7 +379,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -385,7 +394,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -408,7 +418,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -422,7 +433,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [],
@@ -434,5 +446,15 @@
   "olderVideos": 0,
   "slides": 9,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: weekly lectures, agent competition project",
+  "bestFor": "grad students exploring LLM agents",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ]
  }
 }

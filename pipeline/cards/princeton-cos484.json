@@ -1,0 +1,11 @@
+{
+ "course": "princeton-cos484",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Moderate: four programming assignments",
+ "bestFor": "learners moving from ML to NLP and LLMs",
+ "topics": [
+  "NLP & LLMs",
+  "Deep Learning"
+ ]
+}

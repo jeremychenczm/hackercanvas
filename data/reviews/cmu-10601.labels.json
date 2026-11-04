@@ -3,60 +3,58 @@
  "labels": [
   {
    "id": "22384906",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19939877",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18750663",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18749825",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "too advanced"
    ],
    "hours": null,
    "background": "CMU staff member",
-   "quote": "I audited 10-601 this past semester but had to stop halfway through because it was too over my head"
+   "quote": "I audited 10-601 this past semester but had to stop halfway through because it was too over my head",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "18748934",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18745967",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "worth it",
     "solid ML foundation"
@@ -67,58 +65,61 @@
    ],
    "hours": null,
    "background": "self-studied ML, enrolled at CMU",
-   "quote": "It was hard, it was a ton of work, but I did well and it was completely worth it"
+   "quote": "It was hard, it was a ton of work, but I did well and it was completely worth it",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18681177",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17043781",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12786910",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12680625",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2645923",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "Several comments are by one student who took 10-601 as a grad-level course in 2018 and mostly talk about preparing with Strang's linear algebra."
+ "notes": "Several comments are by one student who took 10-601 as a grad-level course in 2018 and mostly talk about preparing with Strang's linear algebra.",
+ "scheme": "v2"
 }

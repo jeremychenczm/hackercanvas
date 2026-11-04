@@ -333,5 +333,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": "Commenters who took it call it phenomenal for learning systems and Rust by writing a bare-metal OS on a Raspberry Pi; the one caveat is that Rust can be cumbersome.",
+  "level": "Intermediate",
+  "workload": "Heavy: cumulative bare-metal labs",
+  "bestFor": "systems programmers wanting hands-on OS work",
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ]
  }
 }

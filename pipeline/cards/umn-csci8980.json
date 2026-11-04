@@ -1,0 +1,11 @@
+{
+ "course": "umn-csci8980",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Light: paper-reading seminar",
+ "bestFor": "researchers tracking frontier LLM topics",
+ "topics": [
+  "NLP & LLMs",
+  "AI Agents"
+ ]
+}

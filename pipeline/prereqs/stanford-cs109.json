@@ -1,0 +1,22 @@
+{
+ "course": "stanford-cs109",
+ "prereqs": [
+  {
+   "code": "CS 106B",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "The prerequisites for this course are CS106B and calculus at the level of MATH 21 or equivalent.",
+   "source": "http://web.stanford.edu/class/cs109/handouts/syllabus.html"
+  },
+  {
+   "code": "MATH 21",
+   "school": "Stanford University",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this course are CS106B and calculus at the level of MATH 21 or equivalent.",
+   "source": "http://web.stanford.edu/class/cs109/handouts/syllabus.html"
+  }
+ ],
+ "notes": "MATH 21 not in catalog"
+}

@@ -1,0 +1,14 @@
+{
+ "course": "mit-61800",
+ "prereqs": [
+  {
+   "code": "6.1910",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "We enforce the 6.1910 in 6.1800.",
+   "source": "https://web.mit.edu/6.1800/www/faq.shtml"
+  }
+ ],
+ "notes": "course FAQ; MIT catalog also says Prereq: 6.1910"
+}

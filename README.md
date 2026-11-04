@@ -1,12 +1,17 @@
 # HackerCanvas
 
-University CS courses in a Canvas-style layout. Each course has:
+93 public university CS courses from 20 schools in a Canvas-style layout. Each course has:
 
 - a page per lecture with the video, slides, notes and readings in one place;
-- weekly modules with done checkmarks;
-- reviews from Hacker News comments, with a letter grade.
+- weekly modules with done checkmarks, and a Files page with one folder per lecture;
+- reviews from Hacker News comments, with a letter grade and a one-line reason for each review;
+- a short card (level, workload, who it is for) and its stated prerequisites.
 
-It works the way Karpathy's HackerTube does: collect a community signal, let an LLM filter it, and put a familiar UI on top.
+The site also has:
+- a course map: four constellations of courses, with prerequisite arrows and "recommended by the same people" links;
+- semantic search over lectures and courses, which runs in the browser.
+
+It is built the way Karpathy's HackerTube is: scan the full HN archive, let an LLM label the comments, and put a familiar UI on top. [DATA.md](DATA.md) describes the data and the method.
 
 ## Run it
 
@@ -16,55 +21,103 @@ python -m http.server 8765
 
 Then open <http://127.0.0.1:8765/>. Opening `index.html` directly from disk does not work, because the page loads its data with `fetch`.
 
+The front end is static HTML, CSS and JavaScript with no build step. It loads two libraries from a CDN:
+- d3 for the map;
+- transformers.js for search; the search model (about 33 MB) downloads the first time someone searches.
+
 ## How courses get in
 
-1. **Discover.** Three agents list candidate courses into `pipeline/discovery/*.json`. One covers courses first taught in 2024–2026. Two cover older courses (systems and AI), seeded from cs-video-courses, csdiy.wiki and HN. Every candidate URL must return HTTP 200.
+1. **Discover.** Three agents list candidate courses into `pipeline/discovery/*.json`:
+   - one covers courses first taught in 2024–2026;
+   - two cover older courses (systems and AI), seeded from cs-video-courses, csdiy.wiki and HN.
+
+   Every candidate URL must return HTTP 200.
 2. **Select.** `python -I pipeline/select_courses.py --target 100` writes `pipeline/selected.json`:
    - every course first taught in 2024 or later is in;
-   - the remaining places go to older courses that HN comments name most often (exact-phrase Algolia counts);
+   - the remaining places go to older courses that HN comments name most often;
    - the order is newest course first, in waves of 20.
 3. **Extract.** Agents follow `pipeline/COURSE_SPEC.md`:
-   - materials come from the newest offering;
+   - materials come from the newest offering whose materials are public;
    - if that offering has no videos, videos come from the newest older offering that has them, and are marked with `videoTerm`.
-   - Agents fetch pages only with `pipeline/fetch.py` and read them with `pipeline/textify.py`.
-4. **Validate.** `python -I pipeline/validate_course.py --all` checks the shape, and checks that every URL and video id appears on a fetched page.
-5. **Reviews.** `python -I pipeline/fetch_hn.py` collects comments, an LLM labels them with `pipeline/LABELING_PROMPT.md`, and `python -I pipeline/build_reviews.py` builds the grades.
-6. **Official YouTube channels.** Course sites often do not link their recordings. `pipeline/youtube_sweep.py` lists every playlist on the schools' channels (Stanford Online, MIT OpenCourseWare, CS50, RAIL, …) and matches them to course codes. `pipeline/youtube_search.py` searches for the rest.
-   - Matches by title go in `pipeline/playlist_matches/<id>.json`, and `pipeline/apply_playlists.py` applies them.
-   - Only official channels are used: the school, the department or the course's own instructor. Fan re-uploads are skipped.
-7. **Catalog.** `python -I pipeline/build_catalog.py` builds `data/catalog.json`.
+
+   Agents fetch pages only with `pipeline/fetch.py` and read them with `pipeline/textify.py`.
+4. **Validate.** `python -I pipeline/validate_course.py --all` checks the shape. It also checks that every URL and video id appears on a fetched page.
+5. **Official YouTube channels.** Course sites often do not link their recordings.
+   - `pipeline/youtube_sweep.py` lists every playlist on the official channels (Stanford Online, MIT OpenCourseWare, CS50, instructors' own channels) and matches them to course codes.
+   - `pipeline/youtube_search.py` searches for the rest.
+   - Matches by title go in `pipeline/playlist_matches/<id>.json`, and `pipeline/apply_playlists.py` applies them. Fan re-uploads are not used.
+   - `python -I pipeline/check_videos.py --fix` drops deleted or private videos. It also marks videos whose uploader turned off embedding, and the site opens those on YouTube.
+
+   These scripts need a YouTube Data API key in `.env` (`YOUTUBE_API_KEY=...`). The file is ignored by git.
+6. **HN mentions.** This step follows HackerTube's method; [DATA.md](DATA.md) has the details.
+   ```bash
+   python -I pipeline/download_hn_dump.py D:/hackercanvas-data/hn   # full HN archive, about 12 GB of Parquet
+   python -I pipeline/scan_hn_dump.py D:/hackercanvas-data/hn       # every comment against each course's hnMatch
+   python -I pipeline/fetch_hn.py                                   # Algolia, for comments newer than the archive
+   python -I pipeline/sample_mentions.py                            # 100+ own characters, one per person, up to 60 per course
+   ```
+7. **Label and score.**
+   - Claude Sonnet labels each sampled comment with `pipeline/LABELING_PROMPT.md`.
+   - `python -I pipeline/build_reviews.py` builds the grade and `hnScore`.
+   - `python -I pipeline/build_related.py` finds courses recommended by the same people.
+8. **Cards and prerequisites.**
+   - Agents write cards with `pipeline/CARD_PROMPT.md` into `pipeline/cards/`.
+   - Agents write prerequisites into `pipeline/prereqs/`. Each one comes from an official course or catalog page and keeps its quote and source URL.
+9. **Build.**
+   ```bash
+   python -I pipeline/build_catalog.py      # data/catalog.json, merges cards
+   python -I pipeline/build_graph.py        # data/graph.json and data/prereqs.json for the map
+   .venv/Scripts/python pipeline/build_embeddings.py   # data/search/, needs requirements.txt
+   ```
+
+Steps 1–5 need only the Python standard library. Steps 6 and 9 need the packages in `requirements.txt`.
 
 ## Files
 
 ```
-index.html, assets/        static front end (no build step, no dependencies)
+index.html, assets/        static front end
 data/catalog.json          one entry per course, newest first
-data/courses/<id>.json     modules, lectures, assignments, video provenance
-data/reviews/<id>.json     HN reviews, counts, grade, liked/caveat phrases
-pipeline/                  scripts and specs that produce data/
-pipeline/cache/            fetched pages and raw HN comments (safe to delete; re-fetch to rebuild)
+data/courses/<id>.json     modules, lectures, assignments, video provenance, card
+data/reviews/<id>.json     HN reviews, counts, grade, hnScore, liked/caveat phrases
+data/graph.json            the course map: nodes and prerequisite/related edges
+data/search/               search rows and int8 embeddings
+pipeline/                  scripts, prompts and specs that produce data/
+pipeline/cache/            fetched pages and HN scan results (ignored by git; re-run to rebuild)
 ```
 
 ## Disk use
 
-Videos are embedded from YouTube and files are linked, so nothing large is stored. The fetched-page cache is about 0.5 MB per course. Delete `pipeline/cache/pages/` at any time; only the validator needs it.
+Videos are embedded from YouTube and files are linked, so the repo is small:
 
-## How the grade works
+| | Size |
+|---|---|
+| `data/` | 7 MB |
+| `pipeline/cache/` (not in git) | 86 MB, mostly fetched pages |
+| HN archive (outside the repo) | 12 GB; only steps 5–6 need it |
+| `.venv` and search model (not in git) | 0.4 GB |
 
-- Only comments labeled recommend, mixed or warn count, and each person counts once (their latest review).
-- A recommend scores 1, a mixed ½ and a warn 0. Two neutral votes are added, so a course with three happy comments does not get an automatic A+.
-- The letter uses Canvas's default grading scheme (A ≥ 94%, A- ≥ 90%, B+ ≥ 87% …).
+You can delete the HN archive after the scan. `download_hn_dump.py` resumes from where it stopped.
 
-## What is in it (2026-11-03)
+## Grade and ranking
+
+- **Grade.**
+  - A recommendation scores 1, a mixed review ½ and a critical one 0.
+  - Each person counts once, and two neutral votes are added. So a course with three happy comments does not get an automatic A+.
+  - The letter uses Canvas's default grading scheme (A ≥ 94%, A- ≥ 90%, B+ ≥ 87% …).
+  - A course gets a grade only with 3+ reviewers in 3+ different months.
+- **Most recommended.** `hnScore` = months with a recommendation + 0.5 × months with a strong recommendation. This is HackerTube's score. It rewards courses that people keep recommending year after year.
+
+## What is in it (2026-11-04)
 
 | | |
 |---|---|
-| Courses | 93 (26 first taught in 2024 or later) |
+| Courses | 93 from 20 schools; 27 first taught in 2024 or later |
 | Lectures | 2,204 |
-| Lectures with video | 989 in 50 courses; 382 of them come from an older offering |
-| Slide decks | 1,246 |
-| Assignments | 703 |
-| HN reviewers | 860; 47 courses have enough reviews for a grade |
+| Lectures with a video | 988 in 50 courses; 381 of them come from an older offering |
+| Slide decks / assignments | 1,246 / 703 |
+| HN comments naming a course | 4,073; 3,171 labeled |
+| Reviewers | 933; 51 courses have a grade |
+| Prerequisite links / related links on the map | 83 / 18 |
 
 The selection had 100 courses. Seven were skipped because nothing usable is public:
 - `unc-comp790199` and `nyustern-foundationsofaiagents`: the site has only a schedule or an overview.
@@ -75,21 +128,19 @@ The selection had 100 courses. Seven were skipped because nothing usable is publ
 
 ## Known gaps
 
-- **Videos behind a login.** 53 courses have no public video. Their recordings are on Canvas, Panopto, Kaltura or bCourses, and no older offering posted YouTube links.
-- **Playlist-only videos (fixed with the YouTube Data API).** CS224n, CS285 and CS294-277 link only a whole-course playlist.
-  - `pipeline/fetch_youtube.py` reads each playlist with the key in `.env`. YouTube's RSS feeds return 404 as of 2026-11.
-  - `pipeline/playlist_matches.json` maps videos to lectures by title, and `pipeline/apply_playlists.py` applies the mapping.
-  - Playlist order is not lecture order: CS285 splits each lecture into parts, and CS224n mixes 2023 and 2024 recordings. That is why the mapping uses titles, not positions.
-- **Unofficial re-uploads are not used.** For example, Berkeley CS61C and CS162 and CMU 15-213 have only fan re-uploads on YouTube. The official recordings need a campus login.
+- **Videos behind a login.** 43 courses have no public video. Their recordings are on Canvas, Panopto, Kaltura or bCourses. No older offering of those courses posted official YouTube videos.
+- **Some videos play only on YouTube.** Stanford Online turned off embedding for its uploads. Those lectures show a thumbnail that opens YouTube.
+- **Playlist order is not lecture order.** CS285 splits each lecture into parts, and CS224n mixes 2023 and 2024 recordings. Videos are matched to lectures by title, not by position.
 - **6.1800's 2005 videos have no topics.** The YouTube titles say only "Lec N", and the OCW page for 6.033 Spring 2005 redirects to itself. The 22 videos sit in "Older recordings" by number.
-- **Unverified labels.** An LLM (Claude Sonnet) labeled the reviews, and nobody checked them by hand. Every review links to its original comment.
-- **Course numbers collide on HN.** For example, "CS 300" matches an aircraft, "6.172" a CPU and "15-150" a range of numbers. The labeler marks those `other`, and they do not count toward a grade.
+- **Labels are not checked by hand.** Expect a few percent to be wrong. Every review links to its original comment.
+- **Course numbers collide on HN.** For example, "CS 300" matches an aircraft and "6.172" a CPU. Each course's `hnMatch` regex filters most of these out. The labeler marks the rest `other`, and they do not count.
 - **New courses have few reviews.** Courses first taught in 2024–2026 have almost no HN comments yet.
-- **Discovery leads are rough.** First-offered dates for old courses are often estimates. The extraction step corrected some of them from course sites.
+- **Prerequisites cover only what course pages state.** A course with no stated prerequisites has no arrows on the map.
 
 ## Materials and licenses
 
 - Slides, notes and assignments stay on each course's own site. HackerCanvas only links to them.
-- Videos are embedded from YouTube.
+- Videos are embedded from YouTube. YouTube API metadata is not stored in the repo.
+- The data in `data/` is under ODC-By 1.0; see [DATA.md](DATA.md). HN comments belong to their authors.
 - Missing Semester and CS50 say they are CC BY-NC-SA. The other courses state no license.
-- This is a personal project, not affiliated with Instructure/Canvas, Y Combinator or any university.
+- This is a personal project. It is not affiliated with Instructure/Canvas, Y Combinator, YouTube or any university.

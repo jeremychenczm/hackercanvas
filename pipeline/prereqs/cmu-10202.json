@@ -1,0 +1,38 @@
+{
+ "course": "cmu-10202",
+ "prereqs": [
+  {
+   "code": "15-112",
+   "school": "CMU",
+   "catalogId": "cmu-15112",
+   "kind": "required",
+   "quote": "Programming: 15-112 or 15-122.",
+   "source": "https://modernaicourse.org/"
+  },
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Programming: 15-112 or 15-122.",
+   "source": "https://modernaicourse.org/"
+  },
+  {
+   "code": "21-111",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: 21-111 or 21-120.",
+   "source": "https://modernaicourse.org/"
+  },
+  {
+   "code": "21-120",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: 21-111 or 21-120.",
+   "source": "https://modernaicourse.org/"
+  }
+ ],
+ "notes": ""
+}

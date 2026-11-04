@@ -1,0 +1,11 @@
+{
+ "course": "cmu-11766",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: three assignments and final project",
+ "bestFor": "NLP grad students building LLM applications",
+ "topics": [
+  "NLP & LLMs",
+  "AI Agents"
+ ]
+}

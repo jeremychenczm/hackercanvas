@@ -156,7 +156,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -171,7 +172,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -186,7 +188,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -201,7 +204,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -216,7 +220,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -231,7 +236,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -246,7 +252,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -261,7 +268,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -276,7 +284,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [
@@ -307,5 +316,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 3
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Moderate: Coursera specialization plus team project",
+  "bestFor": "applied deep learning with a team project",
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ]
  }
 }

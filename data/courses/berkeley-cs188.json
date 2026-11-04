@@ -2,7 +2,7 @@
  "id": "berkeley-cs188",
  "code": "CS188",
  "name": "Introduction to Artificial Intelligence",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "Machine Learning",
  "term": "Fall 2026",
@@ -28,7 +28,7 @@
   "CS 188",
   "UC Berkeley AI course"
  ],
- "hnMatch": "\\bcs ?188\\b|pacman",
+ "hnMatch": "\\bcs ?188\\b|berkeley.{0,40}\\bpac-?man\\b|\\bpac-?man (projects?|assignments?)\\b|ai\\.berkeley\\.edu",
  "video": {
   "status": "latest",
   "term": null,
@@ -363,7 +363,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -392,7 +393,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -421,7 +423,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -455,7 +458,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -489,7 +493,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -518,7 +523,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -581,7 +587,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -615,7 +622,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -644,7 +652,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -678,7 +687,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -707,7 +717,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -736,7 +747,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -765,7 +777,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -794,7 +807,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -823,7 +837,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -852,7 +867,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -881,7 +897,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -904,7 +921,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -941,7 +959,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -964,7 +983,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -987,7 +1007,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -1006,7 +1027,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -1154,5 +1176,15 @@
   "olderVideos": 0,
   "slides": 19,
   "assignments": 17
+ },
+ "card": {
+  "whyHN": "Pac-Man projects, a good AI intro and an engaging lecturer; commenters call it practical for learning search with a low math bar, though one finds it not very useful and notes the online version has half the material.",
+  "level": "Intermediate",
+  "workload": "Moderate: Pac-Man projects, weekly homework",
+  "bestFor": "students wanting a hands-on AI survey",
+  "topics": [
+   "Machine Learning",
+   "Algorithms & Theory"
+  ]
  }
 }

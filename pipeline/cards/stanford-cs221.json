@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs221",
+ "whyHN": "HN commenters value its rigor and strong lecturers, plus free notes and exercises that build real skill; a few say the Thrun-era version was dumbed down and light on theory.",
+ "level": "Intermediate",
+ "workload": "Heavy: seven weekly homeworks",
+ "bestFor": "broad, rigorous AI foundations",
+ "topics": [
+  "Machine Learning",
+  "Algorithms & Theory"
+ ]
+}

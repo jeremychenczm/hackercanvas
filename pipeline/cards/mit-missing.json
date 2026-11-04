@@ -1,0 +1,11 @@
+{
+ "course": "mit-missing",
+ "whyHN": "Recommended as the course that fills a curriculum gap, teaching practical everyday tools like git and the shell in a beginner-friendly way. A few note technical inaccuracies and shallow coverage.",
+ "level": "Intro",
+ "workload": "Light: short lectures, no graded work",
+ "bestFor": "students lacking shell and git skills",
+ "topics": [
+  "Tools",
+  "Programming & SWE"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "course": "utaustin-cs395t",
+ "prereqs": [
+  {
+   "code": "CS 342",
+   "school": "UT Austin",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Coursework or equivalent experience in AI and ML at the level of CS342 is strongly recommended.",
+   "source": "https://www.cs.utexas.edu/~pingali/CS395TFall25/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

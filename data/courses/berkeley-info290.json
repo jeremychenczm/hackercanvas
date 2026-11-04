@@ -2,7 +2,7 @@
  "id": "berkeley-info290",
  "code": "INFO 290",
  "name": "Fundamentals of Generative AI",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "NLP & LLMs",
  "term": "Spring 2026",
@@ -597,5 +597,15 @@
   "olderVideos": 0,
   "slides": 14,
   "assignments": 2
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: two programming assignments, team project",
+  "bestFor": "grad students learning how LLMs work",
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ]
  }
 }

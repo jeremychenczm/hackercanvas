@@ -802,5 +802,15 @@
   "olderVideos": 0,
   "slides": 17,
   "assignments": 12
+ },
+ "card": {
+  "whyHN": "Commenters like how well it teaches parallel algorithms and thinking in work and span, and point to the free book; one caveat is that the class language was not itself parallel.",
+  "level": "Intermediate",
+  "workload": "Heavy: weekly programming labs and written work",
+  "bestFor": "learners wanting parallel algorithms and data structures",
+  "topics": [
+   "Algorithms & Theory",
+   "Programming & SWE"
+  ]
  }
 }

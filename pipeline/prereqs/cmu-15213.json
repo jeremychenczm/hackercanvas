@@ -1,0 +1,14 @@
+{
+ "course": "cmu-15213",
+ "prereqs": [
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: 15-122",
+   "source": "https://www.cs.cmu.edu/~213/index.html"
+  }
+ ],
+ "notes": ""
+}

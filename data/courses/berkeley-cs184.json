@@ -3,7 +3,7 @@
  "code": "CS 184/284A",
  "name": "Foundations of Computer Graphics",
  "school": "University of California, Berkeley",
- "schoolShort": "UC Berkeley",
+ "schoolShort": "Berkeley",
  "topic": "Graphics",
  "term": "Fall 2026",
  "termStart": "2026-08-27",
@@ -755,5 +755,15 @@
   "olderVideos": 0,
   "slides": 18,
   "assignments": 12
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Heavy: graphics homeworks with checkpoints",
+  "bestFor": "learning rendering and graphics fundamentals",
+  "topics": [
+   "Graphics",
+   "Math for CS"
+  ]
  }
 }

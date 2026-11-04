@@ -1,0 +1,30 @@
+{
+ "course": "stanford-cs329z",
+ "prereqs": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  },
+  {
+   "code": "CS 224V",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  },
+  {
+   "code": "CS 336",
+   "school": "Stanford",
+   "catalogId": "stanford-cs336",
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  }
+ ],
+ "notes": "From official lecture 1 slides (PDF, not cacheable); course site lists no prerequisites"
+}

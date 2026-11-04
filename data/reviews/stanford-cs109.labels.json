@@ -3,18 +3,16 @@
  "labels": [
   {
    "id": "46591055",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43589024",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "theory behind ML",
     "free course reader"
@@ -22,182 +20,185 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "IMO better than any other course I have seen"
+   "quote": "IMO better than any other course I have seen",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "43395681",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "43395172",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31040954",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23321852",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "not deep enough in statistics"
    ],
    "hours": null,
    "background": null,
-   "quote": "\"CS109 Probability for Computer Scientists\" does not look like a sufficiently deep study in statistics."
+   "quote": "\"CS109 Probability for Computer Scientists\" does not look like a sufficiently deep study in statistics.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "22410160",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "18596845",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18470563",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17005302",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "13102164",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "11283389",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "also a great resource."
+   "quote": "also a great resource.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "10823320",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9636577",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9273367",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6737481",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6441544",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2443918",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "well taught and administered"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "these classes are all exceptionally well taught and administered"
+   "quote": "these classes are all exceptionally well taught and administered",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "628193",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "Many hits are Harvard CS109/CSCI E-109 Data Science (cs109.org, cs109.github.io), a different course, labeled other. 2443918 praises CS107 and CS109 together."
+ "notes": "Many hits are Harvard CS109/CSCI E-109 Data Science (cs109.org, cs109.github.io), a different course, labeled other. 2443918 praises CS107 and CS109 together.",
+ "scheme": "v2"
 }

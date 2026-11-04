@@ -2,7 +2,7 @@
  "id": "mit-1806",
  "code": "18.06",
  "name": "Linear Algebra",
- "school": "MIT",
+ "school": "Massachusetts Institute of Technology",
  "schoolShort": "MIT",
  "topic": "Math for CS",
  "term": "Spring 2010",
@@ -26,7 +26,7 @@
   "Gilbert Strang linear algebra",
   "Strang linear algebra lectures"
  ],
- "hnMatch": "\\b18\\.06\\b|strang.{0,30}linear algebra",
+ "hnMatch": "\\b18\\.06\\b(?!\\.\\d)(?=.{0,80}\\b(linear|algebra|strang|mit|ocw|matri\\w*)\\b)|\\bstrang('s)?\\b.{0,40}\\b(lectures?|course|mit|ocw|videos?|linear algebra|18\\.06)\\b|\\bmit\\b.{0,30}\\b18\\.06\\b",
  "video": {
   "status": "older",
   "term": "Fall 1999",
@@ -340,7 +340,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -365,7 +366,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -390,7 +392,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -415,7 +418,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -440,7 +444,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -465,7 +470,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -490,7 +496,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -515,7 +522,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -559,7 +567,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -584,7 +593,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -623,7 +633,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -648,7 +659,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -673,7 +685,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -698,7 +711,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -723,7 +737,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -748,7 +763,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -773,7 +789,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -798,7 +815,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -823,7 +841,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -848,7 +867,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -873,7 +893,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -893,7 +914,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -932,7 +954,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l27": {
    "num": 27,
@@ -957,7 +980,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l28": {
    "num": 28,
@@ -982,7 +1006,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l29": {
    "num": 29,
@@ -1026,7 +1051,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l31": {
    "num": 31,
@@ -1051,7 +1077,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l32": {
    "num": 32,
@@ -1076,7 +1103,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l33": {
    "num": 33,
@@ -1101,7 +1129,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l34": {
    "num": 34,
@@ -1126,7 +1155,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l35": {
    "num": 35,
@@ -1165,7 +1195,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l37": {
    "num": 37,
@@ -1246,7 +1277,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r02": {
    "num": 2,
@@ -1266,7 +1298,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r03": {
    "num": 3,
@@ -1286,7 +1319,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r04": {
    "num": 4,
@@ -1306,7 +1340,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -1379,5 +1414,14 @@
   "olderVideos": 35,
   "slides": 0,
   "assignments": 10
+ },
+ "card": {
+  "whyHN": "Widely named the best linear algebra resource: Strang is praised as a teacher who builds intuition, and the video lectures are free. A few note it has few formal proofs.",
+  "level": "Intro",
+  "workload": "Moderate: ten problem sets",
+  "bestFor": "building linear algebra intuition for ML",
+  "topics": [
+   "Math for CS"
+  ]
  }
 }

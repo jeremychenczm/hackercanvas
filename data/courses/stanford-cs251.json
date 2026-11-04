@@ -872,5 +872,15 @@
   "olderVideos": 0,
   "slides": 17,
   "assignments": 8
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Advanced",
+  "workload": "Heavy: projects and homeworks",
+  "bestFor": "engineers learning blockchain fundamentals",
+  "topics": [
+   "Security",
+   "Distributed Systems"
+  ]
  }
 }

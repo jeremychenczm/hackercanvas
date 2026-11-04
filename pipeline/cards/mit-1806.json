@@ -1,0 +1,10 @@
+{
+ "course": "mit-1806",
+ "whyHN": "Widely named the best linear algebra resource: Strang is praised as a teacher who builds intuition, and the video lectures are free. A few note it has few formal proofs.",
+ "level": "Intro",
+ "workload": "Moderate: ten problem sets",
+ "bestFor": "building linear algebra intuition for ML",
+ "topics": [
+  "Math for CS"
+ ]
+}

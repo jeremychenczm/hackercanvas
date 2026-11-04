@@ -1,0 +1,11 @@
+{
+ "course": "mit-18065",
+ "whyHN": "Recommended as the linear algebra course aimed at ML, opening with a refresher lecture block and Julia notebooks. Reviewers note it partly repeats 18.06.",
+ "level": "Intermediate",
+ "workload": "Heavy: many problem sets and notebooks",
+ "bestFor": "applying linear algebra to data and ML",
+ "topics": [
+  "Math for CS",
+  "Machine Learning"
+ ]
+}

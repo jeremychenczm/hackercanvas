@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs61c",
+ "prereqs": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  },
+  {
+   "code": "CS 61BL",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  }
+ ],
+ "notes": "61B or 61BL"
+}

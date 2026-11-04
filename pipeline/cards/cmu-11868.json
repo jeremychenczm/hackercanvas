@@ -1,0 +1,11 @@
+{
+ "course": "cmu-11868",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: ten assignments incl. CUDA, project",
+ "bestFor": "engineers wanting the LLM systems stack",
+ "topics": [
+  "ML Systems",
+  "NLP & LLMs"
+ ]
+}

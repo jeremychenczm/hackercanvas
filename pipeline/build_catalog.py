@@ -33,6 +33,11 @@ def main():
     for path in sorted(COURSES.glob("*.json")):
         c = json.loads(path.read_text("utf-8"))
         changed = False
+        card_path = ROOT / "pipeline" / "cards" / f"{c['id']}.json"  # written by the card pass (see pipeline/CARD_PROMPT.md)
+        if card_path.exists():
+            card = {k: v for k, v in json.loads(card_path.read_text("utf-8")).items() if k != "course"}
+            if c.get("card") != card:
+                c["card"], changed = card, True
         if not c.get("color"):
             c["color"] = PALETTE[int(hashlib.md5(c["id"].encode()).hexdigest(), 16) % len(PALETTE)]
             changed = True
@@ -46,11 +51,14 @@ def main():
             or next((l["youtube"] for l in ordered if l.get("youtube")), None)
         entry = {k: c.get(k) for k in ("id", "code", "name", "school", "schoolShort", "term", "topic", "color",
                                         "instructors", "officialUrl", "firstOffered", "firstOfferedYear", "firstOfferedMonth", "formerly")}
+        entry["topics"] = (c.get("card") or {}).get("topics") or [c.get("topic")]
         entry.update({"stats": s, "cover": cover, "video": c.get("video") or {"status": "latest" if s["videos"] else "none"}})
         rpath = REVIEWS / f"{c['id']}.json"
         if rpath.exists():
             r = json.loads(rpath.read_text("utf-8"))
-            entry["hn"] = {"grade": r["grade"], "score": r["score"], "people": r["counts"]["people"]}
+            c_ = r["counts"]
+            entry["hn"] = {"grade": r["grade"], "score": r["score"], "hnScore": r.get("hnScore", 0),
+                           "people": c_["people"], "mentions": c_.get("mentions", 0), "mentionPeople": c_.get("mentionPeople", 0)}
         catalog.append(entry)
     catalog.sort(key=lambda e: (-(e.get("firstOfferedYear") or 0), -(e.get("firstOfferedMonth") or 0), e["id"]))
     (ROOT / "data" / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1), "utf-8")

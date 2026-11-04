@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15442",
+ "whyHN": null,
+ "level": "Advanced",
+ "workload": "Heavy: three labs and team project",
+ "bestFor": "systems students entering ML systems",
+ "topics": [
+  "ML Systems",
+  "Deep Learning"
+ ]
+}

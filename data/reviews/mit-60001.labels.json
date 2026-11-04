@@ -3,8 +3,6 @@
  "labels": [
   {
    "id": "49319042",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "intro to algorithmic thinking"
    ],
@@ -13,510 +11,510 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "introductions to thinking in terms of algorithms and to numerical analysis in Python"
+   "quote": "introductions to thinking in terms of algorithms and to numerical analysis in Python",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "49109339",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "49074243",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "48271058",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "47943518",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45904000",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45899569",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45872273",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44686477",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44684033",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43609489",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43606752",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43606532",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41491508",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41103331",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39480352",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39123640",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39046180",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "38790574",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "37791378",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36778708",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36445162",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36256165",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33646920",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33320635",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "32881347",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32674590",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "CS50 considered better"
    ],
    "hours": null,
    "background": null,
-   "quote": "Harvard's CS50 course is the best place to start (I think much better than MIT 6.0001)"
+   "quote": "Harvard's CS50 course is the best place to start (I think much better than MIT 6.0001)",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "32545208",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "31962739",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "31226469",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31031871",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "28765879",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "26212067",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "24580219",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "shows what is computationally feasible"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "One simple intro to CS class will allow a non-programmer to more easily differentiate between what can be done easily and what can't"
+   "quote": "One simple intro to CS class will allow a non-programmer to more easily differentiate between what can be done easily and what can't",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "24428918",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18571901",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "quality intro to programming"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it is a quality introduction to programming and python. I took it almost 5 years ago and would highly recommend it for motivated beginners"
+   "quote": "it is a quality introduction to programming and python. I took it almost 5 years ago and would highly recommend it for motivated beginners",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "16978384",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14516556",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14169264",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11564264",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "high quality content"
    ],
    "caveats": [],
    "hours": null,
    "background": "edX employee",
-   "quote": "High quality content."
+   "quote": "High quality content.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9385319",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8939183",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8819960",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8819810",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8681715",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7866194",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7109270",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6982426",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6981680",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6869130",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6824488",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "teaches computational thinking"
    ],
@@ -525,34 +523,34 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "Watching him progress from mechanically typing conditional statements to having his mind opened to computational thinking has been an amazing experience."
+   "quote": "Watching him progress from mechanically typing conditional statements to having his mind opened to computational thinking has been an amazing experience.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6714477",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "teaches problem decomposition"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "he is not learning to code.  He is learning to think."
+   "quote": "he is not learning to code.  He is learning to think.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6714402",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6683982",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good choice for beginners"
    ],
@@ -561,148 +559,148 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "MITx's 6.00.1x on EdX is also a good choice, but it has a more fixed schedule"
+   "quote": "MITx's 6.00.1x on EdX is also a good choice, but it has a more fixed schedule",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6487715",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good for catching up"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "6.00 from MIT and the Udacity courses about CS/programming might help bring you up to speed"
+   "quote": "6.00 from MIT and the Udacity courses about CS/programming might help bring you up to speed",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6399576",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5969064",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "teaches core concepts"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I would like to recommend, in the most enthusiastic terms, you peep this course called: MIT 6.00 Introduction to Computer Science and Programming"
+   "quote": "I would like to recommend, in the most enthusiastic terms, you peep this course called: MIT 6.00 Introduction to Computer Science and Programming",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "5937514",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5784274",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5020484",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "well received"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "both courses are being very well received"
+   "quote": "both courses are being very well received",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4905399",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4788362",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4412692",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4286833",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4045915",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3837348",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3748379",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3748280",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "good for true beginners"
    ],
@@ -712,116 +710,196 @@
    ],
    "hours": null,
    "background": "helped friends through course",
-   "quote": "6.00 is more for people that have never programmed anything before, not to learn Python."
+   "quote": "6.00 is more for people that have never programmed anything before, not to learn Python.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "3593552",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3500892",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3368634",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3352841",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3063952",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3009446",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2960019",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2718793",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good for true beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I've really enjoyed watching the MIT 6.00 course"
+   "quote": "I've really enjoyed watching the MIT 6.00 course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1475823",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "968650",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "Python instead of Scheme"
    ],
    "hours": null,
    "background": null,
-   "quote": "6.00 uses python now? :(. Call me old-fashioned but I think scheme should have remained."
+   "quote": "6.00 uses python now? :(. Call me old-fashioned but I think scheme should have remained.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "603248",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "603203",
+   "liked": [],
+   "caveats": [
+    "covers less than 6.001"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Students in 6.00 don't learn anywhere near what was taught in 6.001.",
+   "stance": "critical",
+   "why": null
+  },
+  {
+   "id": "603154",
+   "liked": [
+    "teaches core concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's surprisingly robust as an introductory class - covering a lot of the topics you just listed, and well.",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "531497",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "1520426",
+   "stance": "rec",
+   "why": "Calls it a really good CS course that happens to use Python.",
+   "liked": [
+    "quality intro to programming"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this is a really good (IMHO) CS course that happens to use Python"
+  },
+  {
+   "id": "2414503",
+   "stance": "reference",
+   "why": "Mentions 6.00 as using a Python book as reference, with OCW materials online.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "self-taught, dropped out of university",
+   "quote": null
+  },
+  {
+   "id": "2549176",
+   "stance": "critical",
+   "why": "MIT student advises against 6.00 OCW; explanations overcomplicated, problems padded.",
+   "liked": [],
+   "caveats": [
+    "overcomplicated explanations"
+   ],
+   "hours": null,
+   "background": "MIT student, tutored 6.00",
+   "quote": "would not recommend 6.00 OCW"
+  },
+  {
+   "id": "2571583",
+   "stance": "reference",
+   "why": "Describes 6.00 as an optional learn-to-program class outside the required sequence.",
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -829,33 +907,127 @@
    "quote": null
   },
   {
-   "id": "603203",
-   "label": "warn",
-   "strong": false,
-   "liked": [],
-   "caveats": [
-    "covers less than 6.001"
-   ],
-   "hours": null,
-   "background": null,
-   "quote": "Students in 6.00 don't learn anywhere near what was taught in 6.001."
-  },
-  {
-   "id": "603154",
-   "label": "recommend",
-   "strong": false,
+   "id": "2700436",
+   "stance": "rec",
+   "why": "Puts 6.00 first in a beginner course order that builds fundamentals.",
    "liked": [
-    "teaches core concepts"
+    "good choice for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it's surprisingly robust as an introductory class - covering a lot of the topics you just listed, and well."
+   "quote": "These courses help in building good fundamentals"
   },
   {
-   "id": "531497",
-   "label": "mention",
-   "strong": false,
+   "id": "2724072",
+   "stance": "reference",
+   "why": "Distinguishes 6.00 as the class that specifically teaches CS and Python.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13656852",
+   "stance": "rec",
+   "why": "Lists the edX 6.00.1x and 6.00.2x as good Python options.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "All are good and are pitched at various levels of complexity."
+  },
+  {
+   "id": "13717304",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14168698",
+   "stance": "reference",
+   "why": "Describes 6.00 as an optional Python intro based on a textbook.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14559807",
+   "stance": "reference",
+   "why": "Is learning programming on a phone, starting with edX 6.00.1x.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14736778",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17954638",
+   "stance": "rec",
+   "why": "Calls MIT 6.00 a great introductory course for self-taught learners.",
+   "liked": [
+    "quality intro to programming"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT has a great course 6.00 Introduction to Computer Science."
+  },
+  {
+   "id": "23084904",
+   "stance": "mixed",
+   "why": "Calls 6.00.1x a low-cost beginner certificate but notes certificates carry little CV weight.",
+   "liked": [
+    "low cost"
+   ],
+   "caveats": [
+    "certificate has little CV value"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "MITx's 6.00.1x on edx is a low cost certificate for beginners"
+  },
+  {
+   "id": "28764849",
+   "stance": "reference",
+   "why": "Traces a sorting puzzle to a 6.00.1x problem set.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29569080",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33324570",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -863,5 +1035,6 @@
    "quote": null
   }
  ],
- "notes": "Most hits are noise from the \"6.00\" pattern (prices, versions, times, nmap, unzip); labeled other. 6.00 / 6.00.1x comments counted as 6.0001."
+ "notes": "Most hits are noise from the \"6.00\" pattern (prices, versions, times, nmap, unzip); labeled other. 6.00 / 6.00.1x comments counted as 6.0001.",
+ "scheme": "v2"
 }

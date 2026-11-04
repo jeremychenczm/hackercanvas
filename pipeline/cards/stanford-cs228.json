@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs228",
+ "whyHN": "Reviewers call it a rigorous, self-contained resource with excellent notes and a tough curriculum; the programming assignments, especially the fifth, are demanding.",
+ "level": "Graduate",
+ "workload": "Heavy: five written plus coding homeworks",
+ "bestFor": "strong-math students learning probabilistic models",
+ "topics": [
+  "Machine Learning",
+  "Math for CS"
+ ]
+}

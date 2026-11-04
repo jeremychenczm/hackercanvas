@@ -747,5 +747,15 @@
   "olderVideos": 0,
   "slides": 23,
   "assignments": 13
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Moderate: team project, weekly reflections",
+  "bestFor": "students learning AI-assisted software development",
+  "topics": [
+   "Programming & SWE",
+   "Tools"
+  ]
  }
 }

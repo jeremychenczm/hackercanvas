@@ -3,16 +3,17 @@
  "labels": [
   {
    "id": "48363342",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good RL lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I liked Lectures 5 & 6 from CME 295 better"
+   "quote": "I liked Lectures 5 & 6 from CME 295 better",
+   "stance": "rec",
+   "why": null
   }
  ],
- "notes": ""
+ "notes": "",
+ "scheme": "v2"
 }

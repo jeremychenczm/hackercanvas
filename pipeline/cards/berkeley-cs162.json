@@ -1,0 +1,10 @@
+{
+ "course": "berkeley-cs162",
+ "whyHN": "Reviewers call it a staple OS and systems course, teaching fundamentals that made it their favorite and most useful class; complaints are overcrowded office hours and too few TAs.",
+ "level": "Intermediate",
+ "workload": "Heavy: Pintos-style projects and homeworks",
+ "bestFor": "solid OS and systems fundamentals",
+ "topics": [
+  "Systems & OS"
+ ]
+}

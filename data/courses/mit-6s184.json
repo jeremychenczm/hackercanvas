@@ -2,7 +2,7 @@
  "id": "mit-6s184",
  "code": "6.S184",
  "name": "Flow Matching and Diffusion Models",
- "school": "MIT",
+ "school": "Massachusetts Institute of Technology",
  "schoolShort": "MIT",
  "topic": "Deep Learning",
  "term": "Winter 2026",
@@ -99,7 +99,8 @@
    "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
    "readings": [],
    "links": [],
-   "description": "Introduction to generative models; ordinary and stochastic differential equations; sampling from flow and diffusion models."
+   "description": "Introduction to generative models; ordinary and stochastic differential equations; sampling from flow and diffusion models.",
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -113,7 +114,8 @@
    "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
    "readings": [],
    "links": [],
-   "description": "Conditional and marginal probability paths and vector fields; the flow matching training objective."
+   "description": "Conditional and marginal probability paths and vector fields; the flow matching training objective.",
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -127,7 +129,8 @@
    "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
    "readings": [],
    "links": [],
-   "description": "Score functions, denoising score matching and SDE sampling."
+   "description": "Score functions, denoising score matching and SDE sampling.",
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -141,7 +144,8 @@
    "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
    "readings": [],
    "links": [],
-   "description": "Guided generation, classifier guidance and classifier-free guidance."
+   "description": "Guided generation, classifier guidance and classifier-free guidance.",
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -155,7 +159,8 @@
    "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
    "readings": [],
    "links": [],
-   "description": "Variational autoencoders and latent spaces; Diffusion Transformer and U-Nets; large-scale case studies."
+   "description": "Variational autoencoders and latent spaces; Diffusion Transformer and U-Nets; large-scale case studies.",
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -169,7 +174,8 @@
    "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
    "readings": [],
    "links": [],
-   "description": "Continuous-time Markov chains: sampling from and training CTMC models."
+   "description": "Continuous-time Markov chains: sampling from and training CTMC models.",
+   "embed": true
   }
  },
  "assignments": [
@@ -200,5 +206,15 @@
   "olderVideos": 0,
   "slides": 6,
   "assignments": 3
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: three coding labs",
+  "bestFor": "learning diffusion models from scratch",
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ]
  }
 }

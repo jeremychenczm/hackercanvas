@@ -1,23 +1,92 @@
 {
  "course": "eth-digitaldesign",
- "generated": "2026-11-03",
- "scanned": 2,
- "score": 0,
- "grade": null,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
  "counts": {
-  "people": 0,
-  "recommend": 0,
+  "mentions": 27,
+  "mentionPeople": 22,
+  "mentionMonths": 23,
+  "labeled": 22,
+  "people": 2,
+  "reviewMonths": 2,
+  "strong_rec": 0,
+  "rec": 2,
   "mixed": 0,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 0,
-  "mention": 0,
-  "other": 2
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
  },
- "liked": [],
- "caveats": [],
+ "hnScore": 2.0,
+ "recMonths": 2,
+ "strongMonths": 0,
+ "score": 0.75,
+ "grade": null,
+ "liked": [
+  {
+   "phrase": "Open materials",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "More demanding",
+   "count": 1
+  }
+ ],
  "hours": [],
  "hoursMedian": null,
- "byYear": {},
- "reviews": []
+ "byYear": {
+  "2013": 1,
+  "2014": 1,
+  "2016": 1,
+  "2018": 2,
+  "2019": 3,
+  "2020": 3,
+  "2021": 4,
+  "2022": 2,
+  "2023": 3,
+  "2024": 2,
+  "2025": 3,
+  "2026": 2
+ },
+ "reviews": [
+  {
+   "id": "46099867",
+   "author": "markus_zhang",
+   "date": "2025-11-30",
+   "url": "https://news.ycombinator.com/item?id=46099867",
+   "text": "You can check out Onur Mutlu's videos on YouTube. I'd say it is much more demanding than NAND2Tetris.",
+   "ownChars": 101,
+   "storyId": 46098747,
+   "story": "ETH-Zurich: Digital Design and Computer Architecture; 227-0003-10L, Spring, 2025",
+   "stance": "rec",
+   "why": "Points to Mutlu videos; says it is much more demanding than Nand2Tetris.",
+   "liked": [],
+   "caveats": [
+    "More demanding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "You can check out Onur Mutlu's videos on YouTube. I'd say it is much more demanding than NAND2Tetris."
+  },
+  {
+   "id": "26529183",
+   "author": "bschne",
+   "date": "2021-03-21",
+   "url": "https://news.ycombinator.com/item?id=26529183",
+   "text": "Onur Mutlu‘s Digital Design & Computer Architecture course at ETH Zurich seems to be quite well regarded, and all the lectures & materials are openly available online. It uses Harris & Harris as a textbook, IIRC.\n\n[LINK]",
+   "ownChars": 212,
+   "storyId": 26525694,
+   "story": "My self-study plan for electrical engineering",
+   "stance": "rec",
+   "why": "Says Mutlu ETH digital design course is well regarded, materials open.",
+   "liked": [
+    "Open materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Onur Mutlu‘s Digital Design & Computer Architecture course at ETH Zurich seems to be quite well regarded"
+  }
+ ]
 }

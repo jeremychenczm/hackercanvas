@@ -1,0 +1,11 @@
+{
+ "course": "mit-65940",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: GPU and compression labs",
+ "bestFor": "engineers deploying efficient deep learning",
+ "topics": [
+  "ML Systems",
+  "Deep Learning"
+ ]
+}

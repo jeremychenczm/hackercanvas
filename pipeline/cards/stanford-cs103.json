@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs103",
+ "whyHN": "Reviewers praise the lectures, the course reader and its open materials, and credit the instructors' love of teaching.",
+ "level": "Intermediate",
+ "workload": "Heavy: proof-writing problem sets",
+ "bestFor": "learning proofs and theory of computation",
+ "topics": [
+  "Math for CS",
+  "Algorithms & Theory"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "course": "mit-6046j",
+ "whyHN": "Recommended as a good follow-up to 6.006, with Demaine's lectures useful for self-learners without formal CS training and for interview prep.",
+ "level": "Advanced",
+ "workload": "Heavy: ten proof-based problem sets",
+ "bestFor": "self-learners going deeper into algorithms",
+ "topics": [
+  "Algorithms & Theory"
+ ]
+}

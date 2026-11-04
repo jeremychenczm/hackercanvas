@@ -1,0 +1,30 @@
+{
+ "course": "mit-65840",
+ "prereqs": [
+  {
+   "code": "6.1910",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "source": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "code": "6.1800",
+   "school": "MIT",
+   "catalogId": "mit-61800",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "source": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "code": "6.1810",
+   "school": "MIT",
+   "catalogId": "mit-61810",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "source": "https://pdos.csail.mit.edu/6.824/"
+  }
+ ],
+ "notes": "course page; 6.1800 or 6.1810 is an either-or"
+}

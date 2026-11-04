@@ -251,7 +251,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -266,7 +267,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -281,7 +283,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -296,7 +299,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -317,7 +321,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -338,7 +343,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -359,7 +365,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -380,7 +387,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -395,7 +403,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l10": {
    "num": 10,
@@ -431,7 +440,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l12": {
    "num": 12,
@@ -452,7 +462,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l13": {
    "num": 13,
@@ -473,7 +484,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l14": {
    "num": 14,
@@ -494,7 +506,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l15": {
    "num": 15,
@@ -515,7 +528,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l16": {
    "num": 16,
@@ -536,7 +550,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l17": {
    "num": 17,
@@ -557,7 +572,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l18": {
    "num": 18,
@@ -578,7 +594,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l19": {
    "num": 19,
@@ -593,7 +610,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "r01": {
    "num": 1,
@@ -608,7 +626,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r02": {
    "num": 2,
@@ -623,7 +642,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [
@@ -678,5 +698,15 @@
   "olderVideos": 20,
   "slides": 0,
   "assignments": 7
+ },
+ "card": {
+  "whyHN": "HN commenters value its rigor and strong lecturers, plus free notes and exercises that build real skill; a few say the Thrun-era version was dumbed down and light on theory.",
+  "level": "Intermediate",
+  "workload": "Heavy: seven weekly homeworks",
+  "bestFor": "broad, rigorous AI foundations",
+  "topics": [
+   "Machine Learning",
+   "Algorithms & Theory"
+  ]
  }
 }

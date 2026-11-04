@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs106b",
+ "whyHN": "Recommended alongside CS106A as a good next step, with clear concepts and free materials. One reviewer finds it too basic for experienced programmers.",
+ "level": "Intro",
+ "workload": "Heavy: weekly C++ assignments",
+ "bestFor": "programmers learning data structures in C++",
+ "topics": [
+  "Programming & SWE",
+  "Algorithms & Theory"
+ ]
+}

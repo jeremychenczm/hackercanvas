@@ -1,0 +1,11 @@
+{
+ "course": "mit-6042j",
+ "whyHN": "Reviewers like Leighton's fun, anecdotal lectures and the grounding in logic and proofs, and single out the state machines lecture.",
+ "level": "Intro",
+ "workload": "Moderate: textbook readings and problem work",
+ "bestFor": "learning proofs and discrete math",
+ "topics": [
+  "Math for CS",
+  "Algorithms & Theory"
+ ]
+}

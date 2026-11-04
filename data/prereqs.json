@@ -1,0 +1,1512 @@
+{
+ "berkeley-cs152": [
+  {
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "Prerequisites: 61C.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS152/"
+  }
+ ],
+ "berkeley-cs161": [
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  },
+  {
+   "code": "CS 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B, COMPSCI 61C, and COMPSCI 70.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS161/"
+  }
+ ],
+ "berkeley-cs162": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  },
+  {
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  },
+  {
+   "code": "CS 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  }
+ ],
+ "berkeley-cs169": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "UC Berkeley CS 61A & CS 61B, or equivalent knowledge",
+   "source": "https://cs169.org/fa26/syllabus/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "UC Berkeley CS 61A & CS 61B, or equivalent knowledge",
+   "source": "https://cs169.org/fa26/syllabus/"
+  }
+ ],
+ "berkeley-cs184": [
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  },
+  {
+   "code": "MATH 54",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  },
+  {
+   "code": "MATH 110",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+  }
+ ],
+ "berkeley-cs188": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "CS 61A or 61B: Prior computer programming experience is expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "CS 61A or 61B: Prior computer programming experience is expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "code": "CS 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "CS 70 or Math 55: Familiarity with basic concepts of propositional logic and probability are expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "code": "MATH 55",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS 70 or Math 55: Familiarity with basic concepts of propositional logic and probability are expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  }
+ ],
+ "berkeley-cs189": [
+  {
+   "code": "MATH 53",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Multivariable calculus: MATH 53.",
+   "source": "https://eecs189.org/"
+  },
+  {
+   "code": "MATH 54",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Linear algebra: MATH 54 or equivalent.",
+   "source": "https://eecs189.org/"
+  },
+  {
+   "code": "COMPSCI 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "Probability and discrete mathematics: COMPSCI 70 or equivalent.",
+   "source": "https://eecs189.org/"
+  }
+ ],
+ "berkeley-cs285": [
+  {
+   "code": "CS 189",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs189",
+   "kind": "required",
+   "quote": "CS189 or equivalent is a prerequisite for the course.",
+   "source": "https://rail.eecs.berkeley.edu/deeprlcourse/syllabus"
+  }
+ ],
+ "berkeley-cs294": [
+  {
+   "code": "CS 182",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+  },
+  {
+   "code": "CS 188",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs188",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+  },
+  {
+   "code": "CS 189",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs189",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+  }
+ ],
+ "berkeley-cs294194280": [
+  {
+   "code": "CS 182",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+  },
+  {
+   "code": "CS 188",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs188",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+  },
+  {
+   "code": "CS 189",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs189",
+   "kind": "recommended",
+   "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
+   "source": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+  }
+ ],
+ "berkeley-cs61a": [
+  {
+   "code": "MATH 1A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61A/"
+  },
+  {
+   "code": "MATH 10A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61A/"
+  },
+  {
+   "code": "MATH 16A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: MATH 1A (may be taken concurrently) or Math 10A or Math 16A.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61A/"
+  }
+ ],
+ "berkeley-cs61b": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  },
+  {
+   "code": "CS 88",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  },
+  {
+   "code": "ENGIN 7",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  }
+ ],
+ "berkeley-cs61c": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  },
+  {
+   "code": "CS 61BL",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: 61A, along with either 61B or 61BL",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+  }
+ ],
+ "berkeley-data100": [
+  {
+   "code": "Data 8",
+   "school": "Berkeley",
+   "catalogId": "berkeley-data8",
+   "kind": "required",
+   "quote": "Foundations of Data Science: Data 8 covers much of the material in Data 100 but at an introductory level",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "Data 88C",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "MATH 54",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "EECS 16A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "MATH 56",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "MATH 110",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  },
+  {
+   "code": "STAT 89A",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
+   "source": "https://ds100.org/fa26/syllabus/"
+  }
+ ],
+ "berkeley-info290": [
+  {
+   "code": "INFO 206 A/B",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Proficiency in Python programming, equivalent to INFO 206 A/B",
+   "source": "https://corneliailin.github.io/website-info290-genai-spring2026/"
+  }
+ ],
+ "brown-csci0300": [
+  {
+   "code": "CSCI 0160",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  },
+  {
+   "code": "CSCI 0180",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  },
+  {
+   "code": "CSCI 0190",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  },
+  {
+   "code": "CSCI 0200",
+   "school": "Brown",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CSCI 0300/CS 300 is open to anyone who has completed the introductory sequence (i.e., CSCI 0160, 0180, 0190, or 0200)",
+   "source": "https://csci0300.github.io/"
+  }
+ ],
+ "cmu-10202": [
+  {
+   "code": "15-112",
+   "school": "CMU",
+   "catalogId": "cmu-15112",
+   "kind": "required",
+   "quote": "Programming: 15-112 or 15-122.",
+   "source": "https://modernaicourse.org/"
+  },
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Programming: 15-112 or 15-122.",
+   "source": "https://modernaicourse.org/"
+  },
+  {
+   "code": "21-111",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: 21-111 or 21-120.",
+   "source": "https://modernaicourse.org/"
+  },
+  {
+   "code": "21-120",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Math: 21-111 or 21-120.",
+   "source": "https://modernaicourse.org/"
+  }
+ ],
+ "cmu-10601": [
+  {
+   "code": "15-121",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "by having passed 15-121 or 15-122 with a grade of",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10601/"
+  },
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "by having passed 15-121 or 15-122 with a grade of",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10601/"
+  }
+ ],
+ "cmu-11766": [
+  {
+   "code": "11-667",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We expect students to have already taken 11-667, 11-711, 10-423, or another class that teaches language mod",
+   "source": "https://cmu-llms.org/syllabus/"
+  },
+  {
+   "code": "11-711",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We expect students to have already taken 11-667, 11-711, 10-423, or another class that teaches language mod",
+   "source": "https://cmu-llms.org/syllabus/"
+  },
+  {
+   "code": "10-423",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We expect students to have already taken 11-667, 11-711, 10-423, or another class that teaches language mod",
+   "source": "https://cmu-llms.org/syllabus/"
+  }
+ ],
+ "cmu-11868": [
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "programming skills in Python and C, C++, or Java (15122 or equivalent)",
+   "source": "https://llmsystem.github.io/llmsystem2026fall/docs/Logistics"
+  }
+ ],
+ "cmu-15150": [
+  {
+   "code": "15-151",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
+   "source": "https://www.cs.cmu.edu/~15150/"
+  },
+  {
+   "code": "21-127",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
+   "source": "https://www.cs.cmu.edu/~15150/"
+  },
+  {
+   "code": "21-128",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
+   "source": "https://www.cs.cmu.edu/~15150/"
+  },
+  {
+   "code": "15-112",
+   "school": "CMU",
+   "catalogId": "cmu-15112",
+   "kind": "required",
+   "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
+   "source": "https://www.cs.cmu.edu/~15150/"
+  },
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
+   "source": "https://www.cs.cmu.edu/~15150/"
+  }
+ ],
+ "cmu-15210": [
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "The course follows up on material learned in 15-122 and 15-150",
+   "source": "https://www.cs.cmu.edu/~15210/"
+  },
+  {
+   "code": "15-150",
+   "school": "CMU",
+   "catalogId": "cmu-15150",
+   "kind": "recommended",
+   "quote": "The course follows up on material learned in 15-122 and 15-150",
+   "source": "https://www.cs.cmu.edu/~15210/"
+  }
+ ],
+ "cmu-15213": [
+  {
+   "code": "15-122",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: 15-122",
+   "source": "https://www.cs.cmu.edu/~213/index.html"
+  }
+ ],
+ "cmu-15440": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "or higher in 15-213/15-523",
+   "source": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/syllabus/"
+  }
+ ],
+ "cmu-15442": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "systems programming (15-213);",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "21-240",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "linear algebra (21-240 or 21-241);",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "21-241",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "linear algebra (21-240 or 21-241);",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "21-127",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "basic mathematical background (21-127 or 15-151).",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "15-151",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "basic mathematical background (21-127 or 15-151).",
+   "source": "https://mlsyscourse.org/logistics"
+  }
+ ],
+ "cmu-15445": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "Pre-requisites: CMU 15-213/513",
+   "source": "https://15445.courses.cs.cmu.edu/fall2026/syllabus.html"
+  }
+ ],
+ "cmu-17356": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "15-214/17-214 or 15-213, or equivalent.",
+   "source": "https://cmu-17-356.github.io/syllabus/"
+  },
+  {
+   "code": "15-214",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "15-214/17-214 or 15-213, or equivalent.",
+   "source": "https://cmu-17-356.github.io/syllabus/"
+  }
+ ],
+ "mit-1806": [
+  {
+   "code": "18.02",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Multivariable Calculus (18.02)",
+   "source": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/syllabus/"
+  }
+ ],
+ "mit-18065": [
+  {
+   "code": "18.06",
+   "school": "MIT",
+   "catalogId": "mit-1806",
+   "kind": "required",
+   "quote": "18.06 Linear Algebra",
+   "source": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/pages/syllabus/"
+  }
+ ],
+ "mit-6004": [
+  {
+   "code": "8.02",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "8.02 Physics II: Electricity and Magnetism",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/syllabus/"
+  }
+ ],
+ "mit-6006": [
+  {
+   "code": "6.0001",
+   "school": "MIT",
+   "catalogId": "mit-60001",
+   "kind": "required",
+   "quote": "6.0001 Introduction to Computer Science and Programming in Python",
+   "source": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/"
+  },
+  {
+   "code": "6.042J",
+   "school": "MIT",
+   "catalogId": "mit-6042j",
+   "kind": "required",
+   "quote": "6.042J Mathematics for Computer Science",
+   "source": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/"
+  }
+ ],
+ "mit-6041": [
+  {
+   "code": "18.01",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this course are 18.01 Single Variable Calculus and 18.02 Multivariable Calculus",
+   "source": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/syllabus/"
+  },
+  {
+   "code": "18.02",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this course are 18.01 Single Variable Calculus and 18.02 Multivariable Calculus",
+   "source": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/syllabus/"
+  }
+ ],
+ "mit-6042j": [
+  {
+   "code": "18.01",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisite is 18.01 Single Variable Calculus",
+   "source": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/syllabus/"
+  }
+ ],
+ "mit-6046j": [
+  {
+   "code": "6.006",
+   "school": "MIT",
+   "catalogId": "mit-6006",
+   "kind": "required",
+   "quote": "You are expected, and strongly encouraged, to have taken: 6.006 Introduction to Algorithms",
+   "source": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/syllabus/"
+  },
+  {
+   "code": "6.042J",
+   "school": "MIT",
+   "catalogId": "mit-6042j",
+   "kind": "required",
+   "quote": "6.042J / 18.062J Mathematics for Computer Science",
+   "source": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/syllabus/"
+  }
+ ],
+ "mit-6172": [
+  {
+   "code": "6.004",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "source": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  },
+  {
+   "code": "6.006",
+   "school": "MIT",
+   "catalogId": "mit-6006",
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "source": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  },
+  {
+   "code": "6.031",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "source": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  }
+ ],
+ "mit-61800": [
+  {
+   "code": "6.1910",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "We enforce the 6.1910 in 6.1800.",
+   "source": "https://web.mit.edu/6.1800/www/faq.shtml"
+  }
+ ],
+ "mit-61810": [
+  {
+   "code": "6.1910",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "Prereq: 6.1910",
+   "source": "https://catalog.mit.edu/search/?P=6.1810"
+  }
+ ],
+ "mit-65660": [
+  {
+   "code": "6.1020",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
+   "source": "https://catalog.mit.edu/search/?P=6.5660"
+  },
+  {
+   "code": "6.1800",
+   "school": "MIT",
+   "catalogId": "mit-61800",
+   "kind": "required",
+   "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
+   "source": "https://catalog.mit.edu/search/?P=6.5660"
+  },
+  {
+   "code": "6.1810",
+   "school": "MIT",
+   "catalogId": "mit-61810",
+   "kind": "required",
+   "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
+   "source": "https://catalog.mit.edu/search/?P=6.5660"
+  }
+ ],
+ "mit-65840": [
+  {
+   "code": "6.1910",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "source": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "code": "6.1800",
+   "school": "MIT",
+   "catalogId": "mit-61800",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "source": "https://pdos.csail.mit.edu/6.824/"
+  },
+  {
+   "code": "6.1810",
+   "school": "MIT",
+   "catalogId": "mit-61810",
+   "kind": "required",
+   "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
+   "source": "https://pdos.csail.mit.edu/6.824/"
+  }
+ ],
+ "mit-65940": [
+  {
+   "code": "6.191",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "Prerequisites: Both 6.191 Computation Structures and 6.390 Intro to Machine Learning.",
+   "source": "https://hanlab.mit.edu/courses/2026-fall-65940"
+  },
+  {
+   "code": "6.390",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: Both 6.191 Computation Structures and 6.390 Intro to Machine Learning.",
+   "source": "https://hanlab.mit.edu/courses/2026-fall-65940"
+  }
+ ],
+ "princeton-cos484": [
+  {
+   "code": "COS 324",
+   "school": "Princeton University",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Required: COS 324, knowledge of probability, linear algebra, multivariate calculus.",
+   "source": "https://princeton-nlp.github.io/cos484/"
+  }
+ ],
+ "stanford-cs103": [
+  {
+   "code": "CS 106B",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "CS103 has CS106B as a prerequisite or corequisite.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus"
+  }
+ ],
+ "stanford-cs106b": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "The prerequisite for CS106B is completion of CS106A and readiness to move on to advanced programming topics.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1264/course/syllabus"
+  }
+ ],
+ "stanford-cs107": [
+  {
+   "code": "CS 106B",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "The prerequisite for CS107 is CS106B (or equivalent).",
+   "source": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/syllabus.html"
+  }
+ ],
+ "stanford-cs109": [
+  {
+   "code": "CS 106B",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "The prerequisites for this course are CS106B and calculus at the level of MATH 21 or equivalent.",
+   "source": "http://web.stanford.edu/class/cs109/handouts/syllabus.html"
+  },
+  {
+   "code": "MATH 21",
+   "school": "Stanford University",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this course are CS106B and calculus at the level of MATH 21 or equivalent.",
+   "source": "http://web.stanford.edu/class/cs109/handouts/syllabus.html"
+  }
+ ],
+ "stanford-cs110": [
+  {
+   "code": "CS 107",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "Formally, the prerequisite for the course is CS 107.",
+   "source": "https://web.stanford.edu/class/cs110/summer-2021/handouts/course-information"
+  }
+ ],
+ "stanford-cs143": [
+  {
+   "code": "CS 103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "Prerequisites: 103 or 103B, 107 equivalent, or consent from instructor.",
+   "source": "https://bulletin.stanford.edu/courses/1056721"
+  },
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "Prerequisites: 103 or 103B, 107 equivalent, or consent from instructor.",
+   "source": "https://bulletin.stanford.edu/courses/1056721"
+  }
+ ],
+ "stanford-cs144": [
+  {
+   "code": "CS 110",
+   "school": "Stanford",
+   "catalogId": "stanford-cs110",
+   "kind": "required",
+   "quote": "Prerequisite: CS110.",
+   "source": "https://bulletin.stanford.edu/courses/2075241"
+  }
+ ],
+ "stanford-cs155": [
+  {
+   "code": "CS 110",
+   "school": "Stanford",
+   "catalogId": "stanford-cs110",
+   "kind": "required",
+   "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
+   "source": "https://cs155.stanford.edu/info.html"
+  },
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
+   "source": "https://cs155.stanford.edu/info.html"
+  }
+ ],
+ "stanford-cs221": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "(Required) Programming CS 106A, CS 106B",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 106B",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "(Required) Programming CS 106A, CS 106B",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "(Required) Discrete math, mathematical rigor: CS 103",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "(Required) Probability: CS 109",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "(Required) Linear algebra: Math 51",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 161",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "(Recommended) Algorithms: CS 161",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "recommended",
+   "quote": "(Recommended) Systems: CS 107",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  }
+ ],
+ "stanford-cs224n": [
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CME 100",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Basic Probability and Statistics (e.g. CS 109 or equivalent)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 221",
+   "school": "Stanford",
+   "catalogId": "stanford-cs221",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 230",
+   "school": "Stanford",
+   "catalogId": "stanford-cs230",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 124",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  }
+ ],
+ "stanford-cs224w": [
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "CS 145",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Familiarity with the basic probability theory (CS109 or Stat116 are sufficient but not necessary)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "STATS 116",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with the basic probability theory (CS109 or Stat116 are sufficient but not necessary)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "any one of Math 51, Math 103, Math 113, or CS 205 would be much more than necessary",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  }
+ ],
+ "stanford-cs229": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "CS 106B",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "MATH 151",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "familiarity with multivariable calculus and linear algebra to the equivalency of MATH51 or CS205L",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "CS 205L",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "familiarity with multivariable calculus and linear algebra to the equivalency of MATH51 or CS205L",
+   "source": "https://cs229.stanford.edu/"
+  }
+ ],
+ "stanford-cs230": [
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Familiarity with the probability theory (CS 109 or STATS 116).",
+   "source": "https://cs230.stanford.edu/"
+  },
+  {
+   "code": "STATS 116",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with the probability theory (CS 109 or STATS 116).",
+   "source": "https://cs230.stanford.edu/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with linear algebra (MATH 51).",
+   "source": "https://cs230.stanford.edu/"
+  }
+ ],
+ "stanford-cs231n": [
+  {
+   "code": "MATH 19",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 19, MATH 51)",
+   "source": "https://cs231n.stanford.edu/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 19, MATH 51)",
+   "source": "https://cs231n.stanford.edu/"
+  }
+ ],
+ "stanford-cs246": [
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "CS 145",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "STATS 116",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "CS 103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "Familiarity with writing rigorous proofs (at a minimum, at the level of CS 103).",
+   "source": "https://web.stanford.edu/class/cs246/"
+  }
+ ],
+ "stanford-cs251": [
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "CS107 (Computer Organization) or equivalent is required.",
+   "source": "https://cs251.stanford.edu/info.html"
+  },
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CS111 (Principles of Computer Systems) or equivalent is recommended.",
+   "source": "https://cs251.stanford.edu/info.html"
+  },
+  {
+   "code": "CS 255",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CS255 (Introduction to Cryptography) is helpful but not required",
+   "source": "https://cs251.stanford.edu/info.html"
+  }
+ ],
+ "stanford-cs329a": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
+   "source": "https://bulletin.stanford.edu/courses/2263721"
+  },
+  {
+   "code": "CS 229S",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
+   "source": "https://bulletin.stanford.edu/courses/2263721"
+  }
+ ],
+ "stanford-cs329z": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  },
+  {
+   "code": "CS 224V",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  },
+  {
+   "code": "CS 336",
+   "school": "Stanford",
+   "catalogId": "stanford-cs336",
+   "kind": "recommended",
+   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
+   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+  }
+ ],
+ "stanford-cs336": [
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CME 100",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Basic Probability and Statistics (e.g. CS 109 or equivalent)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 221",
+   "school": "Stanford",
+   "catalogId": "stanford-cs221",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 230",
+   "school": "Stanford",
+   "catalogId": "stanford-cs230",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 124",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  }
+ ],
+ "ucsd-dsc291": [
+  {
+   "code": "CSE 151",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "A course on ML algorithms (e.g., CSE 151) is absolutely necessary.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "CSE 132C",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "A course on either database systems internals (e.g., CSE 132C) or operating systems (e.g., CSE 120) is also necessary.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "CSE 120",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "A course on either database systems internals (e.g., CSE 132C) or operating systems (e.g., CSE 120) is also necessary.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "DSC 102",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "DSC 102 suffices as a perequisite for both of the above aspects.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "MATH 18",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "MATH 18 (Linear Algebra) or equivalent.",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  },
+  {
+   "code": "CSE 151B",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CSE 151B (Deep Learning) or equivalent",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  },
+  {
+   "code": "DSC 204A",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "DSC 204A (Scalable Data Analytics)",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  },
+  {
+   "code": "DSC 240",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "DSC 240 (Machine Learning)",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  }
+ ],
+ "utaustin-cs395t": [
+  {
+   "code": "CS 342",
+   "school": "UT Austin",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Coursework or equivalent experience in AI and ML at the level of CS342 is strongly recommended.",
+   "source": "https://www.cs.utexas.edu/~pingali/CS395TFall25/"
+  }
+ ],
+ "wisconsin-cs537": [
+  {
+   "code": "CS 354",
+   "school": "Wisconsin",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "basic computer organization (e.g., processors, memory, and I/O devices as covered in CS354)",
+   "source": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/"
+  },
+  {
+   "code": "CS 367",
+   "school": "Wisconsin",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "data structures (e.g., stacks and hash tables as covered in CS367)",
+   "source": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/"
+  }
+ ]
+}

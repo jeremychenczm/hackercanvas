@@ -559,5 +559,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 15
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intro",
+  "workload": "Heavy: weekly homework and labs, term project",
+  "bestFor": "complete beginners learning Python rigorously",
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ]
  }
 }

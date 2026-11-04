@@ -1,0 +1,70 @@
+{
+ "course": "stanford-cs336",
+ "prereqs": [
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CME 100",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Basic Probability and Statistics (e.g. CS 109 or equivalent)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 221",
+   "school": "Stanford",
+   "catalogId": "stanford-cs221",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 230",
+   "school": "Stanford",
+   "catalogId": "stanford-cs230",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 124",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  },
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
+   "source": "https://cs336.stanford.edu/"
+  }
+ ],
+ "notes": "ML requirement is any one of the listed courses"
+}

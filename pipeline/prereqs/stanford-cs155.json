@@ -1,0 +1,22 @@
+{
+ "course": "stanford-cs155",
+ "prereqs": [
+  {
+   "code": "CS 110",
+   "school": "Stanford",
+   "catalogId": "stanford-cs110",
+   "kind": "required",
+   "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
+   "source": "https://cs155.stanford.edu/info.html"
+  },
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
+   "source": "https://cs155.stanford.edu/info.html"
+  }
+ ],
+ "notes": "CS110 or CS111"
+}

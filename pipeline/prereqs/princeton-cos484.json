@@ -1,0 +1,14 @@
+{
+ "course": "princeton-cos484",
+ "prereqs": [
+  {
+   "code": "COS 324",
+   "school": "Princeton University",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Required: COS 324, knowledge of probability, linear algebra, multivariate calculus.",
+   "source": "https://princeton-nlp.github.io/cos484/"
+  }
+ ],
+ "notes": "COS 324 not in catalog"
+}

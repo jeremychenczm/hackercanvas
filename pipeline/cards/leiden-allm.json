@@ -1,0 +1,11 @@
+{
+ "course": "leiden-allm",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Moderate: four Python case studies",
+ "bestFor": "engineers learning agentic LLM design",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs"
+ ]
+}

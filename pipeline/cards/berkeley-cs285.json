@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs285",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: five RL programming homeworks, project",
+ "bestFor": "ML students entering deep reinforcement learning",
+ "topics": [
+  "Robotics & RL",
+  "Deep Learning"
+ ]
+}

@@ -871,5 +871,15 @@
   "olderVideos": 0,
   "slides": 1,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Light: paper-reading seminar",
+  "bestFor": "researchers tracking frontier LLM topics",
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ]
  }
 }

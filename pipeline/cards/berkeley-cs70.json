@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs70",
+ "whyHN": null,
+ "level": "Intro",
+ "workload": "Moderate: weekly proof-based homework",
+ "bestFor": "CS students building proof and probability skills",
+ "topics": [
+  "Math for CS",
+  "Algorithms & Theory"
+ ]
+}

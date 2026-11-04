@@ -1,19 +1,26 @@
 {
  "course": "mit-65940",
- "generated": "2026-11-03",
- "scanned": 3,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 3,
+  "mentionPeople": 3,
+  "mentionMonths": 3,
+  "labeled": 3,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 1,
+  "rec": 0,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 1
+ },
+ "hnScore": 1.5,
+ "recMonths": 1,
+ "strongMonths": 1,
  "score": 0.6667,
  "grade": null,
- "counts": {
-  "people": 1,
-  "recommend": 1,
-  "mixed": 0,
-  "warn": 0,
-  "strong": 1,
-  "reviews": 1,
-  "mention": 1,
-  "other": 1
- },
  "liked": [
   {
    "phrase": "inspiring",
@@ -24,18 +31,22 @@
  "hours": [],
  "hoursMedian": null,
  "byYear": {
-  "2024": 1
+  "2023": 1,
+  "2024": 1,
+  "2025": 1
  },
  "reviews": [
   {
    "id": "42539430",
    "author": "rldjbpin",
    "date": "2024-12-29",
-   "story": "All You Need Is 4x 4090 GPUs to Train Your Own Model",
    "url": "https://news.ycombinator.com/item?id=42539430",
-   "text": "nice writeup, but i feel that for most people, the software side of training models should be more interesting and accessible.\n\nfor one, \"full\" gpu utilization, one or many, remains an open topic in training workflows. spending efforts towards that, while renting from cloud, is a more accessible and fruitful to me than to finetune for marginal improvements.\n\nthis course was a nice source of inspiration - https://efficientml.ai/ - and i highly recommend looking into this to see what to do next with whatever hardware you have to work with.",
-   "label": "recommend",
-   "strong": true,
+   "text": "nice writeup, but i feel that for most people, the software side of training models should be more interesting and accessible.\n\nfor one, \"full\" gpu utilization, one or many, remains an open topic in training workflows. spending efforts towards that, while renting from cloud, is a more accessible and fruitful to me than to finetune for marginal improvements.\n\nthis course was a nice source of inspiration - [LINK] - and i highly recommend looking into this to see what to do next with whatever hardware you have to work with.",
+   "ownChars": 521,
+   "storyId": 42535453,
+   "story": "All You Need Is 4x 4090 GPUs to Train Your Own Model",
+   "stance": "strong_rec",
+   "why": null,
    "liked": [
     "inspiring"
    ],
@@ -48,11 +59,13 @@
    "id": "37748414",
    "author": "__rito__",
    "date": "2023-10-03",
-   "story": "Efficient streaming language models with attention sinks",
    "url": "https://news.ycombinator.com/item?id=37748414",
-   "text": "Relevant: the eponymous Professor Han at MIT is teaching a TinyML course that is open to the public. See:\n\n- https://news.ycombinator.com/item?id=37620507\n\n- https://efficientml.ai",
-   "label": "mention",
-   "strong": false,
+   "text": "Relevant: the eponymous Professor Han at MIT is teaching a TinyML course that is open to the public. See:\n\n- [LINK]\n\n- [LINK]",
+   "ownChars": 113,
+   "storyId": 37740932,
+   "story": "Streaming LLM – No limit on context length for your favourite LLM",
+   "stance": "reference",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,

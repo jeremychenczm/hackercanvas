@@ -3,8 +3,6 @@
  "labels": [
   {
    "id": "43238894",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "mathematically rigorous",
     "beginner friendly"
@@ -12,48 +10,51 @@
    "caveats": [],
    "hours": null,
    "background": "course instructors",
-   "quote": "we give a mathematically rigorous and self-contained introduction yet aimed at beginners in AI"
+   "quote": "we give a mathematically rigorous and self-contained introduction yet aimed at beginners in AI",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7682408",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7326176",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5633741",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5012055",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "The four older comments are about the 2013 IAP SICP/6.001 course that also used the number 6.S184, a different course. 43238894 is the instructors' own announcement."
+ "notes": "The four older comments are about the 2013 IAP SICP/6.001 course that also used the number 6.S184, a different course. 43238894 is the instructors' own announcement.",
+ "scheme": "v2"
 }

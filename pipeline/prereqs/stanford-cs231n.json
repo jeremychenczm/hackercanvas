@@ -1,0 +1,22 @@
+{
+ "course": "stanford-cs231n",
+ "prereqs": [
+  {
+   "code": "MATH 19",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 19, MATH 51)",
+   "source": "https://cs231n.stanford.edu/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 19, MATH 51)",
+   "source": "https://cs231n.stanford.edu/"
+  }
+ ],
+ "notes": "No catalog-linked prerequisites"
+}

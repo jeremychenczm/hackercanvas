@@ -2,7 +2,7 @@
  "id": "berkeley-cs294277",
  "code": "CS 294-277",
  "name": "Robots That Learn",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "Robotics & RL",
  "term": "Spring 2026",
@@ -214,7 +214,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -266,7 +267,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -306,7 +308,8 @@
    "description": null,
    "videoParts": [
     "p8ZALhlrBrI"
-   ]
+   ],
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -340,7 +343,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -366,7 +370,8 @@
    "description": null,
    "videoParts": [
     "pvTYmRXLixo"
-   ]
+   ],
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -398,7 +403,8 @@
    "description": null,
    "videoParts": [
     "TmQJe2npA34"
-   ]
+   ],
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -422,7 +428,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -446,7 +453,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -472,7 +480,8 @@
    "description": null,
    "videoParts": [
     "mkI7WGgj5xA"
-   ]
+   ],
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -496,7 +505,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "r01": {
    "num": 1,
@@ -511,7 +521,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -530,5 +541,15 @@
   "olderVideos": 11,
   "slides": 12,
   "assignments": 1
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: final project, paper-heavy reading",
+  "bestFor": "grad students in robot learning",
+  "topics": [
+   "Robotics & RL",
+   "Deep Learning"
+  ]
  }
 }

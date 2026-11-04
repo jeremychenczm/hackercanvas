@@ -1,19 +1,26 @@
 {
  "course": "stanford-cme295",
- "generated": "2026-11-03",
- "scanned": 1,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 1,
+  "mentionPeople": 1,
+  "mentionMonths": 1,
+  "labeled": 1,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
  "score": 0.6667,
  "grade": null,
- "counts": {
-  "people": 1,
-  "recommend": 1,
-  "mixed": 0,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 1,
-  "mention": 0,
-  "other": 0
- },
  "liked": [
   {
    "phrase": "good RL lectures",
@@ -31,11 +38,13 @@
    "id": "48363342",
    "author": "sonabinu",
    "date": "2026-06-01",
-   "story": "CS336: Language Modeling from Scratch",
    "url": "https://news.ycombinator.com/item?id=48363342",
-   "text": "I’m watching the Frontier Systems videos - https://cs153.stanford.edu/\n\nThe one issue I had with the CS336 course was the delivery of the RL components. I liked Lectures 5 & 6 from CME 295 better\n\nhttps://cme295.stanford.edu/syllabus/\n\nI’ve heard good things about the diffusion models class as well - CME 296. Seems like a good next step.\n\nhttps://cme296.stanford.edu/syllabus/",
-   "label": "recommend",
-   "strong": false,
+   "text": "I’m watching the Frontier Systems videos - [LINK]\n\nThe one issue I had with the CS336 course was the delivery of the RL components. I liked Lectures 5 & 6 from CME 295 better\n\n[LINK]\n\nI’ve heard good things about the diffusion models class as well - CME 296. Seems like a good next step.\n\n[LINK]",
+   "ownChars": 277,
+   "storyId": 48357075,
+   "story": "CS336: Language Modeling from Scratch",
+   "stance": "rec",
+   "why": null,
    "liked": [
     "good RL lectures"
    ],

@@ -2,7 +2,7 @@
  "id": "berkeley-cs294265",
  "code": "CS294-265",
  "name": "Building Real-World Systems with AI from Scratch",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "AI Agents",
  "term": "Spring 2026",
@@ -379,5 +379,15 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: paper discussions plus systems project",
+  "bestFor": "systems grad students building with AI tools",
+  "topics": [
+   "Systems & OS",
+   "AI Agents"
+  ]
  }
 }

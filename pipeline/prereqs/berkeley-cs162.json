@@ -1,0 +1,38 @@
+{
+ "course": "berkeley-cs162",
+ "prereqs": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  },
+  {
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  },
+  {
+   "code": "CS 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "CS 61A, CS 61B, CS 61C, and CS 70, or equivalent courses.",
+   "source": "https://cs162.org/policies/"
+  }
+ ],
+ "notes": "Course page lists 61A, 61B, 61C and 70 (data field had only 61C)"
+}

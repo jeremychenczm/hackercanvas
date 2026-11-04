@@ -1,0 +1,22 @@
+{
+ "course": "stanford-cs143",
+ "prereqs": [
+  {
+   "code": "CS 103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "Prerequisites: 103 or 103B, 107 equivalent, or consent from instructor.",
+   "source": "https://bulletin.stanford.edu/courses/1056721"
+  },
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "Prerequisites: 103 or 103B, 107 equivalent, or consent from instructor.",
+   "source": "https://bulletin.stanford.edu/courses/1056721"
+  }
+ ],
+ "notes": "Stanford Bulletin (CS 103B alternative not in catalog); course site itself states none"
+}

@@ -1,0 +1,11 @@
+{
+ "course": "mit-6034",
+ "whyHN": "Praised for Winston's clear, caring teaching and intuition over math, a classic AI introduction. Commenters admit it is dated and light on modern methods.",
+ "level": "Intro",
+ "workload": "Moderate: six problem sets in Python",
+ "bestFor": "classic AI foundations before modern ML",
+ "topics": [
+  "Machine Learning",
+  "Algorithms & Theory"
+ ]
+}

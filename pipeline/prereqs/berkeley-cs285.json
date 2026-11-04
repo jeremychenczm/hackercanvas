@@ -1,0 +1,14 @@
+{
+ "course": "berkeley-cs285",
+ "prereqs": [
+  {
+   "code": "CS 189",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs189",
+   "kind": "required",
+   "quote": "CS189 or equivalent is a prerequisite for the course.",
+   "source": "https://rail.eecs.berkeley.edu/deeprlcourse/syllabus"
+  }
+ ],
+ "notes": ""
+}

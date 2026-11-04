@@ -216,7 +216,8 @@
     }
    ],
    "description": "Computer vision overview, course overview, course logistics.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -240,7 +241,8 @@
    ],
    "links": [],
    "description": "The data-driven approach, k-nearest neighbor, linear classifiers, softmax loss.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -260,7 +262,8 @@
    ],
    "links": [],
    "description": "Regularization, SGD, momentum, AdaGrad, Adam, learning rate schedules.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -296,7 +299,8 @@
    ],
    "links": [],
    "description": "Multi-layer perceptron and backpropagation.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -316,7 +320,8 @@
    ],
    "links": [],
    "description": "History, higher-level representations, convolution and pooling.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -348,7 +353,8 @@
    ],
    "links": [],
    "description": "Batch normalization, transfer learning, AlexNet, VGG, ResNet.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -372,7 +378,8 @@
    ],
    "links": [],
    "description": "RNN, LSTM, GRU, language modeling, image captioning, sequence-to-sequence.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -404,7 +411,8 @@
    ],
    "links": [],
    "description": "Self-attention and transformers.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -444,7 +452,8 @@
    ],
    "links": [],
    "description": "Single- and two-stage detectors, segmentation, feature visualization, adversarial examples, style transfer.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l10": {
    "num": 10,
@@ -459,7 +468,8 @@
    "readings": [],
    "links": [],
    "description": "Video classification, 3D CNNs, two-stream networks, multimodal video understanding.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l11": {
    "num": 11,
@@ -474,7 +484,8 @@
    "readings": [],
    "links": [],
    "description": "Utilization, parallelism, and activation checkpointing.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l12": {
    "num": 12,
@@ -498,7 +509,8 @@
    ],
    "links": [],
    "description": "Pretext tasks, contrastive learning, multisensory supervision.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l13": {
    "num": 13,
@@ -518,7 +530,8 @@
    ],
    "links": [],
    "description": "Variational autoencoders, GANs, autoregressive models.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l14": {
    "num": 14,
@@ -533,7 +546,8 @@
    "readings": [],
    "links": [],
    "description": "Diffusion models.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l15": {
    "num": 15,
@@ -548,7 +562,8 @@
    "readings": [],
    "links": [],
    "description": "3D shape representations, reconstruction, neural implicit representations.",
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l16": {
    "num": 16,
@@ -563,7 +578,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l17": {
    "num": 17,
@@ -593,7 +609,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "r01": {
    "num": 1,
@@ -608,7 +625,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [
@@ -639,5 +657,15 @@
   "olderVideos": 18,
   "slides": 16,
   "assignments": 3
+ },
+ "card": {
+  "whyHN": "Strongly recommended as a beginner-friendly course with excellent notes and great teaching, building networks from scratch; caveats are removed videos and that it takes real effort.",
+  "level": "Intermediate",
+  "workload": "Heavy: three from-scratch assignments plus project",
+  "bestFor": "learning deep vision from first principles",
+  "topics": [
+   "Computer Vision",
+   "Deep Learning"
+  ]
  }
 }

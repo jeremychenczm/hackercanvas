@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs224n",
+ "whyHN": "Widely recommended as a great, free introduction to deep NLP with a great teacher and good assignments; reviewers warn it is math-heavy and hard without background.",
+ "level": "Graduate",
+ "workload": "Heavy: four assignments plus project",
+ "bestFor": "deep learning practitioners entering NLP",
+ "topics": [
+  "NLP & LLMs",
+  "Deep Learning"
+ ]
+}

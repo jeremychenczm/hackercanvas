@@ -3,314 +3,312 @@
  "labels": [
   {
    "id": "48111116",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Just a plug for the POCSD book/course"
+   "quote": "Just a plug for the POCSD book/course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "46489510",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45688139",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "45047616",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45036999",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "44688643",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": "MIT alum, pre-Python switch",
-   "quote": "6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev."
+   "quote": "6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "42798246",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "42707689",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "38635527",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38500650",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32086402",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Enjoy the courses!"
+   "quote": "Enjoy the courses!",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26789729",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26152095",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "good design trade-offs"
    ],
    "caveats": [],
    "hours": null,
    "background": "MIT Mechanical Engineering student",
-   "quote": "6.004 and 6.033 were two of my favorite classes at MIT."
+   "quote": "6.004 and 6.033 were two of my favorite classes at MIT.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "25634515",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "6.033 is a good overarching course to learn about a lot of computer systems fundamentals"
+   "quote": "6.033 is a good overarching course to learn about a lot of computer systems fundamentals",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "25633234",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it goes deep on the \"systems\" that build up modern computing"
+   "quote": "it goes deep on the \"systems\" that build up modern computing",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "24783662",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24584651",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "24221454",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "23592083",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "MIT student or alum",
-   "quote": "6.033 which is a dud"
+   "quote": "6.033 which is a dud",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "22808670",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22107720",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21794760",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "combined with the MIT 6.033 systems engineering videos, to understand complex systems design concepts in a wider context"
+   "quote": "combined with the MIT 6.033 systems engineering videos, to understand complex systems design concepts in a wider context",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20651004",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19135968",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I would start with the MIT OCW course 6.033 \"Computer System Engineering\""
+   "quote": "I would start with the MIT OCW course 6.033 \"Computer System Engineering\"",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18186535",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18037897",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "they are an awesome and principled way of learning the core concepts that you really need to have down"
+   "quote": "they are an awesome and principled way of learning the core concepts that you really need to have down",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "17627065",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14777639",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "13996103",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9644811",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "seminal papers",
     "seminar-style discussion"
@@ -318,32 +316,32 @@
    "caveats": [],
    "hours": null,
    "background": "MIT alum",
-   "quote": "One of my favorite courses by far."
+   "quote": "One of my favorite courses by far.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "9643260",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8320243",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8001114",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "seminal papers",
     "systems fundamentals"
@@ -351,110 +349,122 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think one of the most helpful classes at MIT for learning the basics of software design is 6.033."
+   "quote": "I think one of the most helpful classes at MIT for learning the basics of software design is 6.033.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6402419",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It is a great way to understand the first principles at hand in distributed / non-trivial programs"
+   "quote": "It is a great way to understand the first principles at hand in distributed / non-trivial programs",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "3384254",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "seminal papers"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the entire MIT 6.033 reading list is exceptionally worthwhile"
+   "quote": "the entire MIT 6.033 reading list is exceptionally worthwhile",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2624295",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2439603",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "1853271",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "systems fundamentals"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "especially 6.033"
+   "quote": "especially 6.033",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1850311",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "642783",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "602730",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "high throughput"
    ],
    "caveats": [],
    "hours": null,
    "background": "MIT alum",
-   "quote": "6.033 (Systems Engineering) and 6.046 (Intro to Algorithms) were also great classes."
+   "quote": "6.033 (Systems Engineering) and 6.046 (Intro to Algorithms) were also great classes.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "276187",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "131958",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "1144263",
+   "stance": "reference",
+   "why": "Cites 6.033 as having the Therac-25 paper among its early readings.",
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -462,5 +472,6 @@
    "quote": null
   }
  ],
- "notes": "Many comments only link 6.033 papers or assignments; those are mention or other. One comment (24783662) praises 6.828 inside a list and is other here."
+ "notes": "Many comments only link 6.033 papers or assignments; those are mention or other. One comment (24783662) praises 6.828 inside a list and is other here.",
+ "scheme": "v2"
 }

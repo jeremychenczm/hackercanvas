@@ -607,5 +607,15 @@
   "olderVideos": 0,
   "slides": 21,
   "assignments": 3
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Advanced",
+  "workload": "Heavy: three labs and team project",
+  "bestFor": "systems students entering ML systems",
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ]
  }
 }

@@ -1,0 +1,14 @@
+{
+ "course": "stanford-cs107",
+ "prereqs": [
+  {
+   "code": "CS 106B",
+   "school": "Stanford University",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "The prerequisite for CS107 is CS106B (or equivalent).",
+   "source": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/syllabus.html"
+  }
+ ],
+ "notes": "prerequisite stated"
+}

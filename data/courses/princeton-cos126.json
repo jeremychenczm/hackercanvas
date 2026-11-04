@@ -941,5 +941,15 @@
   "olderVideos": 0,
   "slides": 23,
   "assignments": 11
+ },
+ "card": {
+  "whyHN": "Few reviewers, but they call it a nice intro course that is friendly to beginners.",
+  "level": "Intro",
+  "workload": "Moderate: weekly Java programming assignments",
+  "bestFor": "beginners across majors learning Java",
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ]
  }
 }

@@ -3,176 +3,174 @@
  "labels": [
   {
    "id": "49759473",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "45099739",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Classic AI course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Though dated, they remind me of what was great about MIT."
+   "quote": "Though dated, they remind me of what was great about MIT.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "44079380",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Accessible start"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Follow the Classical Artificial Intelligence course, MIT 6.034, from Prof. Patrick Winston - as a first step."
+   "quote": "Follow the Classical Artificial Intelligence course, MIT 6.034, from Prof. Patrick Winston - as a first step.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "42357602",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40771829",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36034813",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34771652",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Classic AI course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The classic 6.034 of [Classic] Artificial Intelligence from the late Prof. Patrick Winston is \"mandatory\"."
+   "quote": "The classic 6.034 of [Classic] Artificial Intelligence from the late Prof. Patrick Winston is \"mandatory\".",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "29047868",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "29047481",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "28849370",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "26789729",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26627426",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "25595234",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23369886",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22850513",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I loved his AI class (MIT 6.034)."
+   "quote": "I loved his AI class (MIT 6.034).",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "21869805",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "20485375",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Updated every year",
     "Clear lectures",
@@ -184,12 +182,12 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "But it certainly didn't look like a textbook from the 90s! Professor Winston reworked the course a little bit every year."
+   "quote": "But it certainly didn't look like a textbook from the 90s! Professor Winston reworked the course a little bit every year.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20484718",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Well organized",
     "Clear lectures"
@@ -199,58 +197,58 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I have no doubt that Winston's course was better organized, and had more enjoyable lectures."
+   "quote": "I have no doubt that Winston's course was better organized, and had more enjoyable lectures.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20484386",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Empowering"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Thank you for delivering on 6.034's empowerment promise."
+   "quote": "Thank you for delivering on 6.034's empowerment promise.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20484289",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Empowering"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Thanks for delivering on your 6.034 empowerment promise"
+   "quote": "Thanks for delivering on your 6.034 empowerment promise",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20483993",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "20483707",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Caring teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I only had him for 6.034 and the overall encouragement he gave me and so many other students."
+   "quote": "I only had him for 6.034 and the overall encouragement he gave me and so many other students.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20483292",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Caring teacher",
     "Great teacher"
@@ -258,24 +256,24 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "He really did care about his students."
+   "quote": "He really did care about his students.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20482951",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Caring teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "He was a great scientist and a good person."
+   "quote": "He was a great scientist and a good person.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "20482871",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great teacher",
     "Clear lectures"
@@ -283,66 +281,66 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I love his MIT 6.034 lectures on youtube."
+   "quote": "I love his MIT 6.034 lectures on youtube.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "20007798",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "20007126",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "18748675",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Worth the time"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "One course I found very helpful was 6.034 by Prof. Patrick Henry Winston[0] . Worth the time."
+   "quote": "One course I found very helpful was 6.034 by Prof. Patrick Henry Winston[0] . Worth the time.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "16140400",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "15694428",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Accessible start"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "this one starts with simple stuff MIT 6.034 Artificial Intelligence"
+   "quote": "this one starts with simple stuff MIT 6.034 Artificial Intelligence",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "11898354",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Intuition over math",
     "Great teacher"
@@ -350,104 +348,126 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "6.034 emphasizes intuition over math, which might make it an easier alternative for those without a stats or calculus background. Also Prof. Winston is a phenomenal speaker."
+   "quote": "6.034 emphasizes intuition over math, which might make it an easier alternative for those without a stats or calculus background. Also Prof. Winston is a phenomenal speaker.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "9055024",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Classic AI course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This is an awesome EE course from MIT on AI"
+   "quote": "This is an awesome EE course from MIT on AI",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "8089161",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2439603",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "819797",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603203",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603197",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603167",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603154",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "603138",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "602468",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "90418",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "155471",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -455,9 +475,437 @@
    "quote": null
   },
   {
-   "id": "90418",
-   "label": "mention",
-   "strong": false,
+   "id": "1197746",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2526800",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3303498",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3987983",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6937539",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7045571",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9476104",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10819080",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10973775",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11306911",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11804524",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11870584",
+   "stance": "reference",
+   "why": "Recalls Winston commenting on neural nets in a 2010 lecture.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12672496",
+   "stance": "rec",
+   "why": "Took Winston's AI class in 1969; says it was great despite brutal take-home tests.",
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [
+    "very hard take-home tests"
+   ],
+   "hours": null,
+   "background": "MIT student in 1969",
+   "quote": "Prof. Winston's class was great"
+  },
+  {
+   "id": "13780224",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14135717",
+   "stance": "rec",
+   "why": "Took 6.034 in Fall 2006 and agrees Winston is an amazing teacher.",
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT student, Fall 2006",
+   "quote": "I took 6.034 with Professor Winston in Fall 2006 (and agree completely that he is an amazing teacher)"
+  },
+  {
+   "id": "14615394",
+   "stance": "rec",
+   "why": "Calls Winston's MIT class a great resource on SVMs, with historical perspective.",
+   "liked": [
+    "Clear lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This class from MIT taught by Patrick Winston is also a great resource"
+  },
+  {
+   "id": "15232143",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17596655",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20483172",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20483240",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20484573",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20563057",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21605873",
+   "stance": "reference",
+   "why": "Cites Winston's MIT AI course for the idea that simple is not trivial.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22212416",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22213193",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22849092",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22850447",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25137612",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25140223",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25718651",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27408762",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27783155",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28258764",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30046291",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32184716",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34110544",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34607685",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36703001",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36927846",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40681895",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45096909",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45117990",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48016747",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -465,5 +913,6 @@
    "quote": null
   }
  ],
- "notes": "Many comments are tributes to Winston after his 2019 death or discussions of the Scheme-to-Python switch; those are mention. Comments 7 and 33 never name 6.034 or Winston, so other. Comment 15 is about 6.844, a different grad course."
+ "notes": "Many comments are tributes to Winston after his 2019 death or discussions of the Scheme-to-Python switch; those are mention. Comments 7 and 33 never name 6.034 or Winston, so other. Comment 15 is about 6.844, a different grad course.",
+ "scheme": "v2"
 }

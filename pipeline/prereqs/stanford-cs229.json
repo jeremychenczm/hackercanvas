@@ -1,0 +1,54 @@
+{
+ "course": "stanford-cs229",
+ "prereqs": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "CS 106B",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "MATH 151",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "familiarity with multivariable calculus and linear algebra to the equivalency of MATH51 or CS205L",
+   "source": "https://cs229.stanford.edu/"
+  },
+  {
+   "code": "CS 205L",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "familiarity with multivariable calculus and linear algebra to the equivalency of MATH51 or CS205L",
+   "source": "https://cs229.stanford.edu/"
+  }
+ ],
+ "notes": "Equivalency-level prerequisites"
+}

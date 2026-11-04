@@ -1,0 +1,70 @@
+{
+ "course": "ucsd-dsc291",
+ "prereqs": [
+  {
+   "code": "CSE 151",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "A course on ML algorithms (e.g., CSE 151) is absolutely necessary.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "CSE 132C",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "A course on either database systems internals (e.g., CSE 132C) or operating systems (e.g., CSE 120) is also necessary.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "CSE 120",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "A course on either database systems internals (e.g., CSE 132C) or operating systems (e.g., CSE 120) is also necessary.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "DSC 102",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "DSC 102 suffices as a perequisite for both of the above aspects.",
+   "source": "https://haoailab.com/cse234-w25/faq/"
+  },
+  {
+   "code": "MATH 18",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "MATH 18 (Linear Algebra) or equivalent.",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  },
+  {
+   "code": "CSE 151B",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CSE 151B (Deep Learning) or equivalent",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  },
+  {
+   "code": "DSC 204A",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "DSC 204A (Scalable Data Analytics)",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  },
+  {
+   "code": "DSC 240",
+   "school": "UCSD",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "DSC 240 (Machine Learning)",
+   "source": "https://haoailab.com/cse234-w25/syllabus/"
+  }
+ ],
+ "notes": "Winter 2025 edition FAQ and syllabus"
+}

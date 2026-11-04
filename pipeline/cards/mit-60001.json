@@ -1,0 +1,10 @@
+{
+ "course": "mit-60001",
+ "whyHN": "Recommended as a quality first programming course that teaches algorithmic thinking, though some prefer CS50 and say the assignments are dated.",
+ "level": "Intro",
+ "workload": "Moderate: six Python problem sets",
+ "bestFor": "true beginners learning Python and computation",
+ "topics": [
+  "Intro CS"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-data8",
+ "whyHN": "Commenters describe it as a well-put-together beginner intro taught in a modern computational, simulation-based style; caveats are that it uses a simplified table tool and may feel like enough on its own.",
+ "level": "Intro",
+ "workload": "Moderate: weekly labs, homeworks, three projects",
+ "bestFor": "beginners new to programming and statistics",
+ "topics": [
+  "Data Science",
+  "Intro CS"
+ ]
+}

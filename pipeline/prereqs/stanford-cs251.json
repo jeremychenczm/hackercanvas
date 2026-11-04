@@ -1,0 +1,30 @@
+{
+ "course": "stanford-cs251",
+ "prereqs": [
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "CS107 (Computer Organization) or equivalent is required.",
+   "source": "https://cs251.stanford.edu/info.html"
+  },
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CS111 (Principles of Computer Systems) or equivalent is recommended.",
+   "source": "https://cs251.stanford.edu/info.html"
+  },
+  {
+   "code": "CS 255",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CS255 (Introduction to Cryptography) is helpful but not required",
+   "source": "https://cs251.stanford.edu/info.html"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

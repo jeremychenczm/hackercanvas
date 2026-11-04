@@ -1,0 +1,10 @@
+{
+ "course": "berkeley-cs152",
+ "whyHN": "Commenters point to it as a good follow-up to 61C, with great lecture decks and a solid resource for CPU design.",
+ "level": "Advanced",
+ "workload": "Heavy: labs and homeworks on processor design",
+ "bestFor": "going deeper into CPU design",
+ "topics": [
+  "Architecture"
+ ]
+}

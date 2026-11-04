@@ -3,38 +3,36 @@
  "labels": [
   {
    "id": "46321498",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39723598",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39721581",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34815500",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "built resilience"
    ],
@@ -44,64 +42,64 @@
    ],
    "hours": null,
    "background": "CMU CS alumnus",
-   "quote": "The program is essentially one \"weeder\" course after another"
+   "quote": "The program is essentially one \"weeder\" course after another",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "33107793",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32878526",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29500959",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22057447",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecture series"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I loved Ryan O'Donnell's \"Great Ideas in Theoretical Computer Science\" series"
+   "quote": "I loved Ryan O'Donnell's \"Great Ideas in Theoretical Computer Science\" series",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "17045361",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "17041766",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "weed-out course",
@@ -109,34 +107,34 @@
    ],
    "hours": null,
    "background": "CMU alum",
-   "quote": "its primary goal in the curriculum seemed to be to act as the weedout course"
+   "quote": "its primary goal in the curriculum seemed to be to act as the weedout course",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "16421850",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good lecture"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This is a good lecture from CMUs 15-251 class"
+   "quote": "This is a good lecture from CMUs 15-251 class",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "15296637",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "15153838",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "rigorous",
     "solid theory foundation"
@@ -146,22 +144,22 @@
    ],
    "hours": null,
    "background": "took 251 at CMU",
-   "quote": "I personally feel quite lucky to have taken 251."
+   "quote": "I personally feel quite lucky to have taken 251.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "14322245",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13963929",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "teaches math as problem-solving"
    ],
@@ -170,62 +168,62 @@
    ],
    "hours": null,
    "background": "CMU grad, PhD student",
-   "quote": "CMU has a course, 15-251, which is notoriously difficult"
+   "quote": "CMU has a course, 15-251, which is notoriously difficult",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13676314",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7003251",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6991021",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5533246",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4957462",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3426516",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "entertaining",
     "great professor"
@@ -235,12 +233,12 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "one of the hardest yet most entertaining CS courses at CMU"
+   "quote": "one of the hardest yet most entertaining CS courses at CMU",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2638054",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "olympiad-level problems"
    ],
@@ -249,36 +247,58 @@
    ],
    "hours": null,
    "background": "15-251 TA",
-   "quote": "251 is far harder than any undergraduate math course at CMU"
+   "quote": "251 is far harder than any undergraduate math course at CMU",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2637192",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "confused probability notes"
    ],
    "hours": null,
    "background": null,
-   "quote": "Don't read that garbage."
+   "quote": "Don't read that garbage.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "2635750",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "enjoyed it"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I'll add a couple of courses I've really enjoyed at CMU"
+   "quote": "I'll add a couple of courses I've really enjoyed at CMU",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2158760",
-   "label": "other",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "1002418",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "164947",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -286,9 +306,83 @@
    "quote": null
   },
   {
-   "id": "1002418",
-   "label": "other",
-   "strong": false,
+   "id": "2643362",
+   "stance": "reference",
+   "why": "Clarifies which links are real course notes and points to one semester of them.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2652996",
+   "stance": "rec",
+   "why": "Says the Great Ideas course looks interesting, ideal for a taste of CS.",
+   "liked": [
+    "good taste of CS"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "ideal stuff for getting a taste of CS"
+  },
+  {
+   "id": "4251099",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6419456",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17041419",
+   "stance": "rec",
+   "why": "Impressed by the breadth of topics the Great Theoretical Ideas course covers.",
+   "liked": [
+    "broad topic coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Great Theoretical Ideas in Computer Science[1] is a hell of a course"
+  },
+  {
+   "id": "17555311",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39720710",
+   "stance": "reference",
+   "why": "Asks what versions of this course would look like for other fields.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39721495",
+   "stance": "reference",
+   "why": "Notes the von Ahn version, known as popular and difficult.",
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -296,5 +390,6 @@
    "quote": null
   }
  ],
- "notes": "Comment 7 is Ryan O'Donnell's YouTube series of the same name, taken as the CMU course (the comment does not say CMU). 2 is 15-252 (a different course), 18 and 25 are MIT 6.080, 24 never names 15-251. 1 refers to the course when it was 15-299."
+ "notes": "Comment 7 is Ryan O'Donnell's YouTube series of the same name, taken as the CMU course (the comment does not say CMU). 2 is 15-252 (a different course), 18 and 25 are MIT 6.080, 24 never names 15-251. 1 refers to the course when it was 15-299.",
+ "scheme": "v2"
 }

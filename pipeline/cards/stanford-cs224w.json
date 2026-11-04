@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs224w",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: homeworks, Colabs and project",
+ "bestFor": "ML practitioners working with graph data",
+ "topics": [
+  "Machine Learning",
+  "Deep Learning"
+ ]
+}

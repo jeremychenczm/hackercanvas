@@ -1,0 +1,10 @@
+{
+ "course": "cmu-10601",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Heavy: nine homeworks, in-class coding labs",
+ "bestFor": "students seeking a solid ML foundation",
+ "topics": [
+  "Machine Learning"
+ ]
+}

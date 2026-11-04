@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs231n",
+ "whyHN": "Strongly recommended as a beginner-friendly course with excellent notes and great teaching, building networks from scratch; caveats are removed videos and that it takes real effort.",
+ "level": "Intermediate",
+ "workload": "Heavy: three from-scratch assignments plus project",
+ "bestFor": "learning deep vision from first principles",
+ "topics": [
+  "Computer Vision",
+  "Deep Learning"
+ ]
+}

@@ -3,30 +3,28 @@
  "labels": [
   {
    "id": "32484892",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "MIT 6.041[1] is a very good course I can recommend."
+   "quote": "MIT 6.041[1] is a very good course I can recommend.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "25003378",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13900528",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "superb materials",
     "free video lectures"
@@ -34,56 +32,56 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Both the course and Tsitsiklis' book are superb learning materials to get into probabilisitc thinking."
+   "quote": "Both the course and Tsitsiklis' book are superb learning materials to get into probabilisitc thinking.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "12706129",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8445279",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "work through John Tsitsiklis's MIT OCW course 6.041"
+   "quote": "work through John Tsitsiklis's MIT OCW course 6.041",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2723507",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good course"
    ],
    "caveats": [],
    "hours": null,
    "background": "took it at MIT",
-   "quote": "I took 6.041, was pretty good."
+   "quote": "I took 6.041, was pretty good.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "530014",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "529826",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "solid foundation",
     "applied emphasis"
@@ -93,8 +91,454 @@
    ],
    "hours": null,
    "background": "took the course",
-   "quote": "It provides a solid foundation in probability with an emphasis on applications (rather than proof)."
+   "quote": "It provides a solid foundation in probability with an emphasis on applications (rather than proof).",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "1055389",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1307026",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1307174",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1463243",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1734728",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1753625",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2723977",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4304812",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5927238",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6206845",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6975170",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8368497",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10847508",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11715637",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11846049",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11904561",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12474298",
+   "stance": "rec",
+   "why": "Recommends Tsitsiklis OCW course for probability, better on edX.",
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "either John Tsitsiklis' course on MIT OCW (or even better on edX when it re-runs)"
+  },
+  {
+   "id": "13257809",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13903011",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15264212",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16750876",
+   "stance": "strong_rec",
+   "why": "Tsitsiklis edX probability is probably the best course taken anywhere.",
+   "liked": [
+    "good teacher",
+    "good course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "John Tsitsiklis' MITx edx Probability intro course is probably the best course I've taken anywhere"
+  },
+  {
+   "id": "19235866",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19236294",
+   "stance": "rec",
+   "why": "Liked the OCW lectures with Tsitsiklis.",
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked the open courseware lectures with John Tsitsiklis"
+  },
+  {
+   "id": "21916970",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22651708",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22803210",
+   "stance": "rec",
+   "why": "Points to a free edX course based on the Bertsekas/Tsitsiklis book.",
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's a free online course based on Bertsekas'/Tsitsiklis' book on edx"
+  },
+  {
+   "id": "22938099",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23228520",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23372942",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23893430",
+   "stance": "rec",
+   "why": "Tsitsiklis did an awesome job; deep material, hard to finish under deadlines.",
+   "liked": [
+    "good teacher"
+   ],
+   "caveats": [
+    "demanding deadlines"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Prof.  John Tsitsiklis has done an awesome job in the course and even a beginner can take it."
+  },
+  {
+   "id": "25157366",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27731001",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28467522",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30233963",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31330909",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35996725",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36360157",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36865199",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40898085",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42349317",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "47337874",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48066489",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48186059",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
   }
  ],
- "notes": "Comments span OCW/edX/in-person versions; 1 and 6 only mention the course number."
+ "notes": "Comments span OCW/edX/in-person versions; 1 and 6 only mention the course number.",
+ "scheme": "v2"
 }

@@ -3,104 +3,102 @@
  "labels": [
   {
    "id": "46098742",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34556095",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32766204",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32045922",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32049567",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Take CS 106A! It is the best intro to CS I've ever seen."
+   "quote": "Take CS 106A! It is the best intro to CS I've ever seen.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "25533777",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "engaging assignments"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I've really clicked with cs106a/b homework assignments"
+   "quote": "I've really clicked with cs106a/b homework assignments",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23750093",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23267661",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16813487",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Stanford's Cs106a taught by Mehran Sahami and it changed my life forever"
+   "quote": "Stanford's Cs106a taught by Mehran Sahami and it changed my life forever",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "15626535",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Karel the Robot",
     "great for beginners"
@@ -108,72 +106,72 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I consider it a work of art"
+   "quote": "I consider it a work of art",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "14809426",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14809521",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14311854",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14186196",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14185996",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "12097872",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10075831",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free online materials",
     "great for beginners"
@@ -181,76 +179,76 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the Stanford courses (CS106A and CS106B) which are on iTunes U are good starting points"
+   "quote": "the Stanford courses (CS106A and CS106B) which are on iTunes U are good starting points",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9927385",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9618979",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Stanford's CS106A is where I finally started to \"get\" programming"
+   "quote": "Stanford's CS106A is where I finally started to \"get\" programming",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9215615",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9211909",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8943305",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8444633",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS106a (how I learned programming at Stanford)"
+   "quote": "CS106a (how I learned programming at Stanford)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7288936",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "engaging assignments"
@@ -258,154 +256,154 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Mehran Sahami is a great teacher and he presented lectures in a very digestible fashion"
+   "quote": "Mehran Sahami is a great teacher and he presented lectures in a very digestible fashion",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "6371116",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5777530",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I would recommend CS106A Programming Methodology from Stanford"
+   "quote": "I would recommend CS106A Programming Methodology from Stanford",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5293458",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I really liked the Stanford CS106a course videos"
+   "quote": "I really liked the Stanford CS106a course videos",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5202178",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I also believe the Stanford courses (such as CS106A) is a great resource"
+   "quote": "I also believe the Stanford courses (such as CS106A) is a great resource",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5138222",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4882985",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4735413",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS106A is good for now or a little later"
+   "quote": "CS106A is good for now or a little later",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4658339",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3912033",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3841241",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3821483",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "free online materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the excellent CS106A paper at Stanford, free on iTunesU"
+   "quote": "the excellent CS106A paper at Stanford, free on iTunesU",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "3692436",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3578851",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "depth"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I second Stanford's CS106A/B"
+   "quote": "I second Stanford's CS106A/B",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3471489",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Karel the Robot",
     "great for beginners"
@@ -413,12 +411,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I was hooked from the very first lecture."
+   "quote": "I was hooked from the very first lecture.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "3394164",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "teaches methodology",
     "free online materials"
@@ -426,44 +424,44 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Stanford CS106A class which has been online for some time now is one of the better intro classes I've seen"
+   "quote": "Stanford CS106A class which has been online for some time now is one of the better intro classes I've seen",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3248066",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I find it far easier to listen to Professor Sahami's recorded lessons (CS 106A) for an hour"
+   "quote": "I find it far easier to listen to Professor Sahami's recorded lessons (CS 106A) for an hour",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3247083",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3204783",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3173850",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "teaches methodology",
     "great for beginners"
@@ -471,12 +469,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the only thing that's really clicked for me so far"
+   "quote": "the only thing that's really clicked for me so far",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2899162",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "free online materials",
     "world class"
@@ -484,98 +482,98 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Start with CS106A through Stanford's Engineering Everywhere initiative. It's free and world class."
+   "quote": "Start with CS106A through Stanford's Engineering Everywhere initiative. It's free and world class.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2746244",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2745646",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2714622",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "watch Stanford's CS106a lectures on youtube"
+   "quote": "watch Stanford's CS106a lectures on youtube",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2457253",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free online materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "check out CS 106A"
+   "quote": "check out CS 106A",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2444315",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2443305",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2442723",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2355650",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "world class"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "they are both top notch!"
+   "quote": "they are both top notch!",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2212297",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "great for beginners"
@@ -583,40 +581,43 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Amazing Amazing AMAZING lecturer, and a wonderful introduction to programming"
+   "quote": "Amazing Amazing AMAZING lecturer, and a wonderful introduction to programming",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2141813",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great for beginners"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS106A at Stanford is great"
+   "quote": "CS106A at Stanford is great",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "1138151",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "308993",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   }
  ],
- "notes": "Includes Java-era Sahami/Roberts offerings and Code in Place (Python). Many comments only reference CS106A as a prerequisite or in enrollment/language debates. Comment 29 is about CS106X."
+ "notes": "Includes Java-era Sahami/Roberts offerings and Code in Place (Python). Many comments only reference CS106A as a prerequisite or in enrollment/language debates. Comment 29 is about CS106X.",
+ "scheme": "v2"
 }

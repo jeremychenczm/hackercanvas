@@ -3,156 +3,154 @@
  "labels": [
   {
    "id": "46098742",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "43167987",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34595747",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "recorded lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "cs106b : Programming Abstractions (C++) - Marty Stepp"
+   "quote": "cs106b : Programming Abstractions (C++) - Marty Stepp",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32882360",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27389017",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26070418",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "24444893",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10075831",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free online materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the Stanford courses (CS106A and CS106B) which are on iTunes U are good starting points"
+   "quote": "the Stanford courses (CS106A and CS106B) which are on iTunes U are good starting points",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9927385",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9211909",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7286049",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4735413",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "educational"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS106B and CS107 are way more advanced but you might find them very educating in a year or two"
+   "quote": "CS106B and CS107 are way more advanced but you might find them very educating in a year or two",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3578851",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "algorithms depth"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I second Stanford's CS106A/B"
+   "quote": "I second Stanford's CS106A/B",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2746244",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2444557",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "strong staff support",
     "great lecturers"
@@ -160,44 +158,44 @@
    "caveats": [],
    "hours": null,
    "background": "Stanford undergrad, section leader",
-   "quote": "the introductory CS classes are widely considered some of the best classes here"
+   "quote": "the introductory CS classes are widely considered some of the best classes here",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2355650",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "free online materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I have completed cs106a and am working on cs106b and they are both top notch!"
+   "quote": "I have completed cs106a and am working on cs106b and they are both top notch!",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2322984",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "1138151",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "1120123",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "clear concepts",
     "free online materials"
@@ -207,8 +205,11 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I recommend it because it illustrates important concepts in Computer Science while avoiding the unnecessary idiosyncrasies of C++"
+   "quote": "I recommend it because it illustrates important concepts in Computer Science while avoiding the unnecessary idiosyncrasies of C++",
+   "stance": "rec",
+   "why": null
   }
  ],
- "notes": "Comment 6 says 'MIT CS106b', so it was labeled other. Several comments refer to CS106A/B jointly or to the older Roberts/Stepp-era offerings."
+ "notes": "Comment 6 says 'MIT CS106b', so it was labeled other. Several comments refer to CS106A/B jointly or to the older Roberts/Stepp-era offerings.",
+ "scheme": "v2"
 }

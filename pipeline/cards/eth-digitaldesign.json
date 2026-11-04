@@ -1,0 +1,11 @@
+{
+ "course": "eth-digitaldesign",
+ "whyHN": null,
+ "level": "Intro",
+ "workload": "Heavy: ten FPGA and Verilog labs",
+ "bestFor": "self-taught engineers learning hardware bottom-up",
+ "topics": [
+  "Architecture",
+  "Systems & OS"
+ ]
+}

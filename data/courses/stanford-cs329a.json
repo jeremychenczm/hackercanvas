@@ -217,7 +217,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -249,7 +250,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -281,7 +283,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -309,7 +312,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -345,7 +349,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -373,7 +378,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -429,7 +435,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -603,7 +610,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l18": {
    "num": 18,
@@ -648,7 +656,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   }
  },
  "assignments": [
@@ -679,5 +688,16 @@
   "olderVideos": 0,
   "slides": 0,
   "assignments": 3
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: three homeworks and a project",
+  "bestFor": "researchers building self-improving LLM agents",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs",
+   "Robotics & RL"
+  ]
  }
 }

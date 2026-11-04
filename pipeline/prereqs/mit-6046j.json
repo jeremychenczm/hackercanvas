@@ -1,0 +1,22 @@
+{
+ "course": "mit-6046j",
+ "prereqs": [
+  {
+   "code": "6.006",
+   "school": "MIT",
+   "catalogId": "mit-6006",
+   "kind": "required",
+   "quote": "You are expected, and strongly encouraged, to have taken: 6.006 Introduction to Algorithms",
+   "source": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/syllabus/"
+  },
+  {
+   "code": "6.042J",
+   "school": "MIT",
+   "catalogId": "mit-6042j",
+   "kind": "required",
+   "quote": "6.042J / 18.062J Mathematics for Computer Science",
+   "source": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW syllabus: expected/strongly encouraged, responsible for prerequisite material"
+}

@@ -1,0 +1,14 @@
+{
+ "course": "stanford-cs144",
+ "prereqs": [
+  {
+   "code": "CS 110",
+   "school": "Stanford",
+   "catalogId": "stanford-cs110",
+   "kind": "required",
+   "quote": "Prerequisite: CS110.",
+   "source": "https://bulletin.stanford.edu/courses/2075241"
+  }
+ ],
+ "notes": "Stanford Bulletin; course site states none"
+}

@@ -2,7 +2,7 @@
  "id": "caltech-cs156",
  "code": "CS 156",
  "name": "Learning From Data",
- "school": "Caltech",
+ "school": "California Institute of Technology",
  "schoolShort": "Caltech",
  "topic": "Machine Learning",
  "term": "Spring 2012 (telecourse)",
@@ -26,7 +26,7 @@
   "Abu-Mostafa",
   "Caltech machine learning course"
  ],
- "hnMatch": "\\bcs ?156\\b|learning from data|abu-mostafa",
+ "hnMatch": "\\bcs ?156\\b|abu-?mostafa|learning from data.{0,40}\\b(course|caltech|lectures?|mooc|edx|class|yaser)\\b|\\b(caltech|yaser)\\b.{0,40}learning from data",
  "video": {
   "status": "latest",
   "term": null,
@@ -210,7 +210,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Introduction; supervised, unsupervised, and reinforcement learning. Components of the learning problem."
+   "description": "Introduction; supervised, unsupervised, and reinforcement learning. Components of the learning problem.",
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -224,7 +225,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Can we generalize from a limited sample to the entire space? Relationship between in-sample and out-of-sample."
+   "description": "Can we generalize from a limited sample to the entire space? Relationship between in-sample and out-of-sample.",
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -238,7 +240,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Linear classification and linear regression. Extending linear models through nonlinear transforms."
+   "description": "Linear classification and linear regression. Extending linear models through nonlinear transforms.",
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -252,7 +255,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "The principled choice of error measures. What happens when the target we want to learn is noisy."
+   "description": "The principled choice of error measures. What happens when the target we want to learn is noisy.",
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -266,7 +270,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "The difference between training and testing in mathematical terms. What makes a learning model able to generalize?"
+   "description": "The difference between training and testing in mathematical terms. What makes a learning model able to generalize?",
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -280,7 +285,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "How an infinite model can learn from a finite sample. The most important theoretical result in machine learning."
+   "description": "How an infinite model can learn from a finite sample. The most important theoretical result in machine learning.",
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -294,7 +300,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "A measure of what it takes a model to learn. Relationship to the number of parameters and degrees of freedom."
+   "description": "A measure of what it takes a model to learn. Relationship to the number of parameters and degrees of freedom.",
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -308,7 +315,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Breaking down the learning performance into competing quantities. The learning curves."
+   "description": "Breaking down the learning performance into competing quantities. The learning curves.",
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -322,7 +330,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "More about linear models. Logistic regression, maximum likelihood, and gradient descent."
+   "description": "More about linear models. Logistic regression, maximum likelihood, and gradient descent.",
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -336,7 +345,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "A biologically inspired model. The efficient backpropagation learning algorithm. Hidden layers."
+   "description": "A biologically inspired model. The efficient backpropagation learning algorithm. Hidden layers.",
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -350,7 +360,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Fitting the data too well; fitting the noise. Deterministic noise versus stochastic noise."
+   "description": "Fitting the data too well; fitting the noise. Deterministic noise versus stochastic noise.",
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -364,7 +375,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Putting the brakes on fitting the noise. Hard and soft constraints. Augmented error and weight decay."
+   "description": "Putting the brakes on fitting the noise. Hard and soft constraints. Augmented error and weight decay.",
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -378,7 +390,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Taking a peek out of sample. Model selection and data contamination. Cross validation."
+   "description": "Taking a peek out of sample. Model selection and data contamination. Cross validation.",
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -392,7 +405,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "One of the most successful learning algorithms; getting a complex model at the price of a simple one."
+   "description": "One of the most successful learning algorithms; getting a complex model at the price of a simple one.",
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -406,7 +420,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Extending SVM to infinite-dimensional spaces using the kernel trick, and to non-separable data using soft margins."
+   "description": "Extending SVM to infinite-dimensional spaces using the kernel trick, and to non-separable data using soft margins.",
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -420,7 +435,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "An important learning model that connects several machine learning models and techniques."
+   "description": "An important learning model that connects several machine learning models and techniques.",
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -434,7 +450,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Major pitfalls for machine learning practitioners; Occam's razor, sampling bias, and data snooping."
+   "description": "Major pitfalls for machine learning practitioners; Occam's razor, sampling bias, and data snooping.",
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -448,7 +465,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "The map of machine learning. Brief views of Bayesian learning and aggregation methods."
+   "description": "The map of machine learning. Brief views of Bayesian learning and aggregation methods.",
+   "embed": true
   }
  },
  "assignments": [
@@ -515,5 +533,15 @@
   "olderVideos": 0,
   "slides": 18,
   "assignments": 9
+ },
+ "card": {
+  "whyHN": "Commenters praise Abu-Mostafa as a terrific teacher and value the theory and math depth and solid foundations, often rating it deeper than Ng's course.",
+  "level": "Intermediate",
+  "workload": "Moderate: eight problem sets, final exam",
+  "bestFor": "learners wanting theory behind machine learning",
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ]
  }
 }

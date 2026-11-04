@@ -1,0 +1,30 @@
+{
+ "course": "stanford-cs230",
+ "prereqs": [
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Familiarity with the probability theory (CS 109 or STATS 116).",
+   "source": "https://cs230.stanford.edu/"
+  },
+  {
+   "code": "STATS 116",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with the probability theory (CS 109 or STATS 116).",
+   "source": "https://cs230.stanford.edu/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with linear algebra (MATH 51).",
+   "source": "https://cs230.stanford.edu/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

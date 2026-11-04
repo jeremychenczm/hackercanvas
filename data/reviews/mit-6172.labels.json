@@ -3,150 +3,148 @@
  "labels": [
   {
    "id": "46541869",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44651569",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44651403",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44308734",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41172885",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39580390",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39447022",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37894343",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Solid performance foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "MIT's 6.172 gave students a solid foundation to understand performance engineering - a key skill in building large systems."
+   "quote": "MIT's 6.172 gave students a solid foundation to understand performance engineering - a key skill in building large systems.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32086402",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29069888",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24783662",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "20877731",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18207811",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14567935",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "12021871",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Great course",
     "Videos available"
@@ -154,54 +152,54 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Another great course (started it yesterday) is 6.172 Performance Engineering of Software Systems [3] and it also has videos available."
+   "quote": "Another great course (started it yesterday) is 6.172 Performance Engineering of Software Systems [3] and it also has videos available.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "10205473",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9879213",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Worth working through"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "6.172 (High performance engineering)"
+   "quote": "6.172 (High performance engineering)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7239310",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5372327",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2730929",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Excellent",
     "Fast code with C and Cilk"
@@ -209,8 +207,154 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the excellent 6.172, about Making Things Fast(tm), which uses C and Cilk"
+   "quote": "the excellent 6.172, about Making Things Fast(tm), which uses C and Cilk",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "12320932",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "21028439",
+   "liked": [
+    "Videos available",
+    "Worth working through"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's an entire free online MIT course called Performance Engineering of Software Systems[1] where you'll learn plenty more tricks and common pitfalls like these",
+   "stance": "rec",
+   "why": "Points people to MIT's free Performance Engineering course for low-level performance tricks."
+  },
+  {
+   "id": "21181197",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "21950782",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "23173300",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "23173491",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "23259848",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "28224900",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "29133675",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "29261670",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "32902366",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "33294421",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "37747811",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "40648858",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Several comments are unrelated hex dumps or the Opteron 6172 CPU; labeled other. List-only references are mention. 20877731 author says they were MITPOSSE staff for the class."
+ "notes": "Several comments are unrelated hex dumps or the Opteron 6172 CPU; labeled other. List-only references are mention. 20877731 author says they were MITPOSSE staff for the class.",
+ "scheme": "v2"
 }

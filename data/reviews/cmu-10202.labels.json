@@ -3,8 +3,6 @@
  "labels": [
   {
    "id": "49691978",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "revisit math"
    ],
@@ -13,20 +11,23 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "Interesting but hard as well."
+   "quote": "Interesting but hard as well.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "49450025",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It was posted on HN a few months ago and has been great"
+   "quote": "It was posted on HN a few months ago and has been great",
+   "stance": "rec",
+   "why": null
   }
  ],
- "notes": ""
+ "notes": "",
+ "scheme": "v2"
 }

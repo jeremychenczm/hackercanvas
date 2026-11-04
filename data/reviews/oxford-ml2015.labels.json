@@ -3,8 +3,6 @@
  "labels": [
   {
    "id": "10029750",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "excellent resource",
     "recent MOOC"
@@ -12,8 +10,258 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Oxford ML class (2015)"
+   "quote": "Oxford ML class (2015)",
+   "stance": "rec",
+   "why": null
+  },
+  {
+   "id": "4062342",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8020311",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8061693",
+   "stance": "rec",
+   "why": "Suggests starting with de Freitas as a great lecturer instead of textbooks.",
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "How about start with a great lecturer like -"
+  },
+  {
+   "id": "8497315",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10145764",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10760249",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10884727",
+   "stance": "rec",
+   "why": "Names de Freitas Oxford deep learning class as very good for neural nets.",
+   "liked": [
+    "good deep learning intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Nando de Freitas's Deep Learning class from Oxford[1][2]."
+  },
+  {
+   "id": "10954005",
+   "stance": "rec",
+   "why": "Recommends it over a short course; very high quality and free.",
+   "liked": [
+    "high quality",
+    "free"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I recommend Nando de Freitas's course. It's very high quality and free."
+  },
+  {
+   "id": "11602129",
+   "stance": "rec",
+   "why": "Recommends the Oxford course on YouTube for its nice backprop derivation.",
+   "liked": [
+    "clear backprop derivation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the nando de freitas oxford course on youtube (that actually has a really nice derivation of backprop)"
+  },
+  {
+   "id": "11603077",
+   "stance": "rec",
+   "why": "Says de Freitas YouTube videos are helpful, e.g. on unconstrained optimization.",
+   "liked": [
+    "helpful video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Nando De Freitas has a great youtube channel with videos that you might find helpful"
+  },
+  {
+   "id": "13305853",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13343334",
+   "stance": "rec",
+   "why": "Likes de Freitas lectures as foundational deep learning material.",
+   "liked": [
+    "good foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I like the lectures by Nando de Freitas"
+  },
+  {
+   "id": "13390654",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13452542",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13502373",
+   "stance": "rec",
+   "why": "Recommends de Freitas video lectures for neural net background.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also recommend looking up video lectures from Nando de Freitas and/or Hugo Larochelle."
+  },
+  {
+   "id": "14076616",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15689816",
+   "stance": "strong_rec",
+   "why": "Calls de Freitas deep learning course on YouTube superb, a favorite.",
+   "liked": [
+    "superb lectures"
+   ],
+   "caveats": [
+    "math-heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Nando de Freitas's Deep Learning course (also on YouTube) is also superb."
+  },
+  {
+   "id": "16862655",
+   "stance": "rec",
+   "why": "Credits a 2015 Oxford lecture from de Freitas course as highly recommended.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "a 2015 lecture at the University of Oxford from a course by Nando de Freitas (highly recommended)"
+  },
+  {
+   "id": "25533533",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25690703",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32526790",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35165346",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "47953443",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
   }
  ],
- "notes": ""
+ "notes": "",
+ "scheme": "v2"
 }

@@ -1,0 +1,14 @@
+{
+ "course": "mit-6042j",
+ "prereqs": [
+  {
+   "code": "18.01",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisite is 18.01 Single Variable Calculus",
+   "source": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW syllabus"
+}

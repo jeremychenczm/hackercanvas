@@ -161,7 +161,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Background on NLP and tasks, tokenization, embeddings, word2vec/RNN/LSTM, attention, the Transformer architecture, an end-to-end example."
+   "description": "Background on NLP and tasks, tokenization, embeddings, word2vec/RNN/LSTM, attention, the Transformer architecture, an end-to-end example.",
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -175,7 +176,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Transformer model families, LLM architecture, mixture of experts, MHA/MQA/GQA, RoPE, context length, temperature and sampling."
+   "description": "Transformer model families, LLM architecture, mixture of experts, MHA/MQA/GQA, RoPE, context length, temperature and sampling.",
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -189,7 +191,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Pretraining, SFT, LoRA, preference tuning (RLHF, DPO), reasoning, on-policy distillation and distillation to smaller models."
+   "description": "Pretraining, SFT, LoRA, preference tuning (RLHF, DPO), reasoning, on-policy distillation and distillation to smaller models.",
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -203,7 +206,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Reward design, policy gradients, PPO for RLHF, GRPO for reasoning (RLVR), on-policy distillation."
+   "description": "Reward design, policy gradients, PPO for RLHF, GRPO for reasoning (RLVR), on-policy distillation.",
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -232,7 +236,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -247,7 +252,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -276,7 +282,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "r01": {
    "num": 1,
@@ -291,7 +298,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r02": {
    "num": 2,
@@ -306,7 +314,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [],
@@ -318,5 +327,15 @@
   "olderVideos": 5,
   "slides": 5,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Light: lectures only, midterm and final",
+  "bestFor": "getting a conceptual map of LLMs",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ]
  }
 }

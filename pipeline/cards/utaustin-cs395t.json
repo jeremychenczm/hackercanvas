@@ -1,0 +1,12 @@
+{
+ "course": "utaustin-cs395t",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: three assignments plus final project",
+ "bestFor": "systems researchers learning modern ML",
+ "topics": [
+  "ML Systems",
+  "Robotics & RL",
+  "Deep Learning"
+ ]
+}

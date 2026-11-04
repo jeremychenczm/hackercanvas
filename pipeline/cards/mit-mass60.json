@@ -1,0 +1,12 @@
+{
+ "course": "mit-mass60",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: lectures, project-based",
+ "bestFor": "exploring multimodal and foundation-model applications",
+ "topics": [
+  "Deep Learning",
+  "NLP & LLMs",
+  "Computer Vision"
+ ]
+}

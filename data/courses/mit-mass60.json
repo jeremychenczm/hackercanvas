@@ -2,7 +2,7 @@
  "id": "mit-mass60",
  "code": "MAS.S60",
  "name": "How to AI (Almost) Anything",
- "school": "MIT",
+ "school": "Massachusetts Institute of Technology",
  "schoolShort": "MIT",
  "topic": "Machine Learning",
  "term": "Spring 2025",
@@ -244,7 +244,8 @@
     }
    ],
    "links": [],
-   "description": "Course syllabus and requirements; Introduction to AI and AI research"
+   "description": "Course syllabus and requirements; Introduction to AI and AI research",
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -258,7 +259,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": "Introduction to AI and AI research; Generating ideas, reading and writing papers, AI experimentation"
+   "description": "Introduction to AI and AI research; Generating ideas, reading and writing papers, AI experimentation",
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -289,7 +291,8 @@
     }
    ],
    "links": [],
-   "description": "Common data modalities; Data collection strategies; Training objectives and generalization"
+   "description": "Common data modalities; Data collection strategies; Training objectives and generalization",
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -316,7 +319,8 @@
     }
    ],
    "links": [],
-   "description": "Getting started with PyTorch; Huggingface packages; Debugging machine learning models"
+   "description": "Getting started with PyTorch; Huggingface packages; Debugging machine learning models",
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -355,7 +359,8 @@
     }
    ],
    "links": [],
-   "description": "Structure and invariances; Temporal sequence models; Spatial convolution models; Models for sets and graphs"
+   "description": "Structure and invariances; Temporal sequence models; Spatial convolution models; Models for sets and graphs",
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -421,7 +426,8 @@
     }
    ],
    "links": [],
-   "description": "Heterogeneity, connections, and interactions; Multimodal technical challenges; Alignment and transformers"
+   "description": "Heterogeneity, connections, and interactions; Multimodal technical challenges; Alignment and transformers",
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -499,7 +505,8 @@
     }
    ],
    "links": [],
-   "description": "Cross-modal interactions; Multimodal fusion"
+   "description": "Cross-modal interactions; Multimodal fusion",
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -569,7 +576,8 @@
     }
    ],
    "links": [],
-   "description": "Cross-modal learning via fusion; Cross-modal learning via alignment; Cross-modal learning via translation"
+   "description": "Cross-modal learning via fusion; Cross-modal learning via alignment; Cross-modal learning via translation",
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -651,7 +659,8 @@
     }
    ],
    "links": [],
-   "description": "Pre-training data; Self-supervised learning; Fine-tuning, instructing, alignment"
+   "description": "Pre-training data; Self-supervised learning; Fine-tuning, instructing, alignment",
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -686,7 +695,8 @@
     }
    ],
    "links": [],
-   "description": "Multimodal pre-training; Adapting large language models to multimodal; Multimodal LLMs with generation"
+   "description": "Multimodal pre-training; Adapting large language models to multimodal; Multimodal LLMs with generation",
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -877,7 +887,8 @@
     }
    ],
    "links": [],
-   "description": "Reinforcement learning; Multi-step reasoning"
+   "description": "Reinforcement learning; Multi-step reasoning",
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -916,7 +927,8 @@
     }
    ],
    "links": [],
-   "description": "Interaction mediums; Human in the loop learning; Safety and reliability; ## How to AI an AI for (Almost) Anything; MIT Multisensory Intelligence Group; © Copyright 2026 MIT; Powered by [Jekyll](http://jekyllrb.com/) with [al-folio](https://github.com/alshedivat/al-folio) theme."
+   "description": "Interaction mediums; Human in the loop learning; Safety and reliability; ## How to AI an AI for (Almost) Anything; MIT Multisensory Intelligence Group; © Copyright 2026 MIT; Powered by [Jekyll](http://jekyllrb.com/) with [al-folio](https://github.com/alshedivat/al-folio) theme.",
+   "embed": true
   }
  },
  "assignments": [],
@@ -928,5 +940,16 @@
   "olderVideos": 0,
   "slides": 13,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: lectures, project-based",
+  "bestFor": "exploring multimodal and foundation-model applications",
+  "topics": [
+   "Deep Learning",
+   "NLP & LLMs",
+   "Computer Vision"
+  ]
  }
 }

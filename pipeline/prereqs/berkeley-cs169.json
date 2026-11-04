@@ -1,0 +1,22 @@
+{
+ "course": "berkeley-cs169",
+ "prereqs": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "UC Berkeley CS 61A & CS 61B, or equivalent knowledge",
+   "source": "https://cs169.org/fa26/syllabus/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "UC Berkeley CS 61A & CS 61B, or equivalent knowledge",
+   "source": "https://cs169.org/fa26/syllabus/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

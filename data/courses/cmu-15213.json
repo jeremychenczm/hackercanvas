@@ -29,7 +29,7 @@
   "CSAPP",
   "15213"
  ],
- "hnMatch": "\\b15-?213\\b|cs:?app",
+ "hnMatch": "\\b1[58]-?213\\b|cs:?app.{0,60}\\b(course|class|labs?|cmu|lectures?)\\b|\\b(cmu|carnegie)\\b.{0,40}cs:?app|\\b(bomb|malloc|attack) ?lab\\b",
  "video": {
   "status": "none",
   "term": null,
@@ -1119,5 +1119,15 @@
   "olderVideos": 0,
   "slides": 17,
   "assignments": 10
+ },
+ "card": {
+  "whyHN": "HN commenters repeatedly name it an excellent course, with hands-on labs (bomb, attack, malloc) and free lectures that deepen understanding of how systems work.",
+  "level": "Intermediate",
+  "workload": "Heavy: nine C labs",
+  "bestFor": "self-taught engineers filling systems gaps",
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ]
  }
 }

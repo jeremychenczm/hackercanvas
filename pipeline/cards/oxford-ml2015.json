@@ -1,0 +1,11 @@
+{
+ "course": "oxford-ml2015",
+ "whyHN": "Recommended as a superb, free introduction by de Freitas that works as a good deep learning intro. A reviewer notes it is math-heavy.",
+ "level": "Intermediate",
+ "workload": "Heavy: lectures plus ten practicals",
+ "bestFor": "math-comfortable learners entering deep learning",
+ "topics": [
+  "Machine Learning",
+  "Deep Learning"
+ ]
+}

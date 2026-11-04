@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs189",
+ "whyHN": "Commenters point to its lecture notes and plots as a clear undergraduate ML survey that suits data science work, with the caveat that it needs strong probability.",
+ "level": "Intermediate",
+ "workload": "Heavy: math-heavy written and coding homeworks",
+ "bestFor": "those wanting rigorous undergrad ML survey",
+ "topics": [
+  "Machine Learning",
+  "Math for CS"
+ ]
+}

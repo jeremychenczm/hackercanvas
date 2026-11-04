@@ -3,14 +3,15 @@
  "labels": [
   {
    "id": "50142456",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Generic phrase only."
+ "notes": "Generic phrase only.",
+ "scheme": "v2"
 }

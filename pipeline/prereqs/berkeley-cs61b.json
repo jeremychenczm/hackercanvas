@@ -1,0 +1,30 @@
+{
+ "course": "berkeley-cs61b",
+ "prereqs": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  },
+  {
+   "code": "CS 88",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  },
+  {
+   "code": "ENGIN 7",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+  }
+ ],
+ "notes": "Any one of 61A, 88, ENGIN 7"
+}

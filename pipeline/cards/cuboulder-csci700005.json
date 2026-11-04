@@ -1,0 +1,11 @@
+{
+ "course": "cuboulder-csci700005",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: paper presentations, team project",
+ "bestFor": "grad students building LLM agent systems",
+ "topics": [
+  "AI Agents",
+  "Programming & SWE"
+ ]
+}

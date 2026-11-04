@@ -1,0 +1,14 @@
+{
+ "course": "berkeley-cs152",
+ "prereqs": [
+  {
+   "code": "CS 61C",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61c",
+   "kind": "required",
+   "quote": "Prerequisites: 61C.",
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS152/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

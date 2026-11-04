@@ -19,6 +19,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 14,
    "videos": 0,
@@ -36,7 +40,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 1,
+   "mentionPeople": 1
   }
  },
  {
@@ -54,6 +61,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 11,
    "videos": 0,
@@ -67,13 +78,21 @@
    "term": null,
    "playlist": null,
    "note": "No public videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
   "id": "berkeley-cs294265",
   "code": "CS294-265",
   "name": "Building Real-World Systems with AI from Scratch",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Spring 2026",
   "topic": "AI Agents",
@@ -86,6 +105,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "AI Agents"
+  ],
   "stats": {
    "lectures": 12,
    "videos": 0,
@@ -99,13 +122,21 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos are linked."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
   "id": "berkeley-info290",
   "code": "INFO 290",
   "name": "Fundamentals of Generative AI",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Spring 2026",
   "topic": "NLP & LLMs",
@@ -118,6 +149,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ],
   "stats": {
    "lectures": 14,
    "videos": 0,
@@ -131,6 +166,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos are linked."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -150,6 +193,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 24,
    "videos": 19,
@@ -167,7 +214,55 @@
   "hn": {
    "grade": null,
    "score": 0.625,
-   "people": 2
+   "hnScore": 1.0,
+   "people": 2,
+   "mentions": 2,
+   "mentionPeople": 2
+  }
+ },
+ {
+  "id": "cmu-11766",
+  "code": "11-766",
+  "name": "Large Language Model Applications",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#B9770E",
+  "instructors": [
+   "Fernando Diaz",
+   "Daphne Ippolito"
+  ],
+  "officialUrl": "https://cmu-llms.org/",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ],
+  "stats": {
+   "lectures": 27,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 25,
+   "assignments": 4
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -188,6 +283,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 0,
@@ -201,6 +300,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos are linked."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -220,6 +327,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "AI Agents",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 0,
@@ -233,6 +344,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos; the only YouTube link on the page is an unrelated MLK speech."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 1,
+   "mentionPeople": 1
   }
  },
  {
@@ -252,6 +371,10 @@
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ],
   "stats": {
    "lectures": 21,
    "videos": 0,
@@ -265,13 +388,21 @@
    "term": null,
    "playlist": null,
    "note": "The page says lectures are recorded but links no public videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 1,
+   "mentionPeople": 1
   }
  },
  {
   "id": "berkeley-cs294264",
   "code": "CS294-264",
   "name": "Disrupting Systems Research with AI",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Fall 2025",
   "topic": "ML Systems",
@@ -285,6 +416,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "AI Agents"
+  ],
   "stats": {
    "lectures": 13,
    "videos": 0,
@@ -298,6 +433,14 @@
    "term": null,
    "playlist": null,
    "note": "The course site lists no public lecture videos or slides."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -317,6 +460,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 0,
@@ -330,6 +477,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos found."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -350,6 +505,11 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs",
+   "Robotics & RL"
+  ],
   "stats": {
    "lectures": 20,
    "videos": 9,
@@ -367,7 +527,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 3,
+   "mentionPeople": 3
   }
  },
  {
@@ -387,6 +550,11 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "ML Systems",
+   "Robotics & RL",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 28,
    "videos": 0,
@@ -404,7 +572,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 4,
+   "mentionPeople": 4
   }
  },
  {
@@ -425,6 +596,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 8,
   "formerly": null,
+  "topics": [
+   "Programming & SWE",
+   "Tools"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -442,14 +617,17 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 12,
+   "mentionPeople": 12
   }
  },
  {
   "id": "mit-mass60",
   "code": "MAS.S60",
   "name": "How to AI (Almost) Anything",
-  "school": "MIT",
+  "school": "Massachusetts Institute of Technology",
   "schoolShort": "MIT",
   "term": "Spring 2025",
   "topic": "Machine Learning",
@@ -462,6 +640,11 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 2,
   "formerly": null,
+  "topics": [
+   "Deep Learning",
+   "NLP & LLMs",
+   "Computer Vision"
+  ],
   "stats": {
    "lectures": 20,
    "videos": 12,
@@ -475,13 +658,21 @@
    "term": null,
    "playlist": null,
    "note": null
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
   "id": "berkeley-cs294194280",
   "code": "CS294/194-280",
   "name": "Advanced Large Language Model Agents",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Spring 2025",
   "topic": "AI Agents",
@@ -496,6 +687,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 12,
    "videos": 12,
@@ -509,6 +704,14 @@
    "term": null,
    "playlist": null,
    "note": null
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -529,6 +732,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Programming & SWE",
+   "Tools"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -542,13 +749,21 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
   "id": "mit-6s184",
   "code": "6.S184",
   "name": "Flow Matching and Diffusion Models",
-  "school": "MIT",
+  "school": "Massachusetts Institute of Technology",
   "schoolShort": "MIT",
   "term": "Winter 2026",
   "topic": "Deep Learning",
@@ -563,6 +778,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 6,
    "videos": 6,
@@ -580,7 +799,10 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 4,
+   "mentionPeople": 4
   }
  },
  {
@@ -600,6 +822,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ],
   "stats": {
    "lectures": 18,
    "videos": 0,
@@ -613,6 +839,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos or slides are linked from the course page."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -633,6 +867,10 @@
   "firstOfferedYear": 2025,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 11,
    "videos": 9,
@@ -650,14 +888,17 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 1,
+   "mentionPeople": 1
   }
  },
  {
   "id": "berkeley-cs294",
   "code": "CS294/194-196",
   "name": "Agentic AI",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Fall 2025",
   "topic": "AI Agents",
@@ -670,6 +911,10 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 9,
   "formerly": "Large Language Model Agents (Fall 2024)",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 13,
    "videos": 12,
@@ -687,14 +932,17 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 1,
+   "mentionPeople": 1
   }
  },
  {
   "id": "berkeley-cs294277",
   "code": "CS 294-277",
   "name": "Robots That Learn",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Spring 2026",
   "topic": "Robotics & RL",
@@ -707,6 +955,10 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Robotics & RL",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 13,
    "videos": 11,
@@ -724,7 +976,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 6,
+   "mentionPeople": 6
   }
  },
  {
@@ -744,6 +999,10 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "ML Systems",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 34,
    "videos": 0,
@@ -757,6 +1016,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture recordings were found. Mon/Wed lectures are listed; Friday recitations are omitted."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -777,6 +1044,11 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "ML Systems",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 19,
    "videos": 19,
@@ -794,7 +1066,10 @@
   "hn": {
    "grade": null,
    "score": 0.75,
-   "people": 2
+   "hnScore": 2.0,
+   "people": 2,
+   "mentions": 3,
+   "mentionPeople": 3
   }
  },
  {
@@ -814,6 +1089,10 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 1,
   "formerly": "DSC 291 (Machine Learning Systems)",
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 20,
    "videos": 0,
@@ -827,6 +1106,14 @@
    "term": null,
    "playlist": null,
    "note": "This site is the newest public offering. Recordings are on UCSD Podcast and Google Drive, not YouTube; they are linked per lecture."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -846,6 +1133,10 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 1,
   "formerly": "GenAI-Risk-Benefits (2024), GenAI-overview (2025)",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -859,6 +1150,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos are linked."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -878,6 +1177,9 @@
   "firstOfferedYear": 2024,
   "firstOfferedMonth": 1,
   "formerly": "CSE 561A",
+  "topics": [
+   "NLP & LLMs"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -891,39 +1193,14 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture videos found."
-  }
- },
- {
-  "id": "cmu-11766",
-  "code": "11-766",
-  "name": "Large Language Model Applications",
-  "school": "Carnegie Mellon University",
-  "schoolShort": "CMU",
-  "term": "Spring 2026",
-  "topic": "NLP & LLMs",
-  "color": "#B9770E",
-  "instructors": [
-   "Fernando Diaz",
-   "Daphne Ippolito"
-  ],
-  "officialUrl": "https://cmu-llms.org/",
-  "firstOffered": "Fall 2023",
-  "firstOfferedYear": 2023,
-  "firstOfferedMonth": 9,
-  "formerly": "11-667",
-  "stats": {
-   "lectures": 27,
-   "videos": 0,
-   "olderVideos": 0,
-   "slides": 25,
-   "assignments": 4
   },
-  "cover": null,
-  "video": {
-   "status": "none",
-   "term": null,
-   "playlist": null,
-   "note": "No public videos."
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -944,6 +1221,10 @@
   "firstOfferedYear": 2022,
   "firstOfferedMonth": 9,
   "formerly": "6.S965",
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 14,
@@ -961,7 +1242,10 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.5,
+   "people": 1,
+   "mentions": 3,
+   "mentionPeople": 3
   }
  },
  {
@@ -983,6 +1267,10 @@
   "firstOfferedYear": 2020,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Tools",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 9,
    "videos": 9,
@@ -999,8 +1287,11 @@
   },
   "hn": {
    "grade": "B-",
-   "score": 0.8241,
-   "people": 52
+   "score": 0.8208,
+   "hnScore": 35.0,
+   "people": 51,
+   "mentions": 118,
+   "mentionPeople": 99
   }
  },
  {
@@ -1021,6 +1312,10 @@
   "firstOfferedYear": 2019,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 21,
    "videos": 0,
@@ -1034,13 +1329,21 @@
    "term": null,
    "playlist": null,
    "note": "No public YouTube lecture videos; slides are public. One lecture links a Google Drive recording."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
   "id": "mit-18065",
   "code": "18.065",
   "name": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
-  "school": "MIT",
+  "school": "Massachusetts Institute of Technology",
   "schoolShort": "MIT",
   "term": "Spring 2018",
   "topic": "Math for CS",
@@ -1053,6 +1356,10 @@
   "firstOfferedYear": 2018,
   "firstOfferedMonth": 2,
   "formerly": null,
+  "topics": [
+   "Math for CS",
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 36,
    "videos": 34,
@@ -1070,7 +1377,10 @@
   "hn": {
    "grade": "B-",
    "score": 0.8,
-   "people": 8
+   "hnScore": 6.5,
+   "people": 8,
+   "mentions": 10,
+   "mentionPeople": 9
   }
  },
  {
@@ -1090,6 +1400,10 @@
   "firstOfferedYear": 2018,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ],
   "stats": {
    "lectures": 14,
    "videos": 0,
@@ -1105,9 +1419,12 @@
    "note": "The course has no lectures and no public recordings; the schedule is a sequence of labs (Winter 2026 repository)."
   },
   "hn": {
-   "grade": "B",
-   "score": 0.8571,
-   "people": 5
+   "grade": "B-",
+   "score": 0.8333,
+   "hnScore": 4.5,
+   "people": 4,
+   "mentions": 23,
+   "mentionPeople": 19
   }
  },
  {
@@ -1128,6 +1445,10 @@
   "firstOfferedYear": 2018,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 28,
    "videos": 21,
@@ -1145,7 +1466,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 1,
+   "mentionPeople": 1
   }
  },
  {
@@ -1165,6 +1489,10 @@
   "firstOfferedYear": 2017,
   "firstOfferedMonth": 9,
   "formerly": "CS294-112",
+  "topics": [
+   "Robotics & RL",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 31,
    "videos": 26,
@@ -1182,7 +1510,10 @@
   "hn": {
    "grade": null,
    "score": 0.75,
-   "people": 2
+   "hnScore": 2.0,
+   "people": 2,
+   "mentions": 19,
+   "mentionPeople": 7
   }
  },
  {
@@ -1202,6 +1533,10 @@
   "firstOfferedYear": 2017,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -1215,6 +1550,14 @@
    "term": null,
    "playlist": null,
    "note": "Fall 2026 lecture recordings are on Panopto (linked per lecture); there are no YouTube videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -1235,6 +1578,10 @@
   "firstOfferedYear": 2017,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 9,
    "videos": 9,
@@ -1252,14 +1599,17 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 14,
+   "mentionPeople": 12
   }
  },
  {
   "id": "berkeley-data100",
   "code": "Data 100",
   "name": "Principles and Techniques of Data Science",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Data Science",
@@ -1273,6 +1623,10 @@
   "firstOfferedYear": 2017,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Data Science",
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 28,
    "videos": 18,
@@ -1290,7 +1644,10 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 18,
+   "mentionPeople": 17
   }
  },
  {
@@ -1310,6 +1667,10 @@
   "firstOfferedYear": 2017,
   "firstOfferedMonth": 1,
   "formerly": "18-786",
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 29,
    "videos": 19,
@@ -1327,7 +1688,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 14,
+   "mentionPeople": 13
   }
  },
  {
@@ -1348,6 +1712,10 @@
   "firstOfferedYear": 2017,
   "firstOfferedMonth": 1,
   "formerly": "CS224d",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 30,
    "videos": 23,
@@ -1364,8 +1732,11 @@
   },
   "hn": {
    "grade": "A-",
-   "score": 0.9074,
-   "people": 25
+   "score": 0.9038,
+   "hnScore": 19.0,
+   "people": 24,
+   "mentions": 70,
+   "mentionPeople": 59
   }
  },
  {
@@ -1387,6 +1758,10 @@
   "firstOfferedYear": 2015,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Data Science",
+   "Intro CS"
+  ],
   "stats": {
    "lectures": 45,
    "videos": 41,
@@ -1402,9 +1777,12 @@
    "note": "Fall 2026 lectures are not posted on YouTube; videos are from Spring 2023, with Case Study: Health from Summer 2024."
   },
   "hn": {
-   "grade": null,
-   "score": 0.625,
-   "people": 2
+   "grade": "F",
+   "score": 0.6,
+   "hnScore": 1.0,
+   "people": 3,
+   "mentions": 34,
+   "mentionPeople": 25
   }
  },
  {
@@ -1425,6 +1803,10 @@
   "firstOfferedYear": 2015,
   "firstOfferedMonth": 1,
   "formerly": "227-0003-10L",
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 56,
    "videos": 51,
@@ -1441,8 +1823,11 @@
   },
   "hn": {
    "grade": null,
-   "score": 0,
-   "people": 0
+   "score": 0.75,
+   "hnScore": 2.0,
+   "people": 2,
+   "mentions": 27,
+   "mentionPeople": 22
   }
  },
  {
@@ -1462,6 +1847,10 @@
   "firstOfferedYear": 2015,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 16,
    "videos": 14,
@@ -1477,9 +1866,12 @@
    "note": "Lecture videos are linked from the course page; the two-part lecture 4 & 5 is split into two lectures."
   },
   "hn": {
-   "grade": null,
-   "score": 0.6667,
-   "people": 1
+   "grade": "A-",
+   "score": 0.9167,
+   "hnScore": 7.5,
+   "people": 10,
+   "mentions": 26,
+   "mentionPeople": 24
   }
  },
  {
@@ -1501,6 +1893,10 @@
   "firstOfferedYear": 2015,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Computer Vision",
+   "Deep Learning"
+  ],
   "stats": {
    "lectures": 19,
    "videos": 18,
@@ -1518,7 +1914,10 @@
   "hn": {
    "grade": "A",
    "score": 0.9684,
-   "people": 77
+   "hnScore": 66.0,
+   "people": 77,
+   "mentions": 192,
+   "mentionPeople": 145
   }
  },
  {
@@ -1538,6 +1937,10 @@
   "firstOfferedYear": 2015,
   "firstOfferedMonth": 1,
   "formerly": "Cryptocurrencies and Blockchain Technologies",
+  "topics": [
+   "Security",
+   "Distributed Systems"
+  ],
   "stats": {
    "lectures": 19,
    "videos": 0,
@@ -1553,16 +1956,19 @@
    "note": "Lecture recordings are only available to enrolled students through Canvas; no public videos were found for any term."
   },
   "hn": {
-   "grade": "B-",
-   "score": 0.8,
-   "people": 3
+   "grade": null,
+   "score": 0.75,
+   "hnScore": 2.0,
+   "people": 2,
+   "mentions": 7,
+   "mentionPeople": 7
   }
  },
  {
   "id": "caltech-cs156",
   "code": "CS 156",
   "name": "Learning From Data",
-  "school": "Caltech",
+  "school": "California Institute of Technology",
   "schoolShort": "Caltech",
   "term": "Spring 2012 (telecourse)",
   "topic": "Machine Learning",
@@ -1575,6 +1981,10 @@
   "firstOfferedYear": 2012,
   "firstOfferedMonth": 4,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 18,
    "videos": 18,
@@ -1591,8 +2001,11 @@
   },
   "hn": {
    "grade": "A",
-   "score": 0.9643,
-   "people": 40
+   "score": 0.9625,
+   "hnScore": 44.5,
+   "people": 38,
+   "mentions": 82,
+   "mentionPeople": 62
   }
  },
  {
@@ -1610,6 +2023,10 @@
   "firstOfferedYear": 2011,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "PL & Compilers",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 30,
    "videos": 22,
@@ -1627,7 +2044,10 @@
   "hn": {
    "grade": "B",
    "score": 0.8571,
-   "people": 5
+   "hnScore": 4.0,
+   "people": 5,
+   "mentions": 26,
+   "mentionPeople": 23
   }
  },
  {
@@ -1647,6 +2067,10 @@
   "firstOfferedYear": 2010,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 21,
    "videos": 20,
@@ -1664,7 +2088,10 @@
   "hn": {
    "grade": "C+",
    "score": 0.7917,
-   "people": 10
+   "hnScore": 8.5,
+   "people": 10,
+   "mentions": 33,
+   "mentionPeople": 28
   }
  },
  {
@@ -1685,6 +2112,10 @@
   "firstOfferedYear": 2010,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Algorithms & Theory",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 24,
    "videos": 0,
@@ -1700,9 +2131,12 @@
    "note": "No public YouTube lecture videos are linked from the course pages; recordings are on Panopto for enrolled students."
   },
   "hn": {
-   "grade": null,
-   "score": 0.625,
-   "people": 2
+   "grade": "C-",
+   "score": 0.7,
+   "hnScore": 2.0,
+   "people": 3,
+   "mentions": 18,
+   "mentionPeople": 16
   }
  },
  {
@@ -1720,6 +2154,10 @@
   "firstOfferedYear": 2010,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "Networks"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -1737,7 +2175,10 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 23,
+   "mentionPeople": 20
   }
  },
  {
@@ -1757,6 +2198,10 @@
   "firstOfferedYear": 2010,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 10,
    "videos": 0,
@@ -1774,7 +2219,10 @@
   "hn": {
    "grade": "F",
    "score": 0.5833,
-   "people": 4
+   "hnScore": 2.5,
+   "people": 4,
+   "mentions": 13,
+   "mentionPeople": 13
   }
  },
  {
@@ -1795,6 +2243,10 @@
   "firstOfferedYear": 2010,
   "firstOfferedMonth": 1,
   "formerly": "CS345A: Data Mining",
+  "topics": [
+   "Data Science",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 20,
    "videos": 0,
@@ -1811,8 +2263,11 @@
   },
   "hn": {
    "grade": "C-",
-   "score": 0.7083,
-   "people": 10
+   "score": 0.7,
+   "hnScore": 6.0,
+   "people": 8,
+   "mentions": 66,
+   "mentionPeople": 57
   }
  },
  {
@@ -1833,6 +2288,10 @@
   "firstOfferedYear": 2009,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 23,
@@ -1848,9 +2307,12 @@
    "note": "All 23 lectures from Fall 2018 are on OCW with YouTube embeds."
   },
   "hn": {
-   "grade": "B-",
-   "score": 0.8333,
-   "people": 4
+   "grade": "B",
+   "score": 0.8571,
+   "hnScore": 5.0,
+   "people": 5,
+   "mentions": 34,
+   "mentionPeople": 32
   }
  },
  {
@@ -1871,6 +2333,10 @@
   "firstOfferedYear": 2006,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 14,
    "videos": 0,
@@ -1888,7 +2354,10 @@
   "hn": {
    "grade": null,
    "score": 0.6667,
-   "people": 1
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 17,
+   "mentionPeople": 12
   }
  },
  {
@@ -1910,6 +2379,9 @@
   "firstOfferedYear": 2006,
   "firstOfferedMonth": 9,
   "formerly": "6.00",
+  "topics": [
+   "Intro CS"
+  ],
   "stats": {
    "lectures": 12,
    "videos": 12,
@@ -1926,8 +2398,11 @@
   },
   "hn": {
    "grade": "C-",
-   "score": 0.7353,
-   "people": 15
+   "score": 0.7391,
+   "hnScore": 15.0,
+   "people": 21,
+   "mentions": 64,
+   "mentionPeople": 51
   }
  },
  {
@@ -1948,6 +2423,9 @@
   "firstOfferedYear": 2005,
   "firstOfferedMonth": 9,
   "formerly": "10-701",
+  "topics": [
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 27,
    "videos": 0,
@@ -1965,7 +2443,10 @@
   "hn": {
    "grade": null,
    "score": 0.5,
-   "people": 2
+   "hnScore": 1.0,
+   "people": 2,
+   "mentions": 10,
+   "mentionPeople": 7
   }
  },
  {
@@ -1986,6 +2467,9 @@
   "firstOfferedYear": 2005,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 21,
    "videos": 21,
@@ -2002,8 +2486,11 @@
   },
   "hn": {
    "grade": "B",
-   "score": 0.8438,
-   "people": 14
+   "score": 0.8529,
+   "hnScore": 12.0,
+   "people": 15,
+   "mentions": 44,
+   "mentionPeople": 37
   }
  },
  {
@@ -2025,6 +2512,9 @@
   "firstOfferedYear": 2005,
   "firstOfferedMonth": 9,
   "formerly": "6.046",
+  "topics": [
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 24,
    "videos": 24,
@@ -2041,8 +2531,11 @@
   },
   "hn": {
    "grade": "B-",
-   "score": 0.8333,
-   "people": 10
+   "score": 0.8182,
+   "hnScore": 9.0,
+   "people": 9,
+   "mentions": 29,
+   "mentionPeople": 25
   }
  },
  {
@@ -2062,6 +2555,10 @@
   "firstOfferedYear": 2005,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Math for CS",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 18,
    "videos": 0,
@@ -2079,7 +2576,10 @@
   "hn": {
    "grade": "B-",
    "score": 0.8333,
-   "people": 4
+   "hnScore": 5.0,
+   "people": 4,
+   "mentions": 22,
+   "mentionPeople": 20
   }
  },
  {
@@ -2097,6 +2597,10 @@
   "firstOfferedYear": 2004,
   "firstOfferedMonth": 9,
   "formerly": "6.858",
+  "topics": [
+   "Security",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 31,
    "videos": 22,
@@ -2112,9 +2616,12 @@
    "note": "The Spring 2026 course page links each lecture recording on MIT Panopto (listed as links). YouTube videos are from 6.858 Fall 2014 on MIT OpenCourseWare, matched by topic."
   },
   "hn": {
-   "grade": "B",
-   "score": 0.8571,
-   "people": 5
+   "grade": "B-",
+   "score": 0.8333,
+   "hnScore": 4.5,
+   "people": 4,
+   "mentions": 29,
+   "mentionPeople": 27
   }
  },
  {
@@ -2134,6 +2641,10 @@
   "firstOfferedYear": 2004,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Math for CS",
+   "Machine Learning"
+  ],
   "stats": {
    "lectures": 37,
    "videos": 27,
@@ -2149,9 +2660,12 @@
    "note": "Autumn 2026 has no public videos. Videos come from the 2022 lecture playlist (Chris Piech)."
   },
   "hn": {
-   "grade": "D",
-   "score": 0.6667,
-   "people": 4
+   "grade": "F",
+   "score": 0.6,
+   "hnScore": 2.5,
+   "people": 3,
+   "mentions": 16,
+   "mentionPeople": 13
   }
  },
  {
@@ -2172,6 +2686,10 @@
   "firstOfferedYear": 2002,
   "firstOfferedMonth": 9,
   "formerly": "6.042",
+  "topics": [
+   "Math for CS",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 35,
    "videos": 35,
@@ -2188,8 +2706,11 @@
   },
   "hn": {
    "grade": "B+",
-   "score": 0.8913,
-   "people": 21
+   "score": 0.875,
+   "hnScore": 14.0,
+   "people": 14,
+   "mentions": 72,
+   "mentionPeople": 63
   }
  },
  {
@@ -2211,6 +2732,9 @@
   "firstOfferedYear": 2002,
   "firstOfferedMonth": 9,
   "formerly": "6.S081, 6.828",
+  "topics": [
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 30,
    "videos": 23,
@@ -2227,15 +2751,18 @@
   },
   "hn": {
    "grade": "A-",
-   "score": 0.9286,
-   "people": 19
+   "score": 0.9167,
+   "hnScore": 26.5,
+   "people": 22,
+   "mentions": 210,
+   "mentionPeople": 153
   }
  },
  {
   "id": "berkeley-cs189",
   "code": "CS 189/289A",
   "name": "Introduction to Machine Learning",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Machine Learning",
@@ -2249,6 +2776,10 @@
   "firstOfferedYear": 2002,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 39,
    "videos": 24,
@@ -2266,7 +2797,10 @@
   "hn": {
    "grade": "B+",
    "score": 0.875,
-   "people": 6
+   "hnScore": 4.0,
+   "people": 6,
+   "mentions": 11,
+   "mentionPeople": 11
   }
  },
  {
@@ -2287,6 +2821,9 @@
   "firstOfferedYear": 2001,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 27,
    "videos": 0,
@@ -2302,9 +2839,12 @@
    "note": "Fall 2024 lecture videos are on UW Madison MediaSpace (login required); no public YouTube videos found on any offering page."
   },
   "hn": {
-   "grade": null,
-   "score": 0.6667,
-   "people": 1
+   "grade": "B+",
+   "score": 0.8889,
+   "hnScore": 7.5,
+   "people": 7,
+   "mentions": 14,
+   "mentionPeople": 14
   }
  },
  {
@@ -2312,7 +2852,7 @@
   "code": "CS 161",
   "name": "Computer Security",
   "school": "University of California, Berkeley",
-  "schoolShort": "UC Berkeley",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Security",
   "color": "#943126",
@@ -2325,6 +2865,9 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Security"
+  ],
   "stats": {
    "lectures": 40,
    "videos": 27,
@@ -2342,7 +2885,10 @@
   "hn": {
    "grade": "C-",
    "score": 0.7222,
-   "people": 7
+   "hnScore": 4.5,
+   "people": 7,
+   "mentions": 49,
+   "mentionPeople": 41
   }
  },
  {
@@ -2350,7 +2896,7 @@
   "code": "CS 184/284A",
   "name": "Foundations of Computer Graphics",
   "school": "University of California, Berkeley",
-  "schoolShort": "UC Berkeley",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Graphics",
   "color": "#CA6F1E",
@@ -2362,6 +2908,10 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 9,
   "formerly": "CS 284A",
+  "topics": [
+   "Graphics",
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 26,
    "videos": 0,
@@ -2379,7 +2929,10 @@
   "hn": {
    "grade": null,
    "score": 0,
-   "people": 0
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 12,
+   "mentionPeople": 9
   }
  },
  {
@@ -2400,6 +2953,10 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Algorithms & Theory",
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 11,
    "videos": 11,
@@ -2416,8 +2973,11 @@
   },
   "hn": {
    "grade": "C-",
-   "score": 0.7083,
-   "people": 10
+   "score": 0.7308,
+   "hnScore": 7.0,
+   "people": 11,
+   "mentions": 33,
+   "mentionPeople": 30
   }
  },
  {
@@ -2439,6 +2999,10 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Distributed Systems",
+   "Networks"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -2456,7 +3020,10 @@
   "hn": {
    "grade": "B-",
    "score": 0.8333,
-   "people": 4
+   "hnScore": 6.0,
+   "people": 4,
+   "mentions": 25,
+   "mentionPeople": 19
   }
  },
  {
@@ -2464,7 +3031,7 @@
   "code": "CS 169A",
   "name": "Introduction to Software Engineering",
   "school": "University of California, Berkeley",
-  "schoolShort": "UCB",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Programming & SWE",
   "color": "#148F77",
@@ -2476,6 +3043,9 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 0,
@@ -2493,7 +3063,10 @@
   "hn": {
    "grade": "B+",
    "score": 0.8846,
-   "people": 11
+   "hnScore": 11.5,
+   "people": 11,
+   "mentions": 25,
+   "mentionPeople": 24
   }
  },
  {
@@ -2513,6 +3086,10 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Networks",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 10,
    "videos": 3,
@@ -2528,9 +3105,12 @@
    "note": "Only the congestion control lectures have posted YouTube videos so far."
   },
   "hn": {
-   "grade": "D",
-   "score": 0.6667,
-   "people": 4
+   "grade": "F",
+   "score": 0.6,
+   "hnScore": 2.0,
+   "people": 3,
+   "mentions": 11,
+   "mentionPeople": 11
   }
  },
  {
@@ -2551,6 +3131,9 @@
   "firstOfferedYear": 2000,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Security"
+  ],
   "stats": {
    "lectures": 19,
    "videos": 0,
@@ -2568,7 +3151,10 @@
   "hn": {
    "grade": "B-",
    "score": 0.8,
-   "people": 3
+   "hnScore": 3.0,
+   "people": 3,
+   "mentions": 14,
+   "mentionPeople": 14
   }
  },
  {
@@ -2586,6 +3172,11 @@
   "firstOfferedYear": 1999,
   "firstOfferedMonth": 9,
   "formerly": "6.033",
+  "topics": [
+   "Systems & OS",
+   "Distributed Systems",
+   "Security"
+  ],
   "stats": {
    "lectures": 47,
    "videos": 22,
@@ -2602,8 +3193,11 @@
   },
   "hn": {
    "grade": "B",
-   "score": 0.8667,
-   "people": 13
+   "score": 0.8571,
+   "hnScore": 14.5,
+   "people": 12,
+   "mentions": 40,
+   "mentionPeople": 35
   }
  },
  {
@@ -2624,6 +3218,10 @@
   "firstOfferedYear": 1999,
   "firstOfferedMonth": 9,
   "formerly": "6.824",
+  "topics": [
+   "Distributed Systems",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 14,
@@ -2640,8 +3238,11 @@
   },
   "hn": {
    "grade": "A-",
-   "score": 0.9265,
-   "people": 32
+   "score": 0.9324,
+   "hnScore": 33.5,
+   "people": 35,
+   "mentions": 132,
+   "mentionPeople": 103
   }
  },
  {
@@ -2662,6 +3263,10 @@
   "firstOfferedYear": 1999,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 37,
    "videos": 17,
@@ -2678,8 +3283,11 @@
   },
   "hn": {
    "grade": "A",
-   "score": 0.9556,
-   "people": 43
+   "score": 0.9535,
+   "hnScore": 40.5,
+   "people": 41,
+   "mentions": 163,
+   "mentionPeople": 132
   }
  },
  {
@@ -2701,6 +3309,10 @@
   "firstOfferedYear": 1998,
   "firstOfferedMonth": 9,
   "formerly": "18-213",
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 0,
@@ -2718,14 +3330,17 @@
   "hn": {
    "grade": "A",
    "score": 0.9516,
-   "people": 29
+   "hnScore": 35.0,
+   "people": 29,
+   "mentions": 181,
+   "mentionPeople": 136
   }
  },
  {
   "id": "berkeley-cs188",
   "code": "CS188",
   "name": "Introduction to Artificial Intelligence",
-  "school": "UC Berkeley",
+  "school": "University of California, Berkeley",
   "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Machine Learning",
@@ -2739,6 +3354,10 @@
   "firstOfferedYear": 1995,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 26,
    "videos": 22,
@@ -2754,9 +3373,12 @@
    "note": "Lecture videos are linked on the Fall 2026 calendar; a live recording is also linked for many lectures."
   },
   "hn": {
-   "grade": "B+",
-   "score": 0.875,
-   "people": 14
+   "grade": "A-",
+   "score": 0.9091,
+   "hnScore": 23.0,
+   "people": 20,
+   "mentions": 56,
+   "mentionPeople": 46
   }
  },
  {
@@ -2776,6 +3398,10 @@
   "firstOfferedYear": 1995,
   "firstOfferedMonth": 9,
   "formerly": "15-415",
+  "topics": [
+   "Databases",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 27,
    "videos": 25,
@@ -2791,9 +3417,12 @@
    "note": "Fall 2026 lectures are not on YouTube; videos are from Fall 2025 (Fall 2026 Panopto recordings are linked where posted)."
   },
   "hn": {
-   "grade": "A-",
-   "score": 0.9375,
-   "people": 14
+   "grade": "A",
+   "score": 0.9697,
+   "hnScore": 27.5,
+   "people": 31,
+   "mentions": 120,
+   "mentionPeople": 93
   }
  },
  {
@@ -2814,6 +3443,10 @@
   "firstOfferedYear": 1995,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 0,
@@ -2829,9 +3462,12 @@
    "note": "No public lecture videos found; older offerings are behind Princeton login."
   },
   "hn": {
-   "grade": null,
-   "score": 0.75,
-   "people": 2
+   "grade": "B-",
+   "score": 0.8,
+   "hnScore": 3.0,
+   "people": 3,
+   "mentions": 20,
+   "mentionPeople": 19
   }
  },
  {
@@ -2839,7 +3475,7 @@
   "code": "CS 61C",
   "name": "Great Ideas in Computer Architecture (Machine Structures)",
   "school": "University of California, Berkeley",
-  "schoolShort": "UCB",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Architecture",
   "color": "#21618C",
@@ -2851,6 +3487,10 @@
   "firstOfferedYear": 1993,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 40,
    "videos": 0,
@@ -2868,7 +3508,10 @@
   "hn": {
    "grade": "C+",
    "score": 0.7778,
-   "people": 7
+   "hnScore": 10.0,
+   "people": 7,
+   "mentions": 32,
+   "mentionPeople": 26
   }
  },
  {
@@ -2888,6 +3531,10 @@
   "firstOfferedYear": 1992,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Systems & OS",
+   "Architecture"
+  ],
   "stats": {
    "lectures": 18,
    "videos": 0,
@@ -2905,7 +3552,10 @@
   "hn": {
    "grade": "B",
    "score": 0.8571,
-   "people": 12
+   "hnScore": 9.5,
+   "people": 12,
+   "mentions": 44,
+   "mentionPeople": 41
   }
  },
  {
@@ -2913,7 +3563,7 @@
   "code": "CS 162",
   "name": "Operating Systems and System Programming",
   "school": "University of California, Berkeley",
-  "schoolShort": "UCB",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Systems & OS",
   "color": "#A93226",
@@ -2925,6 +3575,9 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 28,
    "videos": 0,
@@ -2941,8 +3594,11 @@
   },
   "hn": {
    "grade": "C-",
-   "score": 0.7188,
-   "people": 14
+   "score": 0.7,
+   "hnScore": 9.5,
+   "people": 13,
+   "mentions": 27,
+   "mentionPeople": 25
   }
  },
  {
@@ -2950,7 +3606,7 @@
   "code": "CS 70",
   "name": "Discrete Mathematics and Probability Theory",
   "school": "University of California, Berkeley",
-  "schoolShort": "UC Berkeley",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Math for CS",
   "color": "#117A65",
@@ -2963,14 +3619,18 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Math for CS",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 27,
-   "videos": 3,
-   "olderVideos": 3,
+   "videos": 2,
+   "olderVideos": 2,
    "slides": 7,
    "assignments": 10
   },
-  "cover": "RQ9gKzOpy_4",
+  "cover": "KQfvsl0NgA8",
   "video": {
    "status": "older",
    "term": "Fall 2025",
@@ -2980,7 +3640,10 @@
   "hn": {
    "grade": null,
    "score": 0.75,
-   "people": 2
+   "hnScore": 4.0,
+   "people": 2,
+   "mentions": 19,
+   "mentionPeople": 12
   }
  },
  {
@@ -3000,6 +3663,10 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ],
   "stats": {
    "lectures": 21,
    "videos": 21,
@@ -3017,7 +3684,10 @@
   "hn": {
    "grade": "B+",
    "score": 0.881,
-   "people": 19
+   "hnScore": 25.5,
+   "people": 19,
+   "mentions": 133,
+   "mentionPeople": 89
   }
  },
  {
@@ -3037,6 +3707,9 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 9,
   "formerly": "6.431",
+  "topics": [
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 25,
    "videos": 25,
@@ -3052,9 +3725,12 @@
    "note": "Videos are the OCW 6.041SC (Fall 2013) lectures, the newest public offering."
   },
   "hn": {
-   "grade": "B",
-   "score": 0.8571,
-   "people": 5
+   "grade": "A-",
+   "score": 0.9091,
+   "hnScore": 10.0,
+   "people": 9,
+   "mentions": 54,
+   "mentionPeople": 49
   }
  },
  {
@@ -3062,7 +3738,7 @@
   "code": "CS 152/252A",
   "name": "Computer Architecture and Engineering",
   "school": "University of California, Berkeley",
-  "schoolShort": "UCB",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Architecture",
   "color": "#0E6655",
@@ -3074,6 +3750,9 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Architecture"
+  ],
   "stats": {
    "lectures": 24,
    "videos": 0,
@@ -3091,7 +3770,10 @@
   "hn": {
    "grade": "B-",
    "score": 0.8,
-   "people": 3
+   "hnScore": 3.0,
+   "people": 3,
+   "mentions": 13,
+   "mentionPeople": 10
   }
  },
  {
@@ -3111,6 +3793,10 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "Programming & SWE",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 18,
    "videos": 0,
@@ -3126,9 +3812,12 @@
    "note": "Lecture videos are on Stanford Canvas (login required); no public YouTube videos found in current or past offerings."
   },
   "hn": {
-   "grade": "B+",
-   "score": 0.875,
-   "people": 6
+   "grade": "B",
+   "score": 0.8571,
+   "hnScore": 6.0,
+   "people": 5,
+   "mentions": 17,
+   "mentionPeople": 16
   }
  },
  {
@@ -3148,6 +3837,9 @@
   "firstOfferedYear": 1990,
   "firstOfferedMonth": 1,
   "formerly": null,
+  "topics": [
+   "PL & Compilers"
+  ],
   "stats": {
    "lectures": 18,
    "videos": 0,
@@ -3164,8 +3856,11 @@
   },
   "hn": {
    "grade": "D",
-   "score": 0.6429,
-   "people": 5
+   "score": 0.6667,
+   "hnScore": 2.5,
+   "people": 4,
+   "mentions": 18,
+   "mentionPeople": 18
   }
  },
  {
@@ -3185,6 +3880,10 @@
   "firstOfferedYear": 1989,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 11,
    "videos": 11,
@@ -3201,8 +3900,11 @@
   },
   "hn": {
    "grade": "A-",
-   "score": 0.9012,
-   "people": 84
+   "score": 0.9128,
+   "hnScore": 80.5,
+   "people": 107,
+   "mentions": 655,
+   "mentionPeople": 468
   }
  },
  {
@@ -3210,7 +3912,7 @@
   "code": "CS 61A",
   "name": "Structure and Interpretation of Computer Programs",
   "school": "University of California, Berkeley",
-  "schoolShort": "UCB",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Intro CS",
   "color": "#7B241C",
@@ -3222,6 +3924,10 @@
   "firstOfferedYear": 1986,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ],
   "stats": {
    "lectures": 40,
    "videos": 28,
@@ -3237,9 +3943,12 @@
    "note": "YouTube videos are linked from the Fall 2026 schedule; several late-term lectures have none yet."
   },
   "hn": {
-   "grade": "B-",
-   "score": 0.8182,
-   "people": 64
+   "grade": "B",
+   "score": 0.8425,
+   "hnScore": 67.5,
+   "people": 71,
+   "mentions": 247,
+   "mentionPeople": 159
   }
  },
  {
@@ -3247,7 +3956,7 @@
   "code": "CS 61B",
   "name": "Data Structures",
   "school": "University of California, Berkeley",
-  "schoolShort": "UCB",
+  "schoolShort": "Berkeley",
   "term": "Fall 2026",
   "topic": "Programming & SWE",
   "color": "#2874A6",
@@ -3257,6 +3966,10 @@
   "firstOfferedYear": 1986,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Programming & SWE",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 40,
    "videos": 26,
@@ -3274,7 +3987,10 @@
   "hn": {
    "grade": "C-",
    "score": 0.7143,
-   "people": 12
+   "hnScore": 10.5,
+   "people": 12,
+   "mentions": 37,
+   "mentionPeople": 29
   }
  },
  {
@@ -3294,6 +4010,9 @@
   "firstOfferedYear": 1980,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Intro CS"
+  ],
   "stats": {
    "lectures": 20,
    "videos": 0,
@@ -3310,15 +4029,18 @@
   },
   "hn": {
    "grade": "A",
-   "score": 0.9583,
-   "people": 22
+   "score": 0.9545,
+   "hnScore": 24.5,
+   "people": 20,
+   "mentions": 50,
+   "mentionPeople": 46
   }
  },
  {
   "id": "mit-1806",
   "code": "18.06",
   "name": "Linear Algebra",
-  "school": "MIT",
+  "school": "Massachusetts Institute of Technology",
   "schoolShort": "MIT",
   "term": "Spring 2010",
   "topic": "Math for CS",
@@ -3331,6 +4053,9 @@
   "firstOfferedYear": 1970,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Math for CS"
+  ],
   "stats": {
    "lectures": 44,
    "videos": 35,
@@ -3347,15 +4072,18 @@
   },
   "hn": {
    "grade": "A",
-   "score": 0.9778,
-   "people": 43
+   "score": 0.9623,
+   "hnScore": 49.5,
+   "people": 51,
+   "mentions": 257,
+   "mentionPeople": 195
   }
  },
  {
   "id": "mit-6034",
   "code": "6.034",
   "name": "Artificial Intelligence",
-  "school": "MIT",
+  "school": "Massachusetts Institute of Technology",
   "schoolShort": "MIT",
   "term": "Fall 2010",
   "topic": "Machine Learning",
@@ -3368,6 +4096,10 @@
   "firstOfferedYear": 1970,
   "firstOfferedMonth": 9,
   "formerly": null,
+  "topics": [
+   "Machine Learning",
+   "Algorithms & Theory"
+  ],
   "stats": {
    "lectures": 23,
    "videos": 22,
@@ -3385,7 +4117,10 @@
   "hn": {
    "grade": "A-",
    "score": 0.9375,
-   "people": 14
+   "hnScore": 11.0,
+   "people": 14,
+   "mentions": 141,
+   "mentionPeople": 93
   }
  }
 ]

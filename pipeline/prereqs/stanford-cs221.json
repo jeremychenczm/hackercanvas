@@ -1,0 +1,62 @@
+{
+ "course": "stanford-cs221",
+ "prereqs": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "(Required) Programming CS 106A, CS 106B",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 106B",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "(Required) Programming CS 106A, CS 106B",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "(Required) Discrete math, mathematical rigor: CS 103",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "(Required) Probability: CS 109",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "(Required) Linear algebra: Math 51",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 161",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "(Recommended) Algorithms: CS 161",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  },
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "recommended",
+   "quote": "(Recommended) Systems: CS 107",
+   "source": "https://stanford-cs221.github.io/autumn2026/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

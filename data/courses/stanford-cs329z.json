@@ -279,5 +279,15 @@
   "olderVideos": 0,
   "slides": 11,
   "assignments": 2
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Light: slides, one homework, paper video",
+  "bestFor": "engineers building LLM agent systems",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ]
  }
 }

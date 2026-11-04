@@ -2,7 +2,7 @@
  "id": "berkeley-cs189",
  "code": "CS 189/289A",
  "name": "Introduction to Machine Learning",
- "school": "UC Berkeley",
+ "school": "University of California, Berkeley",
  "schoolShort": "Berkeley",
  "topic": "Machine Learning",
  "term": "Fall 2026",
@@ -459,7 +459,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -484,7 +485,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -534,7 +536,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -559,7 +562,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -584,7 +588,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -609,7 +614,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -634,7 +640,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -659,7 +666,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -734,7 +742,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -759,7 +768,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -784,7 +794,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -809,7 +820,8 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -983,7 +995,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r02": {
    "num": 2,
@@ -997,7 +1010,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r03": {
    "num": 3,
@@ -1011,7 +1025,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r04": {
    "num": 4,
@@ -1025,7 +1040,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r05": {
    "num": 5,
@@ -1039,7 +1055,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r06": {
    "num": 6,
@@ -1053,7 +1070,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r07": {
    "num": 7,
@@ -1067,7 +1085,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r08": {
    "num": 8,
@@ -1081,7 +1100,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r09": {
    "num": 9,
@@ -1095,7 +1115,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r10": {
    "num": 10,
@@ -1109,7 +1130,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r11": {
    "num": 11,
@@ -1123,7 +1145,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r12": {
    "num": 12,
@@ -1137,7 +1160,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [],
@@ -1149,5 +1173,15 @@
   "olderVideos": 24,
   "slides": 19,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": "Commenters point to its lecture notes and plots as a clear undergraduate ML survey that suits data science work, with the caveat that it needs strong probability.",
+  "level": "Intermediate",
+  "workload": "Heavy: math-heavy written and coding homeworks",
+  "bestFor": "those wanting rigorous undergrad ML survey",
+  "topics": [
+   "Machine Learning",
+   "Math for CS"
+  ]
  }
 }

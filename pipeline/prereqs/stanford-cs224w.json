@@ -1,0 +1,46 @@
+{
+ "course": "stanford-cs224w",
+ "prereqs": [
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "CS 145",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Familiarity with the basic probability theory (CS109 or Stat116 are sufficient but not necessary)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "STATS 116",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with the basic probability theory (CS109 or Stat116 are sufficient but not necessary)",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  },
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "any one of Math 51, Math 103, Math 113, or CS 205 would be much more than necessary",
+   "source": "http://snap.stanford.edu/class/cs224w-2019/"
+  }
+ ],
+ "notes": "Only the 2019 archived course page states prerequisites; current pages do not"
+}

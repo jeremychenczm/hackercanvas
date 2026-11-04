@@ -1,0 +1,46 @@
+{
+ "course": "cmu-15442",
+ "prereqs": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "systems programming (15-213);",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "21-240",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "linear algebra (21-240 or 21-241);",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "21-241",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "linear algebra (21-240 or 21-241);",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "21-127",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "basic mathematical background (21-127 or 15-151).",
+   "source": "https://mlsyscourse.org/logistics"
+  },
+  {
+   "code": "15-151",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "basic mathematical background (21-127 or 15-151).",
+   "source": "https://mlsyscourse.org/logistics"
+  }
+ ],
+ "notes": ""
+}

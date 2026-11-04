@@ -1,0 +1,46 @@
+{
+ "course": "stanford-cs246",
+ "prereqs": [
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "CS 145",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "STATS 116",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
+   "source": "https://web.stanford.edu/class/cs246/"
+  },
+  {
+   "code": "CS 103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "Familiarity with writing rigorous proofs (at a minimum, at the level of CS 103).",
+   "source": "https://web.stanford.edu/class/cs246/"
+  }
+ ],
+ "notes": "prerequisites from course page"
+}

@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs294277",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: final project, paper-heavy reading",
+ "bestFor": "grad students in robot learning",
+ "topics": [
+  "Robotics & RL",
+  "Deep Learning"
+ ]
+}

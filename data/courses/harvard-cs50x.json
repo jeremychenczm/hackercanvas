@@ -26,7 +26,7 @@
   "Harvard CS50",
   "David Malan"
  ],
- "hnMatch": "\\bcs50x?\\b|harvard cs ?50|malan",
+ "hnMatch": "\\bcs50x?\\b|harvard cs ?50|malan.{0,40}\\b(cs50|harvard|lectures?|course|class)\\b",
  "video": {
   "status": "latest",
   "term": null,
@@ -208,7 +208,8 @@
      "kind": "code"
     }
    ],
-   "description": "Computer Science. Computational Thinking. Problem Solving: Inputs, Outputs. Representation: Unary, Binary, Decimal, ASCII, Unicode, RGB. Abstraction. Algorithms. Running Times. Pseudocode. Scratch: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops; Events;..."
+   "description": "Computer Science. Computational Thinking. Problem Solving: Inputs, Outputs. Representation: Unary, Binary, Decimal, ASCII, Unicode, RGB. Abstraction. Algorithms. Running Times. Pseudocode. Scratch: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops; Events;...",
+   "embed": true
   },
   "w01": {
    "num": 1,
@@ -263,7 +264,8 @@
      "kind": "link"
     }
    ],
-   "description": "C. Source Code. Machine Code. Compiler. Correctness, Design, Style. Visual Studio Code. Syntax Highlighting. Escape Sequences. Header Files. Libraries. Manual Pages. Types. Conditionals. Variables. Loops. Linux. Graphical User Interface (GUI). Command-Line Interface (CLI). Constants. Comments...."
+   "description": "C. Source Code. Machine Code. Compiler. Correctness, Design, Style. Visual Studio Code. Syntax Highlighting. Escape Sequences. Header Files. Libraries. Manual Pages. Types. Conditionals. Variables. Loops. Linux. Graphical User Interface (GUI). Command-Line Interface (CLI). Constants. Comments....",
+   "embed": true
   },
   "w02": {
    "num": 2,
@@ -318,7 +320,8 @@
      "kind": "link"
     }
    ],
-   "description": "Preprocessing. Compiling. Assembling. Linking. Debugging. Arrays. Strings. Command-Line Arguments. Cryptography."
+   "description": "Preprocessing. Compiling. Assembling. Linking. Debugging. Arrays. Strings. Command-Line Arguments. Cryptography.",
+   "embed": true
   },
   "w03": {
    "num": 3,
@@ -378,7 +381,8 @@
      "kind": "link"
     }
    ],
-   "description": "Searching: Linear Search, Binary Search. Sorting: Bubble Sort, Selection Sort, Merge Sort. Asymptotic Notation: \\(O\\), \\(\\Omega\\), \\(\\Theta\\). Recursion."
+   "description": "Searching: Linear Search, Binary Search. Sorting: Bubble Sort, Selection Sort, Merge Sort. Asymptotic Notation: \\(O\\), \\(\\Omega\\), \\(\\Theta\\). Recursion.",
+   "embed": true
   },
   "w04": {
    "num": 4,
@@ -433,7 +437,8 @@
      "kind": "link"
     }
    ],
-   "description": "Pointers. Segmentation Faults. Dynamic Memory Allocation. Stack. Heap. Buffer Overflow. File I/O. Images."
+   "description": "Pointers. Segmentation Faults. Dynamic Memory Allocation. Stack. Heap. Buffer Overflow. File I/O. Images.",
+   "embed": true
   },
   "w05": {
    "num": 5,
@@ -498,7 +503,8 @@
      "kind": "link"
     }
    ],
-   "description": "Abstract Data Types. Queues, Stacks. Linked Lists. Trees, Binary Search Trees. Hash Tables. Tries."
+   "description": "Abstract Data Types. Queues, Stacks. Linked Lists. Trees, Binary Search Trees. Hash Tables. Tries.",
+   "embed": true
   },
   "w06": {
    "num": 6,
@@ -528,7 +534,8 @@
      "kind": "link"
     }
    ],
-   "description": "Python: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops. Modules, Packages."
+   "description": "Python: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops. Modules, Packages.",
+   "embed": true
   },
   "w07": {
    "num": 7,
@@ -558,7 +565,8 @@
      "kind": "link"
     }
    ],
-   "description": "SQL: Tables; Types; Statements; Constraints; Indexes; Keywords, Functions; Transactions. Race Conditions. SQL Injection Attacks."
+   "description": "SQL: Tables; Types; Statements; Constraints; Indexes; Keywords, Functions; Transactions. Race Conditions. SQL Injection Attacks.",
+   "embed": true
   },
   "w08": {
    "num": 8,
@@ -623,7 +631,8 @@
      "kind": "link"
     }
    ],
-   "description": "Internet: Routers; TCP/IP; DNS. HTTP: URLs, GET, POST. HTML: Tags; Attributes. Servers. Regular Expressions. CSS: Properties; Selectors. Frameworks. JavaScript: Variables; Conditionals; Loops. Events."
+   "description": "Internet: Routers; TCP/IP; DNS. HTTP: URLs, GET, POST. HTML: Tags; Attributes. Servers. Regular Expressions. CSS: Properties; Selectors. Frameworks. JavaScript: Variables; Conditionals; Loops. Events.",
+   "embed": true
   },
   "w09": {
    "num": 9,
@@ -658,7 +667,8 @@
      "kind": "link"
     }
    ],
-   "description": "Flask. Route. Decorators. Requests, Responses. Sessions. Cookies."
+   "description": "Flask. Route. Decorators. Requests, Responses. Sessions. Cookies.",
+   "embed": true
   },
   "w10": {
    "num": 10,
@@ -672,7 +682,8 @@
    "notes": "https://cs50.harvard.edu/x/notes/10/",
    "readings": [],
    "links": [],
-   "description": "Fun. Games."
+   "description": "Fun. Games.",
+   "embed": true
   }
  },
  "assignments": [
@@ -751,5 +762,15 @@
   "olderVideos": 0,
   "slides": 11,
   "assignments": 11
+ },
+ "card": {
+  "whyHN": "Commenters call it the standard beginner entry point: a charismatic lecturer, free materials and a broad, solid foundation. Some say it is light on practical tooling and fast for true beginners.",
+  "level": "Intro",
+  "workload": "Moderate: weekly problem sets plus final project",
+  "bestFor": "complete beginners wanting a broad start",
+  "topics": [
+   "Intro CS",
+   "Programming & SWE"
+  ]
  }
 }

@@ -1,19 +1,26 @@
 {
  "course": "oxford-ml2015",
- "generated": "2026-11-03",
- "scanned": 1,
- "score": 0.6667,
- "grade": null,
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
  "counts": {
-  "people": 1,
-  "recommend": 1,
+  "mentions": 26,
+  "mentionPeople": 24,
+  "mentionMonths": 17,
+  "labeled": 24,
+  "people": 10,
+  "reviewMonths": 7,
+  "strong_rec": 1,
+  "rec": 9,
   "mixed": 0,
-  "warn": 0,
-  "strong": 0,
-  "reviews": 1,
-  "mention": 0,
-  "other": 0
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
  },
+ "hnScore": 7.5,
+ "recMonths": 7,
+ "strongMonths": 1,
+ "score": 0.9167,
+ "grade": "A-",
  "liked": [
   {
    "phrase": "recent MOOC",
@@ -22,24 +29,224 @@
   {
    "phrase": "excellent resource",
    "count": 1
+  },
+  {
+   "phrase": "great lecturer",
+   "count": 1
+  },
+  {
+   "phrase": "good deep learning intro",
+   "count": 1
+  },
+  {
+   "phrase": "free",
+   "count": 1
+  },
+  {
+   "phrase": "high quality",
+   "count": 1
+  },
+  {
+   "phrase": "clear backprop derivation",
+   "count": 1
+  },
+  {
+   "phrase": "helpful video lectures",
+   "count": 1
+  },
+  {
+   "phrase": "good foundations",
+   "count": 1
+  },
+  {
+   "phrase": "superb lectures",
+   "count": 1
   }
  ],
- "caveats": [],
+ "caveats": [
+  {
+   "phrase": "math-heavy",
+   "count": 1
+  }
+ ],
  "hours": [],
  "hoursMedian": null,
  "byYear": {
-  "2015": 1
+  "2012": 1,
+  "2014": 3,
+  "2015": 3,
+  "2016": 4,
+  "2017": 7,
+  "2018": 2,
+  "2020": 2,
+  "2021": 1,
+  "2022": 1,
+  "2023": 1,
+  "2026": 1
  },
  "reviews": [
+  {
+   "id": "16862655",
+   "author": "hardmaru",
+   "date": "2018-04-17",
+   "url": "https://news.ycombinator.com/item?id=16862655",
+   "text": "Hi, thanks for the feedback! Honestly we didn't intend to over-hype the results. We took the terms from existing works that we knew:\n\n1) Alex Graves on Hallucination with Recurrent Neural Networks, a 2015 lecture at the University of Oxford from a course by Nando de Freitas (highly recommended).\n\n[LINK]\n\n2) Generating Sequences With Recurrent Neural Networks\n\n[LINK]\n\n\"Assuming the predictions are probabilistic, novel sequences can be generated from a trained network by iteratively sampling from the network’s output distribution, then feeding in the sample as input at the next step. In other words by making the network treat its inventions as if they were real, much like a person dreaming.\"\n\nThere are other terms, such as Imagination, also used in the literature:\n\n3) Imagination-Augmented Agents for Deep Reinforcement Learning\n\n[LINK]\n\n4) Uncertainty-driven Imagination for Continuous Deep Reinforcement Learning\n\n[LINK]\n\nIn our work, the procedure is closer to the approaches in (1) and (2), rather than the \"Imagination\" approach in (3) and (4) where there are more subtle differences (i.e. planning), so we followed the terms in (1) and (2).",
+   "ownChars": 1135,
+   "storyId": 16860247,
+   "story": "A step-by-step guide to the “World Models” AI paper",
+   "stance": "rec",
+   "why": "Credits a 2015 Oxford lecture from de Freitas course as highly recommended.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "a 2015 lecture at the University of Oxford from a course by Nando de Freitas (highly recommended)"
+  },
+  {
+   "id": "15689816",
+   "author": "deepnotderp",
+   "date": "2017-11-13",
+   "url": "https://news.ycombinator.com/item?id=15689816",
+   "text": "For deep learning, my two favorite nominees are:\n\n1. Hugo Larochelle's Deep Learning course available on YouTube\n\n2. Depending on how much math you like, Nando de Freitas's Deep Learning course (also on YouTube) is also superb.",
+   "ownChars": 227,
+   "storyId": 15689399,
+   "story": "Ask HN: Best way to get started with AI?",
+   "stance": "strong_rec",
+   "why": "Calls de Freitas deep learning course on YouTube superb, a favorite.",
+   "liked": [
+    "superb lectures"
+   ],
+   "caveats": [
+    "math-heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Nando de Freitas's Deep Learning course (also on YouTube) is also superb."
+  },
+  {
+   "id": "13502373",
+   "author": "modeless",
+   "date": "2017-01-27",
+   "url": "https://news.ycombinator.com/item?id=13502373",
+   "text": "Agreed, cs231n is a great course. For neural net information less specific to computer vision I would also recommend looking up video lectures from Nando de Freitas and/or Hugo Larochelle.\n\nI also have to put in a plug for Geoff Hinton's Coursera course. It's not for the faint of heart. It's essentially a graduate level college course with the commensurate required time investment. It's getting a little old now but it was my introduction to neural nets and if you want to learn from a pioneer in the field it's still a good option in my opinion: [LINK]",
+   "ownChars": 549,
+   "storyId": 13501396,
+   "story": "Ask HN: What new development technology in the last 3 years is worth learning?",
+   "stance": "rec",
+   "why": "Recommends de Freitas video lectures for neural net background.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also recommend looking up video lectures from Nando de Freitas and/or Hugo Larochelle."
+  },
+  {
+   "id": "13343334",
+   "author": "inlineint",
+   "date": "2017-01-07",
+   "url": "https://news.ycombinator.com/item?id=13343334",
+   "text": "I'm reading an early release of this book in O'Reilly Safari and confirm that it's worth reading.\n\nHowever, if you don't get used to deep learning previously it might be worth to combine it with something more foundational about deep learning. I like the lectures by Nando de Freitas ([LINK]) and a book by Ian Godfellow ([LINK]).",
+   "ownChars": 320,
+   "storyId": 13338533,
+   "story": "Ask HN: What languages/technologies do you plan to learn in 2017?",
+   "stance": "rec",
+   "why": "Likes de Freitas lectures as foundational deep learning material.",
+   "liked": [
+    "good foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I like the lectures by Nando de Freitas"
+  },
+  {
+   "id": "11602129",
+   "author": "jg8610",
+   "date": "2016-04-30",
+   "url": "https://news.ycombinator.com/item?id=11602129",
+   "text": "It's good to see people write up their experiments, it's useful for the rest of us to test how we understand neural nets.\n\nI think there are a few mistake in your maths though. You can learn a 1-1 discrete mapping through a single node where you are using a one-hot vector. You just assign a weight to each of the input nodes, and then use a delta function on the other side. If I understood correctly, this is what you are doing.\n\nAlso, if you use a tanh in your input layer, but keep a linear output layer (as you start off with), you are still doing a linear approximation because you have a rank H (where H is the hidden layer) matrix that is trying to linearly approximate your input data. This is done optimally using PCA.\n\nI'd second the advice to look into the coursera courses, or the nando de freitas oxford course on youtube (that actually has a really nice derivation of backprop).",
+   "ownChars": 893,
+   "storyId": 11601763,
+   "story": "Neural Networks Are Impressively Good at Compression",
+   "stance": "rec",
+   "why": "Recommends the Oxford course on YouTube for its nice backprop derivation.",
+   "liked": [
+    "clear backprop derivation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the nando de freitas oxford course on youtube (that actually has a really nice derivation of backprop)"
+  },
+  {
+   "id": "11603077",
+   "author": "pvnick",
+   "date": "2016-04-30",
+   "url": "https://news.ycombinator.com/item?id=11603077",
+   "text": "Nando De Freitas has a great youtube channel with videos that you might find helpful, including this one in particular on unconstrained optimization: [LINK]",
+   "ownChars": 149,
+   "storyId": 11601763,
+   "story": "Neural Networks Are Impressively Good at Compression",
+   "stance": "rec",
+   "why": "Says de Freitas YouTube videos are helpful, e.g. on unconstrained optimization.",
+   "liked": [
+    "helpful video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Nando De Freitas has a great youtube channel with videos that you might find helpful"
+  },
+  {
+   "id": "10954005",
+   "author": "imh",
+   "date": "2016-01-22",
+   "url": "https://news.ycombinator.com/item?id=10954005",
+   "text": "If you want more than a 4 lecture course, I recommend Nando de Freitas's course. It's very high quality and free.\n\n[LINK]",
+   "ownChars": 113,
+   "storyId": 10951276,
+   "story": "Google's Free Deep Learning Course",
+   "stance": "rec",
+   "why": "Recommends it over a short course; very high quality and free.",
+   "liked": [
+    "high quality",
+    "free"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I recommend Nando de Freitas's course. It's very high quality and free."
+  },
+  {
+   "id": "10884727",
+   "author": "bcaine",
+   "date": "2016-01-12",
+   "url": "https://news.ycombinator.com/item?id=10884727",
+   "text": "Two courses I've found are very good for Neural Networks & Deep Learning are Karpathy's CS231n from Stanford[0] and Nando de Freitas's Deep Learning class from Oxford[1][2].\n\nBeen through parts of both and they seem really good. That said, I'd bet that both of these classes would be a lot more meaningful after either Hastie's class (listed here) or Andrew Ng's course.\n\n[0] [LINK]\n\n[1] [LINK]\n\n[2] [LINK]",
+   "ownChars": 389,
+   "storyId": 10884011,
+   "story": "Introduction to Statistical Learning, with Applications in R",
+   "stance": "rec",
+   "why": "Names de Freitas Oxford deep learning class as very good for neural nets.",
+   "liked": [
+    "good deep learning intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Nando de Freitas's Deep Learning class from Oxford[1][2]."
+  },
   {
    "id": "10029750",
    "author": "paraschopra",
    "date": "2015-08-09",
-   "story": "Classical music generation with recurrent neural networks",
    "url": "https://news.ycombinator.com/item?id=10029750",
-   "text": "This is fantastic! I've been meaning to make an RNN to generate EDM.\n\nFor begineers, I'd like to summarize some excellent resources to start:\n\n- Coursera course by Andrew Ng (he explains everything magically. The best course I've done online) https://class.coursera.org/ml-003/lecture\n\n- Neural Networks and Deep Learning neuralnetworksanddeeplearning.com/ (I highly recommend trying to write your own backprop and MNIST dataset classifier. I wrote in JS and gave me a lot of confidence)\n\n- Oxford ML class (2015) https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearni... (perhaps the the most recent MOOC on ML online. Things are progressing so fast in deep learning that it's worthwhile to do multiple ML courses to get different perspectives)\n\n- I also enjoyed http://karpathy.github.io/2015/05/21/rnn-effectiveness/ for inspiration and the video https://www.youtube.com/watch?v=xKt21ucdBY0 is a FANTASTIC summary. HN earlier pointed our the course videos are out http://cs224d.stanford.edu/syllabus.html\n\n- Again for inspiration into big challenges, this talk from Andrew Ng is a good one https://www.youtube.com/watch?v=W15K9PegQt0",
-   "label": "recommend",
-   "strong": false,
+   "text": "This is fantastic! I've been meaning to make an RNN to generate EDM.\n\nFor begineers, I'd like to summarize some excellent resources to start:\n\n- Coursera course by Andrew Ng (he explains everything magically. The best course I've done online) [LINK]\n\n- Neural Networks and Deep Learning neuralnetworksanddeeplearning.com/ (I highly recommend trying to write your own backprop and MNIST dataset classifier. I wrote in JS and gave me a lot of confidence)\n\n- Oxford ML class (2015) [LINK] (perhaps the the most recent MOOC on ML online. Things are progressing so fast in deep learning that it's worthwhile to do multiple ML courses to get different perspectives)\n\n- I also enjoyed [LINK] for inspiration and the video [LINK] is a FANTASTIC summary. HN earlier pointed our the course videos are out [LINK]\n\n- Again for inspiration into big challenges, this talk from Andrew Ng is a good one [LINK]",
+   "ownChars": 861,
+   "storyId": 10028878,
+   "story": "Classical music generation with recurrent neural networks",
+   "stance": "rec",
+   "why": null,
    "liked": [
     "excellent resource",
     "recent MOOC"
@@ -48,6 +255,25 @@
    "hours": null,
    "background": null,
    "quote": "Oxford ML class (2015)"
+  },
+  {
+   "id": "8061693",
+   "author": "orasis",
+   "date": "2014-07-20",
+   "url": "https://news.ycombinator.com/item?id=8061693",
+   "text": "Textbooks?  Really?\n\nHow about start with a great lecturer like -\n\nNando de Freitas - [LINK]\n\nDavid Mackay -[LINK]\n\nor the (sometimes too dense) Andrew Ng -\n[LINK]",
+   "ownChars": 146,
+   "storyId": 8061628,
+   "story": "Level-Up Your Machine Learning",
+   "stance": "rec",
+   "why": "Suggests starting with de Freitas as a great lecturer instead of textbooks.",
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "How about start with a great lecturer like -"
   }
  ]
 }

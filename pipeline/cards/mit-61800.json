@@ -1,0 +1,12 @@
+{
+ "course": "mit-61800",
+ "whyHN": "Recommended for its systems fundamentals taught through seminal papers and design trade-offs, in a seminar style.",
+ "level": "Advanced",
+ "workload": "Moderate: labs and writing assignments",
+ "bestFor": "readers of classic systems papers",
+ "topics": [
+  "Systems & OS",
+  "Distributed Systems",
+  "Security"
+ ]
+}

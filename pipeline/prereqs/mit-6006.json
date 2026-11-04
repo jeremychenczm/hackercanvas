@@ -1,0 +1,22 @@
+{
+ "course": "mit-6006",
+ "prereqs": [
+  {
+   "code": "6.0001",
+   "school": "MIT",
+   "catalogId": "mit-60001",
+   "kind": "required",
+   "quote": "6.0001 Introduction to Computer Science and Programming in Python",
+   "source": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/"
+  },
+  {
+   "code": "6.042J",
+   "school": "MIT",
+   "catalogId": "mit-6042j",
+   "kind": "required",
+   "quote": "6.042J Mathematics for Computer Science",
+   "source": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW Spring 2020 syllabus"
+}

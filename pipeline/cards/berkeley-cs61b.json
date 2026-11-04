@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs61b",
+ "whyHN": "Reviewers recommend it for a solid data structures and algorithms foundation, but several describe it as very hard with brutal exams and weed-out reputation.",
+ "level": "Intermediate",
+ "workload": "Heavy: Java labs, projects and tough exams",
+ "bestFor": "mastering data structures in Java",
+ "topics": [
+  "Programming & SWE",
+  "Algorithms & Theory"
+ ]
+}

@@ -3,170 +3,168 @@
  "labels": [
   {
    "id": "47509321",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "45523939",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "45413516",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45238142",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "43197148",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "43052984",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37608989",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36571259",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "35612124",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34539150",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "digestible modules"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "UC Berkeley also offers a security course with some pretty digestable modules on binary exploitation"
+   "quote": "UC Berkeley also offers a security course with some pretty digestable modules on binary exploitation",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33835623",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32882360",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "32788710",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "31432078",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27389017",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "27214830",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "22991815",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecture notes",
     "great lecturer"
@@ -174,116 +172,116 @@
    "caveats": [],
    "hours": null,
    "background": "took it as undergrad",
-   "quote": "I highly recommend the lecture notes for the security class I took in undergrad"
+   "quote": "I highly recommend the lecture notes for the security class I took in undergrad",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22806653",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "20812603",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17592999",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14633304",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "awesome notes"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the CS 161 notes"
+   "quote": "the CS 161 notes",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "14459609",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14459296",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14286141",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "14236094",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "13957763",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13899460",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "teaches principles"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "A good security class will give you the principles. Look at CS 161 at Berkeley"
+   "quote": "A good security class will give you the principles. Look at CS 161 at Berkeley",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13870986",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "excellent notes and slides",
     "great lecturers"
@@ -294,98 +292,98 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "This is a great course."
+   "quote": "This is a great course.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "13869574",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great course"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it's a great course"
+   "quote": "it's a great course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13869356",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "most influential course"
    ],
    "caveats": [],
    "hours": null,
    "background": "Berkeley alumnus",
-   "quote": "I have to highly recommend"
+   "quote": "I have to highly recommend",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "13869091",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "favorite course"
    ],
    "caveats": [],
    "hours": null,
    "background": "Berkeley alumnus",
-   "quote": "here are the courses I enjoyed the most and I think are the most valuable as a CS major"
+   "quote": "here are the courses I enjoyed the most and I think are the most valuable as a CS major",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13563205",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10530057",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8771397",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7696192",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7054165",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6305862",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "quizzes force reading"
    ],
@@ -394,44 +392,44 @@
    ],
    "hours": null,
    "background": "Berkeley student",
-   "quote": "I am not against this syllabus. However, if the student is 5 min late and he is unable to take the quiz, that would be really sad."
+   "quote": "I am not against this syllabus. However, if the student is 5 min late and he is unable to take the quiz, that would be really sad.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "6303661",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6300486",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6300356",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "TA shortage"
    ],
    "hours": null,
    "background": "course instructor",
-   "quote": "having a TA shortage, and having to run the class this way"
+   "quote": "having a TA shortage, and having to run the class this way",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "6300121",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "TA shortage",
@@ -439,138 +437,141 @@
    ],
    "hours": null,
    "background": "course instructor",
-   "quote": "this course had a breakdown in finding TAs"
+   "quote": "this course had a breakdown in finding TAs",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "6299606",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6299455",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6299424",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4883813",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "4411549",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3946232",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3370716",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3289768",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3257142",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3257012",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3249157",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "3012436",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2131635",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   }
  ],
- "notes": "Many ids are Stanford CS161 (algorithms), Harvard CS161 (OS/161), or Stanford/Harvard unrelated, labeled other. Comments 36-43 are the 2013 Tygar TA-shortage thread (older edition of Berkeley CS161). 27 and 29 mention CS 161 in a list of courses and call it great or influential."
+ "notes": "Many ids are Stanford CS161 (algorithms), Harvard CS161 (OS/161), or Stanford/Harvard unrelated, labeled other. Comments 36-43 are the 2013 Tygar TA-shortage thread (older edition of Berkeley CS161). 27 and 29 mention CS 161 in a list of courses and call it great or influential.",
+ "scheme": "v2"
 }

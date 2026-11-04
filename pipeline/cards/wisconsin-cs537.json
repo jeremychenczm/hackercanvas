@@ -1,0 +1,10 @@
+{
+ "course": "wisconsin-cs537",
+ "whyHN": "Reviewers strongly recommend it, mostly because Remzi is a fantastic teacher who made the OS class fun and challenging, and the OSTEP-based labs are praised.",
+ "level": "Intermediate",
+ "workload": "Heavy: five systems projects",
+ "bestFor": "learning OS with the OSTEP book",
+ "topics": [
+  "Systems & OS"
+ ]
+}

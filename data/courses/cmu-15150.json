@@ -392,7 +392,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -439,7 +440,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -460,7 +462,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -523,7 +526,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -544,7 +548,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -565,7 +570,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -591,7 +597,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -612,7 +619,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -654,7 +662,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -680,7 +689,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -732,7 +742,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -758,7 +769,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -773,7 +785,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -788,7 +801,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -803,7 +817,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -818,7 +833,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -878,7 +894,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r02": {
    "num": 2,
@@ -893,7 +910,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r03": {
    "num": 3,
@@ -908,7 +926,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r04": {
    "num": 4,
@@ -923,7 +942,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r05": {
    "num": 5,
@@ -938,7 +958,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r06": {
    "num": 6,
@@ -953,7 +974,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -1104,5 +1126,15 @@
   "olderVideos": 22,
   "slides": 17,
   "assignments": 23
+ },
+ "card": {
+  "whyHN": "Reviewers praise the clear progression of topics, strong lecture notes and exposure to many programming paradigms.",
+  "level": "Intermediate",
+  "workload": "Heavy: frequent labs and homeworks in SML",
+  "bestFor": "those wanting to learn functional programming",
+  "topics": [
+   "PL & Compilers",
+   "Programming & SWE"
+  ]
  }
 }

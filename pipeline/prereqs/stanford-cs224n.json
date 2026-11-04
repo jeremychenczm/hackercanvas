@@ -1,0 +1,62 @@
+{
+ "course": "stanford-cs224n",
+ "prereqs": [
+  {
+   "code": "MATH 51",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CME 100",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "College Calculus, Linear Algebra (e.g. MATH 51, CME 100)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "Basic Probability and Statistics (e.g. CS 109 or equivalent)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 221",
+   "school": "Stanford",
+   "catalogId": "stanford-cs221",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 230",
+   "school": "Stanford",
+   "catalogId": "stanford-cs230",
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "code": "CS 124",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
+   "source": "https://web.stanford.edu/class/cs224n/"
+  }
+ ],
+ "notes": "ML foundations marked recommended since page says the course is possible without it"
+}

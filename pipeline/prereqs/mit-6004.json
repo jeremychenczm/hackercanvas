@@ -1,0 +1,14 @@
+{
+ "course": "mit-6004",
+ "prereqs": [
+  {
+   "code": "8.02",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "8.02 Physics II: Electricity and Magnetism",
+   "source": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW syllabus lists 8.02 only (data field \"6.002 or 6.01\" is not supported by cached pages)"
+}

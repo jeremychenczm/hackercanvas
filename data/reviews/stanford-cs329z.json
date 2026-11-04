@@ -1,0 +1,30 @@
+{
+ "course": "stanford-cs329z",
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 0,
+  "mentionPeople": 0,
+  "mentionMonths": 0,
+  "labeled": 0,
+  "people": 0,
+  "reviewMonths": 0,
+  "strong_rec": 0,
+  "rec": 0,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 0.0,
+ "recMonths": 0,
+ "strongMonths": 0,
+ "score": 0,
+ "grade": null,
+ "liked": [],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {},
+ "reviews": []
+}

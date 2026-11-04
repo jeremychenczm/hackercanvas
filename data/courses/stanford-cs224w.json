@@ -289,7 +289,8 @@
    "videoParts": [
     "aBHC6xzx9YI",
     "P-m1Qv6-8cI"
-   ]
+   ],
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -320,7 +321,8 @@
    "videoParts": [
     "Xv0wRy66Big",
     "eliMLfJeu7A"
-   ]
+   ],
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -344,7 +346,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -375,7 +378,8 @@
    "videoParts": [
     "247Mkqj_wRM",
     "ew1cnUjRgl4"
-   ]
+   ],
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -398,7 +402,8 @@
    "videoParts": [
     "eXIIH8YVxKI",
     "ewEW_EMzRuo"
-   ]
+   ],
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -418,7 +423,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -450,7 +456,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -506,7 +513,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l10": {
    "num": 10,
@@ -542,7 +550,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l11": {
    "num": 11,
@@ -570,7 +579,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l12": {
    "num": 12,
@@ -646,7 +656,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l15": {
    "num": 15,
@@ -732,7 +743,8 @@
     "xGDUYQGvRac",
     "kDu5YY9d1TM",
     "SdBk8fMmwUU"
-   ]
+   ],
+   "embed": false
   },
   "l19": {
    "num": 19,
@@ -770,7 +782,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r02": {
    "num": 2,
@@ -789,7 +802,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r03": {
    "num": 3,
@@ -804,7 +818,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r04": {
    "num": 4,
@@ -822,7 +837,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r05": {
    "num": 5,
@@ -840,7 +856,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r06": {
    "num": 6,
@@ -859,7 +876,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r07": {
    "num": 7,
@@ -878,7 +896,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r08": {
    "num": 8,
@@ -893,7 +912,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r09": {
    "num": 9,
@@ -908,7 +928,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [
@@ -963,5 +984,15 @@
   "olderVideos": 21,
   "slides": 12,
   "assignments": 7
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Heavy: homeworks, Colabs and project",
+  "bestFor": "ML practitioners working with graph data",
+  "topics": [
+   "Machine Learning",
+   "Deep Learning"
+  ]
  }
 }

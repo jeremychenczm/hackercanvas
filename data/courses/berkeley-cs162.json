@@ -3,7 +3,7 @@
  "code": "CS 162",
  "name": "Operating Systems and System Programming",
  "school": "University of California, Berkeley",
- "schoolShort": "UCB",
+ "schoolShort": "Berkeley",
  "topic": "Systems & OS",
  "term": "Fall 2026",
  "termStart": "2026-08-27",
@@ -1071,5 +1071,14 @@
   "olderVideos": 0,
   "slides": 20,
   "assignments": 9
+ },
+ "card": {
+  "whyHN": "Reviewers call it a staple OS and systems course, teaching fundamentals that made it their favorite and most useful class; complaints are overcrowded office hours and too few TAs.",
+  "level": "Intermediate",
+  "workload": "Heavy: Pintos-style projects and homeworks",
+  "bestFor": "solid OS and systems fundamentals",
+  "topics": [
+   "Systems & OS"
+  ]
  }
 }

@@ -1,0 +1,38 @@
+{
+ "course": "berkeley-cs188",
+ "prereqs": [
+  {
+   "code": "CS 61A",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61a",
+   "kind": "required",
+   "quote": "CS 61A or 61B: Prior computer programming experience is expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "code": "CS 61B",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs61b",
+   "kind": "required",
+   "quote": "CS 61A or 61B: Prior computer programming experience is expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "code": "CS 70",
+   "school": "Berkeley",
+   "catalogId": "berkeley-cs70",
+   "kind": "required",
+   "quote": "CS 70 or Math 55: Familiarity with basic concepts of propositional logic and probability are expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  },
+  {
+   "code": "MATH 55",
+   "school": "Berkeley",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS 70 or Math 55: Familiarity with basic concepts of propositional logic and probability are expected",
+   "source": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+  }
+ ],
+ "notes": "61A/61B alternatives; CS70/Math55 alternatives; page recommends taking all of 61A, 61B and 70"
+}

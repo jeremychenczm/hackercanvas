@@ -3,28 +3,26 @@
  "labels": [
   {
    "id": "49641449",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "49509664",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "49507403",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
@@ -33,22 +31,22 @@
    ],
    "hours": null,
    "background": "self-taught, then university",
-   "quote": "I think it's an incredible learning resource and a great way to get started."
+   "quote": "I think it's an incredible learning resource and a great way to get started.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "49224992",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48830893",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "fun and engaging"
@@ -56,122 +54,122 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "His presence, knowledge and overall enthusiasm for the topic are outstanding."
+   "quote": "His presence, knowledge and overall enthusiasm for the topic are outstanding.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "48800400",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48798922",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Harvard makes their CS50 class available to the public. That would probably be a good foundation to build on"
+   "quote": "Harvard makes their CS50 class available to the public. That would probably be a good foundation to build on",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "48579252",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "helpful AI tutor"
    ],
    "caveats": [],
    "hours": null,
    "background": "self-taught, new parent",
-   "quote": "such an amazing implementation of an LLM for education"
+   "quote": "such an amazing implementation of an LLM for education",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "48346449",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48327444",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48082179",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Take CS50x https://cs50.harvard.edu/x/"
+   "quote": "Take CS50x https://cs50.harvard.edu/x/",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "47653962",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "47352711",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview"
    ],
    "caveats": [],
    "hours": null,
    "background": "self-taught, non-expert",
-   "quote": "Harvard's CS50 MOOC is a good \"learn how to think about programming\" that quickfire introduces you to a lot of fundamentals and challenges."
+   "quote": "Harvard's CS50 MOOC is a good \"learn how to think about programming\" that quickfire introduces you to a lot of fundamentals and challenges.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "47050240",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Phenomenal."
+   "quote": "Phenomenal.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "46391459",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I was impressed by CS50x."
+   "quote": "I was impressed by CS50x.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "46260911",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "broad overview",
     "free and open"
@@ -179,12 +177,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I always recommend Harvard's CS50 class."
+   "quote": "I always recommend Harvard's CS50 class.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "45719284",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "hands-on problem sets"
@@ -192,22 +190,22 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The lectures and tutorials are outstanding."
+   "quote": "The lectures and tutorials are outstanding.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "45609355",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "45529860",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview",
     "beginner friendly"
@@ -215,84 +213,84 @@
    "caveats": [],
    "hours": null,
    "background": "non-software engineer",
-   "quote": "I think a basic and broad intro to programming class like Harvard’s CS50 is all that would be required to learn enough to be able to figure out self-hosting."
+   "quote": "I think a basic and broad intro to programming class like Harvard’s CS50 is all that would be required to learn enough to be able to figure out self-hosting.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "45117261",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "high production quality"
    ],
    "caveats": [],
    "hours": null,
    "background": "experienced dev, took it in 2020",
-   "quote": "it is very high quality."
+   "quote": "it is very high quality.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "44267382",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "44027708",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "44010534",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43602762",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "business grad turned software engineer",
-   "quote": "learned proper programming and developed a love for computer science with Harvard's CS50"
+   "quote": "learned proper programming and developed a love for computer science with Harvard's CS50",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "43263798",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43207699",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "43149894",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "beginner friendly",
     "fun and engaging",
@@ -301,24 +299,24 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The best CS-for-beginners course is Harvard's CS50."
+   "quote": "The best CS-for-beginners course is Harvard's CS50.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "42999998",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "leaves knowledge gaps"
    ],
    "hours": null,
    "background": "coach",
-   "quote": "who had some very funny ideas about what programming was, It was very clear that they had big holes in their understanding"
+   "quote": "who had some very funny ideas about what programming was, It was very clear that they had big holes in their understanding",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "42979784",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging",
     "great community"
@@ -326,42 +324,42 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "its approach to computer science is surprisingly fun -- more like an experience than a course."
+   "quote": "its approach to computer science is surprisingly fun -- more like an experience than a course.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "42890662",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "42209931",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "42008983",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41958515",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview",
     "free and open"
@@ -369,94 +367,94 @@
    "caveats": [],
    "hours": null,
    "background": "career changer advice",
-   "quote": "It's a whirlwind tour through easy programming exercises in multiple languages that gradually ramp up in difficulty."
+   "quote": "It's a whirlwind tour through easy programming exercises in multiple languages that gradually ramp up in difficulty.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "41796930",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41671014",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41613743",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41526931",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "electrical engineer turned software engineer",
-   "quote": "I entered Harvards CS50 courses and loved them!"
+   "quote": "I entered Harvards CS50 courses and loved them!",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "41490767",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41443828",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "41443642",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Learn from CS50, understand the fundamentals well."
+   "quote": "Learn from CS50, understand the fundamentals well.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "41197655",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40872709",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "hands-on problem sets",
     "strong foundation"
@@ -464,24 +462,24 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Even if you know programming, you should still go through the first course."
+   "quote": "Even if you know programming, you should still go through the first course.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "40715048",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": "self-teaching C",
-   "quote": "CS50x is one of the first pieces of material which has close to what i consider sane pedagogy."
+   "quote": "CS50x is one of the first pieces of material which has close to what i consider sane pedagogy.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "40690760",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "strong foundation",
     "broad overview"
@@ -489,180 +487,180 @@
    "caveats": [],
    "hours": null,
    "background": "experienced dev",
-   "quote": "I think every CS undergrad (or self-taught programmer) should run through the Harvard \"CS50x\" course"
+   "quote": "I think every CS undergrad (or self-taught programmer) should run through the Harvard \"CS50x\" course",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "40529416",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I would recommend to watch a youtube video: Harvard CS50 (2023)"
+   "quote": "I would recommend to watch a youtube video: Harvard CS50 (2023)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "40504617",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40504438",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40498313",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40495535",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40487199",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40479551",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "40416141",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39747694",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "high production quality"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The lectures are well-produced and come with detailed lecture notes, though the assignments are technically difficult to complete."
+   "quote": "The lectures are well-produced and come with detailed lecture notes, though the assignments are technically difficult to complete.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "39735691",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39697001",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39582226",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39575653",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39477206",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free and open"
    ],
    "caveats": [],
    "hours": null,
    "background": "InfoSec student, self-taught",
-   "quote": "You'd be better off doing a free MOOC (I suggest MIT's CS50x)."
+   "quote": "You'd be better off doing a free MOOC (I suggest MIT's CS50x).",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "39446247",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": "25+ years in tech",
-   "quote": "I can highly recommend CS50 from Harvard"
+   "quote": "I can highly recommend CS50 from Harvard",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "39226213",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": "former delivery driver, career changer",
-   "quote": "do CS50x which I finished in three weeks"
+   "quote": "do CS50x which I finished in three weeks",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "39189532",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free and open",
     "beginner friendly"
@@ -670,172 +668,172 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "is often referenced as a good intro to programming and web development course and it's free."
+   "quote": "is often referenced as a good intro to programming and web development course and it's free.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "39156185",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "abstracts real tooling"
    ],
    "hours": null,
    "background": null,
-   "quote": "those who complete cs50x are probably just ready to use VSCode"
+   "quote": "those who complete cs50x are probably just ready to use VSCode",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "39153758",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "abstracts real tooling"
    ],
    "hours": null,
    "background": "experienced dev",
-   "quote": "Places like freecodecamp and cs50x where the lessons are done in the web app or in a cloud IDE abstract the steps of setting up a dev environment"
+   "quote": "Places like freecodecamp and cs50x where the lessons are done in the web app or in a cloud IDE abstract the steps of setting up a dev environment",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "38897031",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "HtDP [0], CS50x [1], and whatever strikes your interest from teachyourselfcs [2], in that order."
+   "quote": "HtDP [0], CS50x [1], and whatever strikes your interest from teachyourselfcs [2], in that order.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38835147",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "AP CS teacher",
-   "quote": "primarily used CS50 and code.org resources"
+   "quote": "primarily used CS50 and code.org resources",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38602007",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38601874",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS50x is a great course that doesn't require an extemely large time investment."
+   "quote": "CS50x is a great course that doesn't require an extemely large time investment.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38597812",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38514104",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "career changer, startup engineer",
-   "quote": "I was freshly equipped with coding skills from Harvard’s CS50 course."
+   "quote": "I was freshly equipped with coding skills from Harvard’s CS50 course.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38330242",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "38330038",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38325422",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "weak self-study structure"
    ],
    "hours": null,
    "background": null,
-   "quote": "I also tried things like Codecademy and CS50, but wasn't really learning anything from those."
+   "quote": "I also tried things like Codecademy and CS50, but wasn't really learning anything from those.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "38160112",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37763120",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "mechanical engineer turned dev",
-   "quote": "I completed CS50x and some FreeCodeCamp stuff and I enjoyed it a learned a lot."
+   "quote": "I completed CS50x and some FreeCodeCamp stuff and I enjoyed it a learned a lot.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37604652",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37600343",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "People actually learn the basics of CS and foundational knowledge in those courses."
+   "quote": "People actually learn the basics of CS and foundational knowledge in those courses.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37594593",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "fun and engaging"
    ],
@@ -844,22 +842,22 @@
    ],
    "hours": null,
    "background": "UK-based developer",
-   "quote": "I also did CS50x and found it was worth doing and fun even if you don’t have a particular goal."
+   "quote": "I also did CS50x and found it was worth doing and fun even if you don’t have a particular goal.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "37287558",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Start with one or more of Harvard's intro CS courses"
+   "quote": "Start with one or more of Harvard's intro CS courses",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37183326",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "strong foundation",
     "free and open"
@@ -867,200 +865,200 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Harvard's CS50x on edx is probably the best free and online introduction to CS and programming."
+   "quote": "Harvard's CS50x on edx is probably the best free and online introduction to CS and programming.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "37176535",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Software, start with CS50 MIT course."
+   "quote": "Software, start with CS50 MIT course.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37176088",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36707006",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36622994",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36608997",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview"
    ],
    "caveats": [],
    "hours": null,
    "background": "non-technical worker, career changer",
-   "quote": "They're really trying to teach you that \"it's all just code, and you can learn anything.\""
+   "quote": "They're really trying to teach you that \"it's all just code, and you can learn anything.\"",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36565080",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If she can handle CS50, that's a great way to learn a lot of stuff in a short chunk of time."
+   "quote": "If she can handle CS50, that's a great way to learn a lot of stuff in a short chunk of time.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36507411",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [
     "challenging problem sets"
    ],
    "hours": null,
    "background": "CS grad",
-   "quote": "I think that CS50 would have been quite an improvement on the intro class at my school."
+   "quote": "I think that CS50 would have been quite an improvement on the intro class at my school.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36487728",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging"
    ],
    "caveats": [],
    "hours": null,
    "background": "Harvard Extension student, Harvard staff",
-   "quote": "a big part of the allure of CS50 is the fact that it's one big ol' nerdy computer party and you're invited!"
+   "quote": "a big part of the allure of CS50 is the fact that it's one big ol' nerdy computer party and you're invited!",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36487516",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36468038",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36467946",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36467792",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36466975",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36466842",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36466664",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I went thru cs50 a few years back. Fantastic course."
+   "quote": "I went thru cs50 a few years back. Fantastic course.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "36466517",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36466319",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36465601",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36465565",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "great lecturer",
     "fun and engaging"
@@ -1071,12 +1069,12 @@
    ],
    "hours": null,
    "background": "took it when it was C/PHP",
-   "quote": "The weekly help sessions ended up being a million lost students in a giant hall waiting to see one of a few dozen TAs offering uneven pedagogical quality."
+   "quote": "The weekly help sessions ended up being a million lost students in a giant hall waiting to see one of a few dozen TAs offering uneven pedagogical quality.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "36356324",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "fun and engaging"
@@ -1084,52 +1082,52 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Beware though, it sadly spoils you for later lectures by others."
+   "quote": "Beware though, it sadly spoils you for later lectures by others.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "36252839",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36113173",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This runs for twentyfour hours - a full day - and has changed many lives forever"
+   "quote": "This runs for twentyfour hours - a full day - and has changed many lives forever",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "36111732",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36064851",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35611678",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "beginner friendly",
     "strong foundation"
@@ -1137,108 +1135,108 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Absolutely number one course is CS 50 from Harvard"
+   "quote": "Absolutely number one course is CS 50 from Harvard",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "35541432",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": "electrical engineering degree, career changer",
-   "quote": "Harvards CS50 course changed my life. It was the first course that got through to me about how to code."
+   "quote": "Harvards CS50 course changed my life. It was the first course that got through to me about how to code.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "35503748",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "David Malan is an incredible teacher but the way he describes the whole concept of memory in C especially pointers are on a next level."
+   "quote": "David Malan is an incredible teacher but the way he describes the whole concept of memory in C especially pointers are on a next level.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "35312309",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34869477",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34859003",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I personally think Harvard's CS50 courses can get you pretty far."
+   "quote": "I personally think Harvard's CS50 courses can get you pretty far.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34848199",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34827894",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34675700",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34663989",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS50x got me from 0 to 1."
+   "quote": "CS50x got me from 0 to 1.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34659432",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging",
     "beginner friendly"
@@ -1246,52 +1244,52 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Introductory classes should be fun and approachable. The Harvard CS50 is a good example"
+   "quote": "Introductory classes should be fun and approachable. The Harvard CS50 is a good example",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34593544",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34470260",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I watched the regular CS50 and I thought they were pretty good."
+   "quote": "I watched the regular CS50 and I thought they were pretty good.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34448933",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34446148",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34412280",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "high production quality",
     "free and open",
@@ -1300,12 +1298,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS50x is a freely available course with high quality videos and lecture notes."
+   "quote": "CS50x is a freely available course with high quality videos and lecture notes.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34372764",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview",
     "free and open"
@@ -1313,12 +1311,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Harvard's free online course CS50 was a great way to get exposed to a lot of languages and concepts quickly."
+   "quote": "Harvard's free online course CS50 was a great way to get exposed to a lot of languages and concepts quickly.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34199487",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation",
     "broad overview"
@@ -1326,12 +1324,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Challenging, but definitely doable.  A whirlwind tour through several languages and a good foundation."
+   "quote": "Challenging, but definitely doable.  A whirlwind tour through several languages and a good foundation.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34107605",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
@@ -1340,212 +1338,212 @@
    ],
    "hours": null,
    "background": "self-taught developer",
-   "quote": "I really enjoyed it and think the teacher is great. I don't think all of it is necessary if you are already a developer"
+   "quote": "I really enjoyed it and think the teacher is great. I don't think all of it is necessary if you are already a developer",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "34070785",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34067918",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on problem sets"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If all of these failed then the one I think will click for you is CS50x."
+   "quote": "If all of these failed then the one I think will click for you is CS50x.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33932538",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "33868806",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33605148",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "33594733",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "start with CS50 and dive deep into all the supplementary reading."
+   "quote": "start with CS50 and dive deep into all the supplementary reading.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33580447",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": "job seeker, self-taught",
-   "quote": "Harvard's CS50x was an amazing \"Bridge gapper\""
+   "quote": "Harvard's CS50x was an amazing \"Bridge gapper\"",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33466199",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "self-taught",
-   "quote": "The things I found most helpful"
+   "quote": "The things I found most helpful",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33332237",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "33304051",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "career dabbler, nearly 40",
-   "quote": "currently going through CS50x, it does feel like finally things are clicking"
+   "quote": "currently going through CS50x, it does feel like finally things are clicking",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33160079",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free and open"
    ],
    "caveats": [],
    "hours": null,
    "background": "former English instructor, now developer",
-   "quote": "CS50 Open courseware was the starting point"
+   "quote": "CS50 Open courseware was the starting point",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33123516",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "33123251",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "33021763",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on problem sets"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS50 and CS50web are project based learning with problem sets at the end of each topic"
+   "quote": "CS50 and CS50web are project based learning with problem sets at the end of each topic",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33021549",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I can recommend CS50"
+   "quote": "I can recommend CS50",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32992402",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32980932",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32957652",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32936760",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32674590",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "strong foundation"
@@ -1553,54 +1551,54 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Harvard's CS50 course is the best place to start (I think much better than MIT 6.0001). The teaching is great"
+   "quote": "Harvard's CS50 course is the best place to start (I think much better than MIT 6.0001). The teaching is great",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32518116",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32430773",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS50X is a great starting point"
+   "quote": "CS50X is a great starting point",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32403323",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "32402116",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32333877",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "beginner friendly"
@@ -1608,12 +1606,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Perhaps Prof. Malan is the rough equivalent of Bob Ross for programming today."
+   "quote": "Perhaps Prof. Malan is the rough equivalent of Bob Ross for programming today.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32328836",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free and open",
     "strong foundation"
@@ -1621,22 +1619,22 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Arguably one the best (and completely free) resources for starting out is CS50"
+   "quote": "Arguably one the best (and completely free) resources for starting out is CS50",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32311186",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32299557",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "broad overview",
     "fun and engaging"
@@ -1644,88 +1642,88 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Usually I say the best introductory programming class is Harvard's CS50"
+   "quote": "Usually I say the best introductory programming class is Harvard's CS50",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32298317",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32116526",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32051572",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32049293",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "music student turned developer",
-   "quote": "I can’t recommend CS50 highly enough. It literally changed my life."
+   "quote": "I can’t recommend CS50 highly enough. It literally changed my life.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32049224",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": "no experience, now at tech company",
-   "quote": "I recommend it to any beginner looking to see what computer science is about."
+   "quote": "I recommend it to any beginner looking to see what computer science is about.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32049188",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": "no experience, now programmer",
-   "quote": "I would highly recommend it for anyone who just wants to see what the whole programming thing is all about."
+   "quote": "I would highly recommend it for anyone who just wants to see what the whole programming thing is all about.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32047001",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "too broad"
    ],
    "hours": null,
    "background": "experienced programmer",
-   "quote": "CS50 is overhyped and, in my humble opinion, not suited to be the first course for serious self learners."
+   "quote": "CS50 is overhyped and, in my humble opinion, not suited to be the first course for serious self learners.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "32046795",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging",
     "broad overview"
@@ -1733,32 +1731,32 @@
    "caveats": [],
    "hours": null,
    "background": "works with new programmers",
-   "quote": "The job of an introductory course is to give an overview of what you'll learn going forward and make you want to learn those things, and by all accounts (even yours) CS50 does that."
+   "quote": "The job of an introductory course is to give an overview of what you'll learn going forward and make you want to learn those things, and by all accounts (even yours) CS50 does that.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32046502",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32045705",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32044884",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "too broad",
@@ -1766,24 +1764,24 @@
    ],
    "hours": null,
    "background": "beginner",
-   "quote": "I honestly don't understand why people keep recommending CS50."
+   "quote": "I honestly don't understand why people keep recommending CS50.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "32044466",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": "entered tech",
-   "quote": "Strongly second CS50."
+   "quote": "Strongly second CS50.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "32043938",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "fun and engaging",
     "free and open"
@@ -1791,12 +1789,12 @@
    "caveats": [],
    "hours": null,
    "background": "self-taught coder",
-   "quote": "It is easily the most engaging course I have ever taken"
+   "quote": "It is easily the most engaging course I have ever taken",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "31745535",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "beginner friendly",
     "broad overview"
@@ -1804,22 +1802,22 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it's the best for complete beginners, including kids."
+   "quote": "it's the best for complete beginners, including kids.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "31546622",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31316328",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "broad overview"
    ],
@@ -1828,24 +1826,24 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "CS50 is an excellent, introductory, survey CS course but it's still a CS course."
+   "quote": "CS50 is an excellent, introductory, survey CS course but it's still a CS course.",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "31315984",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "light on practical skills"
    ],
    "hours": null,
    "background": "non-technical, wanted a website",
-   "quote": "it was seemingly covering everything EXCEPT the stuff non-technical end users are familiar with: websites, apps and games."
+   "quote": "it was seemingly covering everything EXCEPT the stuff non-technical end users are familiar with: websites, apps and games.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "31210977",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "free and open"
@@ -1853,328 +1851,328 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Harvard's CS50x (taken through edX) is absolutely amazing as an intro to computer science."
+   "quote": "Harvard's CS50x (taken through edX) is absolutely amazing as an intro to computer science.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "31210132",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think CS50 (edx) and Nand2Tetris (coursera) would be great courses to start with."
+   "quote": "I think CS50 (edx) and Nand2Tetris (coursera) would be great courses to start with.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "31170933",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Also the CS50 for the very basics to the programming."
+   "quote": "Also the CS50 for the very basics to the programming.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "31109225",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You might also want to check out a YouTube series like cs50 to round out your knowledge."
+   "quote": "You might also want to check out a YouTube series like cs50 to round out your knowledge.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "31054639",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "31051980",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30729373",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The best introduction to programming and CS online is probably CS50x on edx"
+   "quote": "The best introduction to programming and CS online is probably CS50x on edx",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "30657192",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30628950",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30619719",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Introduction to Programming with Python at MIT on edX is a good course. And so is CS50 by David J. Malan."
+   "quote": "Introduction to Programming with Python at MIT on edX is a good course. And so is CS50 by David J. Malan.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "30586553",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "beginner friendly"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Both require no prerequisite knowledge and are very well regarded."
+   "quote": "Both require no prerequisite knowledge and are very well regarded.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "30486254",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "30481520",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "30301124",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30297021",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think the beauty of things like CS50 is the engagement, but also the longer format of it."
+   "quote": "I think the beauty of things like CS50 is the engagement, but also the longer format of it.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "30280927",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "free and open"
    ],
    "caveats": [],
    "hours": null,
    "background": "has a bachelor's degree",
-   "quote": "CS50x and Nand2Tetris are among the best courses I have taken, including the in-person classes I took for my Bachelor's."
+   "quote": "CS50x and Nand2Tetris are among the best courses I have taken, including the in-person classes I took for my Bachelor's.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "30216777",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30207614",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30207455",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30177665",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30137555",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You could take weeks 1-5 of CS50 [1] to learn enough C to get by."
+   "quote": "You could take weeks 1-5 of CS50 [1] to learn enough C to get by.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29939461",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on problem sets"
    ],
    "caveats": [],
    "hours": null,
    "background": "took it in Fall 2012",
-   "quote": "I think the problem sets in CS 50 are effective for teaching problem solving."
+   "quote": "I think the problem sets in CS 50 are effective for teaching problem solving.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29662928",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "broad overview"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think Harvard's CS50 course has got it right"
+   "quote": "I think Harvard's CS50 course has got it right",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29401999",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29285037",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29254035",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "self-taught front end developer",
-   "quote": "I found CS classes (via CS50 and classes for a post-baccalaureate originally) beneficial for getting an introduction to concepts"
+   "quote": "I found CS classes (via CS50 and classes for a post-baccalaureate originally) beneficial for getting an introduction to concepts",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29168261",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "29137582",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "teaches web dev",
-   "quote": "I think a good middleground is the IDE that CS50 has their students use."
+   "quote": "I think a good middleground is the IDE that CS50 has their students use.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "29051998",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "28934214",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "28742214",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it's such a good foundation for future studies in computer science."
+   "quote": "it's such a good foundation for future studies in computer science.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "28636128",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "high production quality",
     "great lecturer"
@@ -2182,80 +2180,80 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Harvard's CS50 is best of class."
+   "quote": "Harvard's CS50 is best of class.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "28302170",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "too fast for beginners"
    ],
    "hours": null,
    "background": null,
-   "quote": "I didn't like how they talk really really fast and edit out all the spaces and cuts."
+   "quote": "I didn't like how they talk really really fast and edit out all the spaces and cuts.",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "27678644",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27674997",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "high production quality"
    ],
    "caveats": [],
    "hours": null,
    "background": "audited on edX",
-   "quote": "I audited a few EdX courses (CS50, Linear Algebra) and generally enjoyed the quality and pace of the courses"
+   "quote": "I audited a few EdX courses (CS50, Linear Algebra) and generally enjoyed the quality and pace of the courses",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "27627885",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging"
    ],
    "caveats": [],
    "hours": null,
    "background": "teacher, new to programming",
-   "quote": "the regular CS50x course was a blast."
+   "quote": "the regular CS50x course was a blast.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "27603759",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think it still provides a strong foundation of CS fundamentals."
+   "quote": "I think it still provides a strong foundation of CS fundamentals.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "27290269",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27284545",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "broad overview",
     "high production quality",
@@ -2266,76 +2264,76 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I think it provides a great overview of programming, has an awesome production value, and really teaches some of the fundamentals"
+   "quote": "I think it provides a great overview of programming, has an awesome production value, and really teaches some of the fundamentals",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "26936534",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "26912658",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free and open"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It's a great (free as in beer) start."
+   "quote": "It's a great (free as in beer) start.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26697291",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "- Take CS50"
+   "quote": "- Take CS50",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26658135",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26490284",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": "product manager turned engineer",
-   "quote": "fell in love with CS/SEng by taking Harvard's CS50 in my free time"
+   "quote": "fell in love with CS/SEng by taking Harvard's CS50 in my free time",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26460857",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS50 by Harvard (on edX) is a pretty engaging and thorough introduction to programming"
+   "quote": "CS50 by Harvard (on edX) is a pretty engaging and thorough introduction to programming",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26420298",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "well structured"
    ],
@@ -2344,52 +2342,52 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "while the course is well-structured, they do start with C, which is better suited for people who really like learning from the \"bottom up\""
+   "quote": "while the course is well-structured, they do start with C, which is better suited for people who really like learning from the \"bottom up\"",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "26420101",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26258904",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I became interested in programming 26 years ago after taking the same class you did. So thanks to David Malan and his forebearer Margo Seltzer for CS50."
+   "quote": "I became interested in programming 26 years ago after taking the same class you did. So thanks to David Malan and his forebearer Margo Seltzer for CS50.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26143525",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "25986481",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "25932696",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "fun and engaging",
     "strong foundation"
@@ -2397,24 +2395,463 @@
    "caveats": [],
    "hours": null,
    "background": "early-career developer",
-   "quote": "CS50 at they very beginning of my career ~2015 that brought me to the fundamentals of CS and all that it can do in a very fun way."
+   "quote": "CS50 at they very beginning of my career ~2015 that brought me to the fundamentals of CS and all that it can do in a very fun way.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "25922374",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "strong foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": "self-taught, career changer",
-   "quote": "CS50 by Harvard is a great place to start regardless of your current skill level"
+   "quote": "CS50 by Harvard is a great place to start regardless of your current skill level",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "25909803",
-   "label": "other",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "7607313",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5311986",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15625017",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16169634",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17021630",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18875821",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1729851",
+   "stance": "reference",
+   "why": "Lists Harvard CS50 among free intro courses being studied.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2653688",
+   "stance": "rec",
+   "why": "Notes CS50 students all build real working final projects.",
+   "liked": [
+    "hands-on problem sets"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "cs50 requires all their students to produce working software from scratch as a final project"
+  },
+  {
+   "id": "3591382",
+   "stance": "rec",
+   "why": "Says watching CS50 first is the best choice for a beginner.",
+   "liked": [
+    "strong foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this decision is the best a beginner can make"
+  },
+  {
+   "id": "4412675",
+   "stance": "rec",
+   "why": "Recommends CS50 for learning C basics and algorithms.",
+   "liked": [
+    "strong foundation",
+    "broad overview"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you want to learn C check out the CS50 from Harvard."
+  },
+  {
+   "id": "5019655",
+   "stance": "mixed",
+   "why": "Great for most students but too much material too fast for some.",
+   "liked": [],
+   "caveats": [
+    "too fast for beginners",
+    "C-first is steep"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I think CS50 is great for the first two-thirds, but completely lacking for the last third."
+  },
+  {
+   "id": "5499777",
+   "stance": "rec",
+   "why": "Finished CS50x easily, got a good foundation and fun projects.",
+   "liked": [
+    "strong foundation",
+    "hands-on problem sets"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "some CS background, rusty",
+   "quote": "This should give you a fairly good foundation in the basic concepts of programming"
+  },
+  {
+   "id": "6717403",
+   "stance": "rec",
+   "why": "Enjoyed CS50x as a recorded campus class with an outstanding teacher.",
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "David Malan is an outstanding teacher"
+  },
+  {
+   "id": "8002448",
+   "stance": "reference",
+   "why": "Mentions CS50 as probable prerequisite of Harvard CS51.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9333720",
+   "stance": "rec",
+   "why": "Points to CS50 on edX for learning C.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "course on edx.org covers C and recommends other good books like Hacker's Delight"
+  },
+  {
+   "id": "9644505",
+   "stance": "reference",
+   "why": "Treats CS50 as the baseline where elementary C is learned.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10026901",
+   "stance": "rec",
+   "why": "Praises CS50 lecture and slide viewing interface.",
+   "liked": [
+    "high production quality"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "has a really nice interface for viewing lecturer and the related slides"
+  },
+  {
+   "id": "11248529",
+   "stance": "rec",
+   "why": "Likes CS50 videos for refreshing algorithms and data structures.",
+   "liked": [
+    "broad overview"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also like the Harvard CS50 videos up on YouTube."
+  },
+  {
+   "id": "12728074",
+   "stance": "rec",
+   "why": "Lists CS50 among favorite YouTube learning channels.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "also CS50"
+  },
+  {
+   "id": "13385845",
+   "stance": "reference",
+   "why": "Mentions watching CS50 as a recent grad.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14282147",
+   "stance": "rec",
+   "why": "Recommends Malan approach: exciting, quick results, very high production values.",
+   "liked": [
+    "fun and engaging",
+    "high production quality"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There's something to be said for David Malan's approach in Harvard's CS50"
+  },
+  {
+   "id": "14629118",
+   "stance": "rec",
+   "why": "Says CS50 makes programming interesting, far better than CS61A.",
+   "liked": [
+    "fun and engaging",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "cs50 makes computer programming look intresting to a lawyer"
+  },
+  {
+   "id": "16746352",
+   "stance": "rec",
+   "why": "Credits CS50x with getting them into programming; finished it.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Got me into programming and part of an exclusive club of MOOCs I've started AND finished."
+  },
+  {
+   "id": "17451895",
+   "stance": "rec",
+   "why": "Wishes they had started with CS50 instead of FreeCodeCamp.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I wish I had originally started learning how to program from cs50 instead of FreeCodeCamp."
+  },
+  {
+   "id": "18000713",
+   "stance": "strong_rec",
+   "why": "Names Malan, teacher of CS50, a favorite teacher.",
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Prof David Malan. Teaches CS50 and CS50x for remote learners through edX."
+  },
+  {
+   "id": "18549241",
+   "stance": "rec",
+   "why": "Holds CS50x up as a benchmark for real computer science.",
+   "liked": [
+    "strong foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "feel a lot more comfortable hiring someone who had completed those courses"
+  },
+  {
+   "id": "19548615",
+   "stance": "strong_rec",
+   "why": "Calls CS50 excellent; the one class to pick.",
+   "liked": [
+    "great lecturer",
+    "great community",
+    "hands-on problem sets"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "self-taught developer",
+   "quote": "This course is EXCELLENT: wonderful lectures, challenging assignments, expansive community"
+  },
+  {
+   "id": "20602955",
+   "stance": "reference",
+   "why": "Likes the CS50 IDE for first concepts, notes lag.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21920372",
+   "stance": "reference",
+   "why": "Points to the Fall 2019 edX edition of CS50.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22406178",
+   "stance": "rec",
+   "why": "Recommends CS50 among courses for a CS degree path.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For a CS oriented degree, I'd definitely recommend the following courses:"
+  },
+  {
+   "id": "23197238",
+   "stance": "rec",
+   "why": "Recommends CS50 and its business edition for non-technical founders.",
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Harvard's CS50 Intro to Computer Science. Available on various platforms like edX and YouTube."
+  },
+  {
+   "id": "23907821",
+   "stance": "mixed",
+   "why": "Malan made CS50 kinder and more beginner-friendly but more superficial.",
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [
+    "too shallow"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Malan's kinder gentler easier more superficial CS50"
+  },
+  {
+   "id": "23906796",
+   "stance": "reference",
+   "why": "Discusses how the New Yorker portrayed CS50 as cool.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23922230",
+   "stance": "rec",
+   "why": "Found CS50 worthwhile while self-studying a DIY degree.",
+   "liked": [
+    "free and open"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd read on HN that CS50[2] was worthwhile and was not disappointed"
+  },
+  {
+   "id": "24416574",
+   "stance": "rec",
+   "why": "Says CS50 is very introductory, suited to total beginners.",
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS50 in particular is very introductory."
+  },
+  {
+   "id": "25272151",
+   "stance": "reference",
+   "why": "Says Roughgarden courses are more advanced than CS50.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25614729",
+   "stance": "rec",
+   "why": "Recommends CS50 as a Python-based way to start coding.",
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I definitely recommend checking out CS50"
+  },
+  {
+   "id": "41460358",
+   "stance": "rec",
+   "why": "Teaches CS50 in high school; its AI is gated to stay educational.",
+   "liked": [
+    "helpful AI tutor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "high school CS50 teacher",
+   "quote": "the Harvard team have incorporated an AI into the CS50 learning process, albeit with helpful 'gates' to keep it educational"
+  },
+  {
+   "id": "42522106",
+   "stance": "reference",
+   "why": "Plans to improve programming via CS50.",
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -2422,5 +2859,6 @@
    "quote": null
   }
  ],
- "notes": "Many comments are bare recommendation-list entries or passing mentions; short list-style endorsements were labeled recommend only when wording was positive, otherwise mention. Comments about CS50P/CS50W/CS50 Games/CS50 AI/Mobile and the duck bot outside the intro course were labeled other; #61/#62 (cloud IDE abstracts setup) are mild warns about one aspect."
+ "notes": "Many comments are bare recommendation-list entries or passing mentions; short list-style endorsements were labeled recommend only when wording was positive, otherwise mention. Comments about CS50P/CS50W/CS50 Games/CS50 AI/Mobile and the duck bot outside the intro course were labeled other; #61/#62 (cloud IDE abstracts setup) are mild warns about one aspect.",
+ "scheme": "v2"
 }

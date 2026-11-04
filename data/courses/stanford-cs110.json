@@ -967,5 +967,15 @@
   "olderVideos": 0,
   "slides": 25,
   "assignments": 6
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Heavy: C++ systems programming assignments",
+  "bestFor": "systems programmers after CS107",
+  "topics": [
+   "Systems & OS",
+   "Networks"
+  ]
  }
 }

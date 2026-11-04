@@ -1,0 +1,11 @@
+{
+ "course": "caltech-cs156",
+ "whyHN": "Commenters praise Abu-Mostafa as a terrific teacher and value the theory and math depth and solid foundations, often rating it deeper than Ng's course.",
+ "level": "Intermediate",
+ "workload": "Moderate: eight problem sets, final exam",
+ "bestFor": "learners wanting theory behind machine learning",
+ "topics": [
+  "Machine Learning",
+  "Math for CS"
+ ]
+}

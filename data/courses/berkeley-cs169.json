@@ -3,7 +3,7 @@
  "code": "CS 169A",
  "name": "Introduction to Software Engineering",
  "school": "University of California, Berkeley",
- "schoolShort": "UCB",
+ "schoolShort": "Berkeley",
  "topic": "Programming & SWE",
  "term": "Fall 2026",
  "termStart": "2026-08-27",
@@ -771,5 +771,14 @@
   "olderVideos": 0,
   "slides": 15,
   "assignments": 12
+ },
+ "card": {
+  "whyHN": "Commenters rate it as a high-return software engineering course covering Rails, BDD and TDD, with good video lectures; the materials are outdated and time-consuming.",
+  "level": "Intermediate",
+  "workload": "Moderate: weekly CHIPS exercises, team project",
+  "bestFor": "learning agile software engineering practice",
+  "topics": [
+   "Programming & SWE"
+  ]
  }
 }

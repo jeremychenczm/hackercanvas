@@ -601,5 +601,15 @@
   "olderVideos": 0,
   "slides": 23,
   "assignments": 1
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: seminar with course project",
+  "bestFor": "getting oriented in LLM agents research",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs"
+  ]
  }
 }

@@ -1,0 +1,11 @@
+{
+ "course": "mit-6172",
+ "whyHN": "Reviewers describe it as a solid foundation in performance engineering and say it is worth working through, with videos available.",
+ "level": "Advanced",
+ "workload": "Heavy: weekly C homework and projects",
+ "bestFor": "engineers optimizing code for speed",
+ "topics": [
+  "Systems & OS",
+  "Programming & SWE"
+ ]
+}

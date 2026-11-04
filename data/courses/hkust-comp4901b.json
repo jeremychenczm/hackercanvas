@@ -699,5 +699,15 @@
   "olderVideos": 0,
   "slides": 23,
   "assignments": 0
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Moderate: unclear assignments, hands-on LLM use",
+  "bestFor": "ML-literate students learning LLM fundamentals",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ]
  }
 }

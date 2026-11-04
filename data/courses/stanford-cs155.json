@@ -709,5 +709,14 @@
   "olderVideos": 0,
   "slides": 17,
   "assignments": 5
+ },
+ "card": {
+  "whyHN": "Commenters recommend it as a great intro to security, singling out its buffer overflow projects and practice assignments.",
+  "level": "Intermediate",
+  "workload": "Moderate: three projects, two homeworks",
+  "bestFor": "engineers new to security",
+  "topics": [
+   "Security"
+  ]
  }
 }

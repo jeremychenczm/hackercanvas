@@ -320,7 +320,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -335,7 +336,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -367,7 +369,8 @@
    "description": null,
    "videoParts": [
     "ag4Ei15CG0c"
-   ]
+   ],
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -382,7 +385,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -397,7 +401,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -412,7 +417,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -427,7 +433,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -442,7 +449,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l10": {
    "num": 10,
@@ -457,7 +465,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l11": {
    "num": 11,
@@ -474,7 +483,8 @@
    "description": null,
    "videoParts": [
     "d0ImA7m4BEg"
-   ]
+   ],
+   "embed": false
   },
   "l12": {
    "num": 12,
@@ -489,7 +499,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l13": {
    "num": 13,
@@ -519,7 +530,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l15": {
    "num": 15,
@@ -534,7 +546,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l16": {
    "num": 16,
@@ -549,7 +562,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l17": {
    "num": 17,
@@ -564,7 +578,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l18": {
    "num": 18,
@@ -594,7 +609,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l20": {
    "num": 20,
@@ -609,7 +625,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l21": {
    "num": 21,
@@ -639,7 +656,8 @@
    "readings": [],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l23": {
    "num": 23,
@@ -744,7 +762,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r02": {
    "num": 2,
@@ -759,7 +778,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r03": {
    "num": 3,
@@ -774,7 +794,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r04": {
    "num": 4,
@@ -789,7 +810,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r05": {
    "num": 5,
@@ -804,7 +826,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r06": {
    "num": 6,
@@ -819,7 +842,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r07": {
    "num": 7,
@@ -834,7 +858,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r08": {
    "num": 8,
@@ -849,7 +874,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r09": {
    "num": 9,
@@ -864,7 +890,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [
@@ -907,5 +934,15 @@
   "olderVideos": 27,
   "slides": 1,
   "assignments": 5
+ },
+ "card": {
+  "whyHN": "Few reviewers, but they praise it as well taught, with a free reader and solid theory behind ML. One finds the statistics shallow.",
+  "level": "Intermediate",
+  "workload": "Moderate: five problem sets plus challenge",
+  "bestFor": "probability with an ML bent for programmers",
+  "topics": [
+   "Math for CS",
+   "Machine Learning"
+  ]
  }
 }

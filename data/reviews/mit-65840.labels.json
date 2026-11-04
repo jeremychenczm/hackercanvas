@@ -3,30 +3,28 @@
  "labels": [
   {
    "id": "49701497",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "classic papers"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "they update the reading list every year, and it's always great"
+   "quote": "they update the reading list every year, and it's always great",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "49417762",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "48908718",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "deep Raft understanding",
     "hands-on labs"
@@ -34,62 +32,62 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I highly recommend doing the labs from 6.824."
+   "quote": "I highly recommend doing the labs from 6.824.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "48431655",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "47985723",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "46401885",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "46394707",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "46144214",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45827049",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "deep Raft understanding",
     "free lecture videos"
@@ -97,12 +95,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The MIT course for Raft (with the lectures on YouTube) was great to learn for me"
+   "quote": "The MIT course for Raft (with the lectures on YouTube) was great to learn for me",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "45813189",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs",
     "free lecture videos"
@@ -110,24 +108,24 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Great course by the way."
+   "quote": "Great course by the way.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "41673293",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "it's quite entertaining so far"
+   "quote": "it's quite entertaining so far",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "40781504",
-   "label": "mixed",
-   "strong": false,
    "liked": [
     "rigorous yet approachable"
    ],
@@ -137,12 +135,12 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "Only [MIT's 6.824 Distributed Systems][2] course came close which I couldn't finish as I was going at it all alone"
+   "quote": "Only [MIT's 6.824 Distributed Systems][2] course came close which I couldn't finish as I was going at it all alone",
+   "stance": "mixed",
+   "why": null
   },
   {
    "id": "40047138",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free lecture videos",
     "hands-on labs"
@@ -150,52 +148,52 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Checkout MIT's 6.824 Distributed System lectures"
+   "quote": "Checkout MIT's 6.824 Distributed System lectures",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "40007044",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39757396",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "39447022",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "39150602",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38990323",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "free course materials",
     "auto-graded tests",
@@ -206,76 +204,76 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "the course is insanely good."
+   "quote": "the course is insanely good.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "38610490",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38487280",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free lecture videos"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If your goal is distributed systems then take it, lectures are all on YouTube"
+   "quote": "If your goal is distributed systems then take it, lectures are all on YouTube",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38172172",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38149700",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "38118907",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Prof. Robert Morris' distributed systems course is amazing"
+   "quote": "Prof. Robert Morris' distributed systems course is amazing",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38111307",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "37925936",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "rigorous yet approachable",
     "free lecture videos",
@@ -284,12 +282,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I worked my way through most of it and it was excellent."
+   "quote": "I worked my way through most of it and it was excellent.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37376093",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "auto-graded tests",
     "hands-on labs"
@@ -299,44 +297,44 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "It is still very challenging to implement everything, especially to get the performance tests to pass."
+   "quote": "It is still very challenging to implement everything, especially to get the performance tests to pass.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "37370746",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37248619",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36522532",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Things like develop a working distributed KV store(MIT 6.824)"
+   "quote": "Things like develop a working distributed KV store(MIT 6.824)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36074196",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "deep Raft understanding",
     "hands-on labs"
@@ -346,142 +344,142 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "I highly recommend MIT open courseware 6.824. Incredibly valuable for learning distributed systems"
+   "quote": "I highly recommend MIT open courseware 6.824. Incredibly valuable for learning distributed systems",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "36071869",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35543400",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35540782",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35500682",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "35254600",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34592214",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34592173",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34181283",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "34180773",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34180559",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "34180273",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32499595",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32237062",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "32126068",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "classic papers",
     "real-world relevance"
@@ -489,118 +487,118 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It's a great survey of the basic principles and I've already found it useful"
+   "quote": "It's a great survey of the basic principles and I've already found it useful",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "31227143",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "free lecture videos"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I love this course, 6.824, this playlist [0] is a pleasure to watch."
+   "quote": "I love this course, 6.824, this playlist [0] is a pleasure to watch.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "31214650",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30619736",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "30355027",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "30094415",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "enjoying the hands on approach a lot"
+   "quote": "enjoying the hands on approach a lot",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "30072308",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29887868",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "very challenging labs"
    ],
    "hours": null,
    "background": null,
-   "quote": "when it switched to raft and good lord that seemed to be a worse for them"
+   "quote": "when it switched to raft and good lord that seemed to be a worse for them",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "29859808",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "29830996",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "29794661",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "28829208",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free course materials",
     "great lecturer"
@@ -608,72 +606,72 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "personally, I recommend both of the forementioned classes taught by Robert Morris"
+   "quote": "personally, I recommend both of the forementioned classes taught by Robert Morris",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "28442625",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "28365276",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27841095",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27695457",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "27393612",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27390096",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "27389804",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "real-world relevance",
     "free lecture videos"
@@ -681,12 +679,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I enjoyed these"
+   "quote": "I enjoyed these",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26992474",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free course materials",
     "auto-graded tests",
@@ -695,108 +693,108 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "completely open and available online, and it includes video lectures, notes, readings, and programming assignments"
+   "quote": "completely open and available online, and it includes video lectures, notes, readings, and programming assignments",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "26539998",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26309282",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "26217583",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "26099910",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Highly recommend."
+   "quote": "Highly recommend.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22788471",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "You might like going through the Raft lab in MIT's distributed systems course"
+   "quote": "You might like going through the Raft lab in MIT's distributed systems course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22313453",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free lecture videos"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "there are plenty of high quality free courses"
+   "quote": "there are plenty of high quality free courses",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "18425137",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "10705877",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "MIT distributed systems course is pretty good IMO."
+   "quote": "MIT distributed systems course is pretty good IMO.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9237302",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "9236891",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "auto-graded tests",
     "hands-on labs"
@@ -804,62 +802,62 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "There's a nice distributed system class at MIT"
+   "quote": "There's a nice distributed system class at MIT",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9039795",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "8792214",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8792159",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8754575",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8159088",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7829149",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer",
     "free course materials"
@@ -867,90 +865,90 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "This Prof is awesome."
+   "quote": "This Prof is awesome.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7828799",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I really enjoyed doing them and found Go to be a great language for the task."
+   "quote": "I really enjoyed doing them and found Go to be a great language for the task.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7701063",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "7612839",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "free course materials"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Reading something like the course notes for http://pdos.csail.mit.edu/6.824-2013/ is useful."
+   "quote": "Reading something like the course notes for http://pdos.csail.mit.edu/6.824-2013/ is useful.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7602696",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "7602457",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Do each lab."
+   "quote": "Do each lab.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7487914",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "6649358",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "hands-on labs"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Start with lab 1 and work your way up through lab 4."
+   "quote": "Start with lab 1 and work your way up through lab 4.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "6402466",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "hands-on labs",
     "free lecture videos"
@@ -958,96 +956,118 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I recommend strongly MIT's Distributed Systems course, both for the lectures and the labs."
+   "quote": "I recommend strongly MIT's Distributed Systems course, both for the lectures and the labs.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "5926385",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5926362",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5193389",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5193017",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5059351",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "classic papers"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "covers a lot of great stuff"
+   "quote": "covers a lot of great stuff",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "5059345",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "classic papers"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "goes through a lot of great stuff"
+   "quote": "goes through a lot of great stuff",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2594084",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Here is a nice course by rtm"
+   "quote": "Here is a nice course by rtm",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "603138",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "346990",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "323875",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "5397286",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -1055,9 +1075,222 @@
    "quote": null
   },
   {
-   "id": "323875",
-   "label": "other",
-   "strong": false,
+   "id": "9355778",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10124587",
+   "stance": "rec",
+   "why": "Recommends the course pseudocode as the best way to understand Paxos.",
+   "liked": [
+    "clear Paxos pseudocode"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend that anyone interesting in learning Paxos study this pseudo code from MIT's distributed systems class"
+  },
+  {
+   "id": "10572923",
+   "stance": "rec",
+   "why": "Says all course materials are open, so you can self-study with YouTube lectures.",
+   "liked": [
+    "free course materials",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The mit website pretty much has all the information open, which you can use to go through this course at your own pace."
+  },
+  {
+   "id": "12320260",
+   "stance": "rec",
+   "why": "Learned by doing the online labs; tests catch tricky edge cases.",
+   "liked": [
+    "hands-on labs",
+    "auto-graded tests"
+   ],
+   "caveats": [
+    "frustrating edge cases"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "There are many tricky edge cases, so having an automated test suite is seriously helpful."
+  },
+  {
+   "id": "14101012",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14421878",
+   "stance": "rec",
+   "why": "Highly recommends the course for its papers, lecture notes, FAQs and assignments.",
+   "liked": [
+    "classic papers",
+    "hands-on labs"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've been going through this distributed systems course and I highly recommend it"
+  },
+  {
+   "id": "14727928",
+   "stance": "rec",
+   "why": "Points to the lecture notes and Raft coding labs.",
+   "liked": [
+    "hands-on labs"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Check out MIT 6.824 which contains lecture notes and coding labs on Raft."
+  },
+  {
+   "id": "17685179",
+   "stance": "rec",
+   "why": "Recommends the course and its website resources for learning distributed systems.",
+   "liked": [
+    "free course materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd also recommend MIT 6.824 distributed system course"
+  },
+  {
+   "id": "19397459",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20162336",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22289410",
+   "stance": "reference",
+   "why": "Notes this semester offers publicly available, authorized lecture recordings.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22749121",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22789423",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23523014",
+   "stance": "strong_rec",
+   "why": "Calls the MIT distributed systems course fantastic, with great labs.",
+   "liked": [
+    "hands-on labs"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the Distributed system course at MIT is fantastic. The labs are also great way to get your hands dirty"
+  },
+  {
+   "id": "23592336",
+   "stance": "rec",
+   "why": "Wishes they had learned this material earlier in their career.",
+   "liked": [
+    "real-world relevance"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I really wish I learnt this before I needed it"
+  },
+  {
+   "id": "23724019",
+   "stance": "reference",
+   "why": "Lists 6.824 as next on their learning list.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24163773",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25271750",
+   "stance": "rec",
+   "why": "Lists it among the best advanced CS courses online.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.824 Distributed Systems also on Youtube"
+  },
+  {
+   "id": "25272591",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27496522",
+   "stance": "other",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -1065,5 +1298,6 @@
    "quote": null
   }
  ],
- "notes": "Item 6 (AbbeFaria) calls 6.824 the OS course, actually 6.828, so labelled other; item 50 (warn) is a weak second-hand negative about the Raft switch; many comments are bare link recommendations in lists (mention). Comments 4/47 etc. only link course-hosted papers (other)."
+ "notes": "Item 6 (AbbeFaria) calls 6.824 the OS course, actually 6.828, so labelled other; item 50 (warn) is a weak second-hand negative about the Raft switch; many comments are bare link recommendations in lists (mention). Comments 4/47 etc. only link course-hosted papers (other).",
+ "scheme": "v2"
 }

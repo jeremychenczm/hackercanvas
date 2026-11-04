@@ -1,0 +1,11 @@
+{
+ "course": "harvard-cs50x",
+ "whyHN": "Commenters call it the standard beginner entry point: a charismatic lecturer, free materials and a broad, solid foundation. Some say it is light on practical tooling and fast for true beginners.",
+ "level": "Intro",
+ "workload": "Moderate: weekly problem sets plus final project",
+ "bestFor": "complete beginners wanting a broad start",
+ "topics": [
+  "Intro CS",
+  "Programming & SWE"
+ ]
+}

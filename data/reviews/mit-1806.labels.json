@@ -3,270 +3,268 @@
  "labels": [
   {
    "id": "48877550",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Best resource available"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the Strang/MIT course is the best resource anywhere that I know"
+   "quote": "the Strang/MIT course is the best resource anywhere that I know",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "47883744",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "46488214",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45800657",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "44904508",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Free video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "would be a pretty killer combination"
+   "quote": "would be a pretty killer combination",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "43454445",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "41194702",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40332527",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "40083886",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "+1 for Gilbert Strang’s linear algebra textbookcourse."
+   "quote": "+1 for Gilbert Strang’s linear algebra textbookcourse.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "38563889",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "38061485",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "37372316",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "37335160",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Best resource available"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "One of the best linear algebra courses that you’ll ever find."
+   "quote": "One of the best linear algebra courses that you’ll ever find.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "36674991",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "36587001",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "36171956",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "35947081",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "35538842",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "very good because (1) he’s an incredible teacher, and (2) linear algebra is beautiful"
+   "quote": "very good because (1) he’s an incredible teacher, and (2) linear algebra is beautiful",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "34646121",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Clear and accessible"
    ],
    "caveats": [],
    "hours": null,
    "background": "Never took linear algebra",
-   "quote": "I've watched the first three or four lectures in this sequence and so far it seems accessible enough"
+   "quote": "I've watched the first three or four lectures in this sequence and so far it seems accessible enough",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "33224292",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Don't read books, take classes instead - Khan Academy, MIT 18.01, 18.02, 18.06"
+   "quote": "Don't read books, take classes instead - Khan Academy, MIT 18.01, 18.02, 18.06",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "32685304",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "31550208",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Good ML foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "If you are into ML do Gilbert Strang Linear Algebra. It will develop you so much that it can’t be understated."
+   "quote": "If you are into ML do Gilbert Strang Linear Algebra. It will develop you so much that it can’t be understated.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "31424495",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "31375310",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "30877560",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "28715192",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Great teacher",
     "Builds intuition"
@@ -274,96 +272,96 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "after watching all the Prof. Strang's 18.06 classes in MIT OpenCourseWare, now I have much clear view of this area"
+   "quote": "after watching all the Prof. Strang's 18.06 classes in MIT OpenCourseWare, now I have much clear view of this area",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "28704655",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "28481320",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Free video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": "Switched to data science",
-   "quote": "MIT Opencourseware has Single Variable Calculus (18.01), Multivariable Calculus (18.02) and Linear Algebra (18.06). That's plenty of material to get started with."
+   "quote": "MIT Opencourseware has Single Variable Calculus (18.01), Multivariable Calculus (18.02) and Linear Algebra (18.06). That's plenty of material to get started with.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "25866588",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The lectures and the textbook for the course are a default recommendation."
+   "quote": "The lectures and the textbook for the course are a default recommendation.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "25371547",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Free video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "All four of these are available online for free (course names: MIT 18.01, 18.02, 18.06, Harvard Stat110)."
+   "quote": "All four of these are available online for free (course names: MIT 18.01, 18.02, 18.06, Harvard Stat110).",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "24819085",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "24096827",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23907760",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "23396421",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "23266463",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Clear and accessible",
     "Practical"
@@ -371,12 +369,12 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It is clear, concise, and practical."
+   "quote": "It is clear, concise, and practical.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "23151087",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Builds intuition",
     "Lasting value"
@@ -386,376 +384,376 @@
    ],
    "hours": null,
    "background": "Took it in high school",
-   "quote": "Gilbert Strang's linear algebra course blew my mind back in high school, and I still use insights from it every day."
+   "quote": "Gilbert Strang's linear algebra course blew my mind back in high school, and I still use insights from it every day.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "23066660",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "22680734",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22675704",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Essential foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "make sure they know all the contents from here"
+   "quote": "make sure they know all the contents from here",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22389992",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22383938",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "22155256",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Free video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Highly recommended."
+   "quote": "Highly recommended.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "22020127",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "22020028",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "22019713",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21544005",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "21487869",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "21350111",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Clear and accessible"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "one I found great was MIT Professor Gilbert Strang's Linear Algebra course -- his videos are easy to follow, stimulating and clear."
+   "quote": "one I found great was MIT Professor Gilbert Strang's Linear Algebra course -- his videos are easy to follow, stimulating and clear.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "21167246",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "20767781",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "20544018",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "20043740",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19939877",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": "Relearning after twenty years",
-   "quote": "Strang is an excellent lecturer - his videos for 18.06 (Linear Algebra) were instrumental for me in relearning the subject matter more than twenty years after I last studied it."
+   "quote": "Strang is an excellent lecturer - his videos for 18.06 (Linear Algebra) were instrumental for me in relearning the subject matter more than twenty years after I last studied it.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "19814430",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19813735",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Great teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "So grateful something mentioned this man. Strang is just amazing."
+   "quote": "So grateful something mentioned this man. Strang is just amazing.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "19813700",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19734002",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19453628",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19309977",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19269577",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19260165",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19176596",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "are awesome. What a great teacher."
+   "quote": "are awesome. What a great teacher.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "19164894",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "19074029",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "19068764",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "18717779",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "18051942",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18050150",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Best resource available"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "18.06 is my all time favorite online course"
+   "quote": "18.06 is my all time favorite online course",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "17944513",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17724888",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17668737",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17666767",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Great teacher",
     "Builds intuition"
@@ -763,536 +761,536 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "He's an amazing teacher and conveys a lot of intuition + makes even complicated ideas look straightforward."
+   "quote": "He's an amazing teacher and conveys a lot of intuition + makes even complicated ideas look straightforward.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "17520162",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "For linear algebra, try \"MIT 18.06\", which is Gilbert Strang's MIT course."
+   "quote": "For linear algebra, try \"MIT 18.06\", which is Gilbert Strang's MIT course.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "17449034",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17427534",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "17311275",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "16746108",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16608816",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "15689652",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14501644",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "14240190",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13800731",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13800717",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Clear and accessible"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "His intro materials to all things applied math are incredibly accessible."
+   "quote": "His intro materials to all things applied math are incredibly accessible.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13800568",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13621679",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Builds intuition"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I'd also heartily recommend Gilbert Strang's Linear Algebra video lectures (OCW MIT)."
+   "quote": "I'd also heartily recommend Gilbert Strang's Linear Algebra video lectures (OCW MIT).",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13399553",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "High-quality material"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Material is of superior quality."
+   "quote": "Material is of superior quality.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "13248803",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Cleared up confusion"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I took MIT's free online course on linear algebra (OCW 18.06)"
+   "quote": "I took MIT's free online course on linear algebra (OCW 18.06)",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13190243",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "12522567",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "High-quality material"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The 18.06 class on OCW by Professor Strang is really awesome in particular."
+   "quote": "The 18.06 class on OCW by Professor Strang is really awesome in particular.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "12506896",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11928991",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Clear and accessible"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Gilbert Strang's Linear Algebra on the otherhand I watched consistently at 2x."
+   "quote": "Gilbert Strang's Linear Algebra on the otherhand I watched consistently at 2x.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "11295179",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "High-quality material"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "for the content and the delivery"
+   "quote": "for the content and the delivery",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "10647796",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Best resource available"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Dr. Strang's linear algebra course is absolutely amazing"
+   "quote": "Dr. Strang's linear algebra course is absolutely amazing",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "10518949",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10478220",
-   "label": "recommend",
-   "strong": true,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I can highly recommend Gilbert Strang's Linear Algebra course"
+   "quote": "I can highly recommend Gilbert Strang's Linear Algebra course",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "10292961",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "9374214",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I can definitely recommend the video lectures from MIT's linear algebra course by Prof Gilbert Strang"
+   "quote": "I can definitely recommend the video lectures from MIT's linear algebra course by Prof Gilbert Strang",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9312107",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Essential foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "They are definitely worth a look as a strong foundation in Linear Algebra never hurt anyone."
+   "quote": "They are definitely worth a look as a strong foundation in Linear Algebra never hurt anyone.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "9193086",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Free video lectures"
    ],
    "caveats": [],
    "hours": null,
    "background": "College linear algebra student",
-   "quote": "This OCW was my lifeline during my college Linear Algebra course. Learned almost all the course material from 18.06 videos."
+   "quote": "This OCW was my lifeline during my college Linear Algebra course. Learned almost all the course material from 18.06 videos.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "9191950",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Great teacher"
    ],
    "caveats": [],
    "hours": null,
    "background": "Took 18.06 from Strang",
-   "quote": "I will agree that he was a very good teacher."
+   "quote": "I will agree that he was a very good teacher.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8862860",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "full recorded videos of a highly-regarded teacher and course"
+   "quote": "full recorded videos of a highly-regarded teacher and course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "8060016",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6885004",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6884243",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5709413",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "5017099",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "His lectures are great too."
+   "quote": "His lectures are great too.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4702248",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4555012",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4214744",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "High-quality material"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "There is a number of really quite good applied maths courses on youtube"
+   "quote": "There is a number of really quite good applied maths courses on youtube",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4210708",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "2994431",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2994424",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2993521",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2992134",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "High-quality material"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "the lectures are first rate"
+   "quote": "the lectures are first rate",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "2992652",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2891378",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Good ML foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "found Gilbert Strang's linear algebra [2] movies super useful as background"
+   "quote": "found Gilbert Strang's linear algebra [2] movies super useful as background",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2646280",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Good ML foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "First, finish lectures by Professor Gilbert Strang."
+   "quote": "First, finish lectures by Professor Gilbert Strang.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2645703",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Good ML foundation"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Start with the MIT linear algebra course (18.06) by Gilbert Strang"
+   "quote": "Start with the MIT linear algebra course (18.06) by Gilbert Strang",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2204967",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "2102686",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "1862448",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Builds intuition"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "After watching his explanations I got all of it and actually understood things at a much higher level. It was a sweet revelation"
+   "quote": "After watching his explanations I got all of it and actually understood things at a much higher level. It was a sweet revelation",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "999850",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Builds intuition"
    ],
@@ -1301,68 +1299,597 @@
    ],
    "hours": null,
    "background": null,
-   "quote": "it gives you a great intuitive feel for linear algebra"
+   "quote": "it gives you a great intuitive feel for linear algebra",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "921670",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "665079",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "351570",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "297321",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I enjoyed Gilbert Strang's Linear Algebra from course from MIT as a nice brush-up"
+   "quote": "I enjoyed Gilbert Strang's Linear Algebra from course from MIT as a nice brush-up",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "104175",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "87513",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "1066730",
+   "liked": [
+    "Builds intuition"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend you watch one of his videos online on this particular topic.",
+   "stance": "rec",
+   "why": "Recommends Strang video on SVD and the four subspaces."
+  },
+  {
+   "id": "2060420",
+   "liked": [
+    "High-quality material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Gilbert Strang of MIT has a series of 35 excellent lectures on Linear Algebra",
+   "stance": "rec",
+   "why": "Points to Strang MIT lecture series as excellent linear algebra."
+  },
+  {
+   "id": "3143032",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "4784257",
+   "liked": [
+    "Builds intuition",
+    "Good ML foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "These lectures are fantastic by the way",
+   "stance": "rec",
+   "why": "Strang lectures finally gave real understanding of linear algebra; calls them fantastic."
+  },
+  {
+   "id": "5689120",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "6729090",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "With a basic course in linear algebra (such as Gilbert Strang's on MIT OpenCourseWare)",
+   "stance": "rec",
+   "why": "Suggests Strang OCW course as the way to learn linear algebra prerequisites."
+  },
+  {
+   "id": "6884184",
+   "liked": [
+    "Clear and accessible",
+    "Best resource available"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I haven't come across a better support to start with Linear Algebra.",
+   "stance": "strong_rec",
+   "why": "Calls Strang videos amazing, easy, and the best start for linear algebra."
+  },
+  {
+   "id": "9055277",
+   "liked": [
+    "Essential foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I watched Gilbert Strang's video lectures on linear algebra (the MIT freshman course) for preparation for my PhD qualifier exam",
+   "stance": "rec",
+   "why": "Watched Strang lectures for PhD qualifier; every topic proved relevant."
+  },
+  {
+   "id": "9190107",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Mentions Strang lectures in passing among linear algebra options."
+  },
+  {
+   "id": "10433815",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "12001254",
+   "liked": [
+    "Builds intuition"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I have worked a bit with Strang and I love the intiution that his lectures provide",
+   "stance": "rec",
+   "why": "Loves the intuition from Strang lectures, though did not finish course."
+  },
+  {
+   "id": "12474298",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For Linear Algebra check Gilbert Strang's course on MIT OCW",
+   "stance": "rec",
+   "why": "Recommends Strang OCW course for linear algebra in ML study plan."
+  },
+  {
+   "id": "12545907",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "13037190",
+   "liked": [
+    "Builds intuition"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "See the very first video in Strang's MIT Linear Algebra course on YouTube.",
+   "stance": "rec",
+   "why": "Points to first Strang video for two views of matrix multiplication."
+  },
+  {
+   "id": "13783156",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Considering Strang course on OCW to brush up on linear algebra."
+  },
+  {
+   "id": "13905796",
+   "liked": [
+    "Builds intuition"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Since then i have seen the Strang videos again and again. Beginning to end.",
+   "stance": "strong_rec",
+   "why": "Rewatched Strang videos and read the book start to finish, a delight."
+  },
+  {
+   "id": "14344393",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "17929391",
+   "liked": [
+    "Good ML foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would pair with Gilbert Strang MIT open courseware and Khan Academy.",
+   "stance": "rec",
+   "why": "Pair Strang OCW with 3Blue1Brown and Khan for a very useful class."
+  },
+  {
+   "id": "18685093",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Notes Strang as advisor and teaching style model; no view on course."
+  },
+  {
+   "id": "18870350",
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "What an amazing teacher.",
+   "stance": "rec",
+   "why": "Reviewing Strang basic course after a decade; calls him amazing teacher."
+  },
+  {
+   "id": "18940098",
+   "liked": [
+    "High-quality material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the Gilbert Strang lectures on Youtube are very highly regarded",
+   "stance": "rec",
+   "why": "Says Strang YouTube lectures are very highly regarded for linear algebra."
+  },
+  {
+   "id": "19164898",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Gilbert Strang / MIT OCW video lectures",
+   "stance": "rec",
+   "why": "Lists Strang MIT OCW video lectures as linear algebra resource."
+  },
+  {
+   "id": "19816181",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Did first third of Strang course while studying math; online courses mixed bag."
+  },
+  {
+   "id": "20570599",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Strang's linear alg course on OCW is a good one",
+   "stance": "rec",
+   "why": "Says Strang OCW linear algebra course is a good one to audit."
+  },
+  {
+   "id": "22102287",
+   "liked": [
+    "Clear and accessible"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Gilbert Strang's course on OCW has made introductory linear algebra quite accessible.",
+   "stance": "rec",
+   "why": "Says Strang OCW course made introductory linear algebra quite accessible."
+  },
+  {
+   "id": "22388737",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Asks why Strang videos remain online when Berkeley removed its lectures."
+  },
+  {
+   "id": "22941356",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Notes Strang YouTube lectures share a hands-on, operational teaching style."
+  },
+  {
+   "id": "23151646",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "25061038",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "26708133",
+   "liked": [],
+   "caveats": [
+    "Not that accessible"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I always thought Strang was overhyped. I watched his lectures and bought his book and I never felt this is the most accessible way of teaching LA.",
+   "stance": "critical",
+   "why": "Finds Strang lectures and book overhyped, not the most accessible teaching."
+  },
+  {
+   "id": "27995195",
+   "liked": [
+    "Clear and accessible",
+    "Cleared up confusion"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Gilbert Strang's MIT Open Courseware series to the rescue.",
+   "stance": "rec",
+   "why": "Strang OCW series rescued understanding; approachable and entertaining."
+  },
+  {
+   "id": "31330909",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Linear Algebra: Gilbert Strang's book + MIT OCW video series.",
+   "stance": "rec",
+   "why": "Lists Strang book plus OCW videos as linear algebra pick."
+  },
+  {
+   "id": "31708248",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "other",
+   "why": null
+  },
+  {
+   "id": "33595422",
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "luckily professor Strang had these lectures up online even back then",
+   "stance": "rec",
+   "why": "Strang online lectures saved them during a messy linear algebra class."
+  },
+  {
+   "id": "35695084",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "3Blue1Brown & Gilbert Strang for Linear Algebra",
+   "stance": "rec",
+   "why": "Names 3Blue1Brown and Strang as better than college linear algebra classes."
+  },
+  {
+   "id": "36038929",
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Strang's OCW lectures on linear algebra are excellent.",
+   "stance": "rec",
+   "why": "Calls Strang OCW linear algebra lectures excellent."
+  },
+  {
+   "id": "36044259",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Notes 2023 Strang final course version will be uploaded to OCW."
+  },
+  {
+   "id": "36170830",
+   "liked": [
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "i aced linear algebra even though i didn't attend many classes because i always watched strang's lectures.",
+   "stance": "rec",
+   "why": "Aced linear algebra by watching Strang lectures instead of attending."
+  },
+  {
+   "id": "36172776",
+   "liked": [
+    "Cleared up confusion"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Fortunately I discovered Gilbert Strang's book and OCW lectures, which gave me the motivation to continue.",
+   "stance": "rec",
+   "why": "Strang book and OCW lectures motivated them after a poor local course."
+  },
+  {
+   "id": "38061420",
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I love his lectures :)",
+   "stance": "rec",
+   "why": "Loves Strang lectures; asks about his books."
+  },
+  {
+   "id": "38065036",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Links Strang course among longer linear algebra courses."
+  },
+  {
+   "id": "39069036",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Cites watching Strang linear algebra course several times as self-study example."
+  },
+  {
+   "id": "40864850",
+   "liked": [
+    "Great teacher",
+    "Free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "he can be the best linear algebra teacher in perpetuity.",
+   "stance": "strong_rec",
+   "why": "Calls Strang best linear algebra teacher, with all lectures on OCW."
+  },
+  {
+   "id": "43450352",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Found Strang on OCW while self-learning after Calculus I."
+  },
+  {
+   "id": "45507888",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Praises article for shoutout to Strang lectures; no view on them."
+  },
+  {
+   "id": "45802969",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Author says he learned linear algebra through Strang videos and textbook."
+  },
+  {
+   "id": "49328693",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": "Notes Strang book has companion videos on MIT OCW."
   }
  ],
- "notes": "Most matches are other: OpenWrt, Docker and other 18.06 version numbers, prices and percentages. 18.065 and 18.700 comments are other or mention. Comments about only Strang textbooks or essays are mention. Comment 45 (puts me to sleep) is mention because it appears to judge the book only."
+ "notes": "Most matches are other: OpenWrt, Docker and other 18.06 version numbers, prices and percentages. 18.065 and 18.700 comments are other or mention. Comments about only Strang textbooks or essays are mention. Comment 45 (puts me to sleep) is mention because it appears to judge the book only.",
+ "scheme": "v2"
 }

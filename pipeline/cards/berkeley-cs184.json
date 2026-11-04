@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-cs184",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Heavy: graphics homeworks with checkpoints",
+ "bestFor": "learning rendering and graphics fundamentals",
+ "topics": [
+  "Graphics",
+  "Math for CS"
+ ]
+}

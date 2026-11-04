@@ -29,7 +29,7 @@
   "MIT 6.00",
   "6.100L"
  ],
- "hnMatch": "\\b6\\.0001\\b|\\b6\\.00\\b|6\\.100[al]",
+ "hnMatch": "\\b6\\.0001\\b|\\b6\\.100[al]\\b|\\b6\\.00(\\.1x|\\.2x|sc)?\\b(?=.{0,60}\\b(mit|python|course|class|intro|ocw|edx|lectures?|guttag)\\b)|\\bmit\\b.{0,20}\\b6\\.00\\b",
  "video": {
   "status": "latest",
   "term": null,
@@ -182,7 +182,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -202,7 +203,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -222,7 +224,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -242,7 +245,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -262,7 +266,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -282,7 +287,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -302,7 +308,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -322,7 +329,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -342,7 +350,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -362,7 +371,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l11": {
    "num": 11,
@@ -382,7 +392,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -402,7 +413,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -451,5 +463,14 @@
   "olderVideos": 0,
   "slides": 12,
   "assignments": 6
+ },
+ "card": {
+  "whyHN": "Recommended as a quality first programming course that teaches algorithmic thinking, though some prefer CS50 and say the assignments are dated.",
+  "level": "Intro",
+  "workload": "Moderate: six Python problem sets",
+  "bestFor": "true beginners learning Python and computation",
+  "topics": [
+   "Intro CS"
+  ]
  }
 }

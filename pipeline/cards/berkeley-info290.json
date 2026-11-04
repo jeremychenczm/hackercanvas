@@ -1,0 +1,11 @@
+{
+ "course": "berkeley-info290",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: two programming assignments, team project",
+ "bestFor": "grad students learning how LLMs work",
+ "topics": [
+  "NLP & LLMs",
+  "AI Agents"
+ ]
+}

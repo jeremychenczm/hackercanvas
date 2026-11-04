@@ -561,7 +561,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l02": {
    "num": 2,
@@ -580,7 +581,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l03": {
    "num": 3,
@@ -605,7 +607,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l04": {
    "num": 4,
@@ -634,7 +637,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l05": {
    "num": 5,
@@ -663,7 +667,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l06": {
    "num": 6,
@@ -692,7 +697,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l07": {
    "num": 7,
@@ -721,7 +727,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l08": {
    "num": 8,
@@ -750,7 +757,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -779,7 +787,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l10": {
    "num": 10,
@@ -828,7 +837,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l12": {
    "num": 12,
@@ -853,7 +863,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l13": {
    "num": 13,
@@ -886,7 +897,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l14": {
    "num": 14,
@@ -923,7 +935,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l15": {
    "num": 15,
@@ -964,7 +977,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l16": {
    "num": 16,
@@ -989,7 +1003,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l17": {
    "num": 17,
@@ -1014,7 +1029,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l18": {
    "num": 18,
@@ -1043,7 +1059,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l19": {
    "num": 19,
@@ -1072,7 +1089,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l20": {
    "num": 20,
@@ -1101,7 +1119,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l21": {
    "num": 21,
@@ -1134,7 +1153,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l22": {
    "num": 22,
@@ -1163,7 +1183,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l23": {
    "num": 23,
@@ -1196,7 +1217,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l24": {
    "num": 24,
@@ -1225,7 +1247,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l25": {
    "num": 25,
@@ -1250,7 +1273,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l26": {
    "num": 26,
@@ -1300,7 +1324,8 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l28": {
    "num": 28,
@@ -1339,7 +1364,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l30": {
    "num": 30,
@@ -1362,7 +1388,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l31": {
    "num": 31,
@@ -1381,7 +1408,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l32": {
    "num": 32,
@@ -1400,7 +1428,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l33": {
    "num": 33,
@@ -1423,7 +1452,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l34": {
    "num": 34,
@@ -1446,7 +1476,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l35": {
    "num": 35,
@@ -1492,7 +1523,8 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l37": {
    "num": 37,
@@ -1506,7 +1538,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "l38": {
    "num": 38,
@@ -1520,7 +1553,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r01": {
    "num": 1,
@@ -1534,7 +1568,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r02": {
    "num": 2,
@@ -1548,7 +1583,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r03": {
    "num": 3,
@@ -1562,7 +1598,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r04": {
    "num": 4,
@@ -1576,7 +1613,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r05": {
    "num": 5,
@@ -1590,7 +1628,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r06": {
    "num": 6,
@@ -1604,7 +1643,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   },
   "r07": {
    "num": 7,
@@ -1618,7 +1658,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": true
   }
  },
  "assignments": [
@@ -1781,5 +1822,15 @@
   "olderVideos": 41,
   "slides": 28,
   "assignments": 25
+ },
+ "card": {
+  "whyHN": "Commenters describe it as a well-put-together beginner intro taught in a modern computational, simulation-based style; caveats are that it uses a simplified table tool and may feel like enough on its own.",
+  "level": "Intro",
+  "workload": "Moderate: weekly labs, homeworks, three projects",
+  "bestFor": "beginners new to programming and statistics",
+  "topics": [
+   "Data Science",
+   "Intro CS"
+  ]
  }
 }

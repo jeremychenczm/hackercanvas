@@ -7,27 +7,25 @@
  "topic": "NLP & LLMs",
  "term": "Spring 2026",
  "termStart": "2026-01-13",
- "firstOffered": "Fall 2023",
- "firstOfferedYear": 2023,
- "firstOfferedMonth": 9,
+ "firstOffered": "Spring 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 1,
  "instructors": [
   "Fernando Diaz",
   "Daphne Ippolito"
  ],
  "language": "Python",
  "prerequisites": null,
- "formerly": "11-667",
+ "formerly": null,
  "officialUrl": "https://cmu-llms.org/",
  "sourceUrl": "https://cmu-llms.org/schedule/",
  "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
  "summary": "A graduate course on applying core LLM technology to practical, academic and exploratory applications. Lectures cover prompting, finetuning, retrieval, agents, evaluation, safety, and applications beyond text; students complete three assignments and a final project.",
  "hnAliases": [
   "11-766",
-  "11-667",
-  "CMU LLM Applications",
-  "cmu-llms"
+  "CMU LLM Applications"
  ],
- "hnMatch": "\b11-?(766|667)\b|cmu-llms",
+ "hnMatch": "\\b11-?766\\b",
  "video": {
   "status": "none",
   "term": null,
@@ -725,5 +723,15 @@
   "olderVideos": 0,
   "slides": 25,
   "assignments": 4
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: three assignments and final project",
+  "bestFor": "NLP grad students building LLM applications",
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents"
+  ]
  }
 }

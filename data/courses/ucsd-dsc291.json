@@ -807,5 +807,15 @@
   "olderVideos": 0,
   "slides": 20,
   "assignments": 3
+ },
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: three programming assignments",
+  "bestFor": "engineers learning ML systems internals",
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ]
  }
 }

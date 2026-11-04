@@ -1,34 +1,41 @@
 {
  "course": "mit-6041",
- "generated": "2026-11-03",
- "scanned": 8,
- "score": 0.8571,
- "grade": "B",
+ "generated": "2026-11-04",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
  "counts": {
-  "people": 5,
-  "recommend": 5,
+  "mentions": 54,
+  "mentionPeople": 49,
+  "mentionMonths": 45,
+  "labeled": 49,
+  "people": 9,
+  "reviewMonths": 9,
+  "strong_rec": 2,
+  "rec": 7,
   "mixed": 0,
-  "warn": 0,
-  "strong": 1,
-  "reviews": 5,
-  "mention": 3,
-  "other": 0
+  "critical": 0,
+  "joke": 0,
+  "reference": 2
  },
+ "hnScore": 10.0,
+ "recMonths": 9,
+ "strongMonths": 2,
+ "score": 0.9091,
+ "grade": "A-",
  "liked": [
   {
    "phrase": "free video lectures",
-   "count": 2
+   "count": 5
   },
   {
    "phrase": "good teacher",
-   "count": 1
+   "count": 3
   },
   {
    "phrase": "superb materials",
    "count": 1
   },
   {
-   "phrase": "good course",
+   "phrase": "applied emphasis",
    "count": 1
   },
   {
@@ -36,7 +43,7 @@
    "count": 1
   },
   {
-   "phrase": "applied emphasis",
+   "phrase": "good course",
    "count": 1
   }
  ],
@@ -44,27 +51,44 @@
   {
    "phrase": "light on statistics",
    "count": 1
+  },
+  {
+   "phrase": "demanding deadlines",
+   "count": 1
   }
  ],
  "hours": [],
  "hoursMedian": null,
  "byYear": {
   "2009": 1,
+  "2010": 7,
   "2011": 1,
-  "2014": 1,
-  "2017": 1,
-  "2022": 1
+  "2012": 1,
+  "2013": 3,
+  "2014": 3,
+  "2016": 7,
+  "2017": 3,
+  "2018": 3,
+  "2019": 3,
+  "2020": 8,
+  "2021": 2,
+  "2022": 4,
+  "2023": 3,
+  "2024": 2,
+  "2026": 3
  },
  "reviews": [
   {
    "id": "32484892",
    "author": "skripp",
    "date": "2022-08-16",
-   "story": "Ask HN: In 2022, what is the proper way to get into machine/deep learning?",
    "url": "https://news.ycombinator.com/item?id=32484892",
-   "text": "MIT 6.041[1] is a very good course I can recommend. Not sure if MITx 6.431x on edx is the same, but it's the same teacher in any case.\n\n[1] https://www.youtube.com/watch?v=j9WZyLZCBzs&list=PLUl4u3cNGP...",
-   "label": "recommend",
-   "strong": false,
+   "text": "MIT 6.041[1] is a very good course I can recommend. Not sure if MITx 6.431x on edx is the same, but it's the same teacher in any case.\n\n[1] [LINK]",
+   "ownChars": 139,
+   "storyId": 32480009,
+   "story": "Ask HN: In 2022, what is the proper way to get into machine/deep learning?",
+   "stance": "rec",
+   "why": null,
    "liked": [
     "good teacher"
    ],
@@ -77,11 +101,13 @@
    "id": "25003378",
    "author": "baking",
    "date": "2020-11-05",
-   "story": "Two Workers Are Quadratically Better Than One",
    "url": "https://news.ycombinator.com/item?id=25003378",
    "text": "I may be reading it wrong, but if there is a 50% chance that a worker can finish a task in one turn, two workers would help keep the backlog down to linear time.  But I learned it from Alvin Drake in 6.041.",
-   "label": "mention",
-   "strong": false,
+   "ownChars": 206,
+   "storyId": 25001875,
+   "story": "Two Workers Are Quadratically Better Than One",
+   "stance": "reference",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -89,14 +115,95 @@
    "quote": null
   },
   {
+   "id": "23893430",
+   "author": "jp0d",
+   "date": "2020-07-19",
+   "url": "https://news.ycombinator.com/item?id=23893430",
+   "text": "I agree with this. I'm currently taking the Statistics and Data Science MicroMasters from MIT on the EDX platform. When you see a course titled \"Introduction to .... \", it's never really an introductory material. They go really deep. I've taken the \"Probability and the uncertainty of data\". Granted, it starts with introducing very basic concepts, however quickly delves deep into very advanced topics. I must admit, Prof.  John Tsitsiklis has done an awesome job in the course and even a beginner can take it. It's not an easy course to complete under deadlines.",
+   "ownChars": 564,
+   "storyId": 23890332,
+   "story": "MIT OCW: Statistics for Applications (2016)",
+   "stance": "rec",
+   "why": "Tsitsiklis did an awesome job; deep material, hard to finish under deadlines.",
+   "liked": [
+    "good teacher"
+   ],
+   "caveats": [
+    "demanding deadlines"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Prof.  John Tsitsiklis has done an awesome job in the course and even a beginner can take it."
+  },
+  {
+   "id": "22803210",
+   "author": "painintheazz",
+   "date": "2020-04-07",
+   "url": "https://news.ycombinator.com/item?id=22803210",
+   "text": "Like the others said you want to know basic linear algebra and probability. Another thing very helpful in general is mathematical analysis. From elementary real analysis up through measure theory and Lebesgue integral, at least. From here a lot of advanced math will open up to you: for example, big-boi probability theory and statistics.\n\nHere below is an intro to how math people think (FREE):\n\n* Book of Proof by Hammack: [LINK]\n\nFor intro linal and probability, try\n\n* Introduction to Probability by Bertsekas, Tsitsiklis: [LINK]\n\n* Linear Algebra by Kuldeep Singh: [LINK]\n\nBoth (clear and easy to read) books above are on l#ibgen, I believe. Also, there's a free online course based on Bertsekas'/Tsitsiklis' book on edx if I recall correctly.\n\nI prefer textbooks to online stuff when it comes to math (especially analysis). The many elementary analysis books that I know (and like) are print-only.\n\nAlthough, you could probably do the following one after the other:\n\nFor pre-analysis, try\n\n* From Calculus to Analysis by Schinazi: [LINK]\n\nFor modern analysis, try\n\n* Measure, Integration and Real Analysis by Axler: [LINK]\n\nThe one by Schinazi is on l#ibgen and the one by Axler is available free.",
+   "ownChars": 1178,
+   "storyId": 22798613,
+   "story": "Ask HN: What math course should I take?",
+   "stance": "rec",
+   "why": "Points to a free edX course based on the Bertsekas/Tsitsiklis book.",
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's a free online course based on Bertsekas'/Tsitsiklis' book on edx"
+  },
+  {
+   "id": "19236294",
+   "author": "del_operator",
+   "date": "2019-02-24",
+   "url": "https://news.ycombinator.com/item?id=19236294",
+   "text": "I liked the open courseware lectures with John Tsitsiklis and ended up with a few books by Bertsekas: neuro dynamic programming and intro probability.  Both Bertsekas and Tsitsiklis recommended the Sutton and Barto intro book for an intuitive overview. I liked it.",
+   "ownChars": 264,
+   "storyId": 19235028,
+   "story": "Reinforcement Learning and Optimal Control",
+   "stance": "rec",
+   "why": "Liked the OCW lectures with Tsitsiklis.",
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked the open courseware lectures with John Tsitsiklis"
+  },
+  {
+   "id": "16750876",
+   "author": "harry8",
+   "date": "2018-04-04",
+   "url": "https://news.ycombinator.com/item?id=16750876",
+   "text": "Currently enjoying the 2017 lectures (and I bought the text) for McElreath's bayesian stats course:\n\n[LINK]\n\nStrang's MIT OCW Linear Algebra is pretty good. Probably also needs the textbook.\n\nJohn Tsitsiklis' MITx edx Probability intro course is probably the best course I've taken anywhere and better than anything I did in person at university. I didn't buy the text for this one though I probably should.\n\nRobert Sapolsky's Human Behavioral Biology Stanford lectures are well worth watching.\n[LINK]",
+   "ownChars": 489,
+   "storyId": 16745042,
+   "story": "Ask HN: What are the best MOOCs you've taken?",
+   "stance": "strong_rec",
+   "why": "Tsitsiklis edX probability is probably the best course taken anywhere.",
+   "liked": [
+    "good teacher",
+    "good course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "John Tsitsiklis' MITx edx Probability intro course is probably the best course I've taken anywhere"
+  },
+  {
    "id": "13900528",
    "author": "iamlucaswolf",
    "date": "2017-03-18",
-   "story": "Ask HN: Best books on AI?",
    "url": "https://news.ycombinator.com/item?id=13900528",
-   "text": "To iterate on what others said, but what was not emphasized enough from my point of few:\n\nAI is academic (as a synonym for 'theoretical' and 'math-intensive'). Once you look beyond purely symbolic AI, which proved to be infeasible as @curuinor pointed out somewhere here, you will need to build up at least basic knowledge in probability theory and linear algebra.\n\nThe path I'm following at the moment is a quite rigorous one and is outlined here (http://www.deeplearningweekly.com/pages/open_source_deep_lea...).\n\nIf you've never had any exposure to probability theory or statistics, I recommend having a look at the course \"MIT 6.041 Probabilistic Systems Analysis and Applied Probability\" taught by John Tsitsiklis at MIT (video lectures are available through YouTube and MIT OpenCourseWare for free). Both the course and Tsitsiklis' book are superb learning materials to get into probabilisitc thinking.\n\nEdit: Link was broken. Thanks to @blauditore.",
-   "label": "recommend",
-   "strong": true,
+   "text": "To iterate on what others said, but what was not emphasized enough from my point of few:\n\nAI is academic (as a synonym for 'theoretical' and 'math-intensive'). Once you look beyond purely symbolic AI, which proved to be infeasible as @curuinor pointed out somewhere here, you will need to build up at least basic knowledge in probability theory and linear algebra.\n\nThe path I'm following at the moment is a quite rigorous one and is outlined here ([LINK]).\n\nIf you've never had any exposure to probability theory or statistics, I recommend having a look at the course \"MIT 6.041 Probabilistic Systems Analysis and Applied Probability\" taught by John Tsitsiklis at MIT (video lectures are available through YouTube and MIT OpenCourseWare for free). Both the course and Tsitsiklis' book are superb learning materials to get into probabilisitc thinking.\n\nEdit: Link was broken. Thanks to @blauditore.",
+   "ownChars": 893,
+   "storyId": 13900153,
+   "story": "Ask HN: Best books on AI?",
+   "stance": "strong_rec",
+   "why": null,
    "liked": [
     "superb materials",
     "free video lectures"
@@ -110,11 +217,13 @@
    "id": "12706129",
    "author": "yogeshp",
    "date": "2016-10-14",
-   "story": "Recommended Self-Study Path for Statistics",
    "url": "https://news.ycombinator.com/item?id=12706129",
-   "text": "You can take free online courses to refresh your Statistics knowledge.\n\nCoursera\nhttps://www.coursera.org/browse/data-science/probability-and...\n\nCoursera - Making sense of Data\nhttp://academictorrents.com/details/a0cbaf3e03e0893085b6fbdc...\n\nMIT 6.041 Probabilistic Systems Analysis and Applied Probability\nhttps://www.youtube.com/playlist?list=PLUl4u3cNGP61MdtwGTqZA...\n\nStatistics 110: Probability - Harvard\nhttps://www.youtube.com/playlist?list=PL2SOU6wwxB0uwwH80KTQ6...\n\nUdacity also has few courses on Statistics.",
-   "label": "mention",
-   "strong": false,
+   "text": "You can take free online courses to refresh your Statistics knowledge.\n\nCoursera\n[LINK]\n\nCoursera - Making sense of Data\n[LINK]\n\nMIT 6.041 Probabilistic Systems Analysis and Applied Probability\n[LINK]\n\nStatistics 110: Probability - Harvard\n[LINK]\n\nUdacity also has few courses on Statistics.",
+   "ownChars": 271,
+   "storyId": 12703032,
+   "story": "Recommended Self-Study Path for Statistics",
+   "stance": "reference",
+   "why": null,
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -122,14 +231,35 @@
    "quote": null
   },
   {
+   "id": "12474298",
+   "author": "osoba",
+   "date": "2016-09-11",
+   "url": "https://news.ycombinator.com/item?id=12474298",
+   "text": "For Calculus check Coursera - the Ohio State course if you really don't know absolutelly anything, then do the Penn State course(s) Calculus in a Single Variable\n\nFor Linear Algebra check Gilbert Strang's course on MIT OCW\n\nFor Probability/Statistics either John Tsitsiklis' course on MIT OCW (or even better on edX when it re-runs) or Harvard's Statistics 110: Probability course on youtube\n\nThe level of multivar calculus you'll need is really minimal, just google these terms \"partial derivative\", \"total derivative\", \"differentials and integrals commute\" (\"Symmetry of second derivatives\", \"Fubini's theorem\") or take the vector calculus course from MIT OCW",
+   "ownChars": 661,
+   "storyId": 12472945,
+   "story": "Machine Learning in a Year",
+   "stance": "rec",
+   "why": "Recommends Tsitsiklis OCW course for probability, better on edX.",
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "either John Tsitsiklis' course on MIT OCW (or even better on edX when it re-runs)"
+  },
+  {
    "id": "8445279",
    "author": "mailshanx",
    "date": "2014-10-12",
-   "story": "The Open Source Data Science Masters",
    "url": "https://news.ycombinator.com/item?id=8445279",
-   "text": "Expanding on my previous comment (https://news.ycombinator.com/item?id=8444705), here are some excellent, tried-and-tested resources to help you learn the fundamentals.\n\n1. Probability and stats: For probability, work through John Tsitsiklis's MIT OCW course 6.041. There is also an archived version of the course available on EDX. Norman Matloff's book (http://heather.cs.ucdavis.edu/~matloff/132/PLN/ProbStatBook....) approaches stats from a CS practitioner's point of view (lots of sample simulation code in R), and has intuitive explanations of many different statistical concepts. For Hypothesis testing, checkout the courses Mathematical Biostatistics - 1 and 2 on Coursera.\n\n2. Linear Algebra: Gilbert Strang's OCW lectures / course notes is hands down the best resource. But depending on your mathematical background, the lectures can be a bit long-winded.\n\n3. Programming proficiency: For algorithms, Robert Sedgewick's algorithms course on Coursera has excellent videos. His textbook is very well written too. I really like his style of writing actual working code for each algorithm he describes (in contrast to say, CLRS): i find his code samples rather elegant and worthy of study. For learning object orientation and design patterns, the best way is to write large programs and read the book \"Head First Design Patterns\" as you do so.\n\nThe aim is to develop an ability to think with a statistical / algorithmic lens. Many real world phenomena are stochastic in nature. Modelling them by",
-   "label": "recommend",
-   "strong": false,
+   "text": "Expanding on my previous comment ([LINK]), here are some excellent, tried-and-tested resources to help you learn the fundamentals.\n\n1. Probability and stats: For probability, work through John Tsitsiklis's MIT OCW course 6.041. There is also an archived version of the course available on EDX. Norman Matloff's book ([LINK]) approaches stats from a CS practitioner's point of view (lots of sample simulation code in R), and has intuitive explanations of many different statistical concepts. For Hypothesis testing, checkout the courses Mathematical Biostatistics - 1 and 2 on Coursera.\n\n2. Linear Algebra: Gilbert Strang's OCW lectures / course notes is hands down the best resource. But depending on your mathematical background, the lectures can be a bit long-winded.\n\n3. Programming proficiency: For algorithms, Robert Sedgewick's algorithms course on Coursera has excellent videos. His textbook is very well written too. I really like his style of writing actual working code for each algorithm he describes (in contrast to say, CLRS): i find his code samples rather elegant and worthy of study. For learning object orientation and design patterns, the best way is to write large programs and read the book \"Head First Design Patterns\" as you do so.\n\nThe aim is to develop an ability to think with a statistical / algorithmic lens. Many real world phenomena are stochastic in nature. Modelling them by simulation and measuring and drawing confidence intervals around your measurements must become",
+   "ownChars": 2152,
+   "storyId": 8444272,
+   "story": "The Open Source Data Science Masters",
+   "stance": "rec",
+   "why": null,
    "liked": [
     "free video lectures"
    ],
@@ -139,46 +269,16 @@
    "quote": "work through John Tsitsiklis's MIT OCW course 6.041"
   },
   {
-   "id": "2723507",
-   "author": "xcode",
-   "date": "2011-07-03",
-   "story": "Suggest good sites/books on probability",
-   "url": "https://news.ycombinator.com/item?id=2723507",
-   "text": "I took 6.041, was pretty good.\n\nhttp://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\nWe followed a book by the same authors.",
-   "label": "recommend",
-   "strong": false,
-   "liked": [
-    "good course"
-   ],
-   "caveats": [],
-   "hours": null,
-   "background": "took it at MIT",
-   "quote": "I took 6.041, was pretty good."
-  },
-  {
-   "id": "530014",
-   "author": "madcaptenor",
-   "date": "2009-03-24",
-   "story": "Ask HN: Suggestions for learning statistics (& prob) really fast?",
-   "url": "https://news.ycombinator.com/item?id=530014",
-   "text": "OCW has a list of courses available on video (http://ocw.mit.edu/OcwWeb/web/courses/av/index.htm).  6.041 isn't one of them.",
-   "label": "mention",
-   "strong": false,
-   "liked": [],
-   "caveats": [],
-   "hours": null,
-   "background": null,
-   "quote": null
-  },
-  {
    "id": "529826",
    "author": "mdakin",
    "date": "2009-03-24",
-   "story": "Ask HN: Suggestions for learning statistics (& prob) really fast?",
    "url": "https://news.ycombinator.com/item?id=529826",
    "text": "The MIT probability class targeted at EECS students is 6.041.  It is on OCW.  It provides a solid foundation in probability with an emphasis on applications (rather than proof).  Statistics is but one application of probability and is not heavily emphasized by the class (at least when I took it).  That said if you understand 6.041 you'll understand statistics without much more work.  Good luck and have fun!",
-   "label": "recommend",
-   "strong": false,
+   "ownChars": 410,
+   "storyId": 529673,
+   "story": "Ask HN: Suggestions for learning statistics (& prob) really fast?",
+   "stance": "rec",
+   "why": null,
    "liked": [
     "solid foundation",
     "applied emphasis"

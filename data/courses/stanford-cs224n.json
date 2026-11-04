@@ -281,7 +281,8 @@
     }
    ],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l02": {
    "num": 2,
@@ -329,7 +330,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l03": {
    "num": 3,
@@ -377,7 +379,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l04": {
    "num": 4,
@@ -409,7 +412,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l05": {
    "num": 5,
@@ -453,7 +457,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l06": {
    "num": 6,
@@ -473,7 +478,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l07": {
    "num": 7,
@@ -509,7 +515,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l08": {
    "num": 8,
@@ -545,7 +552,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l09": {
    "num": 9,
@@ -645,7 +653,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l12": {
    "num": 12,
@@ -677,7 +686,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l13": {
    "num": 13,
@@ -777,7 +787,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l16": {
    "num": 16,
@@ -852,7 +863,8 @@
    ],
    "links": [],
    "description": null,
-   "videoParts": []
+   "videoParts": [],
+   "embed": false
   },
   "l18": {
    "num": 18,
@@ -897,7 +909,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r02": {
    "num": 2,
@@ -912,7 +925,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r03": {
    "num": 3,
@@ -927,7 +941,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r04": {
    "num": 4,
@@ -942,7 +957,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r05": {
    "num": 5,
@@ -957,7 +973,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r06": {
    "num": 6,
@@ -972,7 +989,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r07": {
    "num": 7,
@@ -987,7 +1005,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r08": {
    "num": 8,
@@ -1002,7 +1021,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r09": {
    "num": 9,
@@ -1017,7 +1037,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r10": {
    "num": 10,
@@ -1032,7 +1053,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   },
   "r11": {
    "num": 11,
@@ -1047,7 +1069,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "embed": false
   }
  },
  "assignments": [
@@ -1084,5 +1107,15 @@
   "olderVideos": 23,
   "slides": 16,
   "assignments": 4
+ },
+ "card": {
+  "whyHN": "Widely recommended as a great, free introduction to deep NLP with a great teacher and good assignments; reviewers warn it is math-heavy and hard without background.",
+  "level": "Graduate",
+  "workload": "Heavy: four assignments plus project",
+  "bestFor": "deep learning practitioners entering NLP",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ]
  }
 }

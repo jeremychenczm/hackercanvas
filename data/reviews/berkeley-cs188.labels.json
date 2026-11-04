@@ -3,122 +3,120 @@
  "labels": [
   {
    "id": "50356868",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "49739716",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "45413516",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "27779902",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "23728309",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18792576",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "18744902",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "16783666",
-   "label": "warn",
-   "strong": false,
    "liked": [],
    "caveats": [
     "not very useful"
    ],
    "hours": null,
    "background": null,
-   "quote": "CS 188 is not a very useful course. You can learn 188 material very quickly"
+   "quote": "CS 188 is not a very useful course. You can learn 188 material very quickly",
+   "stance": "critical",
+   "why": null
   },
   {
    "id": "16303708",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "16168094",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good AI intro"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The CS 188 \"Intro to AI\" class at Berkeley is excellent"
+   "quote": "The CS 188 \"Intro to AI\" class at Berkeley is excellent",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "14630540",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13900345",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "neat programming exercises"
@@ -126,138 +124,138 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I highly recommend UC Berkley's CS188"
+   "quote": "I highly recommend UC Berkley's CS188",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "13514835",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "Berkeley CS188 (Python-based) is very good one too."
+   "quote": "Berkeley CS188 (Python-based) is very good one too.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "13316796",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "13306823",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11901548",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "11898936",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "fascinating and enjoyable"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "It was really fascinating and enjoyable - definitely one of my favourite courses that I've done."
+   "quote": "It was really fascinating and enjoyable - definitely one of my favourite courses that I've done.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "11898247",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "fascinating and enjoyable"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I took CS188 on when it was offered on edx and loved it!"
+   "quote": "I took CS188 on when it was offered on edx and loved it!",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "11149152",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "you might want to start with the Berkeley CS188 class"
+   "quote": "you might want to start with the Berkeley CS188 class",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "11003237",
-   "label": "other",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "other",
+   "why": null
   },
   {
    "id": "10647491",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Pac-Man projects"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I really enjoy the course project of making an intelligent Pac-Man."
+   "quote": "I really enjoy the course project of making an intelligent Pac-Man.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "9616114",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8887268",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8837719",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "8735126",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "Pac-Man projects",
     "good AI intro"
@@ -265,86 +263,86 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "The best start I ever had to Artificial Intelligence was via UC Berkeley's CS188 course"
+   "quote": "The best start I ever had to Artificial Intelligence was via UC Berkeley's CS188 course",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "8180249",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "Pac-Man projects"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "There's a pretty fun/good course on one of the free MOOCs that pretty much follows the book and uses pacman as an example."
+   "quote": "There's a pretty fun/good course on one of the free MOOCs that pretty much follows the book and uses pacman as an example.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "7215260",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "fascinating and enjoyable"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "CS188.1x covers the first half of an AI subject and whilst not using github, certianly was really enjoyable"
+   "quote": "CS188.1x covers the first half of an AI subject and whilst not using github, certianly was really enjoyable",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "6709117",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "6300294",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "5808106",
-   "label": "recommend",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I highly recommend taking this course"
+   "quote": "I highly recommend taking this course",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "4866036",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4864682",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "4289662",
-   "label": "recommend",
-   "strong": true,
    "liked": [
     "great lecturer",
     "fascinating and enjoyable"
@@ -354,56 +352,56 @@
    ],
    "hours": null,
    "background": "former student",
-   "quote": "I took CS188 (the AI course) recently and it was really great."
+   "quote": "I took CS188 (the AI course) recently and it was really great.",
+   "stance": "strong_rec",
+   "why": null
   },
   {
    "id": "4021597",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "great lecturer"
    ],
    "caveats": [],
    "hours": null,
    "background": "recent student",
-   "quote": "The professor my semester (Dan Klein) was a brilliant lecturer, so the lectures are worth watching"
+   "quote": "The professor my semester (Dan Klein) was a brilliant lecturer, so the lectures are worth watching",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "3911192",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3370716",
-   "label": "mention",
-   "strong": false,
    "liked": [],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": null
+   "quote": null,
+   "stance": "reference",
+   "why": null
   },
   {
    "id": "3269526",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "neat programming exercises"
    ],
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I found a very good AI course from UC-Berkeley (CS188). It's a streaming of live class sessions and is very interesting."
+   "quote": "I found a very good AI course from UC-Berkeley (CS188). It's a streaming of live class sessions and is very interesting.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "2645902",
-   "label": "recommend",
-   "strong": false,
    "liked": [
     "good AI intro",
     "low math requirement"
@@ -411,12 +409,166 @@
    "caveats": [],
    "hours": null,
    "background": null,
-   "quote": "I think it's a good entry course into AI."
+   "quote": "I think it's a good entry course into AI.",
+   "stance": "rec",
+   "why": null
   },
   {
    "id": "198699",
-   "label": "mention",
-   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null,
+   "stance": "reference",
+   "why": null
+  },
+  {
+   "id": "6580214",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8722060",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10071295",
+   "stance": "rec",
+   "why": "Fun Berkeley AI edX class covering minimax and alpha-beta; recommended.",
+   "liked": [
+    "fascinating and enjoyable"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's a very fun class; recommended for anyone interested in this sort of thing"
+  },
+  {
+   "id": "10928370",
+   "stance": "strong_rec",
+   "why": "Pacman projects are a blast and satisfying; highly recommended, good for learning Python.",
+   "liked": [
+    "Pac-Man projects",
+    "neat programming exercises"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They are an absolute blast and incredibly satisfying."
+  },
+  {
+   "id": "11284090",
+   "stance": "reference",
+   "why": "Learned q-learning in the Berkeley Pacman course; asks about neural networks.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11647831",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11902031",
+   "stance": "reference",
+   "why": "Points to the CS188 course overview page instead of an internal page.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12715145",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15689592",
+   "stance": "rec",
+   "why": "Lists Berkeley intro AI and Pacman exercises as ways to start with AI.",
+   "liked": [
+    "Pac-Man projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Pacman programming exercises in python"
+  },
+  {
+   "id": "15690809",
+   "stance": "rec",
+   "why": "Points to Berkeley free videos, slides, exams, projects and homework.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley has an free videos/slides, combined with exams, projects, and homework."
+  },
+  {
+   "id": "18792712",
+   "stance": "strong_rec",
+   "why": "Klein an amazing teacher; one of the best online courses taken.",
+   "liked": [
+    "great lecturer",
+    "Pac-Man projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Professor Dan Klein is an amazing teacher."
+  },
+  {
+   "id": "22423289",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24347567",
+   "stance": "rec",
+   "why": "Calls the Berkeley AI course very practical, good for learning search.",
+   "liked": [
+    "good AI intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Berkeley AI course is  very practical."
+  },
+  {
+   "id": "27748963",
+   "stance": "reference",
+   "why": "Recalls similar behavior in the Berkeley Pacman universe.",
    "liked": [],
    "caveats": [],
    "hours": null,
@@ -424,5 +576,6 @@
    "quote": null
   }
  ],
- "notes": "Many comments are about the edX CS188.1x version or older offerings, counted as this course. Pac-Man hits unrelated to the course (fusion, bug-repair) are other."
+ "notes": "Many comments are about the edX CS188.1x version or older offerings, counted as this course. Pac-Man hits unrelated to the course (fusion, bug-repair) are other.",
+ "scheme": "v2"
 }

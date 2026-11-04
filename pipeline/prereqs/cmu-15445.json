@@ -1,0 +1,14 @@
+{
+ "course": "cmu-15445",
+ "prereqs": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "Pre-requisites: CMU 15-213/513",
+   "source": "https://15445.courses.cs.cmu.edu/fall2026/syllabus.html"
+  }
+ ],
+ "notes": ""
+}

@@ -1,0 +1,5 @@
+# Only the HN archive scan (pyarrow) and the search index (fastembed, numpy) need these.
+# Every other pipeline script uses the Python standard library (3.11+).
+pyarrow>=24
+fastembed>=0.9
+numpy>=2

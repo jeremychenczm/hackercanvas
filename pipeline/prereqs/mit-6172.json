@@ -1,0 +1,30 @@
+{
+ "course": "mit-6172",
+ "prereqs": [
+  {
+   "code": "6.004",
+   "school": "MIT",
+   "catalogId": "mit-6004",
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "source": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  },
+  {
+   "code": "6.006",
+   "school": "MIT",
+   "catalogId": "mit-6006",
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "source": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  },
+  {
+   "code": "6.031",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for this class are 6.004 Computation Structures, 6.006 Introduction to Algorithms, and 6.031 Software Construction",
+   "source": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/syllabus/"
+  }
+ ],
+ "notes": "OCW syllabus"
+}
