@@ -1,0 +1,119 @@
+{
+ "course": "berkeley-cs189",
+ "labels": [
+  {
+   "id": "45413516",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42842640",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good ML survey"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think the best way to get started on that end is an undergrad survey course like CS189"
+  },
+  {
+   "id": "37340071",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23591261",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17053067",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16783666",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "useful for data science"
+   ],
+   "caveats": [
+    "needs strong probability"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I think for data science: Stats 134, CS 189, EE 127, EE 126 are most useful (in this order)."
+  },
+  {
+   "id": "14237241",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "these are a really nice overview. I think CS189 would fit nicely as an advanced class"
+  },
+  {
+   "id": "14234662",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "taking CS189 that semester",
+   "quote": "I think our lecture notes are an excellent resource on ML techniques"
+  },
+  {
+   "id": "13869482",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear presentation",
+    "good notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I like the presentation and content. Specially, all the plots that are brought in to explain and also the notes."
+  },
+  {
+   "id": "13869091",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley CS major",
+   "quote": "CS189 Machine Learning (Shewchuk)"
+  }
+ ],
+ "notes": "17053067 refers to the old CS189 number used for Wilensky's AI, a different course. 45413516 and 23591261 do not discuss CS189 in the available text. 37340071 only says it is harder than the 61 series."
+}

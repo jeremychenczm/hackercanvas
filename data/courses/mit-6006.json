@@ -1,0 +1,628 @@
+{
+ "id": "mit-6006",
+ "code": "6.006",
+ "name": "Introduction to Algorithms",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Algorithms & Theory",
+ "term": "Spring 2020",
+ "termStart": "2020-02-01",
+ "firstOffered": "Fall 2005",
+ "firstOfferedYear": 2005,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Erik Demaine",
+  "Jason Ku"
+ ],
+ "language": "Python",
+ "prerequisites": "6.0001 Introduction to Computer Science and Programming in Python",
+ "formerly": null,
+ "officialUrl": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/calendar/",
+ "license": "MIT OpenCourseWare, CC BY-NC-SA 4.0. HackerCanvas links to the materials; it does not copy files.",
+ "summary": "Core algorithms and data structures: sorting, hashing, binary trees and heaps, graph search, shortest paths, dynamic programming and an introduction to complexity. Students write Python problem sets and learn to analyze correctness and running time.",
+ "hnAliases": [
+  "6.006",
+  "MIT 6.006",
+  "MIT Introduction to Algorithms",
+  "6.1210",
+  "Erik Demaine algorithms"
+ ],
+ "hnMatch": "\\b6\\.006\\b|6\\.1210\\b|mit 6006",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "All 21 lecture videos of Spring 2020 are on MIT OpenCourseWare's YouTube channel."
+ },
+ "modules": [
+  {
+   "title": "Week 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 0 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps0-questions/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps1-questions/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps2-questions/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps3-questions/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps4-questions/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1 Review"
+    }
+   ]
+  },
+  {
+   "title": "Week 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps5_questions/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    }
+   ]
+  },
+  {
+   "title": "Week 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 6 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps6_questions/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2 Review"
+    }
+   ]
+  },
+  {
+   "title": "Week 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 7 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps7_questions/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2"
+    }
+   ]
+  },
+  {
+   "title": "Week 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 8 Questions",
+     "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps8_questions/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3 Review"
+    }
+   ]
+  },
+  {
+   "title": "Week 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3"
+    }
+   ]
+  },
+  {
+   "title": "Week 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Algorithms and Computation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ZA-tUyM_y7s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec1/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Data Structures and Dynamic Arrays",
+   "date": null,
+   "lecturer": null,
+   "youtube": "CHhwJjR0mZA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec2/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Sets and Sorting",
+   "date": null,
+   "lecturer": null,
+   "youtube": "oS9aPzUNG-s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec3/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Hashing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Nu8YGneFCWE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec4/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Linear Sorting",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yndgIDO0zQQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec5/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Binary Trees, Part 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": "76dhtgZt38A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec6/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Binary Trees, Part 2: AVL",
+   "date": null,
+   "lecturer": null,
+   "youtube": "U1JYwHcFfso",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec7/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Binary Heaps",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Xnpo1atN-Iw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec8/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Breadth-First Search",
+   "date": null,
+   "lecturer": null,
+   "youtube": "oFVYVzlvk9c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec9/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Depth-First Search",
+   "date": null,
+   "lecturer": null,
+   "youtube": "IBfWDYSffUU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec10/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Weighted Shortest Paths",
+   "date": null,
+   "lecturer": null,
+   "youtube": "5cF5Bgv59Sc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec11/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Bellman-Ford",
+   "date": null,
+   "lecturer": null,
+   "youtube": "f9cVS_URPc0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec12/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Dijkstra",
+   "date": null,
+   "lecturer": null,
+   "youtube": "NSHizBK9JD8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec13/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "APSP and Johnson",
+   "date": null,
+   "lecturer": null,
+   "youtube": "EmSmaW-ud6A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec14/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Dynamic Programming, Part 1: SRTBOT, Fib, DAGs, Bowling",
+   "date": null,
+   "lecturer": null,
+   "youtube": "r4-cftqTcdI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec15/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Dynamic Programming, Part 2: LCS, LIS, Coins",
+   "date": null,
+   "lecturer": null,
+   "youtube": "KLBCUx1is2c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec16/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Dynamic Programming, Part 3: APSP, Parens, Piano",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TDo3r5M1LNo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec17/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Dynamic Programming, Part 4: Rods, Subset Sum, Pseudopolynomial",
+   "date": null,
+   "lecturer": null,
+   "youtube": "i9OAOk0CUQE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec18_pdf/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Complexity",
+   "date": null,
+   "lecturer": null,
+   "youtube": "JbafQJx1CIA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec19/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Course Review",
+   "date": null,
+   "lecturer": null,
+   "youtube": "2NMtS1ecb3o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec20/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Algorithms—Next Steps",
+   "date": null,
+   "lecturer": null,
+   "youtube": "4nXw-f6NJ9s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps0-questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 1 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps1-questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 2 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps2-questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 3 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps3-questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 4 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps4-questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 5 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps5_questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 6 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps6_questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 7 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps7_questions/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 8 Questions",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_ps8_questions/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 21,
+  "videos": 21,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 9
+ }
+}

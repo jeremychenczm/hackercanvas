@@ -1,0 +1,634 @@
+{
+ "id": "mit-6046j",
+ "code": "6.046J",
+ "name": "Design and Analysis of Algorithms",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Algorithms & Theory",
+ "term": "Spring 2015",
+ "termStart": "2015-02-01",
+ "firstOffered": "Fall 2005",
+ "firstOfferedYear": 2005,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Srinivas Devadas",
+  "Erik Demaine",
+  "Nancy Lynch"
+ ],
+ "language": null,
+ "prerequisites": "6.006 Introduction to Algorithms; 6.042J Mathematics for Computer Science",
+ "formerly": "6.046",
+ "officialUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/pages/calendar/",
+ "license": "MIT OpenCourseWare, CC BY-NC-SA 4.0. HackerCanvas links to the materials; it does not copy files.",
+ "summary": "A graduate-level follow-up to introductory algorithms. Covers divide and conquer, amortization, randomization, dynamic programming, greedy methods, network flow, linear programming, NP-completeness, approximation, distributed algorithms, cryptography and cache-oblivious algorithms, with ten problem sets.",
+ "hnAliases": [
+  "6.046",
+  "MIT 6.046J",
+  "6.046J",
+  "6.1220",
+  "MIT Design and Analysis of Algorithms"
+ ],
+ "hnMatch": "\\b6\\.046j?\\b|6\\.1220\\b|mit 6046",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "All 24 lectures of Spring 2015 are on MIT OpenCourseWare's YouTube channel."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-1/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-2/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-3/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-4/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-5/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 6",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-6/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1 (at Lecture 10)"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 7",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-7/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 17–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 8",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-8/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 9",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-9/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 10",
+     "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-10/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2 (after Lecture 17)"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 21–24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Overview, Interval Scheduling",
+   "date": null,
+   "lecturer": null,
+   "youtube": "2P-yW7LQr08",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-1-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Divide & Conquer: Convex Hull, Median Finding",
+   "date": null,
+   "lecturer": null,
+   "youtube": "EzeYI7p9MjU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-2-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Divide & Conquer: FFT",
+   "date": null,
+   "lecturer": null,
+   "youtube": "iTMn0Kt18tg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-3-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Divide & Conquer: van Emde Boas Trees",
+   "date": null,
+   "lecturer": null,
+   "youtube": "hmReJCupbNU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-4-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Amortization: Amortized Analysis",
+   "date": null,
+   "lecturer": null,
+   "youtube": "3MpzavN3Mco",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-5-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Randomization: Matrix Multiply, Quicksort",
+   "date": null,
+   "lecturer": null,
+   "youtube": "cNB2lADK3_s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-6-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Randomization: Skip Lists",
+   "date": null,
+   "lecturer": null,
+   "youtube": "2g9OSRKJuzM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-7-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Randomization: Universal & Perfect Hashing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "z0lJ2k0sl1g",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-8-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Augmentation: Range Trees",
+   "date": null,
+   "lecturer": null,
+   "youtube": "xVka6z1hu-I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-9-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Dynamic Programming: Advanced DP",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Tw1k46ywN6E",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-10-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Dynamic Programming: All-Pairs Shortest Paths",
+   "date": null,
+   "lecturer": null,
+   "youtube": "NzgFUwOaoIw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-11-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Greedy Algorithms: Minimum Spanning Tree",
+   "date": null,
+   "lecturer": null,
+   "youtube": "tKwnms5iRBU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-12-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Incremental Improvement: Max Flow, Min Cut",
+   "date": null,
+   "lecturer": null,
+   "youtube": "VYZGlgzr_As",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-13-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Incremental Improvement: Matching",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8C_T4iTzPCU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-14a-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Linear Programming: LP, reductions, Simplex",
+   "date": null,
+   "lecturer": null,
+   "youtube": "WwMz2fJwUCg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-15-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Complexity: P, NP, NP-completeness, Reductions",
+   "date": null,
+   "lecturer": null,
+   "youtube": "eHZifpgyH_4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-16-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Complexity: Approximation Algorithms",
+   "date": null,
+   "lecturer": null,
+   "youtube": "MEz1J9wY2iM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-17-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Complexity: Fixed-Parameter Algorithms",
+   "date": null,
+   "lecturer": null,
+   "youtube": "4q-jmGrmxKs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-18-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Synchronous Distributed Algorithms: Symmetry-Breaking. Shortest-Paths Spanning Trees",
+   "date": null,
+   "lecturer": null,
+   "youtube": "mUBmcbbJNf4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-19-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Asynchronous Distributed Algorithms: Shortest-Paths Spanning Trees",
+   "date": null,
+   "lecturer": null,
+   "youtube": "EQjwWn-WrdI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-20-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Cryptography: Hash Functions",
+   "date": null,
+   "lecturer": null,
+   "youtube": "KqqOXndnvic",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-21-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Cryptography: Encryption",
+   "date": null,
+   "lecturer": null,
+   "youtube": "9TNI2wHmaeI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-22-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Cache-Oblivious Algorithms: Medians & Matrices",
+   "date": null,
+   "lecturer": null,
+   "youtube": "CSqbjfCCLrU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-23-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Cache-Oblivious Algorithms: Searching & Sorting",
+   "date": null,
+   "lecturer": null,
+   "youtube": "C6EWVBNCxsc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-24-notes/",
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 1",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 2",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 3",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-3/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 4",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 5",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-5/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 6",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-6/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 7",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-7/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 8",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-8/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 9",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-9/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 10",
+   "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/problem-set-10/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#943126",
+ "stats": {
+  "lectures": 24,
+  "videos": 24,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 10
+ }
+}

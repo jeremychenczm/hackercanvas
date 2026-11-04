@@ -1,0 +1,877 @@
+{
+ "id": "mit-6172",
+ "code": "6.172",
+ "name": "Performance Engineering of Software Systems",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Systems & OS",
+ "term": "Fall 2018",
+ "termStart": "2018-09-01",
+ "firstOffered": "2009",
+ "firstOfferedYear": 2009,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Charles Leiserson",
+  "Julian Shun"
+ ],
+ "language": "C/C++ (Cilk)",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/pages/calendar/",
+ "license": "MIT OpenCourseWare, CC BY-NC-SA 4.0.",
+ "summary": "Teaches how to make software run fast: algorithmic work optimization, bit hacks, assembly and vectorization, multicore programming with Cilk, memory allocation, caching, and parallel algorithm analysis. Students do weekly homeworks and build up to a final project that tunes and parallelizes a game-playing program (Leiserchess).",
+ "hnAliases": [
+  "6.172",
+  "MIT 6.172",
+  "6172",
+  "Leiserson performance engineering",
+  "MIT performance engineering"
+ ],
+ "hnMatch": "\\b6\\.?172\\b|performance engineering of software systems",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "All 23 lectures from Fall 2018 are on OCW with YouTube embeds."
+ },
+ "modules": [
+  {
+   "title": "Week 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "HW1: Basic Tools, C Primer",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-1-getting-started/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "HW2: Profiling",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-2-profiling-serial-merge-sort/"
+    },
+    {
+     "type": "event",
+     "title": "Project 1 Beta assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "HW3: Vectorization",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-3-vectorization/"
+    },
+    {
+     "type": "event",
+     "title": "Project 1 Beta writeup due"
+    },
+    {
+     "type": "event",
+     "title": "Project 1 Final assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "HW4: Cilk, Reducer Hyperobjects",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-4-reducer-hyperobjects/"
+    },
+    {
+     "type": "event",
+     "title": "Project 1 MITPOSSE deadline"
+    }
+   ]
+  },
+  {
+   "title": "Week 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "HW5: Theory of Performance Engineering",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-5-theory-of-performance-engineering/"
+    },
+    {
+     "type": "event",
+     "title": "Project 1 Final due"
+    },
+    {
+     "type": "event",
+     "title": "Project 2 Beta assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Project 2 Beta due"
+    },
+    {
+     "type": "event",
+     "title": "Project 2 Final assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "HW6: Simple Storage Allocation",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-6-custom-memory-allocators/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz #1"
+    },
+    {
+     "type": "event",
+     "title": "Project 2 MITPOSSE deadline"
+    }
+   ]
+  },
+  {
+   "title": "Week 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "HW7: Dynamic Analysis Tools",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-7-dynamic-analysis-tools/"
+    },
+    {
+     "type": "event",
+     "title": "Project 2 Final due"
+    },
+    {
+     "type": "event",
+     "title": "Project 3 Beta assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "HW8: Caching and Cachegrind",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-8-cache-oblivious-algorithms/"
+    },
+    {
+     "type": "event",
+     "title": "Project 3 Beta due"
+    },
+    {
+     "type": "event",
+     "title": "Project 3 Final assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "HW9: Deterministic Execution",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-9-deterministic-execution/"
+    },
+    {
+     "type": "event",
+     "title": "Project 3 MITPOSSE deadline"
+    }
+   ]
+  },
+  {
+   "title": "Week 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Project 3 Final due"
+    },
+    {
+     "type": "event",
+     "title": "Project 4 Beta 1 assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz #2"
+    }
+   ]
+  },
+  {
+   "title": "Week 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "HW10: Data Synchronization",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-10-data-synchronization/"
+    },
+    {
+     "type": "event",
+     "title": "Project 4 Beta 1 due"
+    },
+    {
+     "type": "event",
+     "title": "Project 4 Beta 2 assigned"
+    }
+   ]
+  },
+  {
+   "title": "Week 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Project 4 Beta 2 due"
+    },
+    {
+     "type": "event",
+     "title": "Project 4 Final assigned"
+    },
+    {
+     "type": "event",
+     "title": "Project 4 MITPOSSE deadline"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction and Matrix Multiplication",
+   "date": null,
+   "lecturer": null,
+   "youtube": "o7h_sYMk_oc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-1-introduction-and-matrix-multiplication/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-1-intro-and-matrix-multiplication/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Bentley Rules for Optimizing Work",
+   "date": null,
+   "lecturer": null,
+   "youtube": "H-1-X9bkop8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec2/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-2-bentley-rules-for-optimizing-work/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Bit Hacks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ZusiKXcz_ac",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec3/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-3-bit-hacks/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Assembly Language & Computer Architecture",
+   "date": null,
+   "lecturer": null,
+   "youtube": "L1ung0wil9Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-4-assembly-language-and-computer-architecture/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-4-assembly-language-computer-architecture/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "C to Assembly",
+   "date": null,
+   "lecturer": null,
+   "youtube": "wt7a5BOztuM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec5/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-5-c-to-assembly/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Multicore Programming",
+   "date": null,
+   "lecturer": null,
+   "youtube": "dx98pqJvZVk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec6/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-6-multicore-programming/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Races and Parallelism",
+   "date": null,
+   "lecturer": null,
+   "youtube": "a_R_DpsENfk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec7/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-7-races-and-parallelism/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Analysis of Multithreaded Algorithms",
+   "date": null,
+   "lecturer": null,
+   "youtube": "6I26_r1BKd8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec8/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-8-analysis-of-multithreaded-algorithms/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "What Compilers Can and Cannot Do",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ulJm7_aTiQM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec9/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-9-what-compilers-can-and-cannot-do/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Measurement and Timing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "LvX3g45ynu8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec10/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-10-measurement-and-timing/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Storage Allocation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "nmMUUuXhk2A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec11/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-11-storage-allocation/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Parallel Storage Allocation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "d5e_YJGXXFU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec12/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-12-parallel-storage-allocation/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "The Cilk Runtime System",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Z7r4aAZ9Vqo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec13/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-13-the-cilk-runtime-system/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Caching and Cache-Efficient Algorithms",
+   "date": null,
+   "lecturer": null,
+   "youtube": "xDKnMXtZKq8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec14/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-14-caching-and-cache-efficient-algorithms/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Cache-Oblivious Algorithms",
+   "date": null,
+   "lecturer": null,
+   "youtube": "xwE568oVQ1Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec15/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-15-cache-oblivious-algorithms/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Nondeterministic Parallel Programming",
+   "date": null,
+   "lecturer": null,
+   "youtube": "mXkPCaZUXhg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec16/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-16-nondeterministic-parallel-programming/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Synchronization Without Locks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "5sZo3SrLrGA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec17/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-17-synchronization-without-locks/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Domain Specific Languages and Autotuning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "bd-mavr5YlA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec18/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-18-domain-specific-languages-and-autotuning/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Leiserchess Codewalk",
+   "date": null,
+   "lecturer": null,
+   "youtube": "euO8bqSW_Ow",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec19/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-19-leiserchess-codewalk/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Speculative Parallelism & Leiserchess",
+   "date": null,
+   "lecturer": null,
+   "youtube": "gyaqXwi4BDk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec20/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-20-speculative-parallelism-leiserchess/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Tuning a TSP Algorithm",
+   "date": null,
+   "lecturer": null,
+   "youtube": "SS5KfIFzfEE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec21/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-21-tuning-a-tsp-algorithm/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Graph Optimization",
+   "date": null,
+   "lecturer": null,
+   "youtube": "IT_4fw6gfJw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec22/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-22-graph-optimization/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "High Performance in Dynamic Languages",
+   "date": null,
+   "lecturer": null,
+   "youtube": "6JcMuFgnA6U",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/mit6_172f18_lec23/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/lecture-23-high-performance-in-dynamic-languages/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW1: Basic Tools, C Primer",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-1-getting-started/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW2: Profiling",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-2-profiling-serial-merge-sort/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW3: Vectorization",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-3-vectorization/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW4: Cilk, Reducer Hyperobjects",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-4-reducer-hyperobjects/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW5: Theory of Performance Engineering",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-5-theory-of-performance-engineering/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW6: Simple Storage Allocation",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-6-custom-memory-allocators/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW7: Dynamic Analysis Tools",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-7-dynamic-analysis-tools/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW8: Caching and Cachegrind",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-8-cache-oblivious-algorithms/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW9: Deterministic Execution",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-9-deterministic-execution/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "HW10: Data Synchronization",
+   "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/resources/homework-10-data-synchronization/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 23,
+  "videos": 23,
+  "olderVideos": 0,
+  "slides": 23,
+  "assignments": 10
+ }
+}

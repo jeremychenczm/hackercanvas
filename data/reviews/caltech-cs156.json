@@ -1,0 +1,1691 @@
+{
+ "course": "caltech-cs156",
+ "generated": "2026-11-03",
+ "scanned": 198,
+ "score": 0.9643,
+ "grade": "A",
+ "counts": {
+  "people": 40,
+  "recommend": 39,
+  "mixed": 1,
+  "warn": 0,
+  "strong": 12,
+  "reviews": 55,
+  "mention": 42,
+  "other": 101
+ },
+ "liked": [
+  {
+   "phrase": "excellent professor",
+   "count": 8
+  },
+  {
+   "phrase": "theory and math depth",
+   "count": 7
+  },
+  {
+   "phrase": "solid foundations",
+   "count": 7
+  },
+  {
+   "phrase": "deeper than Ng's course",
+   "count": 3
+  },
+  {
+   "phrase": "responsive to questions",
+   "count": 2
+  },
+  {
+   "phrase": "gentle theory introduction",
+   "count": 2
+  },
+  {
+   "phrase": "worth the effort",
+   "count": 2
+  },
+  {
+   "phrase": "active forums",
+   "count": 2
+  },
+  {
+   "phrase": "coherent framework",
+   "count": 2
+  },
+  {
+   "phrase": "good math and intuition",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "somewhat dated",
+   "count": 2
+  },
+  {
+   "phrase": "fewer algorithms covered",
+   "count": 2
+  },
+  {
+   "phrase": "very theory heavy",
+   "count": 2
+  },
+  {
+   "phrase": "needs comfort with proofs",
+   "count": 1
+  },
+  {
+   "phrase": "challenging homework",
+   "count": 1
+  },
+  {
+   "phrase": "time-consuming homework",
+   "count": 1
+  },
+  {
+   "phrase": "less practical",
+   "count": 1
+  },
+  {
+   "phrase": "not for tools",
+   "count": 1
+  },
+  {
+   "phrase": "big time commitment",
+   "count": 1
+  },
+  {
+   "phrase": "lectures alone insufficient",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2012": 6,
+  "2013": 8,
+  "2014": 4,
+  "2015": 4,
+  "2016": 2,
+  "2017": 9,
+  "2018": 8,
+  "2019": 1,
+  "2020": 2,
+  "2022": 3,
+  "2023": 1,
+  "2024": 2,
+  "2025": 5
+ },
+ "reviews": [
+  {
+   "id": "45509720",
+   "author": "xwowsersx",
+   "date": "2025-10-07",
+   "story": "An illustrated introduction to linear algebra",
+   "url": "https://news.ycombinator.com/item?id=45509720",
+   "text": "Thanks. I have a copy of Strang and have been going through it intermittently. I am primarily focused on ML itself and that's been where I'm spending most of my time. I'm hoping to simultaneously improve my mathematical maturity.\n\nI hadn't known about Learning from Data. Thank you for the link!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44879086",
+   "author": "m3047",
+   "date": "2025-08-12",
+   "story": "Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens",
+   "url": "https://news.ycombinator.com/item?id=44879086",
+   "text": "There's a question which was rhetorically asked by Yaser S. Abu-Mostafa: \"How do we know if we're learning from data?\" and his answer was: \"We are learning from data if we can generalize from our training set to our problem set.\"\n\nTo me, it feels a lot like Deming's \"what gets measured gets done\" (with the quiet part \"...oftentimes at the expense of everything else.\"). Of course, the quiet part is different in this case.\n\nWhat is this \"domain\" of which you speak? Because LLMs are supposedly good for flying airplanes, mental health, snakebites, and mushroom poisoning.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43589024",
+   "author": "rottc0dd",
+   "date": "2025-04-05",
+   "story": "Understanding Machine Learning: From Theory to Algorithms",
+   "url": "https://news.ycombinator.com/item?id=43589024",
+   "text": "From my other comment elsewhere. These resources helped me understand the topics better.\n\nIf anyone wants to understand fundamentals of machine learning, one of the superb resources I have found is, Stanford's \"Probability for computer scientists\"[1].\n\nIt goes into theoretical underpinnings of probability theory and ML, IMO better than any other course I have seen. But, this is a primarily a probability course that discusses the fundamentals of machine learning. (Yeah, Andrew Ng is legendary, but his course demands some mathematical familiarity with linear algebra topics)\n\nThere is a course reader for CS109 [2]. You can download pdf version of this.\nCaltech's learning from data was really good too, if someone is looking for theoretical understanding of ML topics [3].\n\nThere is also book for excellent caltech course[4].\n\nAlso, neural networks zero to hero is for understanding how neural networks are built from ground up [5].\n\n[1] https://www.youtube.com/watch?v=2MuDZIAzBMY&list=PLoROMvodv4...\n\n[2] https://chrispiech.github.io/probabilityForComputerScientist...\n\n[3] https://work.caltech.edu/telecourse\n\n[4] https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[5] https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxb...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's learning from data was really good too, if someone is looking for theoretical understanding of ML topics"
+  },
+  {
+   "id": "43397307",
+   "author": "abhgh",
+   "date": "2025-03-18",
+   "story": "Deep Learning Is Not So Mysterious or Different",
+   "url": "https://news.ycombinator.com/item?id=43397307",
+   "text": "I highly recommend the course you've mentioned (by Yaser Abu-Mostafa). In fact I still recommend it for picking up the basics; very good mix of math and intuition, Abu-Mostafa himself is a terrific teacher, and he is considerate and thoughtful in responding to questions at the end of his presentations. The last part is important if you're a beginner: it builds confidence in you that its probably ok to ask what you might consider a simple question - it still deserves a good answer. The series is a bit dated now in terms of what it covers, but still solid as a foundational course.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "good math and intuition",
+    "excellent professor"
+   ],
+   "caveats": [
+    "somewhat dated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Abu-Mostafa himself is a terrific teacher"
+  },
+  {
+   "id": "43395681",
+   "author": "rottc0dd",
+   "date": "2025-03-18",
+   "story": "Deep Learning Is Not So Mysterious or Different",
+   "url": "https://news.ycombinator.com/item?id=43395681",
+   "text": "From, a comment I posted elsewhere for written versions.\n\nThere is a course reader for CS109 [1]. You can download pdf version of this.\n\nThere is also book[2] for excellent caltech course[3].\n\n[1] https://chrispiech.github.io/probabilityForComputerScientist...\n\n[2] https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[3] https://work.caltech.edu/telecourse",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "excellent caltech course"
+  },
+  {
+   "id": "43395172",
+   "author": "rottc0dd",
+   "date": "2025-03-18",
+   "story": "Deep Learning Is Not So Mysterious or Different",
+   "url": "https://news.ycombinator.com/item?id=43395172",
+   "text": "There is a course reader for CS109 [1]. You can download pdf version of this.\n\nThere is also book[2] for excellent caltech course[3].\n\n[1] https://chrispiech.github.io/probabilityForComputerScientist...\n\n[2] https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[3] https://work.caltech.edu/telecourse",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "excellent caltech course"
+  },
+  {
+   "id": "43391623",
+   "author": "rottc0dd",
+   "date": "2025-03-17",
+   "story": "Deep Learning Is Not So Mysterious or Different",
+   "url": "https://news.ycombinator.com/item?id=43391623",
+   "text": "Caltech's learning from data was really good too, if someone is looking for theoretical understanding of ML topics.\n\nhttps://work.caltech.edu/telecourse",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's learning from data was really good too"
+  },
+  {
+   "id": "41936650",
+   "author": "malshe",
+   "date": "2024-10-24",
+   "story": "Reinforcement Learning: An Introduction (2018)",
+   "url": "https://news.ycombinator.com/item?id=41936650",
+   "text": "I second this. When I started learning ML, rather than getting into coding I first watched Yaser Abu-Mostafa's Caltech lectures on YouTube diligently. I used his book as a companion. Next I watched Robert Tibshirani's lectures. I was interested in learning the fundamentals, which helped me a lot when I started coding.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "started learning ML",
+   "quote": "I was interested in learning the fundamentals, which helped me a lot when I started coding"
+  },
+  {
+   "id": "39016761",
+   "author": "max_",
+   "date": "2024-01-16",
+   "story": "Ask HN: What's a promising area to work on in 2024 -ideally not crowded already?",
+   "url": "https://news.ycombinator.com/item?id=39016761",
+   "text": "The best books I would recommend are;\n\n— The Master Algorithm by Pedro Domingos\n\n— The Book of Why by Judea Pearl\n\n— What Computers Still Can't Do by Hubert L. Dreyfus\n\n— Society of Mind & The Emotion Machine by Marvin Minsky\n\n— The Feeling Of What Happens by Antonio Damasio\n\n— Language & Mind by Noam Chomsky\n\n— A great mooc is also, the \"Learning From Data\" Telecourse from Caltech  https://work.caltech.edu/telecourse",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A great mooc is also, the \"Learning From Data\" Telecourse from Caltech"
+  },
+  {
+   "id": "36377614",
+   "author": "mindcrime",
+   "date": "2023-06-18",
+   "story": "Data-Driven Science and Engineering 2nd Edition [pdf]",
+   "url": "https://news.ycombinator.com/item?id=36377614",
+   "text": "Possibly \"Learning from Data\"[1][2] would be of interest?\n\n[1]: https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[2]: https://amlbook.com/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35420539",
+   "author": "hedgehog0",
+   "date": "2023-04-03",
+   "story": "How to get started learning modern AI?",
+   "url": "https://news.ycombinator.com/item?id=35420539",
+   "text": "Thank you. I also learned that Caltech has a course and book called “Learning from Data” which also seems to focus on foundations.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34325240",
+   "author": "jgrimm",
+   "date": "2023-01-10",
+   "story": "Ask HN: What are the foundational texts for learning about AI/ML/NN?",
+   "url": "https://news.ycombinator.com/item?id=34325240",
+   "text": "Learning From Data (https://amlbook.com) is a great introduction to ML from a more theoretical perspective. The language is easy to understand but the concepts that it deals with are very theoretical, a combination that is hard to find elsewhere.\n\nFor example nearly everyone understands how to apply multivariable logistic regression, in say Numpy, however a good grasp of underlying concepts such as confidence bounds for overfitting and and being able to use formal proofs to explain concepts such as VC Generalisation will both help you stand out and provide a good foundation that makes further learning much easier.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34313672",
+   "author": "PartiallyTyped",
+   "date": "2023-01-09",
+   "story": "Ask HN: What are the foundational texts for learning about AI/ML/NN?",
+   "url": "https://news.ycombinator.com/item?id=34313672",
+   "text": "I recommend against DL by Goodfellow. At this point it is pretty much outdated. Actually, anything specific to NNs is already outdated by release.\n\nYou'd need the following background:\n\n- Linear Algebra\n\n- Multivariate Calculus\n\n- Probability theory && Statistics\n\nThen you need a decent ML book to get the foundations of ML, you can't go wrong with either of these:\n\n- Bishop's Pattern Recognition\n\n- Murphy's Probabilistic ML\n\n- Elements of statistical learning\n\n- Learning from data\n\nYou can supplement Murphy's with the advanced book. Elements is a pretty tough book, consider going through \"Introduction to statistical learning\"[1]. Bishop and Murphy include foundational topics in mathematics.\n\nLfD is a great introductory book and covers one of the most important aspects of ML, that is, model complexity and families of models. It can be supplemented with any of the other books.\n\nI'd also recommend doing some abstract algebra, but it's not a prerequisite.\n\nIf you would like a top-down approach, I recommend getting the book \"Mathematics of Machine Learning\" and learning as needed.\n\nFor NN methods, some recommendations:\n\n- https://paperswithcode.com/methods/category/regularization\n\n- https://paperswithcode.com/methods/category/stochastic-optim...\n\n- https://paperswithcode.com/methods/category/attention-mechan...\n\n- https://paperswithcode.com/paper/auto-encoding-variational-b...\n\nFor something a little bit different but worth reading given that you have the prerequisite mathematical",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34313211",
+   "author": "bradreaves2",
+   "date": "2023-01-09",
+   "story": "Ask HN: What are the foundational texts for learning about AI/ML/NN?",
+   "url": "https://news.ycombinator.com/item?id=34313211",
+   "text": "This is off the beaten path, but consider Abu-Mostafa et al.'s \"Learning from Data\".\nhttps://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\nI adore PRML, but the scope and depth is overwhelming. LfD encapsulates a number of really core principles in a simple text. The companion course is outstanding and available on EdX.\n\nThe tradeoff is that LfD doesn't cover a lot of breath in terms of looking at specific algorithms, but your other texts will do a better job there.\n\nMy second recommendation is to read the documentation for Scikit.Learn. It's amazingly instructive and a practical guide to doing ML in practice.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [
+    "fewer algorithms covered"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The companion course is outstanding and available on EdX."
+  },
+  {
+   "id": "32480532",
+   "author": "k_sze",
+   "date": "2022-08-16",
+   "story": "Ask HN: In 2022, what is the proper way to get into machine/deep learning?",
+   "url": "https://news.ycombinator.com/item?id=32480532",
+   "text": "If you want a good theoretical foundation based on maths, Caltech's Learning From Data course is good: https://work.caltech.edu/telecourse\n\nYou need to be not afraid of doing proofs of theorems (most of them have to do with stats because machine learning is basically stats on steroids).",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [
+    "needs comfort with proofs"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's Learning From Data course is good"
+  },
+  {
+   "id": "31438277",
+   "author": "ForHackernews",
+   "date": "2022-05-19",
+   "story": "Andrew Ng updates his Machine Learning course",
+   "url": "https://news.ycombinator.com/item?id=31438277",
+   "text": "\"Learning from Data\" is outstanding: https://work.caltech.edu/telecourse.html\n\nIt's a recorded version of a real Caltech undergrad course, and it's focused on understanding the math behind these algorithms, not just applying black-box ML libraries.\n\nIt's much less practical, but I feel like it teaches you more.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory and math depth",
+    "real Caltech course"
+   ],
+   "caveats": [
+    "less practical"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "\"Learning from Data\" is outstanding"
+  },
+  {
+   "id": "30987307",
+   "author": "MrBusch",
+   "date": "2022-04-11",
+   "story": "The Mathematics of Artificial Intelligence (2022)",
+   "url": "https://news.ycombinator.com/item?id=30987307",
+   "text": "Seconding this. \"Learning From Data\" is one of the best intros to machine learning theory I've seen through the years!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30985943",
+   "author": "plafl",
+   "date": "2022-04-11",
+   "story": "The Mathematics of Artificial Intelligence (2022)",
+   "url": "https://news.ycombinator.com/item?id=30985943",
+   "text": "I like to explain that AI > ML > NN.\n\nNow, NNs are the ones getting results at computer vision and natural language, and more. I think most people would say that other ML approaches are computational statistics. The goalpost for AI keeps moving.\n\nIf you are truly interested in the math of AI I think PAC Bayes learning is more appropriate and your book is Understanding Machine Learning [1] (not an easy read). A more gentle intro would be Learning From Data [2]. If someone recommends a book/paper it would be awesome, I'm always on the look.\n\n[1] https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearni...\n[2] https://work.caltech.edu/telecourse",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "gentle theory introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A more gentle intro would be Learning From Data"
+  },
+  {
+   "id": "29366063",
+   "author": "mgraczyk",
+   "date": "2021-11-28",
+   "story": "Books that changed my career as a software engineer",
+   "url": "https://news.ycombinator.com/item?id=29366063",
+   "text": "Some of the juicier bits from these books have been fairly well absorbed by engineering culture, ie \"rubber duck debugging\" and \"DRY\". Some of these books I haven't heard of though.\n\nAs somebody who didn't study CS in college, the books that most changed my career were:\n\n  * Algorithms, by Robert Sedgwick (probably not the best algorithms book, but lots of hands-on stuff)\n  * Learning From Data, by Yaser S. Abu-Mostafa et. al. This one has video lectures to go along with it.\n  * C Programming: A Modern Approach. (Definitely not the best, but also lots of hands on stuff)\n\nAnother thing I've found extremely educational is to read major incident postmortems (SEV0s and security SEV1s at FB, \"huge\" OMGs at Google). If you ever find yourself anywhere with planet-scale infrastructure, make sure to read these write-ups. They are treasure.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28834581",
+   "author": "joshuamorton",
+   "date": "2021-10-12",
+   "story": "Peter Norvig Joins Stanford HAI",
+   "url": "https://news.ycombinator.com/item?id=28834581",
+   "text": "Right, if your goal is to understand the broad field of artificial intelligence, AIMA is great. If your goal is to understand ML in particular, then there are a bunch of other more applicable books (Deep Learning, Learning From Data, probably a bunch of more recent ones that I don't know because I haven't kept up super recently)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26262114",
+   "author": "Jugurtha",
+   "date": "2021-02-25",
+   "story": "Ask HN: What are the next steps I should take after finishing ML on coursera?",
+   "url": "https://news.ycombinator.com/item?id=26262114",
+   "text": "I think Andrew Ng's course on Coursera is targeted towards a different audience. You are pretty good with math and I think you'll appreciate his CS229 Stanford course more, as he goes through the math, and does right off the bat on the blackboard/whiteboard. He goes covers gradient descent in the first lecture [after the intro lecture]. 2008[0] and 2018[1] versions.\n\nYaser Abu-Mostafa has CS156 at Caltech, a course and a textbook called \"Learning from Data\"[2][3].\n\nIt depends where you want to go. If you want to learn Python libraries like Tensorflow and Pytorch, Keras, and the like... there are many books for that.\n\n\"Deep Learning with Python\", by François Chollet.[4][5]\n\n\"Data Science from Scratch: First Principles with Python\", by Joel Grus.[6][7]\n\nThere are the fast.ai courses on https://fast.ai and also have a book titled:\n\n\"Deep Learning for Coders with Fastai and PyTorch: AI Applications Without a PhD\" by Jeremy Howard and Sylvain Gugger. They have the lectures for several years on machine learning and deep learning.\n\nThere are many books and resources on how to train models. However, there are extremely few that enable you to do ML in a non toy project setting and do useful things in the real world.\n\nOne recent course is CS329s \"Machine Learning Systems\"[8] that fits nicely after CS229. I only skimmed some slides, but it appears to be interesting.\n\nDisclaimer: Yes many publications about deployment, and ML project lifecycle management and platforms, but I have blocked",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23939507",
+   "author": "yters",
+   "date": "2020-07-24",
+   "story": "Best Data Science Books According to the Experts",
+   "url": "https://news.ycombinator.com/item?id=23939507",
+   "text": "My favorite is \"Learning from Data\".  Builds from first principles and simple algorithms, so I really understand what makes machine learning work, and how to debug as well as build my own techniques vs use off the shelf black boxes.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22830819",
+   "author": "ForHackernews",
+   "date": "2020-04-10",
+   "story": "Ask HN: Recommend me a course on Coursera",
+   "url": "https://news.ycombinator.com/item?id=22830819",
+   "text": "It's not on Coursera, but Caltech's Yaser Abu-Mostafa offers \"Learning from Data\" on his own website https://work.caltech.edu/telecourse.html and it's intermittently on EdX https://www.edx.org/course/learning-from-data-introductory-m...\n\nThis is far and away the best MOOC I've ever taken. The class is genuinely challenging. It's a real Caltech undergraduate course, and you can't get away with copy-pasting code or just keep resubmitting until you pass the grader. The course is focused on real understanding of what's going on mathematically, not just learning to use some library API.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory and math depth",
+    "real Caltech course"
+   ],
+   "caveats": [
+    "challenging homework"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "This is far and away the best MOOC I've ever taken."
+  },
+  {
+   "id": "22585317",
+   "author": "Eridrus",
+   "date": "2020-03-15",
+   "story": "Ask HN: What makes an online course amazing?",
+   "url": "https://news.ycombinator.com/item?id=22585317",
+   "text": "This might not really translate to you since the context I have taken online courses in is that I have wanted to learn more so that I could be a more effective software engineer. So I'm looking for things that show applications quickly.\n\nCourses I've gotten a lot out of: Andrew Ng's ML course and Yaser Abu-Mostafa's learning from data course.\n\nIn both courses I really felt like I was learning something meaningful. I very clearly remember how mind blowing it was to me that you could turn complex high level tasks into curve fitting. I excitedly told a colleague of this thing I had learned about called linear regression who turned out to be surprised I had not taken a statistics class. Same thing for generalization bounds & VC dimension in Yaser's class.\n\nI don't know if this can really be generalized to all courses since it might just be matching students to courses that make sense to them, but the worst line in a MOOC is \"Well, this is boring, but you're just going to have to grind through it so that we can solve problems later\". Shout out to the Convex Optimization MOOC I dropped.\n\nFor Data Science 101 this should be easy. Find some problems that students could imagine wanting to work on and use those problems to drive what you talk about.\n\nAlso, a pet peeve of mine is courses trying to make me do math by hand. I am 100% going to ask a math package to do an integral for me every time this happens. Sure, somebody has to know all the math deeply, but it's not me.\n\nSo I guess th",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "software engineer",
+   "quote": "In both courses I really felt like I was learning something meaningful."
+  },
+  {
+   "id": "19004364",
+   "author": "charlysl",
+   "date": "2019-01-26",
+   "story": "Ask HN: Best online courses for machine learning?",
+   "url": "https://news.ycombinator.com/item?id=19004364",
+   "text": "To learn a solid theoretical foundation: Caltech's \"Learning from data\" [1]. It is one of those rare courses where the professor is so good that he manages to make tricky concepts seem almost trivial (like Paar's \"Understanding cryptography\").\n\nLook elsewhere if all you want is to learn tools and start practical projects ASAP without really understanding what you are doing. Tools come and go and will serve you for a while, concepts are timeless and will serve you for life. You need both, of course, but I wouldn't skip the theory, specially when such an amazing course is on tap.\n\n[1] https://work.caltech.edu/telecourse.html",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor",
+    "solid foundations"
+   ],
+   "caveats": [
+    "not for tools"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the professor is so good that he manages to make tricky concepts seem almost trivial"
+  },
+  {
+   "id": "18833560",
+   "author": "ultrasounder",
+   "date": "2019-01-05",
+   "story": "Ask HN: Engineers from non-CS background, how did you pivot into ML/AI?",
+   "url": "https://news.ycombinator.com/item?id=18833560",
+   "text": "Thanks for the recommendation. The Murphy's book looks solid, better than half the books above. I personally own the ISLR(Hastie) and learning from data(Yaser). Both are beginner friendly. What were the Math requirements for the classes that you took at Uni that used Murphy's book? And how would one go about acquiring those Math/Stats/Prob skills in order to work through a tome like Murphy?Thanks",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18569195",
+   "author": "ForHackernews",
+   "date": "2018-11-30",
+   "story": "Ask HN: What is the best online course you've ever taken?",
+   "url": "https://news.ycombinator.com/item?id=18569195",
+   "text": "https://work.caltech.edu/telecourse.html\n\nThis is a real Caltech course, not a made-for-online offering. When I took it, we shared the online forum with undergrads taking the class on campus, and Professor Abu-Mostafa was incredibly responsive to all kinds of questions.\n\nThe course covers the theory and mathematics behind various machine learning techniques. It's not a practical course that just teaches you to use some particular library.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "real Caltech course",
+    "responsive to questions"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Professor Abu-Mostafa was incredibly responsive to all kinds of questions."
+  },
+  {
+   "id": "18210464",
+   "author": "darkmighty",
+   "date": "2018-10-13",
+   "story": "Model-Based Machine Learning Book",
+   "url": "https://news.ycombinator.com/item?id=18210464",
+   "text": "If you're looking for a bit of an unconventional entry point, I recommend the seminal text 'Elements of Information Theory' by T. Cover (skipping chapters like Network Information/Gaussian channel should be fine), paired with David MacKay's 'Information Theory, Inference and Learning Algorithms'. Both seem available online:\n\nhttp://www.cs-114.org/wp-content/uploads/2015/01/Elements_of...\n\nhttp://www.inference.org.uk/itprnn/book.pdf\n\nThey cover some fundamentals of what optimal inference looks like, why current methods work, etc (in a very abstract way by understanding Kolmogorov complexity and its theorems and in a more concrete way in MacKay's text). Another good theoretical partner could be the 'Learning from data' course, yet a little more applied: (also available for free)\n\nhttps://work.caltech.edu/telecourse.html\n\nExcellent lecturer/material (to give a glimpse, take lecture 6: 'Theory of Generalization -- how an infinite model can learn from a finite sample').\n\nAfterward I would move to modern developments (deep learning, or whatever interests you), but you'll be well equipped.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Excellent lecturer/material"
+  },
+  {
+   "id": "17714265",
+   "author": "charlysl",
+   "date": "2018-08-08",
+   "story": "Facebook Field Guide to Machine Learning – video series",
+   "url": "https://news.ycombinator.com/item?id=17714265",
+   "text": "Do Caltech's free online course \"Learning from data\" to learn ML in a principled way. You will get the answers to all those questions and then some. You basically need to learn some basic theory and concepts (linear models, non linear transformations, vc dimension, learning curves, regularization, validation, etc) much more than tools first to deal with those questions. The professor in the video lectures is excellent",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations",
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The professor in the video lectures is excellent"
+  },
+  {
+   "id": "17530455",
+   "author": "davidsrosenberg",
+   "date": "2018-07-14",
+   "story": "Foundations Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=17530455",
+   "text": "I also really like the Abu-Mostafa course from caltech you link, and their book. If you want to get a taste of generalization bounds and statistical learning theory (e.g. VC dimension), he gives the gentlest introduction I've seen.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "gentle theory introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "he gives the gentlest introduction I've seen"
+  },
+  {
+   "id": "17427643",
+   "author": "mindviews",
+   "date": "2018-06-29",
+   "story": "The Matrix Calculus You Need for Deep Learning",
+   "url": "https://news.ycombinator.com/item?id=17427643",
+   "text": "For Machine Learning, I found \"Learning From Data\" http://amlbook.com/ to be a very strong, foundational book.  It does the best job of any reference I've seen of answering the question: \"Is learning possible and feasible?\"  Provides and excellent mathematical foundation for understanding when and why ML systems should succeed and fail.  Associated MOOC from Caltech at https://work.caltech.edu/telecourse.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16928528",
+   "author": "ForHackernews",
+   "date": "2018-04-26",
+   "story": "Microsoft makes AI training courses available to the public",
+   "url": "https://news.ycombinator.com/item?id=16928528",
+   "text": "\"Learning from Data\" is a real Caltech course on Machine Learning - http://www.work.caltech.edu/telecourse.html\n\nIt's sometimes offered concurrently with on campus sessions, and it is not a watered-down MOOC or a tutorial for some company's toolkit.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "real Caltech course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it is not a watered-down MOOC or a tutorial for some company's toolkit"
+  },
+  {
+   "id": "16753337",
+   "author": "gtani",
+   "date": "2018-04-04",
+   "story": "Book: Mathematics for Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=16753337",
+   "text": "The target audience would be people that have roughly 2 years of undergrad math, the 4 semester calc sequence or high school equivalent, probability/stats, linear algebra, some computational courses using e.g. Numerical Analysis by Burden/Faires.\n\nIf you look in Goodfellow et al's Deep Learning book, Murphy's Machine Learning text and others mentioned here (Learning from Data, Shalev-Shwartz/Ben-David) the prereq's are always some variation of above and I think you could do a lot of the above at U.S. community colleges, at least the CC's around me.\n\nFrankly, you'd have to do a bunch of self study beyond CC and there's no shortcut/royal road.  So the key is self study, that's a discipline anyone that wants to do Data Science/machine learning for real needs",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16748258",
+   "author": "antman",
+   "date": "2018-04-03",
+   "story": "Ask HN: What are the best MOOCs you've taken?",
+   "url": "https://news.ycombinator.com/item?id=16748258",
+   "text": "As a serial MOOCist I cannot single out any one so here is a list per domain.\n\nData Science\n\nIntroduction to Probability - The Science of Uncertainty,math oriented MIT/EDX\nDifficulty:5/5 Videos:5/5 Material and exercises:5/5  Usefulness: 5/5\n\nLearning from Data, math oriented formerly Caltech/EDX now on caltech, check the exercises and you will see the difference in quality with Andrew Ng:\nDifficulty:4/5 Videos:4:5 Material and exercises:5:5 Usefulness:3/5\n\nThe Analytics Edge - Bertsimas MIT/EDX.You will learn practical stuff in R includes a kaggle competition.\nDifficulty:3/5 Videos:4/5 Material and exercises:6/5 Usefulness:6/5\n\nComputational Probability and Inference MIT/EDX Computational probabilty using python. \nDifficulty:2/5 Videos:3/5 Material and exercises:6/5 Usefulness:5/5\n\nBasic Modeling for Discrete Optimization: Uses an easy to learn language called minizinc which has multiple backends and is useful for those types of problems. VERY pleasant to watch videos.\nDifficulty:2/5 Videos:4/5 Material and exercises:3/5 Usefulness:5/5\n\nDeep learning: deeplearning.ai coursera and fast.ai for more practical stuff.\n\nNon data science:\n\nI have not done the exercises on these just watched them:\n\nLearning how to learn: Life changing I wish it existed many years ago.\n\nInfluencing People: Puts things into perspective. Makes you ponder about morality\n\nRoman Architecture: Includes the \"why\" it is like the old \"who moved my cheese\" book, but in roman architecture edition.\n\nExplaining E",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "challenging homework"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check the exercises and you will see the difference in quality with Andrew Ng"
+  },
+  {
+   "id": "16178097",
+   "author": "stealthcat",
+   "date": "2018-01-18",
+   "story": "Ask HN: How to Seriously Start with Machine Learning and AI",
+   "url": "https://news.ycombinator.com/item?id=16178097",
+   "text": "1. Get yourself grounded in theory\n\nLearning from Data by Yaser Abu-Mostafa, and its companion book.\nVery theoretically heavy but worth the trouble (this is Caltech course)\n\nDo all assignments in the course with Python/Numpy/Scikit-learn\n\n2. Choose your niche\n\nYou need to NARROW down your interest. You can start broad just to know enough basics, but gradually pinpoint to making/hacking stuff that is most fun for you. Test waters on computer vision, speech, NLP, and games/robotics (reinforcement learning), or other less popular fields.\n\nE.g. Start with computer vision -> Basic convnet image classification -> Encoder-Decoder architectures -> End-to-end ConvNet monocular RGB to depth image generator\n\nRead papers that have published code on github, this let you reproduce and understand how things work, so that after awhile you can hack your own models and stuff",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth the effort"
+   ],
+   "caveats": [
+    "very theory heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Very theoretically heavy but worth the trouble (this is Caltech course)"
+  },
+  {
+   "id": "16140035",
+   "author": "FabHK",
+   "date": "2018-01-13",
+   "story": "Ask HN: Best introductory video courses on ML and Deep Learning?",
+   "url": "https://news.ycombinator.com/item?id=16140035",
+   "text": "I liked Yaser Abu-Mostafa's Caltech ML course. A bit dated (2012), but solid introduction to the basics (such as VC dimensions). However, given your stated preferences, other recommendations (such as fast.ai) are probably better suited.\n\nhttps://work.caltech.edu/telecourse.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [
+    "somewhat dated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "A bit dated (2012), but solid introduction to the basics"
+  },
+  {
+   "id": "15693101",
+   "author": "allenleein",
+   "date": "2017-11-14",
+   "story": "Ask HN: Best way to get started with AI?",
+   "url": "https://news.ycombinator.com/item?id=15693101",
+   "text": "Here are the resources I found useful:\n==========================================\nAdvices from Open AI, Facebook AI leaders\n\nCourses You MUST Take:\n\nMachine Learning by Andrew Ng (https://www.coursera.org/learn/machine-learning) /// Class notes: (http://holehouse.org/mlclass/index.html)\n\nYaser Abu-Mostafa’s Machine Learning course which focuses much more on theory than the Coursera class but it is still relevant for beginners.\n\n(https://work.caltech.edu/telecourse.html)\n\nNeural Networks and Deep Learning (Recommended by Google Brain Team) (http://neuralnetworksanddeeplearning.com/)\n\nProbabilistic Graphical Models (https://www.coursera.org/learn/probabilistic-graphical-model...)\n\nComputational Neuroscience (https://www.coursera.org/learn/computational-neuroscience)\n\nStatistical Machine Learning \n(http://www.stat.cmu.edu/~larry/=sml/)\n\nFrom Open AI CEO Greg Brockman on Quora\n\nDeep Learning Book (http://www.deeplearningbook.org/) ( Also Recommended by Google Brain Team )\n\nIt contains essentially all the concepts and intuition needed for deep learning engineering (except reinforcement learning). by Greg\n\n2. If you’d like to take courses: Linear Algebra — Stephen Boyd’s EE263 (Stanford) (http://ee263.stanford.edu/) or Linear Algebra (MIT)\n\n(http://ocw.mit.edu/courses/mathematics/18-06sc-linear-algebr...)\n\nNeural Networks for Machine Learning — Geoff Hinton \n(Coursera) \nhttps://www.coursera.org/learn/neural-networks\n\nNeural Nets — Andrej Karpathy’s CS231N (Stanford)\n\nhttp://cs231n.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which focuses much more on theory than the Coursera class but it is still relevant for beginners"
+  },
+  {
+   "id": "15211619",
+   "author": "hnarayanan",
+   "date": "2017-09-10",
+   "story": "Introducing Pytorch for fast.ai",
+   "url": "https://news.ycombinator.com/item?id=15211619",
+   "text": "Thank you! I already had Prof. Yaser Abu-Mostafa's course in there too (also amazing), but I will check out Prof. Blitzstein's probability course as well.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "(also amazing)"
+  },
+  {
+   "id": "15211511",
+   "author": "abhirag",
+   "date": "2017-09-10",
+   "story": "Introducing Pytorch for fast.ai",
+   "url": "https://news.ycombinator.com/item?id=15211511",
+   "text": "You already have Prof. Gilbert Strang's course in there(made me fall in love with linear algebra), I would like to suggest Prof. Joe Blitzstein's course (https://projects.iq.harvard.edu/stat110/home) on probability and Prof. Yaser Abu-Mostafa's course (https://work.caltech.edu/telecourse) on Machine Learning.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Prof. Yaser Abu-Mostafa's course (https://work.caltech.edu/telecourse) on Machine Learning"
+  },
+  {
+   "id": "15119598",
+   "author": "jochenleidner",
+   "date": "2017-08-28",
+   "story": "Ask HN: What maths are critical to pursuing ML/AI?",
+   "url": "https://news.ycombinator.com/item?id=15119598",
+   "text": "1. You can get a long way with high school calculus and probability theory.\n\n2. Regarding books I second the late David McKay's \"Information Theory, Inference and Learning Algorithms\" and the second edition of \"Elements of Statistical Learning\" by Tibshirani et al. (there's also a more accessible version of a subset of the material targeting MBA students called James et al., An Introduction to Statistical Learning). Duda/Hart/Stork's Pattern Classification (2nd ed.) is also great.\nThe self-published volume by Abu-Mostafa/Magdon-Ismail/Lin, Learning from Data: A Short Course is impressive, short and useful for self-study.\n\n3. Wikipedia is surprisingly good at providing help, and so is Stack Exchange, which has a statistics sub-forum, and of course there are many online MOOC courses on statistics/probability and more specialized ones on machine learning.\n\n4. After that you will want to consult conference papers and online tutorials on particular models (k-means, Ward/HAC,  HMM, SVM, perceptron, MLP, linear and logistic regression, kNN, multinomial naive Bayes, ...).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15118290",
+   "author": "proofofstake",
+   "date": "2017-08-28",
+   "story": "Ask HN: What maths are critical to pursuing ML/AI?",
+   "url": "https://news.ycombinator.com/item?id=15118290",
+   "text": "> What maths must be understood to enable pursuit of either of the above fields?\n\nNone.\n\n> Are there any seminal texts/courses/content which should be consumed before starting?\n\nNo.\n\nYou don't need to know binary to start being a programmer/developer either. Just start already. As long as you are not in charge of a medical diagnosis or financial model, you don't get any drawback in experimenting (and failing miserably).\n\nAssuming applied ML, the most difficult part will be the human-political business element of it: People not understanding your model or using its output correctly, bias, feedback loops, acquiring enough resources, etc. The more you can explain to them, without resorting to heavy maths, the better communicator you are.\n\nThat said, it can't hurt to do Ng's Coursera course (a lot of top performers started out with this course). Learning from Data by Caltech's Abu-Mostafa goes very wide on machine learning. \"Programming Collective Intelligence\" is a, somewhat dated, good book.\n\nAs for seminal texts, the field is too wide for this. A better bet is: Find a professor in the field you are interested in. Say \"Deep Learning\", you could have a look at LeCun, Hinton, Schmidhuber, Bengio, ... Now look at their PhD-students, their papers, their courses, their conference talks, their software, their current research. Basically become a student under the most authoritative professor in the subfield you can find and resonate with, without ever paying any university tuition or",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15073929",
+   "author": "iamkeyur",
+   "date": "2017-08-22",
+   "story": "Ask HN: What are the best MOOCs for Data Science and Machine Learning?",
+   "url": "https://news.ycombinator.com/item?id=15073929",
+   "text": "Nowadays, there are a couple of really excellent online lectures to get you started.\n\nThe list is too long to include them all. Every one of the major MOOC sites offers not only one but several good Machine Learning classes, so please check\n[coursera](https://www.coursera.org/), [edX](https://www.edx.org/), \n [Udacity](https://www.udacity.com/) yourself to see which ones are interesting to you.\n\nHowever, there are a few that stand out, either because they're very popular\nor are done by people who are famous for their work in ML. Roughly in order \nfrom easiest to hardest, those are:\n\n* Andrew Ng's [ML-Class at coursera](https://www.coursera.org/course/ml): Focused\n on application of techniques. Easy to understand, but mathematically very shallow.\n Good for beginners!\n\n* Hasti/Tibshirani's [Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/): Also aimed at beginners and focused more on applications.\n\n* Yaser Abu-Mostafa's [Learning From Data](https://www.edx.org/course/caltechx/caltechx-cs1156x-learnin...):\n Focuses a lot more on theory, but also doable for beginners\n\n* Geoff Hinton's [Neural Nets for Machine Learning](https://www.coursera.org/course/neuralnets):\n As the title says, this is almost exclusively about Neural Networks.\n\n* Hugo Larochelle's [Neural Net lectures](http://www.youtube.com/playlist?list=PL6Xpj9I5qXYEcOhn7TqghA...):\n Again mostly on Neural Nets, with a focus on Deep Learning\n\n* Daphne Koller's [Probabilistic Graphical Model",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Focuses a lot more on theory, but also doable for beginners"
+  },
+  {
+   "id": "15073738",
+   "author": "mycat",
+   "date": "2017-08-22",
+   "story": "Ask HN: What are the best MOOCs for Data Science and Machine Learning?",
+   "url": "https://news.ycombinator.com/item?id=15073738",
+   "text": "Yaser Abu-Mostafa's Learning From Data.\n\nTheory-heavy tough course but in the long run, really worth it.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth the effort"
+   ],
+   "caveats": [
+    "very theory heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Theory-heavy tough course but in the long run, really worth it."
+  },
+  {
+   "id": "15031377",
+   "author": "ForHackernews",
+   "date": "2017-08-16",
+   "story": "Andrew Ng is raising a $150M AI Fund",
+   "url": "https://news.ycombinator.com/item?id=15031377",
+   "text": "Abu-Mostafa's Learning From Data[0] was more more rigorous, in my experience. It's a full-fledged Caltech course, sometimes taught on EdX concurrently with on-campus sessions.\n\nThe Ng class was a good introduction, but it was mostly applications, not the mathematics and theory behind them.\n\n[0] https://work.caltech.edu/telecourse.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deeper than Ng's course",
+    "real Caltech course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "was more more rigorous, in my experience. It's a full-fledged Caltech course"
+  },
+  {
+   "id": "14769559",
+   "author": "xtiansimon",
+   "date": "2017-07-14",
+   "story": "A Curated List of AI and Machine Learning Resources from Around the Web",
+   "url": "https://news.ycombinator.com/item?id=14769559",
+   "text": "I'm a neophyte to ML, but one course I very much enjoyed auditing was \"Learning from Data\" [1] taught by Caltech Professor Yaser Abu-Mostafa. I found concept of the _Learning Model_ particularly fresh representation of the ML activity (starting at 14:39 in the first video linked here [2])\n\n[1]: http://work.caltech.edu/telecourse.html\n[2]: https://youtu.be/mbyG85GZ0PI?t=14m39s",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "neophyte to ML",
+   "quote": "one course I very much enjoyed auditing"
+  },
+  {
+   "id": "14509940",
+   "author": "_coveredInBees",
+   "date": "2017-06-07",
+   "story": "Coursera raises Series D",
+   "url": "https://news.ycombinator.com/item?id=14509940",
+   "text": "Coursera used to be great. I've taken several courses in the past. The problem is that most courses were one-and-done deals where they were put up and there was instructor + TA participation during the first 1-2 times the course ran. Subsequently, these courses are still run in zombie mode while users are asked to pay to take them (if you want to do assignments / quizzes). I find their whole approach very unethical since they provide zero actual support for education while charging people money.\n\nTo contrast, edX will typically run courses 1 - 2x times a year and any time they are run, they typically will at the very least have TA participation although in the 15+ edX courses I've taken, there has always been active instructor participation too. Moreover, by restricting enrollment to 1-2X times a year, it encourages more participation with very active forums and discussions, even when tackling courses that are 4+ years old. Caltech's outstanding Learning from Data course had over 100 replies on many HW discussions despite being run many years after the original edX course (though the most credit has to go to Prof. Mostafa who is an outstanding professor and educator).\n\nedX does have other courses that are \"archived\". Some of these you are allowed to study at your own pace but they are upfront about the fact that you're on your own and more importantly, they don't try to get you to pay them money for a certificate when going through such a course. That is the right and ethical",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor",
+    "active forums"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's outstanding Learning from Data course"
+  },
+  {
+   "id": "14338773",
+   "author": "yters",
+   "date": "2017-05-15",
+   "story": "Understanding deep learning requires re-thinking generalization",
+   "url": "https://news.ycombinator.com/item?id=14338773",
+   "text": "I saw the formula in Abu-Mustafa's Learning from Data.  I don't think it only applied to single hidden layer networks, but I may be wrong.  Additionally, the book said the VC dimension is infinite in the general case.\n\nI asked the question on CS stack exchange and no one took issue with the statement that DL had such a large VC dimension.  The only counter response was that it didn't matter in practice due to DL's good error scores.  But, that still doesn't mean DL is generalizing.  Good error is only a necessary condition for generalization, not a sufficient condition.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14336051",
+   "author": "allenleein",
+   "date": "2017-05-14",
+   "story": "Ask HN: Why there is no Codecademy for ML or AI?",
+   "url": "https://news.ycombinator.com/item?id=14336051",
+   "text": "Yes, I did my research but there is no such interactive tutorial online like Treehouse or Codecademy. There are so many tutorials but none of it tells you the whole path.\n\nHere are the resources I found useful:\n\n==========================================\nAdvices from Open AI, Facebook AI leaders\n\nCourses You MUST Take:\nMachine Learning by Andrew Ng (https://www.coursera.org/learn/machine-learning) /// Class notes: (http://holehouse.org/mlclass/index.html)\n\nYaser Abu-Mostafa’s Machine Learning course which focuses much more on theory than the Coursera class but it is still relevant for beginners.(https://work.caltech.edu/telecourse.html)\n\nNeural Networks and Deep Learning (Recommended by Google Brain Team) (http://neuralnetworksanddeeplearning.com/)\n\nProbabilistic Graphical Models (https://www.coursera.org/learn/probabilistic-graphical-model...)\n\nComputational Neuroscience (https://www.coursera.org/learn/computational-neuroscience)\n\nStatistical Machine Learning (http://www.stat.cmu.edu/~larry/=sml/)\n\nFrom Open AI CEO Greg Brockman on Quora\n\nDeep Learning Book (http://www.deeplearningbook.org/) ( Also Recommended by Google Brain Team )\n\nIt contains essentially all the concepts and intuition needed for deep learning engineering (except reinforcement learning). by Greg\n\n2. If you’d like to take courses:\nLinear Algebra — Stephen Boyd’s EE263 (Stanford) (http://ee263.stanford.edu/) or Linear Algebra (MIT)(http://ocw.mit.edu/courses/mathematics/18-06sc-linear-algebr...)\n\nNeural Netw",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which focuses much more on theory than the Coursera class but it is still relevant for beginners"
+  },
+  {
+   "id": "14072890",
+   "author": "banjodude321",
+   "date": "2017-04-09",
+   "story": "Textbook manifesto (2016)",
+   "url": "https://news.ycombinator.com/item?id=14072890",
+   "text": "\"Learning from Data\" is a reasonable example of the type of textbook the author is asking for.\n\nThere is something to be said about the value of \"reference\" books, however.  Maybe reference books shouldn't be used in classes, but there can be great value in a 1000 page book that has a complete discussion of everything you'd expect.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13233915",
+   "author": "shas3",
+   "date": "2016-12-22",
+   "story": "Ask HN: What's the state of the job market in data science and machine learning?",
+   "url": "https://news.ycombinator.com/item?id=13233915",
+   "text": "But that does mean that you have pretty good C programming skills! I think your comment reinforces my claim about pairing MOOC-depth ML with other skills.\n\n(Edit: I'm not saying MOOC-depth derisively. Serious learners and autodidacts can go pretty deep with just MOOCs for guidance. I just mean prima facie, based on content of some of the lighter and more popular MOOCs like Andrew Ng's. Abu-Mostafa's on EdX is meatier.)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12713406",
+   "author": "allenleein",
+   "date": "2016-10-15",
+   "story": "Ask HN: How to get started with machine learning?",
+   "url": "https://news.ycombinator.com/item?id=12713406",
+   "text": "Courses You MUST Take:\n\n1. Machine Learning by Andrew Ng (https://www.coursera.org/learn/machine-learning) /// Class notes: (http://holehouse.org/mlclass/index.html)\n\n2. Yaser Abu-Mostafa’s Machine Learning course which focuses much more on theory than the Coursera class but it is still relevant for beginners.(https://work.caltech.edu/telecourse.html)\n\n3. Neural Networks and Deep Learning (Recommended by Google Brain Team) (http://neuralnetworksanddeeplearning.com/)\n\n4. Probabilistic Graphical Models (https://www.coursera.org/learn/probabilistic-graphical-model...)\n\n4. Computational Neuroscience (https://www.coursera.org/learn/computational-neuroscience)\n\n5. Statistical Machine Learning (http://www.stat.cmu.edu/~larry/=sml/)\n\nIf you want to learn AI:\nhttps://medium.com/open-intelligence/recommended-resources-f...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which focuses much more on theory than the Coursera class but it is still relevant for beginners"
+  },
+  {
+   "id": "12563646",
+   "author": "Noseshine",
+   "date": "2016-09-23",
+   "story": "How to Get a Job in Deep Learning",
+   "url": "https://news.ycombinator.com/item?id=12563646",
+   "text": "edX has quite a few good and very good courses on the subject. For example, right now \"MITx: 6.008.1x Computational Probability and Inference\" is being offered (other courses are available in archived mode), as well as Caltech's \"Learning from Data\" (theory heavy) course. There also is a lot on Coursera, but the more theoretical university courses on probability theory are on edX. Everything is free - if you ignore the certificates (if you really need to prove you took a course take a screenshot of the progress page).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12425611",
+   "author": "taeric",
+   "date": "2016-09-04",
+   "story": "Children Should Eat Less Than 25 Grams of Added Sugar Daily",
+   "url": "https://news.ycombinator.com/item?id=12425611",
+   "text": "Fat has actually been reduced rather significantly in ready made foods.\n\nThat said, you are almost certainly right that we have reduced the model below the complexity of reality.  However, just as in machine learning, a simpler model often performs better on new data than a complicated one.  Learning From Data (link: http://amlbook.com/), actually has a very good section explaining this.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12048702",
+   "author": "tzs",
+   "date": "2016-07-07",
+   "story": "EU regulations on algorithmic decision-making and a “right to explanation”",
+   "url": "https://news.ycombinator.com/item?id=12048702",
+   "text": "The United States does not have anything as sweeping as this, but in the limited area of credit the Equal Credit Opportunity Act (ECOA) requires that lenders that turn down your credit application give you an explanation. From the Federal Trade Commission's site:\n\n  The creditor must tell you the specific\n  reason for the rejection or that you are\n  entitled to learn the reason if you ask\n  within 60 days. An acceptable reason might\n  be: “your income was too low” or “you haven’t\n  been employed long enough.” An unacceptable\n  reason might be “you didn’t meet our minimum\n  standards.” That information isn’t specific\n  enough.\n\nhttps://www.consumer.ftc.gov/articles/0347-your-equal-credit...\n\n(The ECOA is at 15 U.S. Code § 1691, for those who want to go find the gory details)\n\nIn one of the lectures from Caltech's \"Learning from Data\" MOOC the professor mentioned that problem came up at a major lender that he had consulted for. He did not say how they solved the problem.\n\nI wondered if you could generate a satisfactory rejection reason, at least as far as the law is concerned, by taking rejected applications and running them through the system again but with some of the inputs tweaked until they get an acceptance. Then report that the rejection was due to the un-tweaked parameter value.\n\nFor instance, if you picked income to tweak, you'd raise the income by, say, $5000 and try again. If that is rejected, raise it another $5000. If it then passes, you can tell the applicant they",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12002235",
+   "author": "seycombi",
+   "date": "2016-06-29",
+   "story": "Ask HN: Maths book for software engineers who want to learn Machine Learning?",
+   "url": "https://news.ycombinator.com/item?id=12002235",
+   "text": "Here is a list of top 16 machine learning books aimed at the data scientist (not what you asked but there is a short description with each book). These books are used by universities like Stanford, Caltech, MIT, Harvard, etc.\n\nAnd just to make sure that you are aware of it, there are lots of opencourseware with lecture notes and videos.\n\nCaltech/Yaser Abu-Mostafa  book info + lecture video at https://work.caltech.edu/telecourse.html\n\nStanford/Andrew Ng for course info see http://cs229.stanford.edu/ for video lectures see https://www.coursera.org/learn/machine-learning",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11994585",
+   "author": "srean",
+   "date": "2016-06-28",
+   "story": "A Stark Nuclear Warning",
+   "url": "https://news.ycombinator.com/item?id=11994585",
+   "text": "Heh! indeed, its all geometry :)\n\nHappy to hear back from you. I am actually gladdened that your anomaly detection work is getting some interest on HN lately. Hope something comes out of it. I am now slowly coming to the conclusion that pushing better methods on an existing stack would be really hard. Too much friction, too much politics. Perhaps the way is to create your own better cloud of servers, but that's really big league stuff. Not sure I have the stomach for that.\n\nCurious if you have given any thought to the choice of the metric space where you define your statistics. That might play an important role from what I have seen. There might be an interesting manifold story there.\n\nBig spoilsports are non-stationarities and even bigger are those fat tails. If only everything had a moment generating function.\n\nI see that you have been pointed to Abu-Mostafa he is definitely a good source. Not that Andrew Ng is unaware of the stuff, far from it, he is fighting a different battle: to make parts of ML a commodity.\n\nIf you have time then you can browse the proceedings of COLT (conference on learning theory) and ICML.\n\n> or maybe I'll just derive it myself again.\n\nYou almost always have to derive it yourself anyway even after you have seen the derivation by somebody else.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "he is definitely a good source"
+  },
+  {
+   "id": "11149152",
+   "author": "mindcrime",
+   "date": "2016-02-22",
+   "story": "Ask HN: AI is going to be big. How should we learn?",
+   "url": "https://news.ycombinator.com/item?id=11149152",
+   "text": "Assuming that you consider Machine Learning to be either a subset of AI (as I do) or a sibling field, and want to learn aspects of ML, then consider Andrew Ng's Machine Learning course on Coursera.  It's a great introduction and doesn't require a ton in terms of prerequisites.  You'll see some multi-variable calculus and linear algebra, but he does the calculus derivations for you, and there's a pretty adequate review of the relevant parts of Linear Algebra.\n\nIn addition, if you don't already have a background in Calculus and Linear Algebra, then supplement the Ng course with the Khan Academy stuff on Calculus and Linear Algebra, or other courses you can pick up on Coursera or Edx or whatever.\n\nIf you get really interested in neural networks (which are all the rage these days) after the Ng class, there's a freely available book on Neural Network design that you could look at.  It doesn't cover all the very latest techniques, but it would help you build the foundation of understanding.\n\nhttp://hagan.okstate.edu/nnd.html\n\nThere's also a MOOC around the Learning From Data book that you could check out.\n\nhttp://amlbook.com/\n\nhttps://work.caltech.edu/telecourse.html\n\nOTOH, if you're making a sharp distinction between \"Classic AI\" and \"Machine Learning\" and you really care mainly about the classical stuff, then you might want to start with the Berkeley CS188 class.  You can take it through EdX (https://www.edx.org/course/artificial-intelligence-uc-berkel...) or just watch the video",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10981545",
+   "author": "cuchoi",
+   "date": "2016-01-27",
+   "story": "Understanding Machine Learning: From Theory to Algorithms [pdf]",
+   "url": "https://news.ycombinator.com/item?id=10981545",
+   "text": "Has someone used this book? I am currently doing Abu-Mostafa's Caltech course (Link for the interested: https://work.caltech.edu/telecourse.html) and I would like to know if it is a good complement.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10728266",
+   "author": "emcq",
+   "date": "2015-12-13",
+   "story": "Comparative Study of Caffe, Neon, Theano, and Torch for Deep Learning",
+   "url": "https://news.ycombinator.com/item?id=10728266",
+   "text": "On that note, one of the best books I've read for teaching the concepts is Learning From Data by Yaser Abu-Mostafa et al. I highly recommend it as a way to refresh or introduce the fundamentals: http://amlbook.com/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10649325",
+   "author": "tmbsundar",
+   "date": "2015-11-30",
+   "story": "Ask HN: What's your favorite online course?",
+   "url": "https://news.ycombinator.com/item?id=10649325",
+   "text": "Learning from Data by  Caltech Professor Yaser Abu-Mostafa : https://work.caltech.edu/telecourse.html. There was an edX version last year\n\nMMDS: Mining Massive Datasets by Stanford professors Jure Leskovec, Anand Rajaraman,Jeff Ullman, Link: https://www.coursera.org/course/mmds\n\nNeural Networks for Machine Learning: Geoffrey Hinton, Link: https://www.coursera.org/course/neuralnets\n\nArtificial Intelligence for Robotics: Programming a Robotic Car, Sebastian Thrun Link: https://www.udacity.com/course/artificial-intelligence-for-r...\n\nIntro to Artificial Intelligence, Peter Norvig & Sebastian Thrun. This was the one which started it all in 2011, joined a little late by Andrew Ng's ML course which has been mentioned already.\n\nIntro to Artificial Intelligence link: https://www.udacity.com/course/intro-to-artificial-intellige...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Learning from Data by  Caltech Professor Yaser Abu-Mostafa"
+  },
+  {
+   "id": "10451877",
+   "author": "ForHackernews",
+   "date": "2015-10-26",
+   "story": "List of the Most Popular MOOCs",
+   "url": "https://news.ycombinator.com/item?id=10451877",
+   "text": "I'll just throw in a plug here for Prof. Abu-Mostafa's Learning from Data course at Caltech, which is outstanding: http://work.caltech.edu/telecourse.html\n\nUnlike Andrew Ng's Coursera Machine Learning class, it is a real, unadulterated Caltech class, and exactly as challenging as that implies. It delves much more deeply into the mathematics behind ML, and the homework assignments are quite time consuming.\n\nI took it as part of an interactive session through EdX, and the professor himself was extremely active on the forums: responding to student questions, clarifying lecture points, and giving homework suggestions--seemingly at all hours of the day and night.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "real Caltech course",
+    "responsive to questions",
+    "theory and math depth"
+   ],
+   "caveats": [
+    "time-consuming homework"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "which is outstanding"
+  },
+  {
+   "id": "10171923",
+   "author": "Buttons840",
+   "date": "2015-09-04",
+   "story": "Implementing a Neural Network from Scratch – An Introduction",
+   "url": "https://news.ycombinator.com/item?id=10171923",
+   "text": "I really enjoyed the books \"Learning From Data\"[1], and \"Programming Collective Intelligence\"[2].\n\nBoth are accessible to beginners.\n\nLearning From Data gives a more theoretical introduction to machine learning. One of the central ideas from the book that I still think about often is that machine learning is merely function approximation. There exists a function which will drive a car perfectly, but we don't know what that function is, so we try to approximate that function with machine learning.\n\nProgramming Collective Intelligence is a more hands-on introduction to machine learning. The book has examples in Python, but I believe the Python code is low quality. Ignoring the example code (and I did ignore it), the book is a very enjoyable introduction to many different machine learning algorithms. If you don't know the difference between linear regression, nearest-neighbors clustering, support vector machines, and a neural networks, this book will explain how each of these work and give a good intuition about when to use each.\n\n[1] http://www.amazon.com/gp/product/1600490069\n[2] http://www.amazon.com/Programming-Collective-Intelligence-Bu...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9928994",
+   "author": "phunehehe0",
+   "date": "2015-07-22",
+   "story": "Complete Course on Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=9928994",
+   "text": "Just want to shout about this very comprehensive course by Caltech professor Yaser S. Abu-Mostafa http://work.caltech.edu/telecourse.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this very comprehensive course by Caltech professor Yaser S. Abu-Mostafa"
+  },
+  {
+   "id": "9496475",
+   "author": "tacon",
+   "date": "2015-05-06",
+   "story": "The scored society: due process for automated predictions [pdf]",
+   "url": "https://news.ycombinator.com/item?id=9496475",
+   "text": "I took Caltech's \"Learning from Data\"[0] (machine learning) MOOC a couple of years ago.  Of course, one of the classic ML applications is loan approval.  In one lecture, Prof. Abu-Mostafa mentioned he was a consultant to a large financial organization and his project built a successful loan selection system.  But then the organization's CEO asked \"Why did you turn down these loans? Under the Fair Credit Reporting Act, we have to tell the applicants why they were rejected.\"  Of course, he couldn't say \"because that applicant was not on a high enough peak in a 10,000 dimension space.\"  A question came back from the audience, \"What did you end up doing?\"  and the professor told us, sheepishly, \"I can't tell you.\"  And so it goes...\n\n[0] https://work.caltech.edu/telecourse.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9185218",
+   "author": "kjain",
+   "date": "2015-03-11",
+   "story": "Ask HN: I want to learn Deep learning / machine learning",
+   "url": "https://news.ycombinator.com/item?id=9185218",
+   "text": "I would recommend going through the CalTech Course - Learning from Data run by Yasir Abu Mustafa as the first step. https://www.edx.org/course/learning-data-caltechx-cs1156x#.V...\n\nIt is one of the best places to start. Please see that the course will require you to spend considerable time. If you find this challenging, you can also look at the Machine Learning class by Andrew Ng on Coursera.\n\nOnce you have undergone these courses, you can take up Coursera course on Neural Nets or look at tutorials on deeplearning.net",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "big time commitment"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It is one of the best places to start."
+  },
+  {
+   "id": "8771355",
+   "author": "jliechti1",
+   "date": "2014-12-19",
+   "story": "Machine Learning Course by Tom Mitchell",
+   "url": "https://news.ycombinator.com/item?id=8771355",
+   "text": "My guess is that you won't find any course that explains all the prerequisite math. It's probably more useful to build a solid foundation in probability theory (and therefore calculus) before going on.\n\nFor machine learning, a good place to start is Andrew Ng's course on Coursera:\n\nhttps://www.coursera.org/course/ml\n\nIt's pretty light on math, while at the same time giving you experience in implementing and understanding these techniques.\n\nFrom there, I might recommend Learning from Data and the associated video lectures:\n\nhttps://work.caltech.edu/telecourse.html\n\nIt is a bit of a jump, but it is a great course in presenting the field of machine learning and explaining the mathematical and statistical underpinnings in a systematic way.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "coherent framework"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it is a great course in presenting the field of machine learning and explaining the mathematical and statistical underpinnings in a systematic way"
+  },
+  {
+   "id": "8511834",
+   "author": "tzs",
+   "date": "2014-10-26",
+   "story": "Fundamentals of Neuroscience from Harvard EdX",
+   "url": "https://news.ycombinator.com/item?id=8511834",
+   "text": "You can do a MOOC with very little watering down. Yaser Abu-Mostafa's \"Learning From Data\" from Caltech in an example. Here's an article written by Abu-Mostafa about this [1].\n\n[1] https://www.class-central.com/report/caltech-mooc-flipped-cl...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8061817",
+   "author": "GabrielF00",
+   "date": "2014-07-20",
+   "story": "Level-Up Your Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=8061817",
+   "text": "What are the HN community's thoughts on Learning from Data by Abu Mostafa, Magdon-Ismail and Lin (http://amlbook.com/)? The lectures from their course are here: http://work.caltech.edu/lectures.html\n\nI haven't started it yet, but this book was recommended by some folks at my company.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7799234",
+   "author": "stiff",
+   "date": "2014-05-26",
+   "story": "Estimating Coefficients in Linear Models: It Don't Make No Nevermind (1976)",
+   "url": "https://news.ycombinator.com/item?id=7799234",
+   "text": "The rudiments of modern theory can be understood with little more difficulty, and it is clear from those that any significant restriction of the number of degrees of freedom of a model reduces the chances of overfitting occurring, but also decreases the fraction of predicitions the model will get right, so the real issue is where exactly do we draw a line, and this is now understood quite well - the approach from the paper, for practical purposes, throws out the baby with the bathwater. The first few lectures of the course of machine learning by Yaser Abu-Mostafa are a really engaging introduction to those topics:\n\nhttps://work.caltech.edu/\n\nBy the way Howard Wainer is a noted author of semi-popular (some formulas actually appear etc.) statistics books, so if enjoyed the writing, maybe a better use of time would be to read his newer and more general stuff:\n\nhttp://www.amazon.com/Howard-Wainer/e/B000AP7SUU/ref=sr_ntt_...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The first few lectures of the course of machine learning by Yaser Abu-Mostafa are a really engaging introduction"
+  },
+  {
+   "id": "7789009",
+   "author": "gtani",
+   "date": "2014-05-23",
+   "story": "A Tour of Machine Learning Algorithms",
+   "url": "https://news.ycombinator.com/item?id=7789009",
+   "text": "or this which includes good backgrounders on lin.alg, probability and stat,\n\nhttp://www.reddit.com/r/MachineLearning/comments/1jeawf/mach...\n\nOr http://www.electronicsforu.com/newelectronics/articles/hitsc...\n\nthis is an excellent review (but doesn't cover books by Mohri, Rostamizadeh, Talwalkar and Abu-Mostafa , Magdon-Ismail, Lin: http://www.amazon.com/review/R32N9EIEOMIPQU/ref=cm_cr_pr_per...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7786806",
+   "author": "maurits",
+   "date": "2014-05-22",
+   "story": "A Tour of Machine Learning Algorithms",
+   "url": "https://news.ycombinator.com/item?id=7786806",
+   "text": "The most popular choices seem to be:\n\nMachine Learning: a Probabilistic Perspective, by Murphy\n\nhttp://www.cs.ubc.ca/~murphyk/MLbook/\n\nPattern classification, by Duda et all\n\nhttp://www.amazon.com/Pattern-Classification-Pt-1-Richard-Du...\n\nThe Elements of Statistical Learning, by Hastie et all. It is free from Stanford.\n\nhttp://www-stat.stanford.edu/~tibs/ElemStatLearn\n\nMining of Massive Datasets, free from Stanford.\n\nhttp://infolab.stanford.edu/~ullman/mmds.html\n\nBayesian Reasoning and Machine Learning, by Barber, free available online.\n\nhttp://web4.cs.ucl.ac.uk/staff/D.Barber/pmwiki/pmwiki.php?n=...\n\nLearning from data, by Abu-Mostafa.\n\nIt comes with Caltech video lectures: http://work.caltech.edu/telecourse.html\n\nPattern Recognition and Machine Learning, by Bischop\n\nhttp://research.microsoft.com/en-us/um/people/cmbishop/prml/\n\nAlso noteworthy\n\nInformation Theory, Inference, and Learning Algorithms, by Mackay, free.\n\nhttp://www.inference.phy.cam.ac.uk/itprnn/book.html\n\nClassification, Parameter Estimation and State Estimation, by van der Heijden.\n\nhttp://prtools.org\n\nComputer Vision: Models, Learning, and Inference, by Prince, available for free\n\nhttp://www.computervisionmodels.com/\n\nProbabilistic Graphical Models, by Koller. Has an accompanying course on Coursera.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7785874",
+   "author": "maurycy",
+   "date": "2014-05-22",
+   "story": "A Tour of Machine Learning Algorithms",
+   "url": "https://news.ycombinator.com/item?id=7785874",
+   "text": "It depends on your math background, but I've found Yaser S. Abu-Mostafa's Learning From Data the best, although Christopher M. Bishop's Pattern Recognition and Machine Learning is the gold standard. ;-)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7565393",
+   "author": "epsylon",
+   "date": "2014-04-10",
+   "story": "SICP taught by Abelson and Sussman [video]",
+   "url": "https://news.ycombinator.com/item?id=7565393",
+   "text": "Agreed, Dan Grossman's PL is in my top 3 of the best MOOCs with Yaser Abu-Mostafa's Machine Learning and Dan Boneh's crypto 1. (Though there are some pretty damn good runner-ups as well)",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "top 3 of the best MOOCs with Yaser Abu-Mostafa's Machine Learning"
+  },
+  {
+   "id": "7120893",
+   "author": "11001",
+   "date": "2014-01-25",
+   "story": "Free eBooks On Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=7120893",
+   "text": "I'd suggest going back to the original youtube[1] and course materials[2]. Coursera version is nothing but a hand-wavy watered down \"feel good\" version of the original class. I also really like the Caltech's take \"Learning from data\"[3]\n\n[1] https://www.youtube.com/watch?v=UzxYlbK2c7E\n\n[2] http://cs229.stanford.edu/\n\n[3] http://work.caltech.edu/telecourse.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also really like the Caltech's take \"Learning from data\""
+  },
+  {
+   "id": "6827352",
+   "author": "jliechti1",
+   "date": "2013-12-01",
+   "story": "Machine Learning Video Library",
+   "url": "https://news.ycombinator.com/item?id=6827352",
+   "text": "This may be of interest to some-\n\nOne of the authors of Learning from Data, Hsuan-Tien Lin, just started a Coursera course on Machine Learning taught in Mandarin Chinese (with English slides).\n\nhttps://www.coursera.org/course/ntumlone\n\nOne thing I really like about Learning from Data is that it gives Machine Learning a certain \"framework\" instead of just being a hodgepodge of different techniques. The book is quite clear on the mathematical underpinnings, while at the same time introducing various \"rules of thumb\" for practical considerations.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6799253",
+   "author": "eshvk",
+   "date": "2013-11-26",
+   "story": "Will online classes make professors extinct?",
+   "url": "https://news.ycombinator.com/item?id=6799253",
+   "text": "Sure. Learning from data (caltech) is a good course. But all I got from the course was to go pick up the book and learn this stuff by working through the problem set. And I have a pretty decent linear algebra and probability background. Imagine if you are getting into this stuff new (which is not an unreasonable assumption considering the diverse background of ML folks), this would be brutal. Math is a contact, no holds barred sport where some hand holding initially is pretty damn nice.\n\nAlso, I did some schooling in the third world and I am never going to come out and say that someone putting material for a course online is a bad thing. I am just annoyed by this idea that a bunch of online videos is a superior or equally effective replacement to an education at MIT or Stanford.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "lectures alone insufficient",
+    "hard without math background"
+   ],
+   "hours": null,
+   "background": "decent linear algebra and probability",
+   "quote": "Learning from data (caltech) is a good course."
+  },
+  {
+   "id": "6716655",
+   "author": "espeed",
+   "date": "2013-11-12",
+   "story": "CMU's Introduction to Machine Learning Course",
+   "url": "https://news.ycombinator.com/item?id=6716655",
+   "text": "Prof Yaser S. Abu-Mostafa's Caltech course \"Learning from Data\" (http://work.caltech.edu/telecourse) is probably the best introductory course for really understanding the physics of how machine learning works.\n\nSee Prof's Yaser's 1 min overview: http://www.youtube.com/watch?v=KlP0DpiM7Lw\n\nThe \"Learning from Data Book\" videos are online for free, and the book is on Amazon...\n\nVideos: http://home.caltech.edu/lectures.html\n\nBook: http://www.amazon.com/Learning-From-Data-Yaser-Abu-Mostafa/d...\n\nThe course is also availble on EdX:  https://www.edx.org/course/caltechx/cs1156x/learning-data/11...",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is probably the best introductory course for really understanding the physics of how machine learning works"
+  },
+  {
+   "id": "6714064",
+   "author": "anatoly",
+   "date": "2013-11-11",
+   "story": "CMU's Introduction to Machine Learning Course",
+   "url": "https://news.ycombinator.com/item?id=6714064",
+   "text": "I will say that I'm a huge fan of the Caltech Learning from Data course (currently also offered on EdX). I took Andrew Ng's Coursera course 2 years ago, finished it successfully, and liked it. But I feel that the Caltech course gave me a much deeper foundational understanding of the basic issues and tradeoffs, and much deeper insight into what's going on.\n\nHomework is much better in the Caltech course, too. In the Coursera course, they give you programs and environments in Octave that are all prewritten for you, and you just need to plug in a few key lines (often there's essentially one way to do it due to dimensionality). You feel like you understand what's going on, but the understanding is not really grounded. The Caltech course has multiple choice questions, but they look like this: \"implement this algorithm, run it through a data set chosen randomly with such and such parameters, calculate learning error, do all this 1000 times and average. What value out of these 5 is your learning error closest to?\". You choose the language, you implement the algorithm from scratch, you debug the hell out of it, you visualize your data to understand what's wrong... then the knowledge and the understanding stay with you.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "deeper than Ng's course",
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'm a huge fan of the Caltech Learning from Data course"
+  },
+  {
+   "id": "6713196",
+   "author": "axitkhurana",
+   "date": "2013-11-11",
+   "story": "CMU's Introduction to Machine Learning Course",
+   "url": "https://news.ycombinator.com/item?id=6713196",
+   "text": "How is this course compared to Andrew Ng's Coursera class, his regular Stanford class and Caltech's Learning from Data course? (Other ML courses available on the web in terms of depth)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6503309",
+   "author": "espeed",
+   "date": "2013-10-06",
+   "story": "What are the math heavy CS areas with high demand?",
+   "url": "https://news.ycombinator.com/item?id=6503309",
+   "text": "For a glimpse into machine learning, check out Professor Yaser Abu-Mostafa's \"Learning From Data\" course from Caltech. The videos are online for free (http://work.caltech.edu/telecourse.html, https://www.edx.org/course/caltechx/cs1156x/learning-data/11...), and its corresponding book is on Amazon (http://www.amazon.com/Learning-From-Data-Yaser-Abu-Mostafa/d...).\n\nAlso Professor Ng's course from Stanford (http://cs.stanford.edu/people/ang/?page_id=22).",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check out Professor Yaser Abu-Mostafa's \"Learning From Data\" course from Caltech"
+  },
+  {
+   "id": "6501606",
+   "author": "espeed",
+   "date": "2013-10-05",
+   "story": "Ask HN: Going back to programming",
+   "url": "https://news.ycombinator.com/item?id=6501606",
+   "text": "Don't worry about needing to catch up. Stuff is moving so fast these days, you're always working with something new. Everyone is in a continual update mode so it's not like you have 10 years of catching up to do. Tech has turned over a 10 times since then. You could say 10 years and 2 years are functionally equivalent from a new tech point of view.\n\nAnd don't worry about corps and recruiters. Focus on a problem you want to solve, and update your skills in the context of learning what you need to know to solve that problem. If you can leverage your industry experience in the problem domain, even better.\n\nData is driving everything so developing a data analysis/machine learning skillset will put you into any industry you want. Professor Yaser Abu-Mostafa's \"Learning From Data\" is a gem of a course that helps you see the physics underpinning the learning (metaphorically  of course -- ML is mostly vectors, matrices, linear algebra and such). The course videos are online for free (http://work.caltech.edu/telecourse.html), and you can get the corresponding book on Amazon -- it's short (http://www.amazon.com/Learning-From-Data-Yaser-Abu-Mostafa/d...).\n\nPython is a good general purpose language for getting back in the groove. It's used for everything, from server-side scripting to Web dev to machine learning, and everywhere in between. \"Coding the Matrix\" (https://www.coursera.org/course/matrix, http://codingthematrix.com/) is an online course by Prof Philip Klein that teaches you li",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is a gem of a course"
+  },
+  {
+   "id": "6493769",
+   "author": "MaxGabriel",
+   "date": "2013-10-04",
+   "story": "Stanford researchers to open source model they say has nailed sentiment analysis",
+   "url": "https://news.ycombinator.com/item?id=6493769",
+   "text": "The CalTech course Learning from Data started on Monday. The professor has excellent reviews: https://news.ycombinator.com/item?id=6385602\n\nSo far I think they're accurate. Homework 1's due in a few days, but the lowest 2 homeworks are dropped.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The professor has excellent reviews"
+  },
+  {
+   "id": "6389796",
+   "author": "denzil_correa",
+   "date": "2013-09-15",
+   "story": "A Course in Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=6389796",
+   "text": "Here's a comment which I had written earlier on another article. The context was about learning ML with Python - of course the objective of Hal is more generic but some parts of it apply here too.\n\nhttps://news.ycombinator.com/item?id=5802968\n\nThe book details building ML systems with Python and does not necessarily teach ML per se. It is a good time to write a ML book in Python particularly keeping in mind efforts to make Python scale to Big Data [0].\n\nWhat material you want to refer to is entirely dependent on What you want to do?. Here are some of my recommendations-\n\nQ : Do you want to have an \"Introduction to ML\", some applications with Octave/Matlab as your toolbox?\n\nA :Take up Andrew Ng's course on ML in Coursera [1].\n\nQ : Do you want to have a complete understanding of ML with the mathematics, proofs and build your own algorithms in Octave/Matlab?\n\nA : Take up Andrew Ng's course on ML as taught in Stanford; video lectures are available for free download [2]. Note - This is NOT the same as the Coursera course. For textbook lovers, I have found the handouts distributed in this course far better than textbooks with obscure and esoteric terms. It is entirely self contained. If you want an alternate opinion, try out Yaser Abu-Mostafa's ML course at Caltech [3].\n\nQ : Do you want to apply ML along with NLP using Python ?\n\nA : Try out Natural Language Tool Kit [4]. The HTML version of the NLTK book is freely available (Jump to Chapter 6 for the ML part) [5]. There is an NLTK ",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6385602",
+   "author": "rz2k",
+   "date": "2013-09-14",
+   "story": "Learning From Data",
+   "url": "https://news.ycombinator.com/item?id=6385602",
+   "text": "You can view the old videos here: http://work.caltech.edu/telecourse.html It is worth watching a few to see how well it is taught.\n\nIt is more mathematically rigorous with an emphasis on the theoretical fundamentals, especially compared to other online offerings that are more applied. It may not cover as many learning algorithms.\n\nHere is a previous discussion https://news.ycombinator.com/item?id=4206445. And, a comment about the book https://news.ycombinator.com/item?id=6353736\n\nAnd, here are some of the impressive comments about the professor:\n\n> Yaser Abu-Mostafa was (by enormous margin) the most effective professor I had at Caltech. Despite being such an expert in the field, he understands clearly when a concept is particularly challenging--and what about it makes it so. [...]\n\n>What Andy says is absolutely true. This machine learning class was easily the best class I took at Caltech. Prof. Abu-Mostafa got a standing ovation at the end of the course the term I took it. I wish I could have taken more of his classes. \\ It was also fairly difficult -- the assignments were hard, but at every step, you could look at what you'd done and say \"I know why I'm doing this, and I can see how this works.\" \\ I remember at the end of the term he took several students' notes and made copies of them, so that he could compare the students' notes with what he was trying to convey, and could know if he wasn't teaching certain parts of the class well enough. [...]\n\nhttps://news.ycombinator.co",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth",
+    "excellent professor"
+   ],
+   "caveats": [
+    "fewer algorithms covered"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It is worth watching a few to see how well it is taught."
+  },
+  {
+   "id": "6353736",
+   "author": "stiff",
+   "date": "2013-09-09",
+   "story": "Probabilistic Programming & Bayesian Methods for Hackers",
+   "url": "https://news.ycombinator.com/item?id=6353736",
+   "text": "The best introductory book and also the most cohesive one is \"Learning from Data\" from Yaser Abu-Mostafa, accompanied by great video lectures:\n\nhttp://amlbook.com/\n\nIt differs from other books in that all the material is treated from the unified perspective of statistical learning theory and VC dimension, as a result the book feels less like a hodgepodge of unrelated techniques and more like an introduction to a coherent field.\n\nHastie and Tibshirani also have a new, less demanding mathematically book out:\n\nhttp://www.amazon.com/Introduction-Statistical-Learning-Appl...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "coherent framework"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "accompanied by great video lectures"
+  },
+  {
+   "id": "5804121",
+   "author": "hypertext",
+   "date": "2013-06-01",
+   "story": "A New Book: Building Machine Learning Systems with Python",
+   "url": "https://news.ycombinator.com/item?id=5804121",
+   "text": "Actually, according to the authors' website (http://amlbook.com/), Amazon does ship the Learning from Data book to many different countries outside the US.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5802968",
+   "author": "denzil_correa",
+   "date": "2013-06-01",
+   "story": "A New Book: Building Machine Learning Systems with Python",
+   "url": "https://news.ycombinator.com/item?id=5802968",
+   "text": "The book details building ML systems with Python and does not necessarily teach ML per se. It is a good time to write a ML book in Python particularly keeping in mind efforts to make Python scale to Big Data [0].\n\nWhat material you want to refer to is entirely dependent on What you want to do?. Here are some of my recommendations-\n\nQ : Do you want to have an \"Introduction to ML\", some applications with Octave/Matlab as your toolbox?\n\nA :Take up Andrew Ng's course on ML in Coursera [1].\n\nQ : Do you want to have a complete understanding of ML with the mathematics, proofs and build your own algorithms in Octave/Matlab?\n\nA : Take up Andrew Ng's course on ML as taught in Stanford; video lectures are available for free download [2]. Note - This is NOT the same as the Coursera course. For textbook lovers, I have found the handouts distributed in this course far better than textbooks with obscure and esoteric terms.  It is entirely self contained. If you want an alternate opinion, try out Yaser Abu-Mostafa's ML course at Caltech [3].\n\nQ : Do you want to apply ML along with NLP using Python ?\n\nA : Try out Natural Language Tool Kit [4]. The HTML version of the NLTK book is freely available (Jump to Chapter 6 for the ML part) [5]. There is an NLTK cookbook available as well which has simple code examples to get you started [6].\n\nQ: Do you want to apply standard ML algorithms using Python?\n\nA : Try out scikit-learn [7]. The OP's book also seems to be a good fit in this category (Disclaim",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5801095",
+   "author": "EvanKelly",
+   "date": "2013-05-31",
+   "story": "A New Book: Building Machine Learning Systems with Python",
+   "url": "https://news.ycombinator.com/item?id=5801095",
+   "text": "To tag onto this, I found \"Learning from Data\" [0] by Abu Mastafa to be a great intro to the field. It's not heavy on the math, but it doesn't gloss over it either\n\n[0]:http://www.amazon.com/Learning-From-Data-Yaser-Abu-Mostafa/d...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5692649",
+   "author": "tzs",
+   "date": "2013-05-12",
+   "story": "The Long Shadow of Bad Credit in a Job Search",
+   "url": "https://news.ycombinator.com/item?id=5692649",
+   "text": "There was some discussion of this in Professor Abu-Mostafa's \"Learning from Data\" class at Caltech. You can use machine learning techniques to build systems that are very good at saying whether or not you should give someone credit. If your system say no, though, you have to tell the applicant why credit was denied.\n\nThe banks are pretty sure that they can't get away with just saying \"well, this big black box that we got some Caltech professor to build for us looked at all our prior customers and decided you are too similar to the bad ones\". They need to say something specific.\n\nI wonder if one could approach this by fiddling the inputs and rerunning the check, trying to find a reasonable minimal tweak that would produce approval. Then report those tweaked parameters as being the reason for credit denial. For example, if you deny a car loan, run the check again with higher income, and if you find that this gets an approval, report that the loan was denied because their income was too low.\n\nI asked about this on the class forums, and Abu-Mostafa said it was interesting, but he didn't know if it would satisfy the legal requirements.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4971578",
+   "author": "lightcatcher",
+   "date": "2012-12-26",
+   "story": "Why use SVM",
+   "url": "https://news.ycombinator.com/item?id=4971578",
+   "text": "What exactly do you want? Do you want a resource that \"clicks\" with you that you can use to learn about machine learning, or do you want a witty piece of art like \"_why's poignant guide to ruby\"?\n\nIf its the former you are looking for, I have several recommendations. There are a plethora of online resources to learn about machine learning from. In video form, my favorite resource is Yaser Abu-Mostafa's (Caltech prof) video lectures, available here: http://work.caltech.edu/teaching.html\n\nYou can also actually enroll in the next version of CS 156 (Abu-Mostafa's class) and do the class online with problem sets very similar to that of Caltech students actually enrolled in the class. (It starts January 8th).\n\nCoursera/Udacity contain several classes that involve machine learning; Andrew Ng's class is a good place to start.\n\nIf you (like me) prefer text to video, you can buy Abu-Mostafa's book (I hear it follows the course very closely, and the book costs way less than $500 :D ), read Andrew Ng's online lecture notes, or read one of several freely available ML books (such as \"Elements of Statistical Learning\" or \"Bayesian Reasoning and Machine Learning\", but I've found these to take more mathematical maturity that the other resources recommended).\n\nNote: One reason that I've highly recommended Abu-Mostafa's resources (besides having taken the class at Caltech and loving it) is that his class is more focused on the theory of machine learning (ie hammering in over-arching principles ",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the class at Caltech",
+   "quote": "having taken the class at Caltech and loving it"
+  },
+  {
+   "id": "4775286",
+   "author": "tzs",
+   "date": "2012-11-12",
+   "story": "Mistakes when Applying Computational Intelligence & ML to Stock Market Modeling",
+   "url": "https://news.ycombinator.com/item?id=4775286",
+   "text": "There was a really nice example of a mistake applying ML to currency exchange rate forecasting given in the \"Data Snooping\" section of Yaser Abu-Mostafa's \"Learning from Data\" course at Caltech (http://work.caltech.edu/telecourse.html).\n\nHere's the relevant lecture: http://work.caltech.edu/library/173.html  (the currency exchange example starts around 51:38).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4606324",
+   "author": "epsylon",
+   "date": "2012-10-03",
+   "story": "Neural Networks for Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=4606324",
+   "text": "Try the Learning From Data course :\nhttp://work.caltech.edu/telecourse.html\nA Fall run has just started (on the 2nd of oct.).\n\nIt's the same version as the course given at CalTech and is more in-depth than Andrew Ng's. There is no skeleton code for the programming assignments, answers are made through quizzes.\nI took the summer session and learned a lot from it.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deeper than Ng's course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is more in-depth than Andrew Ng's"
+  },
+  {
+   "id": "4487045",
+   "author": "tzs",
+   "date": "2012-09-07",
+   "story": "The Ed-Tech Bubble",
+   "url": "https://news.ycombinator.com/item?id=4487045",
+   "text": "> But found that I had no reason to stay in it, or to fight for my grade the way I did when a set of consequences were on my back.\n\nSo? I failed to ascertain from the article why this is supposed to be some kind of problem.\n\nAlso, as far as I can see, quite a few people do find some reason to stay in, and fight for their grade. I've taken several online courses:\n\n• The Norvig/Thrun AI class at Stanford\n\n• Thrun's robot car class at Udacity\n\n• Evans' applied cryptography class at Udacity\n\n• Jackson and Shoham's game theory class at Coursera\n\n• Ng's machine learning class at Coursera\n\n• Abu-Mostafa's learning from data class at Caltech\n\nAt most of these, the forums were full of people who evidently found a reason to stay in. Whenever there was any ambiguity in a question, there would be spirited discussion and vigorous arguments from those who thought that the ambiguity had cost them a point.\n\nThere did tend to be more of this on Udacity courses than on Coursera courses. I think it because the Udacity forums are based on a Stack Exchange clone, whereas the Coursera forums are more like traditional forums.\n\nOn the other hand, the Caltech learning from data course had some good forum action, and its forums are quite plain and simple, so I don't think forum software explains the difference between Udacity and Coursera. Part of it might be that Abu-Mostafa frequently answers questions on the forum, whereas at Coursera I didn't see the professors on the forums much--only TAs.\n\nIf yo",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "active forums",
+    "responsive to questions"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the Caltech learning from data course had some good forum action"
+  },
+  {
+   "id": "4097044",
+   "author": "b_emery",
+   "date": "2012-06-11",
+   "story": "New Data Science Certificate Program",
+   "url": "https://news.ycombinator.com/item?id=4097044",
+   "text": "Slightly off topic, but I just completed the online learning from data course offered by Cal Tech (for free), and am pleased to say that 1) I understand this thread, and 2) have implemented an SVM starting with a quadratic programming package (not quite from scratch!). I highly recommend the class for anyone interested, a re-run of the course is starting soon: http://work.caltech.edu/telecourse.html",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend the class for anyone interested"
+  },
+  {
+   "id": "3949878",
+   "author": "mturmon",
+   "date": "2012-05-09",
+   "story": "Germany's Leading Technical University Cancels All Elsevier Subscriptions",
+   "url": "https://news.ycombinator.com/item?id=3949878",
+   "text": "That's weird to hear.  Lots of professors use their own textbooks in their undergrad and (especially) graduate classes (e.g., Yaser Abu-Mostafa uses his own textbook for http://www.work.caltech.edu/telecourse.html).\n\nAlso, there are certain canonical texts that are used almost universally across all universities during a certain time frame (say, the CLR algorithms book, or the Cover and Thomas information theory book).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3706298",
+   "author": "evan-arm",
+   "date": "2012-03-15",
+   "story": "Learning From Data - Online Course",
+   "url": "https://news.ycombinator.com/item?id=3706298",
+   "text": "What Andy says is absolutely true. This machine learning class was easily the best class I took at Caltech. Prof. Abu-Mostafa got a standing ovation at the end of the course the term I took it. I wish I could have taken more of his classes.\n\nIt was also fairly difficult -- the assignments were hard, but at every step, you could look at what you'd done and say \"I know why I'm doing this, and I can see how this works.\"\n\nI remember at the end of the term he took several students' notes and made copies of them, so that he could compare the students' notes with what he was trying to convey, and could know if he wasn't teaching certain parts of the class well enough.\n\nIt's a shame that not all professors are as dedicated and responsive to their teaching obligations as Prof. Abu-Mostafa.\n\nOh, also, \"introductory\" in this context is meant to differentiate it from \"graduate level\". Every student (mostly juniors and seniors) in this class will have had several terms of math, theoretical CS, and practical programming classes.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This machine learning class was easily the best class I took at Caltech."
+  },
+  {
+   "id": "3704782",
+   "author": "andymatuschak",
+   "date": "2012-03-14",
+   "story": "Learning From Data - Online Course",
+   "url": "https://news.ycombinator.com/item?id=3704782",
+   "text": "Yaser Abu-Mostafa was (by enormous margin) the most effective professor I had at Caltech. Despite being such an expert in the field, he understands clearly when a concept is particularly challenging--and what about it makes it so. This class (the official equivalent) was one of my absolute favorites. Definitely worth a look!",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the most effective professor I had at Caltech"
+  }
+ ]
+}

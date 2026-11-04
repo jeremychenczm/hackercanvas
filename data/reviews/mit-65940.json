@@ -1,0 +1,63 @@
+{
+ "course": "mit-65940",
+ "generated": "2026-11-03",
+ "scanned": 3,
+ "score": 0.6667,
+ "grade": null,
+ "counts": {
+  "people": 1,
+  "recommend": 1,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 1,
+  "reviews": 1,
+  "mention": 1,
+  "other": 1
+ },
+ "liked": [
+  {
+   "phrase": "inspiring",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2024": 1
+ },
+ "reviews": [
+  {
+   "id": "42539430",
+   "author": "rldjbpin",
+   "date": "2024-12-29",
+   "story": "All You Need Is 4x 4090 GPUs to Train Your Own Model",
+   "url": "https://news.ycombinator.com/item?id=42539430",
+   "text": "nice writeup, but i feel that for most people, the software side of training models should be more interesting and accessible.\n\nfor one, \"full\" gpu utilization, one or many, remains an open topic in training workflows. spending efforts towards that, while renting from cloud, is a more accessible and fruitful to me than to finetune for marginal improvements.\n\nthis course was a nice source of inspiration - https://efficientml.ai/ - and i highly recommend looking into this to see what to do next with whatever hardware you have to work with.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "inspiring"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this course was a nice source of inspiration - https://efficientml.ai/ - and i highly recommend looking into this"
+  },
+  {
+   "id": "37748414",
+   "author": "__rito__",
+   "date": "2023-10-03",
+   "story": "Efficient streaming language models with attention sinks",
+   "url": "https://news.ycombinator.com/item?id=37748414",
+   "text": "Relevant: the eponymous Professor Han at MIT is teaching a TinyML course that is open to the public. See:\n\n- https://news.ycombinator.com/item?id=37620507\n\n- https://efficientml.ai",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

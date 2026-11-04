@@ -1,0 +1,167 @@
+{
+ "course": "cmu-15210",
+ "generated": "2026-11-03",
+ "scanned": 11,
+ "score": 0.625,
+ "grade": null,
+ "counts": {
+  "people": 2,
+  "recommend": 1,
+  "mixed": 1,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 2,
+  "mention": 6,
+  "other": 3
+ },
+ "liked": [
+  {
+   "phrase": "Parallel algorithms taught well",
+   "count": 1
+  },
+  {
+   "phrase": "Sold on parallelism",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "Class language not parallel",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2024": 1,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "45540961",
+   "author": "keith_analog",
+   "date": "2025-10-10",
+   "story": "Multi-Core by Default",
+   "url": "https://news.ycombinator.com/item?id=45540961",
+   "text": "The article makes for an interesting technical read, and points to some very important issues, such as debugging in a multicore environment.\n\nEven so, I encourage anyone reading this article to keep in mind that there is a massive amount of work dedicated to software support for multicore parallelism.\n\nFor anyone interested in digging deeper into multicore parallelism, I recommend taking a look at the CMU approach to teaching algorithms [1]. They teach parallel programming to second-year undergraduates by default, and the students even write parallel implementations, which can achieve good parallel speedups on a multicore system.\n\nMoreover, they do it using either a parallel functional language or a parallel library in modern C++.\n\nImportantly, they get this far by largely hiding details of exactly how parallel tasks are scheduled across cores. There's a scheduler that does it, much like there's a garbage collector that frees unused memory in a memory-managed language.\n\n[1] https://www.cs.cmu.edu/~15210/docs/book.pdf",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Parallel algorithms taught well"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I recommend taking a look at the CMU approach to teaching algorithms [1]."
+  },
+  {
+   "id": "40392067",
+   "author": "delu",
+   "date": "2024-05-17",
+   "story": "Bend: a high-level language that runs on GPUs (via HVM2)",
+   "url": "https://news.ycombinator.com/item?id=40392067",
+   "text": "Ten years ago, I took a course on parallel algorithms (15-210 at CMU). It pitched parallelism as the future of computing as Moore's law would hit inevitable limits. I was sold and I was excited to experiment with it. Unfortunately, there weren't many options for general parallel programming. Even the language we used for class (SML) wasn't parallel (there was a section at the end about using extensions and CUDA but it was limited from what I recall).\n\nSince then, I was able to make some experiments with multithreading (thanks Rust) and getting very creative with shaders (thanks Shadertoy). But a general parallel language on the GPU? I'm super excited to play with this!",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "Sold on parallelism"
+   ],
+   "caveats": [
+    "Class language not parallel"
+   ],
+   "hours": null,
+   "background": "Took it ten years ago",
+   "quote": "Even the language we used for class (SML) wasn't parallel"
+  },
+  {
+   "id": "18731798",
+   "author": "flafla2",
+   "date": "2018-12-21",
+   "story": "Problem Solving with Algorithms and Data Structures Using Python",
+   "url": "https://news.ycombinator.com/item?id=18731798",
+   "text": "You can check out [1], which is used to teach 15-210 [2], the parallel data structures / algorithms course at CMU.  The most recent version of the book is students-only it seems, on a private site (I took the course last semester), however this version is close and comprehensive.\n\n[1] http://www.parallel-algorithms-book.com\n[2] http://www.cs.cmu.edu/~15210",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "Took course last semester",
+   "quote": null
+  },
+  {
+   "id": "17045361",
+   "author": "srinivasan",
+   "date": "2018-05-11",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17045361",
+   "text": "> At CMU you took no courses in operating systems? Algorithms? Computer hardware or logic? Compilers? Graphics? Databases? Web programming? Distributed systems? Networks? Parallel/HPC? Language theory? Security/crypto?\n\nThe core that's required in both programs (15-122, 15-128, 15-150, 15-210, 15-213, and 15-251) is very broad and touches pretty much all of those areas. To be clear, hardware design isn't covered there, but the (x86-64) programmer's side of memory management and the CPU is covered well.\n\nOther than algorithms, dedicated courses in all of those areas are offered as electives and you pick some of them. I recall taking OS, security, digital design / RTL (which was actually in the ECE department), web, and logic - but I could have subbed OS with Parallel/HPC, for example. The BS in CS curriculum[1] requires enough free and area electives that students gain depth in several of those areas.\n\n> Because these students will take none of these courses, they will differ significantly from those with a BS in CS.\n\nThe BS in AI curriculum[2] only requires two CS-wide electives, so students in that program will indeed have depth in fewer of the areas. This is why these students will receive BS in AI degrees, to differentiate them from those who receive BS in CS degrees. I think you're in agreement with CMU's decision here?\n\nThat said, with the broad base of the core classes like 15-213 and the second half of 15-210, plus implementation details covered in the AI/ML courses, I",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17042732",
+   "author": "srinivasan",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17042732",
+   "text": "15-210: Parallel and Sequential Data Structures and Algorithms, which is still required, is purely functional.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9666367",
+   "author": "swagmeister",
+   "date": "2015-06-05",
+   "story": "Programming in Standard ML (2011) [pdf]",
+   "url": "https://news.ycombinator.com/item?id=9666367",
+   "text": "interested in sml ppl can find stuff here, i think\nthese are the new cmu courses\nnoob - 15-150\nintermediate - 15-210\nadvanced - 15-411\nmight have to email somebody at cmu to get the lecture notes dump",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7002359",
+   "author": "Grothendieck",
+   "date": "2014-01-02",
+   "story": "Organizing Functional Code for Parallel Execution, Guy Steele (2009) [video]",
+   "url": "https://news.ycombinator.com/item?id=7002359",
+   "text": "It seems like the answer is no (GS is Guy Steele): \"I spent nine years on Fortress, a scientific programming language (the project is finished now, we decided to stop working on it).\"\n\nhttp://ezyang.tumblr.com/post/62157468762/haskell-haskell-an...\n\nFor more on purely functional parallelism, see Guy Blelloch's research (https://www.cs.cmu.edu/~guyb/research.html) and CMU's algorithms course (https://www.cs.cmu.edu/afs/cs/academic/class/15210-f11/www/r...) and parallel algorithms course (https://www.cs.cmu.edu/afs/cs/academic/class/15499-s09/www), and Manticore, a parallel SML (http://manticore.cs.uchicago.edu/).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3484425",
+   "author": "rpearl",
+   "date": "2012-01-19",
+   "story": "SICP is being taught again at MIT",
+   "url": "https://news.ycombinator.com/item?id=3484425",
+   "text": "CMU doesn't have any course explicitly on Haskell. There is a freshman course on functional programming, which is taught in Standard ML and therefore definitely has a focus on the advantages of an expressive type system.(http://www.cs.cmu.edu/~15150/).\n\nThere are multiple other courses where a functional paradigm is either necessary or very useful as well (http://www.cs.cmu.edu/~15210/, http://www.cs.cmu.edu/~rwh/courses/ppl/, http://www.cs.cmu.edu/~crary/hotc/, http://symbolaris.com/course/compiler11.html, among others).\n\nThere are currently no courses which teach object-oriented programming.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

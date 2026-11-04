@@ -1,0 +1,876 @@
+{
+ "id": "stanford-cs251",
+ "code": "CS 251",
+ "name": "Blockchain Technologies",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Security",
+ "term": "Fall 2026",
+ "termStart": "2026-09-23",
+ "firstOffered": "2015",
+ "firstOfferedYear": 2015,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Dan Boneh"
+ ],
+ "language": "Python, Solidity",
+ "prerequisites": null,
+ "formerly": "Cryptocurrencies and Blockchain Technologies",
+ "officialUrl": "https://cs251.stanford.edu/",
+ "sourceUrl": "https://cs251.stanford.edu/syllabus.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Technical foundations of blockchains using Bitcoin and Ethereum as case studies: cryptography basics, distributed consensus, smart contracts, DeFi and MEV, privacy and zk-SNARKs, and scaling with channels and rollups. Four Python and Ethereum projects and four problem sets accompany the lectures.",
+ "hnAliases": [
+  "CS251",
+  "CS 251",
+  "Stanford CS251",
+  "Boneh blockchain course",
+  "Stanford blockchain course"
+ ],
+ "hnMatch": "\\bcs ?251\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture recordings are only available to enrolled students through Canvas; no public videos were found for any term."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #1: Merkle trees in Python",
+     "url": "https://cs251.stanford.edu/hw/proj1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework #1",
+     "url": "https://cs251.stanford.edu/hw/hw1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #2: Perform Bitcoin transactions using python-bitcoinlib",
+     "url": "https://cs251.stanford.edu/hw/proj2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework #2",
+     "url": "https://cs251.stanford.edu/hw/hw2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #3: An Ethereum payment app",
+     "url": "https://cs251.stanford.edu/hw/proj3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework #3",
+     "url": "https://cs251.stanford.edu/hw/hw3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #4: Building an on-chain wallet",
+     "url": "https://cs251.stanford.edu/hw/proj4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving: no class (Nov 23, Nov 25)"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework #4",
+     "url": "https://cs251.stanford.edu/index.html#homework"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Intro to cryptography & cryptocurrencies",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Merkle trees",
+     "url": "https://decentralizedthoughts.github.io/2020-12-22-what-is-a-merkle-tree/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture1.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Bitcoin nuts and bolts",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bitcoin Developer Guide",
+     "url": "https://bitcoin.org/en/developer-reference"
+    },
+    {
+     "title": "Block Chain",
+     "url": "https://developer.bitcoin.org/reference/block_chain.html"
+    },
+    {
+     "title": "Transactions",
+     "url": "https://developer.bitcoin.org/reference/transactions.html"
+    },
+    {
+     "title": "P2P Network",
+     "url": "https://developer.bitcoin.org/reference/p2p_networking.html"
+    },
+    {
+     "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+     "url": "https://bitcoin.org/bitcoin.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture2.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Wallets: managing and protecting crypto assets",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture3.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bitcoin Developer Guide",
+     "url": "https://bitcoin.org/en/developer-reference"
+    },
+    {
+     "title": "Wallets",
+     "url": "https://developer.bitcoin.org/devguide/wallets.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture3.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Classical consensus: network models and properties of secure state machine replication (SMR)",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture4.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "What is consensus?",
+     "url": "https://decentralizedthoughts.github.io/2019-06-27-defining-consensus/"
+    },
+    {
+     "title": "Synchrony, Asynchrony, and Partial Synchrony",
+     "url": "https://decentralizedthoughts.github.io/2019-06-01-2019-5-31-models/"
+    },
+    {
+     "title": "The power of the adversary",
+     "url": "https://decentralizedthoughts.github.io/2019-06-07-modeling-the-adversary/"
+    },
+    {
+     "title": "The threshold adversary",
+     "url": "https://decentralizedthoughts.github.io/2019-06-17-the-threshold-adversary/"
+    },
+    {
+     "title": "Dolev-Strong Authenticated Broadcast",
+     "url": "https://decentralizedthoughts.github.io/2019-12-22-dolev-strong/"
+    },
+    {
+     "title": "Consensus for State Machine Replication",
+     "url": "https://decentralizedthoughts.github.io/2019-10-15-consensus-for-state-machine-replication/"
+    },
+    {
+     "title": "Synchronous consensus lower bound (optional)",
+     "url": "https://decentralizedthoughts.github.io/2019-12-15-synchrony-uncommitted-lower-bound"
+    },
+    {
+     "title": "Foundations of Distributed Consensus and Blockchains",
+     "url": "http://elaineshi.com/docs/blockchain-book.pdf"
+    },
+    {
+     "title": "The Dolev Strong paper (optional)",
+     "url": "https://www.cs.huji.ac.il/~dolev/pubs/authenticated.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture4.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Consensus in the internet setting: dynamic availability, Nakamoto consensus, and sybil resistance",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture5.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Security proof for Nakamoto Consensus",
+     "url": "https://decentralizedthoughts.github.io/2019-11-29-Analysis-Nakamoto/"
+    },
+    {
+     "title": "Bitcoin's Latency-Security Analysis Made Simple",
+     "url": "https://arxiv.org/abs/2203.06357"
+    },
+    {
+     "title": "Flash Boys 2.0",
+     "url": "https://arxiv.org/abs/1904.05234"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture5.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Accountability and incentives in consensus: proof-of-stake",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture6.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Foundations of Consensus",
+     "url": "http://elaineshi.com/docs/blockchain-book.pdf"
+    },
+    {
+     "title": "Blockchain selfish mining",
+     "url": "https://decentralizedthoughts.github.io/2020-02-26-selfish-mining/"
+    },
+    {
+     "title": "BFT Protocol Forensics",
+     "url": "https://arxiv.org/pdf/2010.06785"
+    },
+    {
+     "title": "Resolving the Availability-Finality Dilemma",
+     "url": "https://decentralizedthoughts.github.io/2020-11-01-ebb-and-flow-protocols-a-resolution-of-the-availability-finality-dilemma/"
+    },
+    {
+     "title": "Accountable Safety Implies Finality",
+     "url": "https://eprint.iacr.org/2023/1301"
+    },
+    {
+     "title": "Ebb-and-Flow Protocols: A Resolution of the Availability-Finality Dilemma",
+     "url": "https://arxiv.org/abs/2009.04987"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture6.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Ethereum: Decentralized Apps, EVM, and the Ethereum blockchain",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture7.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ethereum concepts",
+     "url": "https://ethereum.org/en/developers/docs/"
+    },
+    {
+     "title": "EVM opcodes and gas costs",
+     "url": "https://www.evm.codes/"
+    },
+    {
+     "title": "Ethereum yellow paper",
+     "url": "http://gavwood.com/paper.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture7.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Programming in solidity",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture8.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Solidity documentation",
+     "url": "https://solidity.readthedocs.io/en/latest/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture8.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Stablecoins and lending protocols",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture9.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Compound protocol",
+     "url": "https://compound.finance/documents/Compound.Whitepaper.pdf"
+    },
+    {
+     "title": "Attacking the DeFi Ecosystem with Flash Loans for Fun and Profit",
+     "url": "https://arxiv.org/abs/2003.03810"
+    },
+    {
+     "title": "A survey of stablecoins",
+     "url": "https://arxiv.org/pdf/2103.01340.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture9.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Decentralized exchanges",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture10.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Uniswap",
+     "url": "https://uniswap.org/whitepaper.pdf"
+    },
+    {
+     "title": "The constant product formula",
+     "url": "https://blog.gnosis.pm/building-a-decentralized-exchange-in-ethereum-eea4e7452d6e"
+    },
+    {
+     "title": "Introduction to Uniswap V3",
+     "url": "https://uniswapv3book.com/docs/introduction/uniswap-v3/"
+    },
+    {
+     "title": "YieldSpace: An Automated Liquidity Provider for Fixed Yield Tokens",
+     "url": "https://yield.is/YieldSpace.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture10.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Maximal Extractable Value (MEV)",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture11.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Quantifying Blockchain Extractable Value",
+     "url": "https://arxiv.org/pdf/2101.05511.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture11.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Privacy: de-anonymizing the blockchain and mixing",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture14.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A Fistful of Bitcoins: Characterizing Payments Among Men with No Names",
+     "url": "https://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf"
+    },
+    {
+     "title": "ZeroLink: The Bitcoin Fungibility Framework",
+     "url": "https://github.com/nopara73/ZeroLink/blob/master/README.md"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture14.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "zk-SNARKs: what they are and how they are used for privacy",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture15.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Zcash paper",
+     "url": "https://eprint.iacr.org/2014/349.pdf"
+    },
+    {
+     "title": "Confidential Transactions",
+     "url": "https://elementsproject.org/features/confidential-transactions/investigation"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture15.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Constructing a preprocessing zk-SNARK",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture16.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The PLONK SNARK",
+     "url": "https://eprint.iacr.org/2019/953.pdf"
+    },
+    {
+     "title": "Polynomial commitments",
+     "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-45721-1_24"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture16.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Blockchains for the age of machine-first networks (Guest lecture by Jason Rosenthal)",
+   "date": "2026-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Scaling the blockchain: payment channels and state channels",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture17.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Bitcoin Lightning Network",
+     "url": "https://lightning.network/lightning-network-paper.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture17.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Scaling the blockchain with Rollups: Optimistic, ZK, based, native",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture18.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optimistic Rollup",
+     "url": "https://medium.com/plasma-group/ethereum-smart-contracts-in-l2-optimistic-rollup-2c1cef2ec537"
+    },
+    {
+     "title": "Arbitrum",
+     "url": "https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-kalodner.pdf"
+    },
+    {
+     "title": "Blobs on Ethereum",
+     "url": "https://blog.colony.io/blobs-in-ethereum-pioneering-a-scalable-future/"
+    },
+    {
+     "title": "Sequencing L2 Rollups",
+     "url": "https://medium.com/coinmonks/shared-sequencing-a-new-frontier-in-optimistic-rollups-7c348a67fe4c"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture18.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Account abstraction, bridging, post-quantum blockchains, and AI",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs251.stanford.edu/lectures/lecture19.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "You Could Have Invented Account Abstraction",
+     "url": "https://www.alchemy.com/blog/account-abstraction"
+    },
+    {
+     "title": "EIP 7702",
+     "url": "https://eip7702.io/"
+    },
+    {
+     "title": "The Celo Optics interchain bridge",
+     "url": "https://docs.celo.org/celo-codebase/protocol/optics"
+    },
+    {
+     "title": "Post-quantum Bitcoin",
+     "url": "https://bip360.org/bip360.html"
+    },
+    {
+     "title": "How to build a private DAO",
+     "url": "https://hackmd.io/nCASdhqVQNWwMhpTmKpnKQ"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPTX)",
+     "url": "https://cs251.stanford.edu/lectures/lecture19.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "The future of blockchains",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Project #1: Merkle trees in Python",
+   "url": "https://cs251.stanford.edu/hw/proj1.pdf",
+   "assigned": null,
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Homework #1",
+   "url": "https://cs251.stanford.edu/hw/hw1.pdf",
+   "assigned": null,
+   "due": "2026-10-06"
+  },
+  {
+   "title": "Project #2: Perform Bitcoin transactions using python-bitcoinlib",
+   "url": "https://cs251.stanford.edu/hw/proj2.pdf",
+   "assigned": null,
+   "due": "2026-10-13"
+  },
+  {
+   "title": "Homework #2",
+   "url": "https://cs251.stanford.edu/hw/hw2.pdf",
+   "assigned": null,
+   "due": "2026-10-20"
+  },
+  {
+   "title": "Project #3: An Ethereum payment app",
+   "url": "https://cs251.stanford.edu/hw/proj3.pdf",
+   "assigned": null,
+   "due": "2026-10-27"
+  },
+  {
+   "title": "Homework #3",
+   "url": "https://cs251.stanford.edu/hw/hw3.pdf",
+   "assigned": null,
+   "due": "2026-11-03"
+  },
+  {
+   "title": "Project #4: Building an on-chain wallet",
+   "url": "https://cs251.stanford.edu/hw/proj4.pdf",
+   "assigned": null,
+   "due": "2026-11-19"
+  },
+  {
+   "title": "Homework #4",
+   "url": "https://cs251.stanford.edu/index.html#homework",
+   "assigned": null,
+   "due": "2026-12-01"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#148F77",
+ "stats": {
+  "lectures": 19,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 8
+ }
+}

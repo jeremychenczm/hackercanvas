@@ -1,0 +1,142 @@
+{
+ "course": "berkeley-cs152",
+ "labels": [
+  {
+   "id": "45413516",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40653863",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37845667",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37070612",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good follow-up resource"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS-152 from Berkeley could be a nice followup"
+  },
+  {
+   "id": "33778886",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33672891",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good CPU design resource"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Try this"
+  },
+  {
+   "id": "29109798",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27390586",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22951531",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecture decks"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I regularly go through the CS61C, CS152 and CS252 decks; those are great Berkeley classes."
+  },
+  {
+   "id": "21988502",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13210356",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10630720",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8745928",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Harvard/Stanford CS152 and CS252-only comments labeled other."
+}

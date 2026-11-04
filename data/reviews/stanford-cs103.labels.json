@@ -1,0 +1,275 @@
+{
+ "course": "stanford-cs103",
+ "labels": [
+  {
+   "id": "45690910",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41314743",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39998269",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35498176",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35332296",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34659360",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33042767",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32770625",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30798925",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took it Fall 2019",
+   "quote": "thank you so much for your incredible lectures"
+  },
+  {
+   "id": "30790531",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27389017",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18238831",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17727741",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17273768",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16505901",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16034691",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12993816",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12609372",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12434571",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "impressive open materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "One of the more impressive resources on the coursera of old was stanford's CS103 course"
+  },
+  {
+   "id": "11279905",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teaching",
+    "instructor loves teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "current Stanford student",
+   "quote": "Truly one of the best taught classes I've ever taken"
+  },
+  {
+   "id": "8808388",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good course reader"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The course reader [1] covers the first half of the class and is pretty good."
+  },
+  {
+   "id": "7207523",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2505136",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2503996",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1333711",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1142326",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Many comments are about unrelated CS103 courses or generic discrete-math talk; several are TA grading anecdotes (mention)."
+}

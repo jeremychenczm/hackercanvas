@@ -1,0 +1,1386 @@
+{
+ "id": "berkeley-cs61b",
+ "code": "CS 61B",
+ "name": "Data Structures",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UCB",
+ "topic": "Programming & SWE",
+ "term": "Fall 2026",
+ "termStart": "2026-08-26",
+ "firstOffered": "~1980s",
+ "firstOfferedYear": 1986,
+ "firstOfferedMonth": 9,
+ "instructors": [],
+ "language": "Java",
+ "prerequisites": "CS 61A",
+ "formerly": null,
+ "officialUrl": "https://fa26.datastructur.es/",
+ "sourceUrl": "https://fa26.datastructur.es/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Berkeley's second programming course covers data structures and algorithms in Java: linked lists and arrays, inheritance, asymptotics, trees, graphs, hashing, sorting, and software engineering practice. Students complete mini-projects such as a deque, a percolation simulation, a WordNet explorer, and a Build Your Own World game engine.",
+ "hnAliases": [
+  "CS61B",
+  "CS 61B",
+  "Berkeley CS61B",
+  "Josh Hug data structures"
+ ],
+ "hnMatch": "\\bcs ?61b\\b|berkeley.{0,20}data structures",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Live lecture recordings for Fall 2026 are posted on the course site."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1",
+     "url": "https://fa26.datastructur.es/labs/lab01"
+    },
+    {
+     "type": "assignment",
+     "title": "Tools HW1: Setup",
+     "url": "https://fa26.datastructur.es/homeworks/hw01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Coding HW2: Java Intro",
+     "url": "https://fa26.datastructur.es/homeworks/hw02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Debugging",
+     "url": "https://fa26.datastructur.es/labs/lab02"
+    },
+    {
+     "type": "assignment",
+     "title": "Mini Project 0: Particle Simulator",
+     "url": "https://fa26.datastructur.es/projects/proj0"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Coding HW3: IntLists",
+     "url": "https://fa26.datastructur.es/homeworks/hw03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Lecture (Labor Day)"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Linked Lists",
+     "url": "https://fa26.datastructur.es/labs/lab03"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Mini Project 1: Deques",
+     "url": "https://fa26.datastructur.es/projects/proj1"
+    },
+    {
+     "type": "assignment",
+     "title": "1A: Deques and Tests",
+     "url": "https://fa26.datastructur.es/projects/proj1/proj1a"
+    },
+    {
+     "type": "assignment",
+     "title": "1B: LinkedListDeque",
+     "url": "https://fa26.datastructur.es/projects/proj1/proj1b"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Git",
+     "url": "https://fa26.datastructur.es/labs/lab04"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Mini Project 2: ArrayDeque",
+     "url": "https://fa26.datastructur.es/projects/proj2"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: Comparables and Comparators",
+     "url": "https://fa26.datastructur.es/labs/lab05"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 6: Disjoint Sets",
+     "url": "https://fa26.datastructur.es/labs/lab06"
+    },
+    {
+     "type": "assignment",
+     "title": "Mini Project 3: Percolation",
+     "url": "https://fa26.datastructur.es/projects/proj3"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 7: Timing Experiments",
+     "url": "https://fa26.datastructur.es/labs/lab07"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Theory HW4: Asymptotic Analysis",
+     "url": "https://www.gradescope.com/courses/1361389/assignments/8786038/"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 4A: TimeSeries and NGramMap",
+     "url": "https://fa26.datastructur.es/proj4/proj4a"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Coding HW5: BSTMaps",
+     "url": "https://fa26.datastructur.es/homeworks/hw05"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 4B: Wordnet (Design)",
+     "url": "https://fa26.datastructur.es/proj4/proj4b"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 9: Graphs",
+     "url": "https://fa26.datastructur.es/labs/lab09"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 4C: Wordnet (k == 0)",
+     "url": "https://fa26.datastructur.es/proj4/proj4c"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 10: Shortest Paths & Hashing",
+     "url": "https://fa26.datastructur.es/labs/lab10"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "assignment",
+     "title": "Theory HW6: Midterm Review",
+     "url": "https://www.gradescope.com/courses/1361389/assignments/8984627"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 4D: Wordnet (k != 0)",
+     "url": "https://fa26.datastructur.es/proj4/proj4d"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "assignment",
+     "title": "Coding HW7: HashMaps",
+     "url": "https://fa26.datastructur.es/homeworks/hw07"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Veterans Day)"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 5A: BYOW Design",
+     "url": "https://fa26.datastructur.es/proj5/proj5a"
+    },
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 5B: BYOW World Generation",
+     "url": "https://fa26.datastructur.es/proj5/proj5b"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l37"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Thanksgiving Break)"
+    },
+    {
+     "type": "assignment",
+     "title": "Design Project 5C: BYOW Interactivity",
+     "url": "https://fa26.datastructur.es/proj5/proj5c"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l38"
+    },
+    {
+     "type": "lecture",
+     "id": "l39"
+    },
+    {
+     "type": "lecture",
+     "id": "l40"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Lecture (RRR Week)"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam: Thu Dec 17, 3-6 PM"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Welcome to 61B, Intro to Java",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": "SFj_57CSe2I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1WT8Eh0j24SQcKNXsFdnl3JRxnGE7woaviuldogP5Fjo/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 1",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/1.-introduction"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Defining and Using Classes, Lists",
+   "date": "2026-08-28",
+   "lecturer": null,
+   "youtube": "LVDkfictvQw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/17LS70-8P3AAJT4_bvqn-6YzYlROYLNECGq4wsMC_sec/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 2",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/2.-defining-and-using-classes"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Lists, Arrays, Maps, References",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": "J32eOPaJ5AE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1N01uiAblWZu5DePHTreIYfyuCd_Ck1QChgoNQhun1II/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 3",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/3.-references-recursion-and-lists"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Packages, Recursion, IntLists",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": "s9YPq_zyj8Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Bkb89qGWcKynr7dz1Mi4nApcZ0fGU8UiGrBvScAZTBA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 4",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/4.-intlists"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Testing",
+   "date": "2026-09-04",
+   "lecturer": null,
+   "youtube": "UjB226Ai--o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1tCv8ZCieKJIDimxOoIz_b4p8ffVZIE3OaNi0SwNHUnk/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 5",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/5.-testing"
+    }
+   ],
+   "links": [
+    {
+     "title": "Bonus video",
+     "url": "https://youtu.be/1MzbwZwos6Q",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "SLLists, Nested Classes, Sentinel Nodes",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/14gxP96Rb3jdM9xZFUBcHMtWQu8i8d1WyPZkn99ws7nQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 6",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/6.-sllists"
+    }
+   ],
+   "links": [
+    {
+     "title": "Prerecorded videos (playlist)",
+     "url": "https://fa26.datastructur.es/prerecorded/?v=https://www.youtube.com/playlist?list=PLnp31xXvnfRqyuN_xxm4o1Woa44dXW_N8",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "DLLists, Basic ALists",
+   "date": "2026-09-11",
+   "lecturer": null,
+   "youtube": "wt14Y1Z2XpA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1CCojwBBHmvDg8f3qBclvnEZFHyAfcQMGwHmAq7dEThU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 7",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/7.-dllists-and-arrays"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Resizing and Circular Arrays",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": "dEzAR4wPDGI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1bq6NKOePg8YgjvobThMyQMT8pQ_LeNE8ZT9ncb4-FvA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 8",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/8.-resizing-arraylist"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Interface and Implementation Inheritance",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": "yr7hnlw6q-Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1bzaJpzMuNqCwgTOEtntzcE5pb1gf9fICb1gcP8fVZjg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 9",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/9.-inheritance-i-interface-and-implementation-inheritance"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Iterators, Iterables, and Equals",
+   "date": "2026-09-18",
+   "lecturer": null,
+   "youtube": "yb3jNXmIXng",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1yIhkD30fDoe_c3-nccbPhTVgKklsO84BUHl1E4eWmf0/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 11",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/11.-inheritance-iv-iterators-object-methods"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Subtype Polymorphism, Comparables, Comparators",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": "hJa876u4oek",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1xzyhQR7MS3VaviPBuqzJy33fFJCxrA79dSnGVbDxOXM/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 10",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/10.-inheritance-ii-extends-casting-higher-order-functions"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Review, Midterm Practice",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1KeX1rI3qB9lobAZ2VvFONYjiooPJXpDCpwLQ4F3Ov4M/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Asymptotics I",
+   "date": "2026-09-25",
+   "lecturer": null,
+   "youtube": "Qq8OdOWq2s4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/10ogu9bJ_1b2eDHgMmhb57PApLDsP8MRrdAHsVmh49HQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 12",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/12.-asymptotics-i"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Disjoint Sets",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1fFuqSy-3upeeul020QhAenNPNRgME2XDbm1dkyYkPw8/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 15",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/15.-disjoint-sets"
+    }
+   ],
+   "links": [
+    {
+     "title": "Prerecorded videos (playlist)",
+     "url": "https://fa26.datastructur.es/prerecorded/?v=https://www.youtube.com/playlist?list=PLAVnDmsP8Bl0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Asymptotics II",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": "hYu15Oi-7oU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1S3Px-KO0pe0kMAFjVW3tj-Z2ps5qN5L9Pv9kIXO-tpw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 13",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/13.-asymptotics-ii"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Asymptotics III",
+   "date": "2026-10-02",
+   "lecturer": null,
+   "youtube": "QgkqAXp_y2E",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1COG4kCRB4-br-o4U0Mo47D_oQvQtQ1F_zJxm0VCnYDU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 14",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/14.-asymptotics-iii"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Sets, Extends, and BSTs",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": "IAu6d1b8xmw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1fXetdkyyy2GUy1OCR2bovVgD607ONEXbzvy74afrwNc/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 16",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/16.-bsts"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "B-Trees",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": "5ym2cipxOqQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1DUPUnYp1aPk9jhtNHhB6bx_Tq9dkug7jFv1DZh6wb7A/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 17",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/17.-b-trees"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Red-Black Trees",
+   "date": "2026-10-09",
+   "lecturer": null,
+   "youtube": "3dxdEB9QaWM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1An6G_RmQ56k6PAJXwEWvikLVXL1JOf4MkXShC15daTg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 18",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/18.-red-black-trees"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Heaps, Priority Queues, and Tree Representations",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": "N8GgptGb8IY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/19E1-lBRgVBU1Zyk67KhJNNT9s0DCStNz3A103PajJcA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 19",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/19.-heaps-and-priority-queues"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Tree and Graph Traversals",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": "hs2sJGgLn-A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1mO1jfbU1VM5hjNhQ8r5eeZslr8tsxi1d_5Yx1l1j6-4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 20",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/20.-tree-traversals-and-graphs"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Graph Traversals and Implementations",
+   "date": "2026-10-16",
+   "lecturer": null,
+   "youtube": "YE-MWQH8Jys",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1LpNfylyUgnfxElaowH81pJjCKi_FRsbAvokYdG3lLRg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 21",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/21.-graph-traversals-and-implementations"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Shortest Paths",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": "loOI036qN_Q",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/17XUzjOzmip41WmxvCx-IcVANCq2E1OfP2i5RMFeoNsE/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 22",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/22.-shortest-paths"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Minimum Spanning Trees",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": "4rPexVhUy1c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1tH9osL9gIwH1nJ2J735VqeMgrNJn3PERAJobJeDIiW8/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 23",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/23.-minimum-spanning-trees"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Directed Acyclic Graphs",
+   "date": "2026-10-23",
+   "lecturer": null,
+   "youtube": "_oAiE3rYfZc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Xw9wex1mw88vVTLYf0jgGMBivFc64nOpdSnHCuiul8o/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 24",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/24.-reductions-and-decomposition"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Hashing I",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": "YhnH80J_Uno",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1axtRr580EDEuYue5YVmEGHWKXibqTmr5VJU55pl9vpY/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 25",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/25.-hashing-i"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Hashing II",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": "Iy_GbM7f-gc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/12On1a9NjzA8SwgnozO_W348YFcJOCy5kwtKKgbwXeeA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 26",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/26.-hashing-ii"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Tries",
+   "date": "2026-10-30",
+   "lecturer": null,
+   "youtube": "YopXJDd-JPw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/17HGCtScFYk0fhjKMMsyGuWeH-mV4FNI7fbVLW7rMHvw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 27",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/27.-prefix-operations-and-tries"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Software Engineering I: BYOW",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": "jgbwxutlCrI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1KGN4LEpmyr_xklXqhT6mEZIxk_oKap2ZEXQ_7n4YDOQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 28",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/28.-software-engineering-i"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Midterm Review",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Software Engineering II: Managing Complexity",
+   "date": "2026-11-06",
+   "lecturer": "Aniruth Narayanan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1D7k0YB3Qc8Z4jxXohJ2VobSE5EJ_JTI4bvNS_oCHkJI/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Basic Sorts",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Cjboaxs12eR2-2SECE3BSUrCmaLqchJlYHsvdbOqAvw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 30",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/30.-basic-sorts"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Insertion Sort and Intro to Quicksort",
+   "date": "2026-11-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1YvdoNfnMs6KIVrqPP4G0JJunBb4rJLyXQfIPRPfnyAg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 30",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/30.-basic-sorts"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "Quicksort",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1yvvc1KHn3Eyh8rJQiuv8Z8Ti7d9mBBmB7LOW9gXYJdI/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 31",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/31.-quicksort"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "Sorting and Algorithmic Bounds",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1WYolA5hORiXZeCRyXJG-ej9zkN5oGQFfrKoiUPe2Zpg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 33",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/33.-sorting-and-algorithmic-bounds"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "Radix Sorts",
+   "date": "2026-11-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1GKkMW_vsv2zZBOtaF3i6BVHdInIXVOCCdnYCBFfKkJc/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 34",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/34.-radix-sorts"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "The Social Implications of Computing",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1sa238RKtF6_AloooOYh0y5jLoLCtm2LM72I3m-Ad06g/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "Software Engineering III - AI in Software Engineering",
+   "date": "2026-11-30",
+   "lecturer": "Stella Kaval",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1-XagsnV_rWogvDGYBrkR0pch2Ti10Bw0e3A26KBd6YU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 36",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/36.-software-engineering-iii"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l39": {
+   "num": 39,
+   "title": "Compression",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/142dBDkVJr-XWbHvGVcFsGMx16RQfYSCbHpYVnDZQDuA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: Chapter 38",
+     "url": "https://cs61b-2.gitbook.io/cs61b-textbook-fall-2026/38.-compression-and-complexity"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l40": {
+   "num": 40,
+   "title": "Summary, Fun",
+   "date": "2026-12-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1I90oWQZyfS0kBQhoT1h7RL3mGaEwWMlyx8_OrvRiGPo/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1",
+   "url": "https://fa26.datastructur.es/labs/lab01",
+   "assigned": "2026-08-26",
+   "due": null
+  },
+  {
+   "title": "Tools HW1: Setup",
+   "url": "https://fa26.datastructur.es/homeworks/hw01",
+   "assigned": "2026-08-26",
+   "due": "2026-08-28"
+  },
+  {
+   "title": "Coding HW2: Java Intro",
+   "url": "https://fa26.datastructur.es/homeworks/hw02",
+   "assigned": "2026-08-28",
+   "due": "2026-09-01"
+  },
+  {
+   "title": "Lab 2: Debugging",
+   "url": "https://fa26.datastructur.es/labs/lab02",
+   "assigned": "2026-08-31",
+   "due": null
+  },
+  {
+   "title": "Mini Project 0: Particle Simulator",
+   "url": "https://fa26.datastructur.es/projects/proj0",
+   "assigned": "2026-08-31",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "Coding HW3: IntLists",
+   "url": "https://fa26.datastructur.es/homeworks/hw03",
+   "assigned": "2026-09-04",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "Lab 3: Linked Lists",
+   "url": "https://fa26.datastructur.es/labs/lab03",
+   "assigned": "2026-09-07",
+   "due": null
+  },
+  {
+   "title": "Mini Project 1: Deques",
+   "url": "https://fa26.datastructur.es/projects/proj1",
+   "assigned": "2026-09-09",
+   "due": "2026-09-16"
+  },
+  {
+   "title": "1A: Deques and Tests",
+   "url": "https://fa26.datastructur.es/projects/proj1/proj1a",
+   "assigned": "2026-09-09",
+   "due": null
+  },
+  {
+   "title": "1B: LinkedListDeque",
+   "url": "https://fa26.datastructur.es/projects/proj1/proj1b",
+   "assigned": "2026-09-09",
+   "due": null
+  },
+  {
+   "title": "Lab 4: Git",
+   "url": "https://fa26.datastructur.es/labs/lab04",
+   "assigned": "2026-09-14",
+   "due": null
+  },
+  {
+   "title": "Mini Project 2: ArrayDeque",
+   "url": "https://fa26.datastructur.es/projects/proj2",
+   "assigned": "2026-09-16",
+   "due": "2026-09-22"
+  },
+  {
+   "title": "Lab 5: Comparables and Comparators",
+   "url": "https://fa26.datastructur.es/labs/lab05",
+   "assigned": "2026-09-21",
+   "due": null
+  },
+  {
+   "title": "Lab 6: Disjoint Sets",
+   "url": "https://fa26.datastructur.es/labs/lab06",
+   "assigned": "2026-09-28",
+   "due": null
+  },
+  {
+   "title": "Mini Project 3: Percolation",
+   "url": "https://fa26.datastructur.es/projects/proj3",
+   "assigned": "2026-09-28",
+   "due": "2026-10-06"
+  },
+  {
+   "title": "Lab 7: Timing Experiments",
+   "url": "https://fa26.datastructur.es/labs/lab07",
+   "assigned": "2026-10-05",
+   "due": null
+  },
+  {
+   "title": "Theory HW4: Asymptotic Analysis",
+   "url": "https://www.gradescope.com/courses/1361389/assignments/8786038/",
+   "assigned": "2026-10-07",
+   "due": "2026-10-09"
+  },
+  {
+   "title": "Design Project 4A: TimeSeries and NGramMap",
+   "url": "https://fa26.datastructur.es/proj4/proj4a",
+   "assigned": "2026-10-07",
+   "due": "2026-10-13"
+  },
+  {
+   "title": "Coding HW5: BSTMaps",
+   "url": "https://fa26.datastructur.es/homeworks/hw05",
+   "assigned": "2026-10-14",
+   "due": "2026-10-16"
+  },
+  {
+   "title": "Design Project 4B: Wordnet (Design)",
+   "url": "https://fa26.datastructur.es/proj4/proj4b",
+   "assigned": "2026-10-14",
+   "due": "2026-10-20"
+  },
+  {
+   "title": "Lab 9: Graphs",
+   "url": "https://fa26.datastructur.es/labs/lab09",
+   "assigned": "2026-10-19",
+   "due": null
+  },
+  {
+   "title": "Design Project 4C: Wordnet (k == 0)",
+   "url": "https://fa26.datastructur.es/proj4/proj4c",
+   "assigned": "2026-10-21",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Lab 10: Shortest Paths & Hashing",
+   "url": "https://fa26.datastructur.es/labs/lab10",
+   "assigned": "2026-10-26",
+   "due": null
+  },
+  {
+   "title": "Theory HW6: Midterm Review",
+   "url": "https://www.gradescope.com/courses/1361389/assignments/8984627",
+   "assigned": "2026-11-02",
+   "due": "2026-11-04"
+  },
+  {
+   "title": "Design Project 4D: Wordnet (k != 0)",
+   "url": "https://fa26.datastructur.es/proj4/proj4d",
+   "assigned": "2026-11-04",
+   "due": "2026-11-13"
+  },
+  {
+   "title": "Coding HW7: HashMaps",
+   "url": "https://fa26.datastructur.es/homeworks/hw07",
+   "assigned": "2026-11-09",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Design Project 5A: BYOW Design",
+   "url": "https://fa26.datastructur.es/proj5/proj5a",
+   "assigned": "2026-11-16",
+   "due": "2026-11-18"
+  },
+  {
+   "title": "Design Project 5B: BYOW World Generation",
+   "url": "https://fa26.datastructur.es/proj5/proj5b",
+   "assigned": "2026-11-20",
+   "due": "2026-11-24"
+  },
+  {
+   "title": "Design Project 5C: BYOW Interactivity",
+   "url": "https://fa26.datastructur.es/proj5/proj5c",
+   "assigned": "2026-11-25",
+   "due": "2026-12-01"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#2874A6",
+ "stats": {
+  "lectures": 40,
+  "videos": 26,
+  "olderVideos": 0,
+  "slides": 39,
+  "assignments": 29
+ }
+}

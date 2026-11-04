@@ -1,0 +1,1192 @@
+{
+ "id": "berkeley-cs161",
+ "code": "CS 161",
+ "name": "Computer Security",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UC Berkeley",
+ "topic": "Security",
+ "term": "Fall 2026",
+ "termStart": "2026-08-26",
+ "firstOffered": "2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "David Wagner",
+  "Peyrin Kao"
+ ],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://fa26.cs161.org/",
+ "sourceUrl": "https://fa26.cs161.org/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduction to computer security covering security principles, memory safety, cryptography, network security, web security, isolation and access control, and AI security. Students complete homework, a memory-exploitation project, and a secure file-sharing design project.",
+ "hnAliases": [
+  "CS161",
+  "CS 161",
+  "Berkeley CS161",
+  "Berkeley computer security"
+ ],
+ "hnMatch": "\\bcs ?161\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture recordings are posted for Fall 2026."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "HW1",
+     "url": "https://www.gradescope.com/courses/1368451/assignments/8572815/"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1 Checkpoint",
+     "url": "https://fa26.cs161.org/proj1"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Labor Day: no lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1",
+     "url": "https://fa26.cs161.org/proj1"
+    },
+    {
+     "type": "assignment",
+     "title": "HW2",
+     "url": "https://www.gradescope.com/courses/1368451/assignments/8650391"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2 Spec Quiz",
+     "url": "https://fa26.cs161.org/proj2"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2 Design Checkpoint",
+     "url": "https://fa26.cs161.org/proj2"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "HW3",
+     "url": "https://fa26.cs161.org/calendar/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2 Testing Checkpoint",
+     "url": "https://fa26.cs161.org/proj2"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Midterm (7-9pm PT)"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "HW4",
+     "url": "https://fa26.cs161.org/calendar/"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2",
+     "url": "https://fa26.cs161.org/proj2"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3",
+     "url": "https://fa26.cs161.org/calendar/"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "assignment",
+     "title": "HW5",
+     "url": "https://fa26.cs161.org/calendar/"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "event",
+     "title": "No lecture (holiday)"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "assignment",
+     "title": "HW6",
+     "url": "https://fa26.cs161.org/calendar/"
+    },
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l37"
+    },
+    {
+     "type": "event",
+     "title": "No lecture (Thanksgiving)"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l38"
+    },
+    {
+     "type": "assignment",
+     "title": "HW7",
+     "url": "https://fa26.cs161.org/calendar/"
+    },
+    {
+     "type": "lecture",
+     "id": "l39"
+    },
+    {
+     "type": "lecture",
+     "id": "l40"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No lecture (RRR Week)"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam (11:30am-2:30pm PT)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction and Security Principles",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": "9gzmFcPmpbY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1jZZE33QZgsGGJrv8Ailobzf6XNEFXim2dp__6dhSYgw",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 1",
+     "url": "https://textbook.cs161.org/principles/principles.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "x86 Assembly and Call Stack",
+   "date": "2026-08-28",
+   "lecturer": null,
+   "youtube": "Nk_nKhXT-vQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1sUEdMqxM8kGXvi0RciRIGnVVBTjV1Hs8OOtjqTAc_5A",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 2",
+     "url": "https://textbook.cs161.org/memory-safety/x86.html"
+    },
+    {
+     "title": "x86/GDB Cheat Sheet",
+     "url": "https://assets.cs161.org/proj1/cheatsheet.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Memory Safety Vulnerabilities",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": "M_pKOL8GG_E",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1PqEErf_NX-odsg31x2ytqU13QLcNSeUMHxYn4M9YIWs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 3.1, 3.2",
+     "url": "https://textbook.cs161.org/memory-safety/vulnerabilities.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Memory Safety Vulnerabilities (continued)",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": "HBNJNYP7GoA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1PqEErf_NX-odsg31x2ytqU13QLcNSeUMHxYn4M9YIWs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 3.4, 3.6",
+     "url": "https://textbook.cs161.org/memory-safety/vulnerabilities.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Mitigating Memory Safety Vulnerabilities",
+   "date": "2026-09-04",
+   "lecturer": null,
+   "youtube": "xzsESLGJBc4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1afedzWjX1AP-NzWWhJdnckZq7nvXVrVR5dLo0fyOKQQ",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 4",
+     "url": "https://textbook.cs161.org/memory-safety/mitigations.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Mitigating Memory Safety Vulnerabilities (continued)",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": "hAwJdf9tcTk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1afedzWjX1AP-NzWWhJdnckZq7nvXVrVR5dLo0fyOKQQ",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 4",
+     "url": "https://textbook.cs161.org/memory-safety/mitigations.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Authentication, Cryptographic Hashes",
+   "date": "2026-09-11",
+   "lecturer": null,
+   "youtube": "PZAXOZySk8I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1UnhGALUuc4r2McfFGqQT15wlNEqjtiL0bwYsfyS-NaI",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 7",
+     "url": "https://textbook.cs161.org/crypto/hashes.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "MACs",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": "XuB2JzQTjak",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1OR3Zr_642PBI1hHKkxMbJs7W8ZL0PVZ8rGdNnjnS3cI",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 8",
+     "url": "https://textbook.cs161.org/crypto/macs.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Signatures",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": "NqPES5fFafM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/19rNkxncD-vaexw_KjSWLvC9STdxWZ-Dtekgi3iwsszw",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 12",
+     "url": "https://textbook.cs161.org/crypto/signatures.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Public-Key Infrastructure",
+   "date": "2026-09-18",
+   "lecturer": null,
+   "youtube": "sCpAPMTBR6o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1z-RZYr4s1_76XuLlzrrN-QvGs2jQD5hW24vE-n764KE",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 13",
+     "url": "https://textbook.cs161.org/crypto/certificates.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Public-Key Infrastructure (continued)",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": "OkXSr5FTmZ4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1z-RZYr4s1_76XuLlzrrN-QvGs2jQD5hW24vE-n764KE",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 13",
+     "url": "https://textbook.cs161.org/crypto/certificates.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Symmetric-Key Encryption",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": "TPdKPuhAzW4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ws-ECLFS8fGKl6cobFm7t0wuwoKFuSyAmRa-NXq4w8s",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 6",
+     "url": "https://textbook.cs161.org/crypto/symmetric.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Symmetric-Key Encryption (continued)",
+   "date": "2026-09-25",
+   "lecturer": null,
+   "youtube": "m1KBB_93QSQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ws-ECLFS8fGKl6cobFm7t0wuwoKFuSyAmRa-NXq4w8s",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 6",
+     "url": "https://textbook.cs161.org/crypto/symmetric.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Authenticated Encryption",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": "hxRLHmcYsEA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1IQ3z5NvTsabjEB8loZorMuRMx7Qg-_EY-CO7mk9PZq0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 8.7",
+     "url": "https://textbook.cs161.org/crypto/macs.html#87-authenticated-encryption"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Diffie-Hellman Key Exchange, Public-Key Encryption",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": "ByK63-M7KJs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/13HL_L7bovYkLTr2rl-pQ4tLOcX1f_tniN1Y157v1534",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 10",
+     "url": "https://textbook.cs161.org/crypto/key-exchange.html"
+    },
+    {
+     "title": "Ch. 11",
+     "url": "https://textbook.cs161.org/crypto/public-key.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "How the Internet Works",
+   "date": "2026-10-02",
+   "lecturer": null,
+   "youtube": "tH4nfPz7XKc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Oigv8zez1g6ypicUly_X5W5IbwtjJRkJ1AytDsefqrM",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 25",
+     "url": "https://textbook.cs161.org/network/intro.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Low-Level Network Attacks",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": "JHAhJOIqAj4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Oigv8zez1g6ypicUly_X5W5IbwtjJRkJ1AytDsefqrM",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 26",
+     "url": "https://textbook.cs161.org/network/arp.html"
+    },
+    {
+     "title": "Ch. 29",
+     "url": "https://textbook.cs161.org/network/bgp.html"
+    },
+    {
+     "title": "Ch. 30",
+     "url": "https://textbook.cs161.org/network/transport.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "TLS",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": "0Tu3Oun9S1Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Ygn3tRSuBCRJGqKh2bAJdyUP-cacI0E_ExmjB9a6Cgc",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 31",
+     "url": "https://textbook.cs161.org/network/tls.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "What TLS Doesn't Solve",
+   "date": "2026-10-09",
+   "lecturer": null,
+   "youtube": "KnBQVH2KfDE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Sm567zN7oFOruEszqndeFF82pUYOrxmt6klMyqVytyw",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 34",
+     "url": "https://textbook.cs161.org/network/dos.html"
+    },
+    {
+     "title": "Ch. 39",
+     "url": "https://textbook.cs161.org/network/tor.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "End-to-End Security",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": "_yOCAX0tTu4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ZBLZb3pZxBmYdLN_Su8H97U-ZVsmWQqb2Owldaw-cjI",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "End-to-End Security (continued)",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": "oTHRO3QRbm0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ZBLZb3pZxBmYdLN_Su8H97U-ZVsmWQqb2Owldaw-cjI",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Network Defense",
+   "date": "2026-10-16",
+   "lecturer": null,
+   "youtube": "FqE9skvXAf0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1SuoQbK50pRa2alyRnbSV5oKRAQKtNMvhEARwXWL5Hn0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 36",
+     "url": "https://textbook.cs161.org/network/intrusion-detection.html"
+    },
+    {
+     "title": "Ch. 35",
+     "url": "https://textbook.cs161.org/network/firewalls.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Intro to Web Applications",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": "Uox_lSq0jxM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1wRxTKw7GSOvxFZQ7VN9yk7w_66LyUaH6NWdZssUVrkA",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 18",
+     "url": "https://textbook.cs161.org/web/intro.html"
+    },
+    {
+     "title": "Ch. 19",
+     "url": "https://textbook.cs161.org/web/sop.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "SQL Injection",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": "6riZN8EOdLU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1USuBAQinkMLvYuOJEQr1I7v_9g19gfZwobl4pHkYqGQ",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 17",
+     "url": "https://textbook.cs161.org/web/sqli.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "XSS",
+   "date": "2026-10-23",
+   "lecturer": null,
+   "youtube": "dg8a95IQ9vI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1iqJ9W_fqOQvLiV6szOAjfRcO72_gTCU9ne4w7FSam80",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 22",
+     "url": "https://textbook.cs161.org/web/xss.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Web Authentication, CSRF",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": "JEuOpwtr2bk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1JG_RQrbFEE4ynOH--mDh9j_2OSF_IsEkdrY3IQp8VIk",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 20",
+     "url": "https://textbook.cs161.org/web/cookies.html"
+    },
+    {
+     "title": "Ch. 21",
+     "url": "https://textbook.cs161.org/web/csrf.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "UI Security",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": "NAJ1k84YydQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1AAvJKR_ZANa8jbAm7EFpcvWgscmmnpHvK6fSs-0tTns",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ch. 23",
+     "url": "https://textbook.cs161.org/web/ui-attacks.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Isolation I: Benefits",
+   "date": "2026-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1FENgOcGxQOgyexPiN_5wlHI-E7Gc0J_ruKjxTJi0Aao",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Isolation II: Techniques, Access Control",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1q-RXLNCvT0lc4T1EqJtJg7x5r9G2EmsoL_0jEHIfOf0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Access Control",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Hardware Security",
+   "date": "2026-11-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "AI Security 1",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "AI Security 2",
+   "date": "2026-11-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "AI Security 3",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "Buffer",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "Buffer",
+   "date": "2026-11-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "Buffer",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "Buffer",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l39": {
+   "num": 39,
+   "title": "Case study: Signal",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l40": {
+   "num": 40,
+   "title": "Case Study: iPhone Security",
+   "date": "2026-12-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW1",
+   "url": "https://www.gradescope.com/courses/1368451/assignments/8572815/",
+   "assigned": "2026-08-26",
+   "due": "2026-09-16"
+  },
+  {
+   "title": "Project 1 Checkpoint",
+   "url": "https://fa26.cs161.org/proj1",
+   "assigned": "2026-08-31",
+   "due": "2026-09-11"
+  },
+  {
+   "title": "Project 1",
+   "url": "https://fa26.cs161.org/proj1",
+   "assigned": "2026-09-14",
+   "due": "2026-09-18"
+  },
+  {
+   "title": "HW2",
+   "url": "https://www.gradescope.com/courses/1368451/assignments/8650391",
+   "assigned": "2026-09-14",
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Project 2 Spec Quiz",
+   "url": "https://fa26.cs161.org/proj2",
+   "assigned": "2026-09-21",
+   "due": "2026-09-25"
+  },
+  {
+   "title": "Project 2 Design Checkpoint",
+   "url": "https://fa26.cs161.org/proj2",
+   "assigned": "2026-09-28",
+   "due": "2026-10-02"
+  },
+  {
+   "title": "HW3",
+   "url": "https://fa26.cs161.org/calendar/",
+   "assigned": "2026-10-02",
+   "due": "2026-10-14"
+  },
+  {
+   "title": "Project 2 Testing Checkpoint",
+   "url": "https://fa26.cs161.org/proj2",
+   "assigned": "2026-10-05",
+   "due": "2026-10-23"
+  },
+  {
+   "title": "HW4",
+   "url": "https://fa26.cs161.org/calendar/",
+   "assigned": "2026-10-16",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Project 2",
+   "url": "https://fa26.cs161.org/proj2",
+   "assigned": "2026-10-23",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Project 3",
+   "url": "https://fa26.cs161.org/calendar/",
+   "assigned": "2026-10-30",
+   "due": "2026-11-13"
+  },
+  {
+   "title": "HW5",
+   "url": "https://fa26.cs161.org/calendar/",
+   "assigned": "2026-11-02",
+   "due": "2026-11-13"
+  },
+  {
+   "title": "HW6",
+   "url": "https://fa26.cs161.org/calendar/",
+   "assigned": "2026-11-16",
+   "due": "2026-11-20"
+  },
+  {
+   "title": "HW7",
+   "url": "https://fa26.cs161.org/calendar/",
+   "assigned": "2026-11-30",
+   "due": "2026-12-07"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#943126",
+ "stats": {
+  "lectures": 40,
+  "videos": 27,
+  "olderVideos": 0,
+  "slides": 29,
+  "assignments": 14
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "id": "northwestern-cs396",
+ "code": "COMP_SCI 396",
+ "name": "Reasoning and Planning in the Foundation Model Era",
+ "school": "Northwestern University",
+ "schoolShort": "Northwestern",
+ "topic": "AI Agents",
+ "term": "Winter 2025",
+ "termStart": "2025-01-06",
+ "firstOffered": "Winter 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Manling Li"
+ ],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://limanling.github.io/teaching/cs396-reasoning-planning/",
+ "sourceUrl": "https://limanling.github.io/teaching/cs396-reasoning-planning/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A research-flavored course on how foundation models reason and plan. It covers chain-of-thought and tree-of-thought, reinforcement learning for reasoning, test-time scaling, knowledge-augmented LLMs, and web and embodied agents, with guest talks and a team term project.",
+ "hnAliases": [
+  "CS 396 Reasoning and Planning",
+  "Northwestern CS 396",
+  "Manling Li reasoning planning course"
+ ],
+ "hnMatch": "cs ?396.{0,20}reasoning|reasoning and planning in the foundation model",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos or slides are linked from the course page."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 20",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Class due to holiday"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Jan 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Feb 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "event",
+     "title": "First mid-term exam (Proctored by TAs, in-person)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "From Foundation Models to Agent Models: Environment Interaction + Goal-Driven Decision Making",
+   "date": "2025-01-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Long Horizon Reasoning and Planning",
+   "date": "2025-01-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Chain-of-Thought, Instruction Tuning, Tree-of-Thought, Graph-of-Thought",
+   "date": "2025-01-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Casual Reasoning",
+   "date": "2025-01-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Introduction to Reinforcement Learning, RL with feedback",
+   "date": "2025-01-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "o1: Time Scaling Law",
+   "date": "2025-01-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Project lightning talks",
+   "date": "2025-01-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Continued Project lightning talks; Deepseek-R1",
+   "date": "2025-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Information Extraction, Knowledge Graph Representation",
+   "date": "2025-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Schema Induction, Retrieval-Augmented LMs, Knowledge Editing",
+   "date": "2025-02-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Project Pitch and Discussions",
+   "date": "2025-02-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Knowledge-Driven Reasoning in Embodied Agents (Guest Lecture by Weiyu Liu from Stanford)",
+   "date": "2025-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Deepseek R1 Training (Guest Lecture by Weihao Zeng, Junxian He from HKUST)",
+   "date": "2025-02-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Reasoning in VLMs (Guest Lecture by Ziqiao Ma from UMich)",
+   "date": "2025-02-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "LLM Planning in a MDP formulation",
+   "date": "2025-03-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Search-R1 (RL for search), Simple Test Time Scaling, Large Concept Model, Chain-of-Continuous Thought, Future Directions",
+   "date": "2025-03-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Final Project Presentations",
+   "date": "2025-03-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Final Project Presentations",
+   "date": "2025-03-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#1E8449",
+ "stats": {
+  "lectures": 18,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 0
+ }
+}

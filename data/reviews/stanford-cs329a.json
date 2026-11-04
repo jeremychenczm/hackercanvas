@@ -1,0 +1,23 @@
+{
+ "course": "stanford-cs329a",
+ "generated": "2026-11-03",
+ "scanned": 3,
+ "score": 0,
+ "grade": null,
+ "counts": {
+  "people": 0,
+  "recommend": 0,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 0,
+  "mention": 0,
+  "other": 3
+ },
+ "liked": [],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {},
+ "reviews": []
+}

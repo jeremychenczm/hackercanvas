@@ -1,0 +1,1158 @@
+{
+ "id": "berkeley-cs188",
+ "code": "CS188",
+ "name": "Introduction to Artificial Intelligence",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "Machine Learning",
+ "term": "Fall 2026",
+ "termStart": "2026-08-26",
+ "firstOffered": "Fall 1995",
+ "firstOfferedYear": 1995,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Emma Pierson",
+  "Peyrin Kao"
+ ],
+ "language": "Python",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://inst.eecs.berkeley.edu/~cs188/fa26/",
+ "sourceUrl": "https://inst.eecs.berkeley.edu/~cs188/fa26/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces the core ideas of artificial intelligence: search, constraint satisfaction, game trees, Markov decision processes, reinforcement learning, Bayes nets, HMMs and machine learning. Students build Pacman agents in Python projects and work through weekly homework and discussion sections.",
+ "hnAliases": [
+  "CS188",
+  "Berkeley CS188",
+  "Pacman AI",
+  "CS 188",
+  "UC Berkeley AI course"
+ ],
+ "hnMatch": "\\bcs ?188\\b|pacman",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are linked on the Fall 2026 calendar; a live recording is also linked for many lectures."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Project 0 (optional)",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj0"
+    },
+    {
+     "type": "assignment",
+     "title": "HW0 (optional)",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8498375/"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW1",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8520505/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj1"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW2",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8530690/"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Labor Day)"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW3",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8618190/"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW4",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8656494/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj2"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW5",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8738207"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW6",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8738260"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj3"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm (Mon Oct 19, 7–9pm PT)"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW7",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8837730"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 4",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj4"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW8",
+     "url": "https://www.gradescope.com/courses/1353355/assignments/8939279"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW9",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Veterans Day)"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW10",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 5",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Thanksgiving)"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "RRR Week"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam (Thu Dec 17, 3-6pm PT)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Intro, Agents, and Environments",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": "16Dir4QqCUg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec01.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 1-2",
+     "url": null
+    },
+    {
+     "title": "Textbook 1.1",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/agents.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=eMDfH1Ejc2U",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Uninformed Search",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": "-Xx0QSFYfIQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec02.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 3.1-3.4",
+     "url": null
+    },
+    {
+     "title": "Textbook 1.2-1.3",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/state.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=nhgPW0ABGJ0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "A* Search and Heuristics",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": "Mlwrx7hbKPs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec03.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 3.5-3.6",
+     "url": null
+    },
+    {
+     "title": "Textbook 1.4",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=bJE_UfXyKa8",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "CSPs I",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": "81z2ANjQcH4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec04.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 6.1",
+     "url": null
+    },
+    {
+     "title": "Textbook 2.1-2.4",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/csps.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "CSP demo",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/fa21/assets/demos/csp/csp_demos.html",
+     "kind": "link"
+    },
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=nQD7tN0yEqE",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "CSPs II",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": "_DXf6oaknHw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec05.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 6.2-6.5",
+     "url": null
+    },
+    {
+     "title": "Textbook 2.4-2.6",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/ordering.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (playlist)",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg40_abgeF6j-SsVirPL8ybH",
+     "kind": "link"
+    },
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=UVOJUvHcJws",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Game Trees I",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": "v6RgZBjc8og",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec06.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 5.2-5.5",
+     "url": null
+    },
+    {
+     "title": "Textbook 3.1-3.2",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/games.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=XxseUo4OKu4",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Game Trees II",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec07.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 5.2-5.5, 16.1-16.3",
+     "url": null
+    },
+    {
+     "title": "Textbook 3.3-3.6",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/expectimax.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (playlist)",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg6LsW3Ye46-3_SEodVEFWXc",
+     "kind": "link"
+    },
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=TzRFFsGfOxU",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "MDPs I",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": "4LW3H_Jinr4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec08.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 17.1-17.2",
+     "url": null
+    },
+    {
+     "title": "Textbook 4.1-4.2",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=5LgwVtV90sE",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "MDPs II",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": "ZToWj64rxvQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec09.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 17.1-17.2",
+     "url": null
+    },
+    {
+     "title": "Textbook 4.3-4.5",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (playlist)",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg6fl7wlML6-1zoaENqU6J9R",
+     "kind": "link"
+    },
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=oJHPMyI-6M0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "RL I",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": "TiXS7vROBEg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec10.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 22",
+     "url": null
+    },
+    {
+     "title": "Textbook 5.1-5.3",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=9YcvhI-q_vg",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "RL II",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": "XafrqwHfBKE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec11.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 22",
+     "url": null
+    },
+    {
+     "title": "Textbook 5.4-5.5",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/eae.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (playlist)",
+     "url": "https://www.youtube.com/playlist?list=PLp8QV47qJEg70Qjh5v9djygB2wBOZ6nhg",
+     "kind": "link"
+    },
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=EO_hayVDpT0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Probability",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": "sMNbLXsvRig",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec12.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 12.1-12.5",
+     "url": null
+    },
+    {
+     "title": "Textbook 6.1-6.2",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/probability.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=wlBMePrWKcg",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Bayes Nets: Representation",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": "T4l6ltMMcec",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec13.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 13.1-13.3",
+     "url": null
+    },
+    {
+     "title": "Textbook 6.3-6.4",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/representation.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=XBNDQsY0_Xc",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Bayes Nets: Independence",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": "FUnOdyZZAaE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec14.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 13.2",
+     "url": null
+    },
+    {
+     "title": "Textbook 6.5",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/d-separation.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=cELqqBqDbYI",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Bayes Nets: Inference",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": "A1hYXGAUdmU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec15.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 13.3",
+     "url": null
+    },
+    {
+     "title": "Textbook 6.6",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/elimination.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=VP9UGpQQF4o",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Bayes Nets: Sampling",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": "kGngCS-1kjU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec16.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 13.3-13.4",
+     "url": null
+    },
+    {
+     "title": "Textbook 6.7-6.8",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/approximate.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=w8CRFJgw9zc",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Decision Networks and VPI",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": "19sr7yKV56I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec17.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 16.5-16.6",
+     "url": null
+    },
+    {
+     "title": "Textbook 7.1-7.3",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/vpis/utilities.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=kjgYym5yn2M",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "HMMs",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": "eCZLhZu_U1I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec18.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 14.3, 14.5",
+     "url": null
+    },
+    {
+     "title": "Textbook 8.1-8.3",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/hmms/markov.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Live lecture recording",
+     "url": "https://www.youtube.com/watch?v=c4KE3d0BQt0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Particle Filtering",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": "pNam9hbwg4g",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://inst.eecs.berkeley.edu/~cs188/fa26/assets/lectures/cs188-fa26-lec19.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 14.3",
+     "url": null
+    },
+    {
+     "title": "Textbook 8.4-8.5",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/hmms/particle-filtering.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Guest Lecture: Josh Blumenstock",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "ML I: Naive Bayes",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": "1nOb0vwWkAE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 20.1-20.2",
+     "url": null
+    },
+    {
+     "title": "Textbook 9.1-9.2",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/machine-learning.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "ML II: Perceptrons",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": "UNr9gHyOnWA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 19.6",
+     "url": null
+    },
+    {
+     "title": "Textbook 9.3-9.5, 9.7, 9.8",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/perceptrons.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "ML III: Neural Networks",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": "LERtLI2h_nQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 19.7",
+     "url": null
+    },
+    {
+     "title": "Textbook 9.6, 9.9",
+     "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/optimization.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "ML IV: Applications & Decision Trees",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": "svW3I0cqfpw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 19.3",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "ML V: Transformers",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AIMA 24.4-24.5",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Course Wrap Up",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW0 (optional)",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8498375/",
+   "assigned": "2026-08-26",
+   "due": "2026-09-02"
+  },
+  {
+   "title": "Project 0 (optional)",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj0",
+   "assigned": "2026-08-26",
+   "due": "2026-09-02"
+  },
+  {
+   "title": "HW1",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8520505/",
+   "assigned": "2026-08-31",
+   "due": "2026-09-09"
+  },
+  {
+   "title": "Project 1",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj1",
+   "assigned": "2026-08-31",
+   "due": "2026-09-18"
+  },
+  {
+   "title": "HW2",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8530690/",
+   "assigned": "2026-09-07",
+   "due": "2026-09-16"
+  },
+  {
+   "title": "HW3",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8618190/",
+   "assigned": "2026-09-14",
+   "due": "2026-09-23"
+  },
+  {
+   "title": "HW4",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8656494/",
+   "assigned": "2026-09-21",
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Project 2",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj2",
+   "assigned": "2026-09-21",
+   "due": "2026-10-02"
+  },
+  {
+   "title": "HW5",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8738207",
+   "assigned": "2026-09-28",
+   "due": "2026-10-07"
+  },
+  {
+   "title": "HW6",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8738260",
+   "assigned": "2026-10-05",
+   "due": "2026-10-14"
+  },
+  {
+   "title": "Project 3",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj3",
+   "assigned": "2026-10-05",
+   "due": "2026-10-23"
+  },
+  {
+   "title": "HW7",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8837730",
+   "assigned": "2026-10-26",
+   "due": "2026-11-04"
+  },
+  {
+   "title": "Project 4",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/projects/proj4",
+   "assigned": "2026-10-26",
+   "due": "2026-11-13"
+  },
+  {
+   "title": "HW8",
+   "url": "https://www.gradescope.com/courses/1353355/assignments/8939279",
+   "assigned": "2026-11-02",
+   "due": "2026-11-11"
+  },
+  {
+   "title": "HW9",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/",
+   "assigned": "2026-11-09",
+   "due": "2026-11-18"
+  },
+  {
+   "title": "HW10",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/",
+   "assigned": "2026-11-16",
+   "due": "2026-11-30"
+  },
+  {
+   "title": "Project 5",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/",
+   "assigned": "2026-11-16",
+   "due": "2026-12-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#2874A6",
+ "stats": {
+  "lectures": 26,
+  "videos": 22,
+  "olderVideos": 0,
+  "slides": 19,
+  "assignments": 17
+ }
+}

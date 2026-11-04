@@ -1,0 +1,534 @@
+{
+ "id": "berkeley-cs294277",
+ "code": "CS 294-277",
+ "name": "Robots That Learn",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "Robotics & RL",
+ "term": "Spring 2026",
+ "termStart": "2026-01-26",
+ "firstOffered": "Fall 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Jitendra Malik"
+ ],
+ "language": null,
+ "prerequisites": "Deep learning (Bishop and Bishop) and reinforcement learning (Sutton and Barto) at graduate level",
+ "formerly": null,
+ "officialUrl": "https://robots-that-learn.github.io/",
+ "sourceUrl": "https://robots-that-learn.github.io/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate course on connecting perception to action in robots. It starts from biological motor control, then covers kinematics, diffusion models, reinforcement learning, behavior cloning and world models, and ends with case studies in locomotion, navigation and dexterous manipulation.",
+ "hnAliases": [
+  "CS294-277",
+  "Robots That Learn",
+  "Jitendra Malik robot learning course",
+  "Berkeley Robots That Learn"
+ ],
+ "hnMatch": "cs ?294-?277|robots that learn",
+ "video": {
+  "status": "older",
+  "term": "Fall 2024",
+  "playlist": "PLPaC96j0xdLcYLTSoSk9PO1Yg-1udJd-S",
+  "note": "Spring 2026 has no public videos. Videos come from the Fall 2024 playlist; the Fall 2024 introduction and the Spring 2026 guest lectures were not posted."
+ },
+ "modules": [
+  {
+   "title": "Week 2 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Final project proposal (1 page, due Mar 30)",
+     "url": "https://docs.google.com/document/d/13wMRXYPVz0wzIJRM1M3s06glfL8gYmlqSaTy6W1D2iY/edit?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Midterm (first hour of class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · May 4",
+   "items": [
+    {
+     "type": "event",
+     "title": "RRR Week: Final Project Presentations (report due May 8)"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2024",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-01-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/drive/folders/1kOSrAYfnnHocNXC7KQtwE2ftnR5ABGA7?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Biomechanics of walking and running; Robot mechanisms - kinematics and dynamics",
+   "date": "2026-02-02",
+   "lecturer": null,
+   "youtube": "_pBgzfzOT_8",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/17JA6jxcblXgU6t05C9Y_N92_OE1x_PTx/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ramdya and Ijspeert: The neuromechanics of animal locomotion",
+     "url": "https://robots-that-learn.github.io/resources/Locomotion-biology-robotics-scirobotics.pdf"
+    },
+    {
+     "title": "Uchida and Delp: Biomechanics of movement (selected chapters)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides 2B (robot mechanisms)",
+     "url": "https://drive.google.com/file/d/1qHlJCWIBN12GBn47gEtQaxWL9veM7IIZ/view?usp=sharing",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Introduction to Diffusion Models (Guest Lecture: Angjoo Kanazawa)",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1oTBxptFBSA8EvcGHCy3UCNOV8Kvhw2cu/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Papamakarios et al.: Normalizing Flows for Probabilistic Modeling and Inference",
+     "url": "https://robots-that-learn.github.io/resources/normalizing_flows_paper.pdf"
+    },
+    {
+     "title": "Lipman et al.: Flow Matching for Generative Modeling",
+     "url": "https://robots-that-learn.github.io/resources/flow_matching_paper.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "The human hand and dexterous object manipulation + Robot hands; Proprioception and tactile perception",
+   "date": "2026-02-23",
+   "lecturer": null,
+   "youtube": "RvVLwi1bZ00",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/1Ai5YZBVxeLDnu4St8k77lJRP-clwiQmb/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Piazza et al.: A century of robotic hands",
+     "url": "https://robots-that-learn.github.io/resources/century-of-robotic-hands.pdf"
+    },
+    {
+     "title": "Jones: Human hand function",
+     "url": "https://robots-that-learn.github.io/resources/Human_Hand_Function.pdf"
+    },
+    {
+     "title": "Gardner: Touch",
+     "url": "https://robots-that-learn.github.io/resources/Gardner-ELS2010.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l05": {
+   "num": 5,
+   "title": "The developmental perspective on motor control; Robot dynamics, control, and motion planning",
+   "date": "2026-03-02",
+   "lecturer": null,
+   "youtube": "g86ewFu8uXQ",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/15PpUTKJqrkNPstF3Zv56IKY0Mp1PcHiY/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Loquercio et al.: Learning visual locomotion with cross-modal supervision",
+     "url": "https://robots-that-learn.github.io/resources/ICRA23_Learning_to_see_by_walking_blind.pdf"
+    },
+    {
+     "title": "Smith and Gasser: The Development of Embodied Cognition",
+     "url": "https://robots-that-learn.github.io/resources/6_lessons.pdf"
+    },
+    {
+     "title": "Kawato: Internal models for motor control and trajectory planning",
+     "url": "https://robots-that-learn.github.io/resources/Kawato-internal-models.pdf"
+    },
+    {
+     "title": "Flanagan et al.: Control strategies in object manipulation tasks",
+     "url": "https://robots-that-learn.github.io/resources/FlanaganBowmanJohansson06.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides 5B (robot dynamics and control)",
+     "url": "https://drive.google.com/file/d/1-3YRKH5VYfjxIXqEyaxqSA92TDRmM4Xg/view?usp=sharing",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "p8ZALhlrBrI"
+   ]
+  },
+  "l06": {
+   "num": 6,
+   "title": "Computational neuroscience perspective on prediction and control; Video World Models",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": "-L13vtGzWYA",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/1iPOTnIVZfc9odQMVZAXQfA2RnoGhoiT_/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Land et al.: The roles of vision and eye movements in the control of activities of daily living",
+     "url": "https://robots-that-learn.github.io/resources/teamaking-land-mennie-rusted-1999.pdf"
+    },
+    {
+     "title": "Ye et al.: World Action Models are Zero-shot Policies",
+     "url": "https://arxiv.org/pdf/2602.15922"
+    },
+    {
+     "title": "Bharadhwaj et al.: Track2Act",
+     "url": "https://arxiv.org/pdf/2405.01527"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides 6B (video world models)",
+     "url": "https://drive.google.com/file/d/1uMUmV6oRy_Xdi1axUbwgRfIRh-Y_gQZ5/view?usp=sharing",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "Reinforcement Learning",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": "PRMjicOLOrk",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/drive/folders/1f1Njn94_skEIOBh_TBu153XHBLt-lR7d?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Haarnoja et al.: Learning to Walk via Deep Reinforcement Learning",
+     "url": null
+    },
+    {
+     "title": "OpenAI et al.: Learning Dexterous In-Hand Manipulation",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "pvTYmRXLixo"
+   ]
+  },
+  "l08": {
+   "num": 8,
+   "title": "Behavior cloning; Visual Imitation",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": "UC-hdat5YqU",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/1LTCCi0sOVNqTMGhkJUwMyIvOvFyb-krk/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Diffusion Policy",
+     "url": "https://robots-that-learn.github.io/resources/diffusion_policy_2023.pdf"
+    },
+    {
+     "title": "Universal Manipulation Interface",
+     "url": "https://arxiv.org/pdf/2402.10329"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides 8B (visual imitation)",
+     "url": "https://drive.google.com/file/d/1ffPRW7qjmAtkswmFVzDtsraXgKBQt6RU/view?usp=sharing",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "TmQJe2npA34"
+   ]
+  },
+  "l09": {
+   "num": 9,
+   "title": "Case Studies in Locomotion",
+   "date": "2026-04-06",
+   "lecturer": null,
+   "youtube": "98uo2OuXDYc",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/1pEQGFoiG-zMo2qXujx6M_DoH2HVMuQzC/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Kumar et al.: RMA: Rapid Motor Adaptation for Legged Robots",
+     "url": "https://ashish-kmr.github.io/rma-legged-robots/rma-locomotion-final.pdf"
+    },
+    {
+     "title": "Agarwal et al.: Legged Locomotion in Challenging Terrains using Egocentric Vision",
+     "url": "https://arxiv.org/pdf/2211.07638"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "Case Studies in Navigation (Guest Lecture: Jonas Frey)",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": "HgK-86Hr1Wo",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/1R3nDFaiUo-qxrMNMjHdeqPQzOBMW42LA/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chang et al.: Goat: Go to any thing",
+     "url": "https://robots-that-learn.github.io/resources/59_goat_go_to_any_thing.pdf"
+    },
+    {
+     "title": "Frey et al.: Fast Traversability Estimation for Wild Visual Navigation",
+     "url": "https://arxiv.org/pdf/2305.08510"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Case Studies in Dexterous Manipulation",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": "DtQ78SK8yC8",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/drive/folders/1uC4Lq8gRj3ZGKXIBtHqgwTz8o-uyX1yq?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Lin et al.: Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
+     "url": "https://toruowo.github.io/recipe/assets/recipe.pdf"
+    },
+    {
+     "title": "Choi et al.: In-the-Wild Compliant Manipulation with UMI-FT",
+     "url": "https://arxiv.org/pdf/2601.09988"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "mkI7WGgj5xA"
+   ]
+  },
+  "l12": {
+   "num": 12,
+   "title": "Long horizon planning and the role of language",
+   "date": "2026-04-27",
+   "lecturer": null,
+   "youtube": "Ty_XNoXlQ5c",
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://drive.google.com/file/d/1y2T1CJbDxwngc5gzlXawJmjghZ8hS05Q/view?usp=share_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Physical Intelligence: pi0.5: a VLA with Open-World Generalization",
+     "url": "https://www.pi.website/download/pi05.pdf"
+    },
+    {
+     "title": "Kim et al.: MolmoSpaces",
+     "url": "https://arxiv.org/pdf/2602.11337"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Lecture 4A: Vision for Action",
+   "date": null,
+   "lecturer": null,
+   "youtube": "iUB0vRmTPVE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Final project proposal (1 page)",
+   "url": "https://docs.google.com/document/d/13wMRXYPVz0wzIJRM1M3s06glfL8gYmlqSaTy6W1D2iY/edit?usp=sharing",
+   "assigned": null,
+   "due": "2026-03-30"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#21618C",
+ "stats": {
+  "lectures": 13,
+  "videos": 11,
+  "olderVideos": 11,
+  "slides": 12,
+  "assignments": 1
+ }
+}

@@ -1,0 +1,818 @@
+{
+ "id": "berkeley-cs70",
+ "code": "CS 70",
+ "name": "Discrete Mathematics and Probability Theory",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UC Berkeley",
+ "topic": "Math for CS",
+ "term": "Fall 2026",
+ "termStart": "2026-08-27",
+ "firstOffered": "~1990s",
+ "firstOfferedYear": 1990,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Josh Hug",
+  "Manuel Sabin"
+ ],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://www.eecs70.org/",
+ "sourceUrl": "https://www.eecs70.org/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Berkeley's discrete math and probability course for CS majors. It covers proofs, induction, modular arithmetic and RSA, polynomials and error-correcting codes, graphs, computability, counting, and discrete and continuous probability including Markov chains.",
+ "hnAliases": [
+  "CS70",
+  "CS 70",
+  "Berkeley CS70",
+  "EECS 70"
+ ],
+ "hnMatch": "\\bcs ?70\\b|\\beecs ?70\\b",
+ "video": {
+  "status": "older",
+  "term": "Fall 2025",
+  "playlist": null,
+  "note": "Fall 2026 lectures are on bCourses (login). Only a few individual YouTube videos are public, from the Fall 2025 site."
+ },
+ "modules": [
+  {
+   "title": "Week 0 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 0",
+     "url": "https://www.eecs70.org/assets/pdf/hw00.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 1 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 1",
+     "url": "https://www.eecs70.org/assets/pdf/hw01.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 0: Direct Proofs"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 2",
+     "url": "https://www.eecs70.org/assets/pdf/hw02.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1: Propositional Logic, Proof Techniques"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 3",
+     "url": "https://www.eecs70.org/assets/pdf/hw03.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2: Induction, Modular Arithmetic"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 4",
+     "url": "https://www.eecs70.org/assets/pdf/hw04.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3: CRT, RSA"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 5",
+     "url": "https://www.eecs70.org/assets/pdf/hw05.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 4: Polynomials, Secret Sharing & ECCs"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 6",
+     "url": "https://www.eecs70.org/assets/pdf/hw06.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 5: Graphs, Graph Induction"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 7",
+     "url": "https://www.eecs70.org/assets/pdf/hw07.pdf"
+    },
+    {
+     "type": "event",
+     "title": "Midterm (7:00 pm - 9:00 pm)"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 8",
+     "url": "https://www.eecs70.org/assets/pdf/hw08.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 6: Countability, Computability"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 9",
+     "url": "https://www.eecs70.org/assets/pdf/hw09.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 7: Counting, Probability Spaces"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 8: Conditional Probability & Bayes, Independence & the Product Rule, Inclusion-Exclusion & the Union Bound"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Veterans Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 9: Random Variables & Discrete Distributions, Expectation & Linearity, Joint Distributions & Independence of RVs"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 10: Variance, Covariance, Correlation & Conditional Expectation"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "Non-Instructional Day"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving Holiday"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving Holiday"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 11: Concentration Inequalities & LLN, Continuous Distributions"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "RRR Week"
+    },
+    {
+     "type": "event",
+     "title": "RRR Week"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam (7:00 pm - 10:00 pm)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Direct Proofs",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.eecs70.org/assets/lec/lecture1.pdf",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n0.pdf",
+   "readings": [
+    {
+     "title": "Note 1",
+     "url": "https://www.eecs70.org/assets/pdf/notes/n1.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Propositional Logic & Proof Techniques",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n2.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Proof Techniques II",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n3.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Induction",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n4.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Modular Arithmetic",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n5.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Euclid, FLT, CRT",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n6.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "RSA",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n7.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Polynomials",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n8.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Secret Sharing & Error-Correcting Codes",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": "RQ9gKzOpy_4",
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": "https://www.eecs70.org/assets/lec/lecture9.pdf",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n9.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Graphs",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n10.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Graphs II",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n10.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Stable Matching",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n11.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Countability",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n12.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Computability",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n13.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Counting",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs70.github.io/fa26-slides/lec15/",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n15.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Intro to Discrete Probability",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs70.github.io/fa26-slides/lec16/",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n16.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Conditional Probability",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs70.github.io/fa26-slides/lec17/",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n17.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Combinations of Events",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs70.github.io/fa26-slides/lec18/",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n18.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Random Variables, Expectation",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": "KQfvsl0NgA8",
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": "https://cs70.github.io/fa26-slides/lec19/",
+   "notes": "https://www.eecs70.org/assets/pdf/notes/n19.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Random Variables II, Linearity of Expectation",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Variance",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Variance, Covariance, Conditional and Total Expectation",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Concentration Inequalities",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Continuous Probability",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Gaussian Distribution, CLT",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": "esV74vu7KU0",
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Markov Chains",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Markov Chains, Text Generation",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW 0",
+   "url": "https://www.eecs70.org/assets/pdf/hw00.pdf",
+   "assigned": "2026-08-27",
+   "due": null
+  },
+  {
+   "title": "HW 1",
+   "url": "https://www.eecs70.org/assets/pdf/hw01.pdf",
+   "assigned": "2026-09-01",
+   "due": null
+  },
+  {
+   "title": "HW 2",
+   "url": "https://www.eecs70.org/assets/pdf/hw02.pdf",
+   "assigned": "2026-09-08",
+   "due": null
+  },
+  {
+   "title": "HW 3",
+   "url": "https://www.eecs70.org/assets/pdf/hw03.pdf",
+   "assigned": "2026-09-15",
+   "due": null
+  },
+  {
+   "title": "HW 4",
+   "url": "https://www.eecs70.org/assets/pdf/hw04.pdf",
+   "assigned": "2026-09-22",
+   "due": null
+  },
+  {
+   "title": "HW 5",
+   "url": "https://www.eecs70.org/assets/pdf/hw05.pdf",
+   "assigned": "2026-09-29",
+   "due": null
+  },
+  {
+   "title": "HW 6",
+   "url": "https://www.eecs70.org/assets/pdf/hw06.pdf",
+   "assigned": "2026-10-06",
+   "due": null
+  },
+  {
+   "title": "HW 7",
+   "url": "https://www.eecs70.org/assets/pdf/hw07.pdf",
+   "assigned": "2026-10-13",
+   "due": null
+  },
+  {
+   "title": "HW 8",
+   "url": "https://www.eecs70.org/assets/pdf/hw08.pdf",
+   "assigned": "2026-10-20",
+   "due": null
+  },
+  {
+   "title": "HW 9",
+   "url": "https://www.eecs70.org/assets/pdf/hw09.pdf",
+   "assigned": "2026-10-27",
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#117A65",
+ "stats": {
+  "lectures": 27,
+  "videos": 3,
+  "olderVideos": 3,
+  "slides": 7,
+  "assignments": 10
+ }
+}

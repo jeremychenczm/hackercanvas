@@ -1,0 +1,354 @@
+{
+ "course": "cmu-15440",
+ "generated": "2026-11-03",
+ "scanned": 19,
+ "score": 0.8333,
+ "grade": "B-",
+ "counts": {
+  "people": 4,
+  "recommend": 4,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 2,
+  "reviews": 5,
+  "mention": 14,
+  "other": 0
+ },
+ "liked": [
+  {
+   "phrase": "good grounding in material",
+   "count": 1
+  },
+  {
+   "phrase": "well-written lecture notes",
+   "count": 1
+  },
+  {
+   "phrase": "great professor",
+   "count": 1
+  },
+  {
+   "phrase": "favorite class",
+   "count": 1
+  },
+  {
+   "phrase": "taught in Go",
+   "count": 1
+  },
+  {
+   "phrase": "great course",
+   "count": 1
+  },
+  {
+   "phrase": "public lecture notes",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2011": 1,
+  "2013": 1,
+  "2014": 3
+ },
+ "reviews": [
+  {
+   "id": "35824682",
+   "author": "hayst4ck",
+   "date": "2023-05-05",
+   "story": "Ask HN:Distributed System Design book recommendations?",
+   "url": "https://news.ycombinator.com/item?id=35824682",
+   "text": "I would take a tour of the top 10 colleges and look through their course syllabi and recommended readings.\n\nHere is Stanford's recommended reading: https://www.scs.stanford.edu/22sp-cs244b/sched/\n\nHere is CMU's: https://www.andrew.cmu.edu/course/15-440/readings/\n\nI would imagine you will end up reading various papers on things like:\n\nspanner: https://en.wikipedia.org/wiki/Spanner_(database)\n\ncassandra: https://en.wikipedia.org/wiki/Apache_Cassandra\n\npaxos: https://en.wikipedia.org/wiki/Paxos_(computer_science)\n\nraft: https://en.wikipedia.org/wiki/Raft_(algorithm)\n\ntwo-phase commit: https://en.wikipedia.org/wiki/Two-phase_commit_protocol",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22841983",
+   "author": "charlysl",
+   "date": "2020-04-11",
+   "story": "Prefer associative ontologies to hierarchical taxonomies",
+   "url": "https://news.ycombinator.com/item?id=22841983",
+   "text": "Hierarchies scale well, though, and are often found in complex systems, both natural and manmade, where this is an issue.\n\nThis classic paper (The Architecture of Complexity, by Herbert Simon, Nobel prize winner) explores hierarchy as an organizing principle in complex systems:\n\nhttps://www.andrew.cmu.edu/course/15-440/READINGS/simon-arch...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17042231",
+   "author": "learc83",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17042231",
+   "text": ">CMU doesn't generally craft their degrees for industry-marketability;\n\nI don't think a CS degree should be a trade program, but avoiding actively harming students job prospects by adding a few more electives isn't quite the same things as crafting their degrees for industry-marketability.\n\n>they tore out functional programming above 15-150\n\nI'm looking at the requirements for the BS in CS right now. I don't see any function programming requirements above 15-150.\n\n>OS, and Networking\n\nIt looks like neither is required right now. Here's the relevant section.\n\n    Choose 1\n\n    15-410: Operating System Design and Implementation\n\n    15-411: Compiler Design\n\n    15-418: Parallel Computer Architecture and Programming\n\n    15-440: Distributed Systems\n\n    15-441: Computer Networks\n\n    Others as designated by the CS Undergraduate Program\n\n> if they bent the CS degree instead of introducing a new AI degree, could higher-learning institutions continue to trust that a CMU CS undergrad had a solid foundation in functional programming, discrete mathematics, and systems theory?\n\nLooks like the functional programming, and discrete math requirements are the same.\n\nSystems is an overloaded word, so I'm going to assume you mean software systems, since that requirement is what is removed. The systems requirement is already just chose one from above list. I don't think taking 1 network class means you have a solid foundation of systems theory.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11578058",
+   "author": "doppp",
+   "date": "2016-04-27",
+   "story": "CMU’s computer science dean on its poaching problem",
+   "url": "https://news.ycombinator.com/item?id=11578058",
+   "text": "Hi, dga! I took 15-440 under you! Wasn't a very good student, though. Just wanted to say hi and all the best in your sabbatical!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11395300",
+   "author": "nemothekid",
+   "date": "2016-03-31",
+   "story": "Silicon Valley Asks Mostly for Developers with Degrees",
+   "url": "https://news.ycombinator.com/item?id=11395300",
+   "text": "wrt, to your fundemental topics, I'm not convinced companies are hiring BS grads for those fields, nor do they come up in \"practice\" all the time. Distributed systems are notoriously hard to get right, to the point you should almost always be using an off the shelf solution. If you find yourself in the industry, 1-2 years after college, needing to build and deploy a distributed systems, I don't really have confidence that \"15-440 Distributed Systems\" would adequately prepare you to launch a production system that actually serves customers. In Distributed Systems specifically, I believe experience trumps education as most (popular) systems now predicated on running some nodes in an expendable cloud over a flaky network. I can't really imagine a company hiring fresh faced BS grads to build compilers and distributed systems, even if they did attend an elite school.\n\nIf you know developers writing their own distributed system, chances are they are wasting their time, BS or no.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10638911",
+   "author": "theptip",
+   "date": "2015-11-27",
+   "story": "Pg_paxos: High Availability Data Replication for PostgreSQL",
+   "url": "https://news.ycombinator.com/item?id=10638911",
+   "text": "I'm always skeptical when I see a new Paxos implementation surface without rigorous consistency test results published front and center.\n\nPer Google's \"Paxos Made Live\" paper [1], which opens with the wonderful understatement \"Despite the existing literature in the field, building such a database proved to be non-trivial...\", and finishes with \"Despite the large body of literature in the field, algorithms dating back more then 15 years, and experience\nof our team (one of us has designed a similar system before and the others have built other types of complex\nsystems in the past), it was significantly harder to build this system then originally anticipated...\"\n\nIOW if Google writes a 15-page paper about a problem being hard, you are going to need to provide a large body of evidence that your implementation is correct before I'll go near it.\n\n[1]: http://www.cs.cmu.edu/~15-440/READINGS/paxos-made-live.pdf",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9901287",
+   "author": "whitenoice",
+   "date": "2015-07-17",
+   "story": "An Adaptive Replacement Cache Written in Go",
+   "url": "https://news.ycombinator.com/item?id=9901287",
+   "text": "Had implemented this for a grad school project long time back. We had compared the complexity and effectives of this algorithm and compared it with lru, by the end the results of both were comparable unless in certain special conditions arc works well, whereas lru fails like a virus scan etc. But the simplicity of lru triumphs. For anyone interested, here's a paper which was an assigned reading for the project - http://www.cs.cmu.edu/~15-440/READINGS/megiddo-computer2004....\n\n(Outperforming LRU with an Adaptive Replacement Cache Algorithm)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9682802",
+   "author": "benkant",
+   "date": "2015-06-08",
+   "story": "Google Ideas",
+   "url": "https://news.ycombinator.com/item?id=9682802",
+   "text": "Yep, the web is a distributed system. Yep, the web offers many services, and many providers offer the same class of service.\n\nHowever, each and every one of those services are centralised in a technical sense on account of HTTP. Why might an alternative be useful? Consider the solution the Google service we're addressing is putting forward cf. Content Addressable Networking systems[0]. I can't spend any more time explaining, sorry. This might help- note the levels of centralisation in each generation of P2P systems:\n\nhttps://www.cs.cmu.edu/~dga/15-440/F12/lectures/p2p-approxim...\n\n[0] http://en.wikipedia.org/wiki/Content_addressable_network",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8698142",
+   "author": "epenn",
+   "date": "2014-12-04",
+   "story": "Distributed systems readings",
+   "url": "https://news.ycombinator.com/item?id=8698142",
+   "text": "As a supplement to these I would also recommend checking out the lecture notes for 15-440, the intro distributed systems class. I took it spring of 2013 and thought it gave me a really good grounding in the material.\n\nhttp://www.andrew.cmu.edu/course/15-440-f14/index/lecture_in...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good grounding in material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I took it spring of 2013 and thought it gave me a really good grounding in the material."
+  },
+  {
+   "id": "8002388",
+   "author": "dgacmu",
+   "date": "2014-07-08",
+   "story": "Python is now the most popular introductory language at top U.S. universities",
+   "url": "https://news.ycombinator.com/item?id=8002388",
+   "text": "Speaking as one of the people who helped lead the push for moving to Python in 15-110 and 15-112, the reduction of OOP was extremely deliberate.\n\nAt the end of the day, Python won because it could be used to express programming concepts quite clearly in both an imperative and, to a slightly limited degree, functional manner, in ways that were appropriate for a variety of domains.  And it did it in a way that substantially reduced the \"boilerplate\" syntax burden, which most of us take for granted, but is a large pain for newcomers to programming.\n\nprint \"hello, world\"\n\nis very easy for a beginner.\n\nDepending on what your background is,\n\n[(i*3) for i in [1, 2, 3]]\n\nmay be a very clear way to multiply every element of an array by 3.  Or it may be confusing as heck. :)\n\nOur general hope is that by the time our current first years make it through the program that there will be even less of an emphasis on OOP needed.  C0, for example, introduces an additional component of formal reasoning, and my shift of 15-440 replaced C++ with Go, which has a modestly less \"OOP\"-centric flavor.  The big drawback now is that the transition from 110/112 to the formality of C0 and the functional intro with ml is rather jarring.  That's partly by design, to get people to think about computer science differently than what they might have learned about \"programming\" in high school, but we'll see if we can optimize it.\n\n(I'm posting about this because I'll be teaching 15-112 with David Kosbie next Spri",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7829149",
+   "author": "MoOmer",
+   "date": "2014-06-01",
+   "story": "Teaching Distributed Systems in Go (2013)",
+   "url": "https://news.ycombinator.com/item?id=7829149",
+   "text": "All: This Prof is awesome.\n\nThe last version posted on MIT Open Courseware was from 2006. I'm going to go ahead and guess that video/audio recording/editing resources etc. are limited, and this is not a priority course.\n\nThat didn't stop the Prof from posting all lecture notes online [0] and using Github to host assignments [1].\n\nWill check this out later; though I recently started using Go and love it. I was able to recently build the smarts of a distributed back-end application with existing Apache projects, some shell, and a lot more Go than I anticipated; which was excellent.\n\n[0] http://css.csail.mit.edu/6.824/2014/schedule.html\n\n[1] http://www.cs.cmu.edu/~dga/15-440/S14/assignments.html",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This Prof is awesome."
+  },
+  {
+   "id": "7828912",
+   "author": "MoOmer",
+   "date": "2014-06-01",
+   "story": "Teaching Distributed Systems in Go (2013)",
+   "url": "https://news.ycombinator.com/item?id=7828912",
+   "text": "Some source code and assignment info from Spring 2014 available here: http://www.cs.cmu.edu/~dga/15-440/S14/assignments.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7370105",
+   "author": "epenn",
+   "date": "2014-03-09",
+   "story": "Two Generals' Problem",
+   "url": "https://news.ycombinator.com/item?id=7370105",
+   "text": "For a little bit more, here [1] is a link to the lecture notes from the Distributed Systems course I took that covers this. Also covers the related Byzantine Generals problem. If you find this interesting I'd recommend taking a look through the rest of the course's lecture notes too. They're very descriptive and written really well.\n\n[1] http://www.andrew.cmu.edu/course/15-440-f13/index/lecture_in...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "well-written lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They're very descriptive and written really well."
+  },
+  {
+   "id": "6235232",
+   "author": "mdwelsh",
+   "date": "2013-08-19",
+   "story": "Rewriting a large production system in Go",
+   "url": "https://news.ycombinator.com/item?id=6235232",
+   "text": "David Andersen at CMU teaches the undergraduate distributed systems course in Go: http://www.cs.cmu.edu/~dga/15-440/F12/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5212003",
+   "author": "jlao",
+   "date": "2013-02-13",
+   "story": "Teaching Distributed Systems in Go",
+   "url": "https://news.ycombinator.com/item?id=5212003",
+   "text": "15-440 with Andersen and Bryant was one of my favorite classes I took at CMU. I took it the first time it was taught in Go. I fell in love with Go and still miss it. I didn't find the language that difficult to learn. As he noted, not having to write your own data marshalling code and RPC let me focus more on the core algorithms.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "taught in Go"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "CMU alumnus",
+   "quote": "15-440 with Andersen and Bryant was one of my favorite classes I took at CMU."
+  },
+  {
+   "id": "5194164",
+   "author": "dweis",
+   "date": "2013-02-09",
+   "story": "MIT 6.824 Distributed Systems labs rewritten in Go",
+   "url": "https://news.ycombinator.com/item?id=5194164",
+   "text": "CMU's 15-440 Distributed Systems course did this over a year ago.  See http://www.cs.cmu.edu/~dga/15-440/F12/\n\nThe professor, David Andersen, catalogued his experience on Google Plus:\nhttps://plus.google.com/115237092509505721130/posts/DKVcPLbq...\nhttps://plus.google.com/115237092509505721130/posts/AQqe7Xay...\nhttps://plus.google.com/115237092509505721130/posts/d2RE6gbj...\nhttps://plus.google.com/115237092509505721130/posts/3PFz3RUe...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5193545",
+   "author": "epenn",
+   "date": "2013-02-09",
+   "story": "MIT 6.824 Distributed Systems labs rewritten in Go",
+   "url": "https://news.ycombinator.com/item?id=5193545",
+   "text": "At CMU, 15-440/640 Distributed Systems is also in Go. One professor does it exclusively in Go and the other gives you the option of Go, C, C++, or Java.\n\nhttp://www.cs.cmu.edu/~dga/15-440/F12/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3123052",
+   "author": "jlao",
+   "date": "2011-10-17",
+   "story": "Why Not Haskell?",
+   "url": "https://news.ycombinator.com/item?id=3123052",
+   "text": "This presentation has a few examples of real world uses: http://golang.org/doc/talks/io2011/Real_World_Go.pdf\n\nHeroku and Atlassian being the notable names.\n\nAlso interesting to note, the 15-440 Distributed Systems class at CMU is being taught in Go this semester...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2290709",
+   "author": "SpikeGronim",
+   "date": "2011-03-05",
+   "story": "Ask HN: How did you become a hardcore back-end developer?",
+   "url": "https://news.ycombinator.com/item?id=2290709",
+   "text": "One follow up re: how I personally learned distributed systems. This was a great course, and the lecture notes are public: http://www.andrew.cmu.edu/course/15-440-sp11/index/lecture_i... .",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great course",
+    "public lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This was a great course, and the lecture notes are public"
+  }
+ ]
+}

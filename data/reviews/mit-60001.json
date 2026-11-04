@@ -1,0 +1,734 @@
+{
+ "course": "mit-60001",
+ "generated": "2026-11-03",
+ "scanned": 82,
+ "score": 0.7353,
+ "grade": "C-",
+ "counts": {
+  "people": 15,
+  "recommend": 11,
+  "mixed": 1,
+  "warn": 3,
+  "strong": 2,
+  "reviews": 16,
+  "mention": 23,
+  "other": 43
+ },
+ "liked": [
+  {
+   "phrase": "teaches core concepts",
+   "count": 2
+  },
+  {
+   "phrase": "good for true beginners",
+   "count": 2
+  },
+  {
+   "phrase": "intro to algorithmic thinking",
+   "count": 1
+  },
+  {
+   "phrase": "shows what is computationally feasible",
+   "count": 1
+  },
+  {
+   "phrase": "quality intro to programming",
+   "count": 1
+  },
+  {
+   "phrase": "high quality content",
+   "count": 1
+  },
+  {
+   "phrase": "teaches problem decomposition",
+   "count": 1
+  },
+  {
+   "phrase": "teaches computational thinking",
+   "count": 1
+  },
+  {
+   "phrase": "good choice for beginners",
+   "count": 1
+  },
+  {
+   "phrase": "good for catching up",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "assignments may need updating",
+   "count": 1
+  },
+  {
+   "phrase": "CS50 considered better",
+   "count": 1
+  },
+  {
+   "phrase": "challenging, not easy",
+   "count": 1
+  },
+  {
+   "phrase": "fixed schedule",
+   "count": 1
+  },
+  {
+   "phrase": "trivial for experienced programmers",
+   "count": 1
+  },
+  {
+   "phrase": "not about learning Python",
+   "count": 1
+  },
+  {
+   "phrase": "Python instead of Scheme",
+   "count": 1
+  },
+  {
+   "phrase": "covers less than 6.001",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2009": 3,
+  "2011": 1,
+  "2012": 1,
+  "2013": 6,
+  "2016": 1,
+  "2018": 1,
+  "2020": 1,
+  "2022": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "49319042",
+   "author": "marcindulak",
+   "date": "2026-08-16",
+   "story": "Ask HN: Where to learn software engineering fundamentals?",
+   "url": "https://news.ycombinator.com/item?id=49319042",
+   "text": "Difficult to give exact recommendations, but explore the materials left from the MOOC era, roughly 2012-2017, when high quality online education was provided for free. For example:\n\n- https://ocw.mit.edu/courses/6-0001-introduction-to-computer-... (https://learn.mit.edu/courses/course-v1:MITxT+6.00.1x) and https://ocw.mit.edu/courses/6-0002-introduction-to-computati... (https://learn.mit.edu/courses/course-v1:MITxT+6.00.2x) which are introductions to thinking in terms of algorithms and to numerical analysis in Python. The code assignments with tests are still available, but I don't know whether they run standalone, and how much work they'll need to update them to newer Python\n\n- https://www.edx.org/learn/coding/university-of-british-colum... and https://www.edx.org/learn/coding/university-of-british-colum... which is an introduction to functional programming where you build space invaders game (or at least that was the game you built in early runs of these courses) in Racket (Lisp/Scheme like language)\n\n- https://computationstructures.org/ this course builds a CPU from the basic gates, and introduces many of the computer science topics. The site even has the lab simulations available, but I don't know whether they are still working\n\n- https://learn.mit.edu/courses/course-v1:MITxT+18.01.1x https://learn.mit.edu/courses/course-v1:MITxT+18.01.2x mathematical analysis",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "intro to algorithmic thinking"
+   ],
+   "caveats": [
+    "assignments may need updating"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "introductions to thinking in terms of algorithms and to numerical analysis in Python"
+  },
+  {
+   "id": "32881347",
+   "author": "pdhborges",
+   "date": "2022-09-17",
+   "story": "Introduction to Algorithms (2020)",
+   "url": "https://news.ycombinator.com/item?id=32881347",
+   "text": "The problem set covers the material of 6.0001 and 6.042. I guess you can take both in the first semester and do algorithms course in the second semester.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32674590",
+   "author": "jstx1",
+   "date": "2022-09-01",
+   "story": "Ask HN: Where should someone start learning to code in 2022?",
+   "url": "https://news.ycombinator.com/item?id=32674590",
+   "text": "Harvard's CS50 course is the best place to start (I think much better than MIT 6.0001). The teaching is great, and it covers a lot of stuff without dumbing things down. They also have a couple of follow-up courses which focus on web/games/ML.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "CS50 considered better"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Harvard's CS50 course is the best place to start (I think much better than MIT 6.0001)"
+  },
+  {
+   "id": "31226469",
+   "author": "tosh",
+   "date": "2022-05-01",
+   "story": "90% of software engineering done today is integrating poorly documented APIs",
+   "url": "https://news.ycombinator.com/item?id=31226469",
+   "text": "reminds me of what Sussman said re MIT moving from Scheme to Python for 6.0001\n\n> Nowadays you muck around with incomprehensible or nonexistent man pages for software you don’t know who wrote. You have to do basic science on your libraries to see how they work, trying out different inputs and seeing how the code reacts. This is a fundamentally different job, and it needed a different course.\n\nhttps://www.wisdomandwonder.com/link/2110/why-mit-switched-f...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26212067",
+   "author": "pizzicato",
+   "date": "2021-02-21",
+   "story": "Show HN: Vellum – An interactive list of nonfiction books reviewed by academics",
+   "url": "https://news.ycombinator.com/item?id=26212067",
+   "text": "Thanks!\n\nMy chosen career is further away from tech than I'd like - I'm in my final year of medical school. I love tinkering with computers for fun.\n\nIdeally, I'd like to be able to include programming alongside clinical practice in some way. I've picked up some very basic Python by making hobby projects over the last few years, and my current aims are to improve those Python skills and brush up on statistics in order to learn, er, statistical learning for research. I'm slowly making my way through MIT's 6.0001 and OpenIntro statistics.\n\nI really hadn't expected this project to receive this many responses! My impression of HN has been that it's full of highly skilled, super talented devs and I was a bit intimidated by the idea of posting about my own clunky project. But thankfully HN is a lot more welcoming to beginners than I'd thought :)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24580219",
+   "author": "908B64B197",
+   "date": "2020-09-24",
+   "story": "Important non-programming skills for programmers",
+   "url": "https://news.ycombinator.com/item?id=24580219",
+   "text": "6.0001 [0]\n\nSeriously. One simple intro to CS class will allow a non-programmer to more easily differentiate between what can be done easily and what can't [1].\n\n[0] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n[1] https://xkcd.com/1425/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "shows what is computationally feasible"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "One simple intro to CS class will allow a non-programmer to more easily differentiate between what can be done easily and what can't"
+  },
+  {
+   "id": "24428918",
+   "author": "peter_d_sherman",
+   "date": "2020-09-10",
+   "story": "Structure and Interpretation of Computer Programs (SICP) Book",
+   "url": "https://news.ycombinator.com/item?id=24428918",
+   "text": "https://en.wikipedia.org/wiki/Structure_and_Interpretation_o...\n\n\">Structure and Interpretation of Computer Programs (SICP) is a computer science textbook by Massachusetts Institute of Technology professors Harold Abelson and Gerald Jay Sussman with Julie Sussman. It is known as the Wizard Book in hacker culture.[1][2] It teaches fundamental principles of computer programming, including recursion, abstraction, modularity, and programming language design and implementation.\n\nThe MIT Press published the first edition in 1985, and the second edition in 1996. It was formerly used as the textbook for MIT's introductory course in electrical engineering and computer science. SICP focuses on discovering general patterns for solving specific problems, and building software systems that make use of those patterns.[3]\n\nThe book describes computer science concepts using Scheme, a dialect of Lisp. It also uses a virtual register machine and assembler to implement Lisp interpreters and compilers.\n\nCharacters\n\nSeveral fictional characters appear in the book:\n\nAlyssa P. Hacker, a Lisp hacker\n\nBen Bitdiddle, a hardware expert\n\nCy D. Fect, a \"reformed C programmer\"\n\nEva Lu Ator, an evaluator\n\nLem E. Tweakit, an irate user\n\nLouis Reasoner, a loose reasoner\n\nCoursework\n\nThe book was used as the textbook for MIT's former introductory programming course, 6.001.[5] That course was replaced by 6.0001,[6] which uses Python.[7] Other schools also made use of the book as a course textbook.[8] It is use",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18571901",
+   "author": "ctrlv",
+   "date": "2018-11-30",
+   "story": "Ask HN: What is the best online course you've ever taken?",
+   "url": "https://news.ycombinator.com/item?id=18571901",
+   "text": "MIT's 6.00.1x on edX, it is a quality introduction to programming and python. I took it almost 5 years ago and would highly recommend it for motivated beginners. The most recent session seems to have just concluded so there may be another one coming up soon.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "quality intro to programming"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it is a quality introduction to programming and python. I took it almost 5 years ago and would highly recommend it for motivated beginners"
+  },
+  {
+   "id": "16978384",
+   "author": "joebergeron",
+   "date": "2018-05-02",
+   "story": "MIT lecturer Ana Bell discusses books to learn CS and programming",
+   "url": "https://news.ycombinator.com/item?id=16978384",
+   "text": "Huh, this is not what I expected. Ana Bell is my undergraduate advisor at MIT. I do not think that these choices are particularly the best for someone with no programming or computer science experience whatsoever, as others have said. What strikes me as particularly odd is that I believe she teaches 6.0001, which is a relatively new \"very much a complete intro\" half-semester course for programming, taught in Python. I suppose I would have expected more truly beginner-friendly material in her recommendations.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14516556",
+   "author": "40acres",
+   "date": "2017-06-08",
+   "story": "How MIT OpenCourseWare transformed a learner's life",
+   "url": "https://news.ycombinator.com/item?id=14516556",
+   "text": "Great story.\n\nI am also working through MIT OCW classes, currently on 6.0001 (Introduction to CS using Python).\n\nJust a few questions:\n- What specific courses did you take?\n- Did you complete the psets and quizzes / exams to test what you learned?\n- Did you buy, rent, or download the suggested books?\n- Did you listen to all the lectures or skip around? How about recitations (where available)?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14169264",
+   "author": "idreyn",
+   "date": "2017-04-21",
+   "story": "Why MIT Switched from Scheme to Python (2009)",
+   "url": "https://news.ycombinator.com/item?id=14169264",
+   "text": "As part of a reorganization of the undergraduate EECS curriculum last year the intro class is now two half-semester classes, 6.0001 and 6.0002. It's 0's all the way down!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11564264",
+   "author": "tobz",
+   "date": "2016-04-25",
+   "story": "Sebastian Thrun Steps Down as Udacity's CEO",
+   "url": "https://news.ycombinator.com/item?id=11564264",
+   "text": "(edX employee here)\n\nI'm not particular privy to whatever tactical insight our leadership has on Udacity, Coursera, etc... but I can tell you where edX is looking to head as a MOOC when it comes to college/university partnerships.\n\nWe have our partner-developed content.  This is stuff like Harvard's CS50, MIT's 6.00.1x, etc.  High quality content.  People are very eager to take the courses -- they're developed by professors, TAs, etc, from these schools, and, to be honest, there's a lot of front-loaded name recognition -- but there's also a good chunk of learners who go on to pay for a verified certificate.  On the flipside, we've talked to major businesses (tens of thousands of employees) who say they're willing to treat these certificates, the output of these courses, in line with their campus equivalents.  That's pretty huge for someone looking to beef up their resume.\n\nThe next evolution of what we're doing by partnering with these institutions are things like Arizona State University's Global Freshman Academy or MIT's MicroMasters.  ASU's Global Freshman Academy is taking your entire \"freshman\" year on edX, and getting real credit from it.  MIT's MicroMasters (in Supply Chain Management) is taking a semester online, which makes you eligible for taking the rest of the degree (which is two semesters total) on campus.  These cost money; they aren't entirely free like the standard courses on edX.  However, they're deeply discounted and this is what our learners say they want",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "high quality content"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "edX employee",
+   "quote": "High quality content."
+  },
+  {
+   "id": "6981680",
+   "author": "robomartin",
+   "date": "2013-12-29",
+   "story": "Paul Graham & Sexism: Just One More Distraction From Real Work",
+   "url": "https://news.ycombinator.com/item?id=6981680",
+   "text": "The problem of getting anyone, young or adult, interested in a subject --any subject-- isn't one with a simple solution.  Technical subjects have the added difficulty that they require you to use your brain in non-trivial ways.\n\nGiven equal exposure to the subject matter, I fail to see how a male or female subject would react differently to the idea of learning that subject.  This, of course, assuming that both the male and female subjects got to that moment in time with a similar educational and perhaps even cultural frame of reference.\n\nIf a mother only ever bought a little girl frilly pink and shiny things, well, it is probably unlikely that as a teenage girl or an adult woman she would even remotely show interest in learning more technical subjects.  She will probably be a dancer and go into the arts or some other less \"brainy\" occupation.  That's not to say that there aren't exceptions to this, but they are probably few and far between.\n\nThe same is true of boys.  If they are brought-up in front of a playstation, shooting at things, playing sports, and well outside of more academically focused areas he will probably grow up to be a jock and then move on to careers that do well when you use half your brain.  Hell, he might even go into sales!\n\nThings are vastly different if you feed your kids a constant diet of what they should be learning in order to operate at a different level when they are older.  My teenage son finished MIT's CS 6.00.1x course just a few weeks ago. T",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6869130",
+   "author": "martincho",
+   "date": "2013-12-08",
+   "story": "Bootstrapping Forth",
+   "url": "https://news.ycombinator.com/item?id=6869130",
+   "text": "I tend to favor video as well.  My kid is almost through with MIT 6.00.1x Intro to Computer Science with Python and he's done pretty well.  I've helped him along the way but was happy to see him need less help as he progressed through the course.\n\nPart of me thinks that starting at a much lower level might actually be easier in some ways.  Not sure at this point.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6824488",
+   "author": "robomartin",
+   "date": "2013-11-30",
+   "story": "Thrun pivots Udacity toward vocational education",
+   "url": "https://news.ycombinator.com/item?id=6824488",
+   "text": "Par for the course.  Pioneers, as they say, are the ones with arrows on their backs.  The \"I told you so\" crowd are cowards who would never stick their necks out to try anything new.  That,  or they have ulterior motives such as job security or income protection.\n\nThe truth is online education is here to stay and it will get better with time.  It will, eventually, replace big chunks out of traditional education.  Probably not all.\n\nMy son is currently going through MIT's 6.00.1x Intro to Computer Science and Programming on edX.  He is 14 and in High School.  Watching him progress from mechanically typing conditional statements to having his mind opened to computational thinking has been an amazing experience.  Yes, this course is pushing him around and challenging him in big ways.  It isn't easy.\n\nFrom what I've seen, there are only two ways one could succeed with these kinds of courses:  self motivation or external support (or both).  In our case he has all of my support.  I am actually taking the class alongside him so I can see what and how they are teaching in order to help him out.\n\nMotivation is a huge factor.  He is a member of the local FRC robotics team and was involved in FLL before that.\n\nWe work on every problem set in a collaborative manner, with me guiding rather than providing solutions as well as simply being there to expand on topics that are not covered to a great depth (pointers comes to mind).  Lately I've been doing a lot more watching than guiding as he ",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches computational thinking"
+   ],
+   "caveats": [
+    "challenging, not easy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Watching him progress from mechanically typing conditional statements to having his mind opened to computational thinking has been an amazing experience."
+  },
+  {
+   "id": "6714477",
+   "author": "robomartin",
+   "date": "2013-11-11",
+   "story": "Common Species Of Code",
+   "url": "https://news.ycombinator.com/item?id=6714477",
+   "text": "I've been watching my son go through MIT 6.00.1x.  He's working on the first midterm this very minute.\n\nOne of the things I've noticed is that, yes, code quality is from OK to horrid sometimes.  Rather than stand behind him and correct every little detail I've let him navigate the problem sets and quizzes mostly on his own.  When he gets stuck I give him a shove in the right direction and see what happens.\n\nI've reflected on this as I've never really looked at student code.  By the time I was a college student taking my first programming course I had already built a number of microprocessor boards, learned how to program them in machine language and moved on to Forth and C.  I think my code was reasonably clean by that stage.  Still, I know it wasn't professional grade by any measure.\n\nIt's easy to forget where we all started from and, as a result, criticize student code as naive.  Well, in most cases, it is.  That's a fact.\n\nWhat I have now realized from watching my son learn to code as well as interacting with him through the process is that he is not learning to code.  He is learning to think.  He is learning about dissecting problems into small conceptual units that he can then translate into code.  Sure, he is learning python in the process.  However, the problem solving, solution structuring and problem representation skills that are very much necessary to be a good software developer are mostly language agnostic.\n\nRealizing this, the fact that he is writing code that i",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches problem decomposition"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "he is not learning to code.  He is learning to think."
+  },
+  {
+   "id": "6714402",
+   "author": "robomartin",
+   "date": "2013-11-11",
+   "story": "Common Species Of Code",
+   "url": "https://news.ycombinator.com/item?id=6714402",
+   "text": "> You had to know Moivre-Binet's closed formula from the top of your head to pass.\n\nWhat's unfortunate about what you just said is that this is utterly irrelevant as a test of coding or problem solving ability.\n\nSee my other comment about MIT 6.00.1x",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6683982",
+   "author": "dragonwriter",
+   "date": "2013-11-06",
+   "story": "Ask HN: Python or Ruby or What??",
+   "url": "https://news.ycombinator.com/item?id=6683982",
+   "text": "> I'm very fortunate to have a badass tech cofounder working with me on a project and he codes in Python. He's also incredibly smart and can pick up any language if he needed to. Should I just focus on Python since that's his language of choice?\n\nIf he's going to mentor you, then that's probably a good place to start.\n\n> TeamTreehouse has a good RoR course.\n\nDespite the fact that I like Ruby, I don't think Rails is a great place to start to learn programming. But that's more of a subjective feeling, not something I can explain in concrete terms.\n\n> Udacity has a strong, but hard, Computer Science course using Python.\n\nThat's probably a good choice, especially if you want to do it right now and want scheduling flexibility. MITx's 6.00.1x on EdX is also a good choice, but it has a more fixed schedule (and its a couple weeks into the current session, and I don't know when the next one will be.) There's a number of other strong -- often Python-based -- courses available via EdX and Coursera.\n\n> Do I need to just stop making excuses and pick one language? Or can I try to attack 2 language simultaneously?\n\nThere is a perspective to be gained on programming that comes from learning more than one language (particularly if they aren't closely related languages), but its probably best to focus on one first and then branch out to more if you find a deeper interest.\n\nProbably...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good choice for beginners"
+   ],
+   "caveats": [
+    "fixed schedule"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "MITx's 6.00.1x on EdX is also a good choice, but it has a more fixed schedule"
+  },
+  {
+   "id": "6487715",
+   "author": "stiff",
+   "date": "2013-10-03",
+   "story": "Ask HN: How many \"self-taught\" programmers and how did you do it?",
+   "url": "https://news.ycombinator.com/item?id=6487715",
+   "text": "6.00 from MIT and the Udacity courses about CS/programming might help bring you up to speed, and 6.00 is periodically offered at edx as a full online course. Wish you luck!",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for catching up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.00 from MIT and the Udacity courses about CS/programming might help bring you up to speed"
+  },
+  {
+   "id": "5969064",
+   "author": "whiddershins",
+   "date": "2013-07-01",
+   "story": "Ask HN: I am 35 years old with no degree – can I still program?",
+   "url": "https://news.ycombinator.com/item?id=5969064",
+   "text": "I have been learning coding in dribs and drabs for the past many years. I think if you have the itch, you can probably do it.\n\nI have some strong opinions about what would get you the quickest results.\n\n- doing practical projects that interest you\n\nplus\n\n- learning solid conceptual fundamentals, thoroughly\n\nI would like to recommend, in the most enthusiastic terms, you peep this course called: MIT 6.00 Introduction to Computer Science and Programming\n\nhttp://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\nJust do exactly everything in that course. Follow the lectures, if the lectures get boring do the homework while you're watching. Do all the homework. Google language syntax but not specific answers to the problems. Read the suggested stuff.\n\nI swear, I kinda suspect a huge percentage of working coders do not understand or apply all the concepts in that intro course.\n\nAt the same time, just pick personal projects and do them. Complete them. All the way done. And move on, always to something a little outside your comfort zone. Like, first just build a wordpress site, or wherever your current skill level is.\n\nIf you do those two things and are having fun and sticking with it, you are golden, I say.\n\n;-)",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "teaches core concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would like to recommend, in the most enthusiastic terms, you peep this course called: MIT 6.00 Introduction to Computer Science and Programming"
+  },
+  {
+   "id": "5937514",
+   "author": "loupeabody",
+   "date": "2013-06-25",
+   "story": "Foundations of Computer Science",
+   "url": "https://news.ycombinator.com/item?id=5937514",
+   "text": "Many many many thanks for this link. That's another resource in the bucket along with SICP[0] and MIT 6.00[1]. I'm gonna have a beastly year for learning.\n\n[0]http://mitpress.mit.edu/sicp/full-text/book/book-Z-H-4.html\n[1]http://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5784274",
+   "author": "lost-theory",
+   "date": "2013-05-29",
+   "story": "Can anyone explain why Ruby is so popular?",
+   "url": "https://news.ycombinator.com/item?id=5784274",
+   "text": "They are both powerful scripting languages, but I think the ruby community suffers from a monoculture around rails & web development. Python also has a strong emphasis on web development (django, flask, pyramid), but there are also large communities of people doing scientific / numeric computing (scipy, numpy), bioinformatics (biopython), games (pygame, pyglet), networking (twisted), education (MIT's 6.00 course), embedded stuff / robotics, etc.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5020484",
+   "author": "objclxt",
+   "date": "2013-01-07",
+   "story": "How Harvard's CS50 Renewed My Hope For Online Education",
+   "url": "https://news.ycombinator.com/item?id=5020484",
+   "text": "I think you misunderstand the purpose of the two courses. The overwhelming majority of students taking CS50 on campus will never take another CS course. Harvard undergraduates are required to take a quantitative reasoning course regardless of major, which CS50 fulfils.\n\nBoth Harvard's CS50 and MIT's 6.00 are intended to introduce people with little or no experience to programming. However, the former has far more students with humanities and arts backgrounds. This requires a different approach to teaching. Neither course is 'better' than the other, and the student evaluations bear this out. The feedback I hear from contacts at edX is that both courses are being very well received.\n\nThe assumption you seem to be making is that the majority of people taking CS50 care about working in the industry, whereas they just want to find out more about programming. And that's not a bad thing.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "well received"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "both courses are being very well received"
+  },
+  {
+   "id": "4788362",
+   "author": "adient",
+   "date": "2012-11-15",
+   "story": "Brian Harvey: Why SICP matters",
+   "url": "https://news.ycombinator.com/item?id=4788362",
+   "text": "6.01 (6.001) is where SICP was previously taught, not 6.00.  6.00 is an introductory course to be taken for those with no/limited programming exposure before 6.01.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4286833",
+   "author": "anusinha",
+   "date": "2012-07-24",
+   "story": "Edx Announced 7 Free Courses",
+   "url": "https://news.ycombinator.com/item?id=4286833",
+   "text": "At MIT, 6.00 is an introductory course. Most EECS majors do not take it. It's intended for people interested in EECS but who do not have much prior experience. It is in no way an easy course though---it's fast paced and covers a large amount of material. The only thing \"introductory\" is the minimal background assumed.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3837348",
+   "author": "cschmidt",
+   "date": "2012-04-13",
+   "story": "On the making of a girl nerd",
+   "url": "https://news.ycombinator.com/item?id=3837348",
+   "text": "MIT has a class like this as well, 6.00\n\nhttps://stellar.mit.edu/S/course/6/sp12/6.00/index.html\n\n    This subject is aimed at students with little or no programming experience. \n    It aims to provide students with an understanding of the role computation \n    can play in solving problems. It also aims to help students, regardless of \n    their major, to feel justifiably confident of their ability to write small \n    programs that allow them to accomplish useful goals. The class will use the\n    Python programming language.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3748379",
+   "author": "cschmidt",
+   "date": "2012-03-24",
+   "story": "Free MIT Online Class teaches CS fundamentals using Python",
+   "url": "https://news.ycombinator.com/item?id=3748379",
+   "text": "No, this is 6.00, which sounds like it is aimed at non-majors. My 11 year old son wanted to go through it with me, and so far the first lecture was good for him. 6.001 is the SICP course.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3748280",
+   "author": "carb",
+   "date": "2012-03-24",
+   "story": "Free MIT Online Class teaches CS fundamentals using Python",
+   "url": "https://news.ycombinator.com/item?id=3748280",
+   "text": "I haven't taken the class, but have helped many friends through the course if they needed it.\n\nThe class is more of an introduction to programming using Python than a class about learning Python the language. They learned some things like sorting, searching, testing, basic hash tables, etc. However, the primary reasons the course exists are to see let students explore Computer Science or because their major requires that they take either 6.00 (This course) or 1.00 (Same type of course, but in Java.)\n\nIf you want to learn Python and you're an experienced programmer, this class will take you maybe a night or two to breeze through. I would recommend taking other courses on OCW instead though with a more specific focus. If you want basic-intermediate algorithms, take 6.006. If you want low-level, 6.004 is a great introduction. (If you want advanced algorithms, buy CLRS and take 6.046).\n\ntl;dr: 6.00 is more for people that have never programmed anything before, not to learn Python.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "good for true beginners"
+   ],
+   "caveats": [
+    "trivial for experienced programmers",
+    "not about learning Python"
+   ],
+   "hours": null,
+   "background": "helped friends through course",
+   "quote": "6.00 is more for people that have never programmed anything before, not to learn Python."
+  },
+  {
+   "id": "3593552",
+   "author": "nsr",
+   "date": "2012-02-15",
+   "story": "MIT Level Introductory Physics - Free Online Course Starts March 1st",
+   "url": "https://news.ycombinator.com/item?id=3593552",
+   "text": "The current implementation of 6.170 is \"build a webapp in python\". I seem to recall that they were using Flask, but that might have changed as this is pretty new.\n\n6.00 is a class on programming in python.  There are IAP (January) classes on C++, python, and a few more.\n\nOther than that, though, it's all in the context of \"do a project with language x\" and not \"learn language x.\"",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3368634",
+   "author": "Mithrandir",
+   "date": "2011-12-19",
+   "story": "MITx positions to offer certification for completing courses online",
+   "url": "https://news.ycombinator.com/item?id=3368634",
+   "text": "OCW provides course material for nearly all MIT classes. Will MITx offer interactive online courses at that same scale?\n\nNo. MITx will begin by offering a portfolio of selected courses, which will grow over time. The selection of courses will depend on the interests of MIT faculty and online learners and will be determined on a course-by-course basis.\n\nI'm guessing that 6.00 will be one of those classes, but Stanford started with AI/ML/DB so I might be wrong. In any event, the prototype should pretty much correspond with Stanford's new batch of online classes.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3352841",
+   "author": "mayneack",
+   "date": "2011-12-14",
+   "story": "Research Tools class",
+   "url": "https://news.ycombinator.com/item?id=3352841",
+   "text": "1.00, 6.00, IAP Matlab, IAP Python, I'm sure there are more, but those were just the options I considered when I was starting out (I went with 6.00).\n\nSure the catalog is very coding light, but they assume you can figure it out on your own if you need it or can apply what you've been taught in 6.00/1.00 to many scenarios and learn from that basis.\n\nThese classes are not required in EECS, but required for the other engineering majors (you can, of course, substitute 6.01 if you are ambitious).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3063952",
+   "author": "axitkhurana",
+   "date": "2011-10-02",
+   "story": "Ask HN: Most practical programming language to learn?",
+   "url": "https://news.ycombinator.com/item?id=3063952",
+   "text": "For python vs ruby:\n\nWhy Python over ruby: http://news.ycombinator.com/item?id=682101\n\nDjango vs Ruby on Rails: http://news.ycombinator.com/item?id=195423\n\nPython vs ruby in depth: http://news.ycombinator.com/item?id=741257\n\nI use Python, Some resources for learning Python in no particular order:\n\nThe Official Python Tutorial - docs.python.org/tutorial/\n\"Dive Into Python\", by Mark Pilgrim - http://diveintopython.org/toc/index.html\n\n\"A Byte of Python\" - swaroopch.com/notes/Python\nGoogle's Intro to Python Class (online) - http://code.google.com/edu/languages/google-python-class/\n\n\"The New Boston\" Programming Python Tutorials - http://youtube.com/user/thenewboston#g/c/EA1FEF17E1E5C0DA\n\n\"Building Skills in Python\", by Steven F. Lott - http://homepage.mac.com/s_lott/books/python/html/index.html\n\n\"Think Python: How to Think Like a Computer Scientist\" - http://greenteapress.com/thinkpython/thinkpython.html\n\n\"Code Like a Pythonista: Idiomatic Python\" - http://python.net/~goodger/projects/pycon/2007/idiomatic/han...\n\nOpenCourseWare: MIT 6.00 Introduction to Computer Science and Programming - http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\n\"Learn Python the Hard Way\" by Zed Shaw - http://learnpythonthehardway.com\n\nPractice Questions at PySchools - http://pyschools.com\n\nBegin Python - http://beginpython.com\n\nMore Tutorials - http://awaretek.com/tutorials.html\n\nsource: http://www.quora.com/How-can-I-learn-to-program-in-Python",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2960019",
+   "author": "imp",
+   "date": "2011-09-04",
+   "story": "Khan Academy Competitor? Alison.com founder on the future of Online Ed",
+   "url": "https://news.ycombinator.com/item?id=2960019",
+   "text": "If anyone is interested in a less corporate, more fun version of Alison, I started Curious Reef a while back.  It's a social learning website.\n\nFor an example of someone actually learning something, here's a post by someone who just finished the MIT 6.00 Intro to Comp Sci class on Curious Reef: http://curiousreef.com/class/mit-opencourseware-600-introduc...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2718793",
+   "author": "jgrahamc",
+   "date": "2011-07-01",
+   "story": "Khan Academy Computer Science",
+   "url": "https://news.ycombinator.com/item?id=2718793",
+   "text": "I've really enjoyed watching the MIT 6.00 course (Introduction to Computer Science and Programming): http://www.youtube.com/watch?v=k6U-i4gXkLM&feature=relat...  The Khan videos seem to be about programming instead of computer science.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for true beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've really enjoyed watching the MIT 6.00 course"
+  },
+  {
+   "id": "968650",
+   "author": "william-shulman",
+   "date": "2009-11-30",
+   "story": "High schoolers, advanced placement and Java",
+   "url": "https://news.ycombinator.com/item?id=968650",
+   "text": "6.00 uses python now? :(. Call me old-fashioned but I think scheme should have remained. I feel I really benefited from scheme being my first programming language. Recursion is in my blood now :)",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "Python instead of Scheme"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "6.00 uses python now? :(. Call me old-fashioned but I think scheme should have remained."
+  },
+  {
+   "id": "603248",
+   "author": "cyen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=603248",
+   "text": "Right, but 6.00 is also not aimed at Course 6 students. I brought it up to provide an example of what I would've liked to see 6.01 / the intro 6 class be like, if they were going to Pythonize / simplify 6.001 at all.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603203",
+   "author": "silentOpen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=603203",
+   "text": "6.034, 6.046 (now 6.006), 6.001 (now 6.01), 6.02 all use Python. There are/will be more most likely. These are all new or refurbished classes to support the new curriculum. That's a pretty major shift.\n\nI've helped a number of people with their 6.00 work and read quite a bit of the course material and I have to respectfully disagree. Students in 6.00 don't learn anywhere near what was taught in 6.001.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "covers less than 6.001"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Students in 6.00 don't learn anywhere near what was taught in 6.001."
+  },
+  {
+   "id": "603154",
+   "author": "cyen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=603154",
+   "text": "Interestingly enough, I'm also an MIT '09 (hi) - and while yes, I loved the old curriculum and I wish they were still on it, you're making all these claims about the new curriculum that are simply not true. The \"entire undergrad CS curriculum\" has NOT changed to accommodate the shift to Python. 6.034 was the only one that changed at all.\n\n6.006 does Python, but it's new and 6.046 had no practical edge to it at all. As a student who had a little bit of difficulty with the theoretical steps in 046, I can understand why they added the \"test this and prove to yourself that this makes sense\" exercises in Python.\n\nAs lame as it sounds, look into 6.00 - it's an \"intro intro\" programming class mostly required for Course 20 (Biological Engineering) students, but it's surprisingly robust as an introductory class - covering a lot of the topics you just listed, and well.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches core concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's surprisingly robust as an introductory class - covering a lot of the topics you just listed, and well."
+  },
+  {
+   "id": "531497",
+   "author": "lyriendel",
+   "date": "2009-03-25",
+   "story": "Why MIT switched from Scheme to Python",
+   "url": "https://news.ycombinator.com/item?id=531497",
+   "text": "I was a TA for 6.01 two years ago.  6.01 and 6.02 (Intro to EECS II, may have replaced 6.001 and 6.002, but their purposes are fundamentally different, as someone else mentioned earlier.  They're now both introductions to a wide range of CS topics--6.01 covers not just software engineering, but feedback and control, circuits, and probability and planning; 6.02 covers things like signal processing, digital logic, and networking.  Good computer scientists nowadays need to (or at least should) know so much more than how to write good, clean, modular code.  As the 6.01 FAQ says, they still teach software abstraction ideas including functional programming, higher-order\nfunctions, and object-oriented programming.  They chose Python mostly because Python is easily approachable.  But most of 'modernizing' 6.001 isn't about moving from scheme to Python--it's focusing on learning how to modularize/abstract and model/analyze across a variety of different contexts (not just software, but linear systems, circuits, and AI).\n\nAlso, 6.01 actually assumes that you have some programming experience already.  When I TAed, at least, we assumed working knowledge of basic Python from week 1 and told people to go read a Python tutorial/book if they didn't have such.  If you don't know how to program at all, you're supposed to take 6.00 first, which is the real 'Introduction to Programming' course.  Except that most people skip it because they already know how to program or think they can learn on th",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

@@ -1,0 +1,807 @@
+{
+ "id": "princeton-cos484",
+ "code": "COS 484",
+ "name": "Natural Language Processing",
+ "school": "Princeton University",
+ "schoolShort": "Princeton",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-01-27",
+ "firstOffered": "Spring 2019",
+ "firstOfferedYear": 2019,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Tri Dao",
+  "Karthik Narasimhan"
+ ],
+ "language": "Python",
+ "prerequisites": "COS 324, probability, linear algebra, multivariate calculus; Python, NumPy and PyTorch",
+ "formerly": null,
+ "officialUrl": "https://princeton-nlp.github.io/cos484/",
+ "sourceUrl": "https://princeton-nlp.github.io/cos484/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An introduction to natural language processing, from language models, text classification and word embeddings through RNNs, attention and Transformers to pre-training, LLMs, post-training, agents and LLM systems. Students complete four written-plus-programming assignments and a team final project.",
+ "hnAliases": [
+  "COS 484",
+  "COS484",
+  "Princeton COS 484"
+ ],
+ "hnMatch": "\\bcos ?484\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public YouTube lecture videos; slides are public. One lecture links a Google Drive recording."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 2",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 1",
+     "url": "https://princeton-nlp.github.io/cos484/assignments/a1_s26.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 16",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 2",
+     "url": "https://princeton-nlp.github.io/cos484/assignments/a2_s26.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Midterm (in person)"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 9",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 3",
+     "url": "https://princeton-nlp.github.io/cos484/assignments/a3_s26.pdf"
+    },
+    {
+     "type": "event",
+     "title": "Spring break (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Project proposals due"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 30",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 4",
+     "url": "https://princeton-nlp.github.io/cos484/assignments/a4_sp26.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 20",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project meetings (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Reading period"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · May 4",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project poster presentations (2-4pm, Friend Center atrium)"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · May 11",
+   "items": [
+    {
+     "type": "event",
+     "title": "Dean's date"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction + Language Models",
+   "date": "2026-01-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L1_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Advances in natural language processing",
+     "url": "https://princeton-nlp.github.io/cos484/readings/advances_in_nlp.pdf"
+    },
+    {
+     "title": "Human Language Understanding & Reasoning",
+     "url": "https://direct.mit.edu/daed/article/151/2/127/110621/Human-Language-Understanding-amp-Reasoning"
+    },
+    {
+     "title": "J & M 3.1-3.5",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/3.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Text classification",
+   "date": "2026-01-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L2_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Logistic regression: J & M 4.1-4.6",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/4.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept 1",
+     "url": "https://princeton-nlp.github.io/cos484/precepts/precept1_s26.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Word Embeddings",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L3_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Embeddings: J & M 5.1-5.8",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/5.pdf"
+    },
+    {
+     "title": "Efficient Estimation of Word Representations in Vector Space",
+     "url": "https://arxiv.org/pdf/1301.3781.pdf"
+    },
+    {
+     "title": "Distributed representations of words and phrases and their compositionality",
+     "url": "https://proceedings.neurips.cc/paper/2013/file/9aa42b31882ec039965f3c4923ce901b-Paper.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Neural Networks for NLP",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L4_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "J & M 6.2-6.4, 6.6, 6.8, 6.10-6.12",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/6.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept 2",
+     "url": "https://princeton-nlp.github.io/cos484/precepts/precept2_s26.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Sequence Models",
+   "date": "2026-02-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L5_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "J&M 17.1-17.4",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/17.pdf"
+    },
+    {
+     "title": "Michael Collin's notes on HMMs",
+     "url": "https://princeton-nlp.github.io/cos484/readings/hmms-spring2013.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Recurrent neural networks",
+   "date": "2026-02-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L6_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "J&M 13.1-13.4",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/13.pdf"
+    },
+    {
+     "title": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+     "url": "http://karpathy.github.io/2015/05/21/rnn-effectiveness/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept 3",
+     "url": "https://princeton-nlp.github.io/cos484/precepts/precept3_s26.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Seq2Seq models + Attention",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L7_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Sequence to Sequence Learning with Neural Networks",
+     "url": "https://arxiv.org/pdf/1409.3215.pdf"
+    },
+    {
+     "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+     "url": "https://arxiv.org/pdf/1409.0473.pdf"
+    },
+    {
+     "title": "Effective Approaches to Attention-based Neural Machine Translation",
+     "url": "https://arxiv.org/pdf/1508.04025.pdf"
+    },
+    {
+     "title": "Blog post: Visualizing A Neural Machine Translation Model",
+     "url": "https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Transformers 1",
+   "date": "2026-02-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L8_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "J&M 8.1-8.4",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf"
+    },
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/pdf/1706.03762.pdf"
+    },
+    {
+     "title": "The Annotated Transformer",
+     "url": "https://nlp.seas.harvard.edu/2018/04/03/attention.html"
+    },
+    {
+     "title": "The Illustrated Transformer",
+     "url": "http://jalammar.github.io/illustrated-transformer/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept 4",
+     "url": "https://princeton-nlp.github.io/cos484/precepts/precept4_s26.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Transformers 2",
+   "date": "2026-02-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L9_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Efficient Transformers: A Survey",
+     "url": "https://arxiv.org/pdf/2009.06732.pdf"
+    },
+    {
+     "title": "Vision Transformer",
+     "url": "https://arxiv.org/pdf/2010.11929.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Google Drive)",
+     "url": "https://drive.google.com/file/d/1ur8M4zTFcb3z7k_Rc_qUcbqC_47TDHKM/view?usp=sharing",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Contextualized representations + Pre-Training",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L10_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep contextualized word representations",
+     "url": "https://arxiv.org/pdf/1802.05365.pdf"
+    },
+    {
+     "title": "Improving Language Understanding by Generative Pre-Training",
+     "url": "https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    },
+    {
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "url": "https://arxiv.org/pdf/1810.04805.pdf"
+    },
+    {
+     "title": "The Illustrated BERT, ELMo, and co. (How NLP Cracked Transfer Learning)",
+     "url": "http://jalammar.github.io/illustrated-bert/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept 5",
+     "url": "https://princeton-nlp.github.io/cos484/precepts/precept5_s26.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Midterm Review",
+   "date": "2026-03-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/precepts/26Spring_COS484_MidtermReview.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Large Language Models (LLMs)",
+   "date": "2026-03-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L11_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+     "url": "https://arxiv.org/pdf/1910.10683.pdf"
+    },
+    {
+     "title": "Language Models are Few-Shot Learners",
+     "url": "https://arxiv.org/pdf/2005.14165.pdf"
+    },
+    {
+     "title": "GPT-4 Technical Report",
+     "url": "https://arxiv.org/pdf/2303.08774.pdf"
+    },
+    {
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "url": "https://arxiv.org/abs/2201.11903"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "LLMs: Post-training",
+   "date": "2026-03-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L12_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training language models to follow instructions with human feedback",
+     "url": "https://arxiv.org/abs/2203.02155"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "LLMs: advanced techniques",
+   "date": "2026-03-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L13_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+     "url": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+     "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+     "url": "https://arxiv.org/abs/2405.14734"
+    },
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Language Agents",
+   "date": "2026-03-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L14_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+     "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+     "url": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+     "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+     "url": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+     "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+     "url": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+     "title": "Cognitive Architecture for Language Agents (CoALA)",
+     "url": "https://arxiv.org/abs/2309.02427"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Systems for LLM training",
+   "date": "2026-03-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L15_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "All the Transformer Math You Need to Know",
+     "url": "https://jax-ml.github.io/scaling-book/transformers/"
+    },
+    {
+     "title": "The Ultra-Scale Playbook: Training LLMs on GPU Clusters",
+     "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook?section=high_level_overview"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Systems for LLM inference",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L16_sp26.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "All About Transformer Inference",
+     "url": "https://jax-ml.github.io/scaling-book/inference/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest Lecture: Toward Safer LLMs and AI Agents",
+   "date": "2026-04-07",
+   "lecturer": "Lei Li",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (Zoom)",
+     "url": "https://princeton.zoom.us/rec/share/tceMjdRgAX2BeuBA1KlQHOgjq9fnvnE5n9gKGMt8VGvis-cl7-_sZE23tw8CjHh7.QogwsTOkEFp6yRTJ",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Reasoning with LLMs",
+   "date": "2026-04-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://princeton-nlp.github.io/cos484/lectures/L18_sp26.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Guest Lecture: Xingyu Fu (Princeton)",
+   "date": "2026-04-14",
+   "lecturer": "Xingyu Fu",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Guest Lecture: Ofir Press (Meta)",
+   "date": "2026-04-16",
+   "lecturer": "Ofir Press",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1",
+   "url": "https://princeton-nlp.github.io/cos484/assignments/a1_s26.pdf",
+   "assigned": "2026-02-03",
+   "due": "2026-02-17"
+  },
+  {
+   "title": "Assignment 2",
+   "url": "https://princeton-nlp.github.io/cos484/assignments/a2_s26.pdf",
+   "assigned": "2026-02-17",
+   "due": "2026-03-03"
+  },
+  {
+   "title": "Assignment 3",
+   "url": "https://princeton-nlp.github.io/cos484/assignments/a3_s26.pdf",
+   "assigned": "2026-03-10",
+   "due": "2026-03-31"
+  },
+  {
+   "title": "Assignment 4",
+   "url": "https://princeton-nlp.github.io/cos484/assignments/a4_sp26.pdf",
+   "assigned": "2026-03-31",
+   "due": "2026-04-14"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 21,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 18,
+  "assignments": 4
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "course": "stanford-cs109",
+ "mode": "replace",
+ "note": "Autumn 2026 has no public videos. Videos come from the 2022 lecture playlist (Chris Piech).",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg",
+   "term": "2022",
+   "lectures": {
+    "l01": [
+     3
+    ],
+    "l02": [
+     4
+    ],
+    "l04": [
+     1,
+     2
+    ],
+    "l05": [
+     6
+    ],
+    "l06": [
+     7
+    ],
+    "l07": [
+     8
+    ],
+    "l08": [
+     9
+    ],
+    "l09": [
+     10
+    ],
+    "l10": [
+     14
+    ],
+    "l11": [
+     12,
+     13
+    ],
+    "l12": [
+     15
+    ],
+    "l14": [
+     16
+    ],
+    "l15": [
+     18
+    ],
+    "l16": [
+     19
+    ],
+    "l17": [
+     20
+    ],
+    "l19": [
+     21
+    ],
+    "l20": [
+     24
+    ],
+    "l22": [
+     25
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      5
+     ],
+     "title": "Independence"
+    },
+    {
+     "positions": [
+      11
+     ],
+     "title": "Joint Distributions"
+    },
+    {
+     "positions": [
+      17
+     ],
+     "title": "Adding Random Variables"
+    },
+    {
+     "positions": [
+      22
+     ],
+     "title": "M.A.P."
+    },
+    {
+     "positions": [
+      23
+     ],
+     "title": "Naive Bayes"
+    },
+    {
+     "positions": [
+      26
+     ],
+     "title": "Fairness"
+    },
+    {
+     "positions": [
+      27
+     ],
+     "title": "Advanced Probability"
+    },
+    {
+     "positions": [
+      28
+     ],
+     "title": "Future of Probability"
+    },
+    {
+     "positions": [
+      29
+     ],
+     "title": "Counting I (second upload)"
+    }
+   ]
+  }
+ ]
+}

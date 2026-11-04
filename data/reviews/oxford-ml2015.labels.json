@@ -1,0 +1,19 @@
+{
+ "course": "oxford-ml2015",
+ "labels": [
+  {
+   "id": "10029750",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent resource",
+    "recent MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Oxford ML class (2015)"
+  }
+ ],
+ "notes": ""
+}

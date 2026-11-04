@@ -1,0 +1,345 @@
+{
+ "course": "cmu-15150",
+ "generated": "2026-11-03",
+ "scanned": 26,
+ "score": 0.8571,
+ "grade": "B",
+ "counts": {
+  "people": 5,
+  "recommend": 5,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 5,
+  "mention": 14,
+  "other": 7
+ },
+ "liked": [
+  {
+   "phrase": "good course materials",
+   "count": 1
+  },
+  {
+   "phrase": "clear progression of topics",
+   "count": 1
+  },
+  {
+   "phrase": "exposure to many paradigms",
+   "count": 1
+  },
+  {
+   "phrase": "good lecture notes",
+   "count": 1
+  },
+  {
+   "phrase": "discourages operational reasoning",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2014": 1,
+  "2017": 1,
+  "2021": 1,
+  "2023": 2
+ },
+ "reviews": [
+  {
+   "id": "38353635",
+   "author": "DevelopingElk",
+   "date": "2023-11-20",
+   "story": "15-150: Principles of Functional Programming",
+   "url": "https://news.ycombinator.com/item?id=38353635",
+   "text": "I went to CMU and was in AEPI fraternity with Brandon Wu. Brandon Wu is exceptional when it comes to functional programming. He was head TA of 15150 for a year, I have 100% confidence in him.\n\nHe took a break from TAing for some time, and when he returned he decided to have some fun with his application. He wrote a transpiler from a C like syntax to SML the day before his interview, and used it to joke that they should transition to teaching functional programming in C.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38353253",
+   "author": "PennRobotics",
+   "date": "2023-11-20",
+   "story": "15-150: Principles of Functional Programming",
+   "url": "https://news.ycombinator.com/item?id=38353253",
+   "text": "Not exactly exercises, but there's https://smlhelp.github.io/book/docs/ which supports the course and explains each of the concepts as well as library documentation at the official class site, http://www.cs.cmu.edu/~15150/resources.html\n\nIt looks like their current workflow keeps exams and homeworks off the internet effectively, but there's a 6-year-old codebase at https://github.com/zhengguan/15150-1 with 10-year-old homeworks and such.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36322175",
+   "author": "debanjan16",
+   "date": "2023-06-14",
+   "story": "Teach yourself Computer Science functionally",
+   "url": "https://news.ycombinator.com/item?id=36322175",
+   "text": "Btw, Brandon, I hope you archive your version of the course materials somewhere as they are really as good as the notes, someplaces, even better. All previous versions of 15-150 are basically non-existent.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good course materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are really as good as the notes, someplaces, even better"
+  },
+  {
+   "id": "36322104",
+   "author": "debanjan16",
+   "date": "2023-06-14",
+   "story": "Teach yourself Computer Science functionally",
+   "url": "https://news.ycombinator.com/item?id=36322104",
+   "text": "Ah! Thanks for the detailed reply. It is so good to hear from someone who have passionately benefitted from their undergraduate courses and gets to use knowledge from that in real life.\n\nBtw with 15-150 notes and slides do you have any book suggestion in mind that self learners can read alongside?\n\nNote:- There are some leaked lectures from Brown's CS019, if you want to look, here: https://learnaifromscratch.github.io/software.html#org464eb9...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36322035",
+   "author": "brandonspark",
+   "date": "2023-06-14",
+   "story": "Teach yourself Computer Science functionally",
+   "url": "https://news.ycombinator.com/item?id=36322035",
+   "text": "I'll preface that, since I haven't actually taken any of these courses, I lack the full nuance to be able to make as faithful of a judgement as someone who actually attended these universities.\n\nThat being said, I've certainly heard of Berkeley's CS61A, and in particular, Brown's usage of the Pyret language. From what I've gleaned from Brown's curriculum, it looks extremely solid for a one-semester course! Everything from K-means to BST invariants to graphs to DP. One question I would be interested in is how \"naturally\" the progression arises, as the class goes from topic to topic, as I don't necessarily immediately see the thesis of the course, but that may just be a preference in how I teach. I feel like 15-150 has a very clear and obvious story to how it progresses.\n\nBerkeley's 61A, B, C progression looks solid in terms of how it slowly unravels the state of the world to students. In terms of specifically 61A, I might hesitate a little bit at teaching higher-order functions to first-time programmers in the second week, but again, I don't really have the full context to know how successfully that usually goes. In terms of topics, it looks more object-oriented than either 150 or Brown (in that 150 is not whatsoever, and Brown does not seem to be). Personally, I fear that OOP can lead you to too much focusing on specific machinery (inheritance, `self`, method resolution) as opposed to general programming concepts, like algebraic data, recursion, or compositional thinking. It ",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear progression of topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "15-150 instructor",
+   "quote": "I feel like 15-150 has a very clear and obvious story to how it progresses."
+  },
+  {
+   "id": "36321579",
+   "author": "debanjan16",
+   "date": "2023-06-14",
+   "story": "Teach yourself Computer Science functionally",
+   "url": "https://news.ycombinator.com/item?id=36321579",
+   "text": "Since, you are the instructor for 15-150 this semester and have graduated from CMU as per the slides. I would like to know what you think about similar intro course sequences elsewhere.\n\nLike BrownU's CS019 course using Pyret. It also teaches a functional approach to programming.\n\nAlso Berkeley's CS61A,B,C trilogy.\n\nDo intro level courses matter in the long run? Or is it the higher level courses that set apart universities in undergrad CS education?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36319156",
+   "author": "brandonspark",
+   "date": "2023-06-13",
+   "story": "Teach yourself Computer Science functionally",
+   "url": "https://news.ycombinator.com/item?id=36319156",
+   "text": "The lectures for CMU's Principles of Functional Programming course are actually online for free! http://www.cs.cmu.edu/~15150/lect.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34452419",
+   "author": "curious16",
+   "date": "2023-01-20",
+   "story": "Strong reasoning skills and mathematical thinking is important to program well?",
+   "url": "https://news.ycombinator.com/item?id=34452419",
+   "text": "\"My gut feeling says that students never learned strong reasoning skills and mathematical induction.\"\n\nThis quote from the linked article resonates with me quite a lot. I see people trying to understand recursion in code and not getting the hang of it.\n\nCMU is one university where it's CS curriculum teaches functional programming after a rigorous course on Pure Mathematics Intro - https://www.math.cmu.edu/~jmackey/151_128/welcome.html. The functional programming course (15-150) materials are not public, but they use SML and uses heavy use of induction proofs and recursive implementations.\n\nThe other line of programming pedagogy argues that only simple high school algebra is enough to teach programming via recursion. I am talking about How to Design Programs: https://htdp.org/ and now the DCIC book: https://dcic-world.org/. They argue that looking at the data and its inherent structure is enough.\n\nThe above two approaches are mostly polar opposites of each other. I want to know what other HNers think about this.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32514273",
+   "author": "azdavis",
+   "date": "2022-08-18",
+   "story": "Millet, a Language Server for SML",
+   "url": "https://news.ycombinator.com/item?id=32514273",
+   "text": "It’s a group of mostly current/former CMU 15-150 TAs working on various SML tools, like:\n\nhttps://github.com/brandonspark/mulligan\n\nhttps://github.com/T-Brick/molasses\n\nhttps://github.com/shwestrick/parse-sml",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28190458",
+   "author": "rgrmrts",
+   "date": "2021-08-15",
+   "story": "Why is learning functional programming so damned hard? (2019)",
+   "url": "https://news.ycombinator.com/item?id=28190458",
+   "text": "15-150 (during my time), but it wasn’t the intro to programming - the course is titled “introduction to functional programming”. The intro to programming is Python (unless it changed).\n\nThe trajectory for students is Python to C to SML (15-110 to 15-122 to 15-150). Some people take the C and SML courses in the same semester.\n\nI was really happy to have been introduced to many different paradigms over the course of a few years. But to both your points, once we moved on to Java I had a really bad time.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "exposure to many paradigms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "former CMU student",
+   "quote": "I was really happy to have been introduced to many different paradigms"
+  },
+  {
+   "id": "17045361",
+   "author": "srinivasan",
+   "date": "2018-05-11",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17045361",
+   "text": "> At CMU you took no courses in operating systems? Algorithms? Computer hardware or logic? Compilers? Graphics? Databases? Web programming? Distributed systems? Networks? Parallel/HPC? Language theory? Security/crypto?\n\nThe core that's required in both programs (15-122, 15-128, 15-150, 15-210, 15-213, and 15-251) is very broad and touches pretty much all of those areas. To be clear, hardware design isn't covered there, but the (x86-64) programmer's side of memory management and the CPU is covered well.\n\nOther than algorithms, dedicated courses in all of those areas are offered as electives and you pick some of them. I recall taking OS, security, digital design / RTL (which was actually in the ECE department), web, and logic - but I could have subbed OS with Parallel/HPC, for example. The BS in CS curriculum[1] requires enough free and area electives that students gain depth in several of those areas.\n\n> Because these students will take none of these courses, they will differ significantly from those with a BS in CS.\n\nThe BS in AI curriculum[2] only requires two CS-wide electives, so students in that program will indeed have depth in fewer of the areas. This is why these students will receive BS in AI degrees, to differentiate them from those who receive BS in CS degrees. I think you're in agreement with CMU's decision here?\n\nThat said, with the broad base of the core classes like 15-213 and the second half of 15-210, plus implementation details covered in the AI/ML courses, I",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17042231",
+   "author": "learc83",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17042231",
+   "text": ">CMU doesn't generally craft their degrees for industry-marketability;\n\nI don't think a CS degree should be a trade program, but avoiding actively harming students job prospects by adding a few more electives isn't quite the same things as crafting their degrees for industry-marketability.\n\n>they tore out functional programming above 15-150\n\nI'm looking at the requirements for the BS in CS right now. I don't see any function programming requirements above 15-150.\n\n>OS, and Networking\n\nIt looks like neither is required right now. Here's the relevant section.\n\n    Choose 1\n\n    15-410: Operating System Design and Implementation\n\n    15-411: Compiler Design\n\n    15-418: Parallel Computer Architecture and Programming\n\n    15-440: Distributed Systems\n\n    15-441: Computer Networks\n\n    Others as designated by the CS Undergraduate Program\n\n> if they bent the CS degree instead of introducing a new AI degree, could higher-learning institutions continue to trust that a CMU CS undergrad had a solid foundation in functional programming, discrete mathematics, and systems theory?\n\nLooks like the functional programming, and discrete math requirements are the same.\n\nSystems is an overloaded word, so I'm going to assume you mean software systems, since that requirement is what is removed. The systems requirement is already just chose one from above list. I don't think taking 1 network class means you have a solid foundation of systems theory.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17041983",
+   "author": "fixermark",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17041983",
+   "text": "CMU doesn't generally craft their degrees for industry-marketability; even the CS degree operates under somewhat of an assumption that they're training you to be a CS grad student or professor, not a software engineer. You can find your way out of that program without ever having touched C++, for example.\n\nI think you're greatly underestimating how much different the CS curriculum would become if they tore out functional programming above 15-150, OS, and Networking.\n\nConsider the flipside: if they bent the CS degree instead of introducing a new AI degree, could higher-learning institutions continue to trust that a CMU CS undergrad had a solid foundation in functional programming, discrete mathematics, and systems theory?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17041342",
+   "author": "epicureanideal",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17041342",
+   "text": "I'm starting with gathering the book requirements for some of the electives which might be of interest to me...\n\nFor 85-712 COGNITIVE MODELING:\n\nHow Can the Human Mind Occur in the Physical Universe? 2009\nAuthor:\tAnderson, John\n\nANSI Common Lisp 1996\nAuthor:\tGraham, Paul\n\nFor 85-211 COGNITIVE PSYCH:\n\nCognitive Psychology and Its Implications 7TH 10\nAuthor:\tAnderson, John\n\nFor 85-814 COGNITIVE NEUROSCIENCE:\n\nNo books listed.\n\nFor 85-421 LANGUAGE AND THOUGHT:\n\nLanguage in Mind: An Introduction to Psycholinguistics 2014\nAuthor:\tSedivy, Julie\n\nI'll update this with more books shortly.\n\nFor 15-386 Neural Computation:\n\nFrom course website:\nhttp://www.cnbc.cmu.edu/~tai/nc17.html\nTrappenberg T.P. (TTP) Fundamentals of computational neuroscience, 2nd edition, Oxford University Press 2009 (required/recommended).\nHertz J, Krogh A, Palmer RG (HKP) Introduction to the theory of neural computation., Addison Wesley 1991 (reference).\n\nFor 15-150: Principles of Functional Computation:\n\nFrom course website\nhttp://www.cs.cmu.edu/~15150/\nThere is no required textbook for the course. All material we expect you to be familiar with will be covered in sufficient detail in the lectures and lecture notes. There is an optional (and free!) text which some students find useful, called Programming In Standard ML (PSML). This book is based on the lecture notes for the predecessor to this course, 15-212.\n\nFor CS 15-122: Principles of Imperative Computation:\n\nhttp://www.cs.cmu.edu/~15122/syllabus.shtml\nNo te",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14139503",
+   "author": "hackermailman",
+   "date": "2017-04-18",
+   "story": "Why functional programming matters",
+   "url": "https://news.ycombinator.com/item?id=14139503",
+   "text": "https://functionalcs.github.io/curriculum/ has a bunch of resources. Robert Harper's Programming in Standard ML book plus the notes from 15-150 at CMU are good for general FP concepts.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the notes from 15-150 at CMU are good for general FP concepts"
+  },
+  {
+   "id": "9666367",
+   "author": "swagmeister",
+   "date": "2015-06-05",
+   "story": "Programming in Standard ML (2011) [pdf]",
+   "url": "https://news.ycombinator.com/item?id=9666367",
+   "text": "interested in sml ppl can find stuff here, i think\nthese are the new cmu courses\nnoob - 15-150\nintermediate - 15-210\nadvanced - 15-411\nmight have to email somebody at cmu to get the lecture notes dump",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7083007",
+   "author": "chongli",
+   "date": "2014-01-19",
+   "story": "SICP in Clojure",
+   "url": "https://news.ycombinator.com/item?id=7083007",
+   "text": "SICP is okay for that but if you really want to discourage operational reasoning you should check out courses based on Haskell or ML. I hear the course Bob Harper co-designed is doing really well at CMU.\n\nhttp://www.cs.cmu.edu/~15150/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "discourages operational reasoning"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I hear the course Bob Harper co-designed is doing really well at CMU."
+  },
+  {
+   "id": "3484425",
+   "author": "rpearl",
+   "date": "2012-01-19",
+   "story": "SICP is being taught again at MIT",
+   "url": "https://news.ycombinator.com/item?id=3484425",
+   "text": "CMU doesn't have any course explicitly on Haskell. There is a freshman course on functional programming, which is taught in Standard ML and therefore definitely has a focus on the advantages of an expressive type system.(http://www.cs.cmu.edu/~15150/).\n\nThere are multiple other courses where a functional paradigm is either necessary or very useful as well (http://www.cs.cmu.edu/~15210/, http://www.cs.cmu.edu/~rwh/courses/ppl/, http://www.cs.cmu.edu/~crary/hotc/, http://symbolaris.com/course/compiler11.html, among others).\n\nThere are currently no courses which teach object-oriented programming.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2432485",
+   "author": "_delirium",
+   "date": "2011-04-11",
+   "story": "Simon Peyton-Jones - A Taste of Haskell ",
+   "url": "https://news.ycombinator.com/item?id=2432485",
+   "text": "Do you know why ML won out at CMU?\n\nAs far as research goes, CMU and Princeton are (as far as I know) the two ML strongholds in the US, with functional-programming research at most other departments dominated by Haskell. So I imagine the faculty were in favor of ML. The new course (http://www.cs.cmu.edu/~15150/) is being taught by Robert Harper, author of the book Programming in Standard ML (http://www.cs.cmu.edu/~rwh/introsml/).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

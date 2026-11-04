@@ -1,0 +1,182 @@
+{
+ "course": "berkeley-data8",
+ "generated": "2026-11-03",
+ "scanned": 17,
+ "score": 0.625,
+ "grade": null,
+ "counts": {
+  "people": 2,
+  "recommend": 1,
+  "mixed": 1,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 2,
+  "mention": 7,
+  "other": 8
+ },
+ "liked": [
+  {
+   "phrase": "modern computational style",
+   "count": 1
+  },
+  {
+   "phrase": "well put together",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "simplified tool, pandas migration",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2019": 1,
+  "2023": 1
+ },
+ "reviews": [
+  {
+   "id": "37856700",
+   "author": "noelwelsh",
+   "date": "2023-10-12",
+   "story": "Introduction to Modern Statistics",
+   "url": "https://news.ycombinator.com/item?id=37856700",
+   "text": "Hmmm ... must be because the 2nd edition is still in progress. Best option might be to follow the immortal words of Obiwan Kenobi and \"use the source\": https://github.com/OpenIntroStat/ims\n\nOtherwise you can try building a PDF from the very similar Data 8 book[1] using [2]\n\n[1]: https://github.com/data-8/textbook\n\n[2]: https://jupyterbook.org/en/stable/advanced/pdf.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37856395",
+   "author": "noelwelsh",
+   "date": "2023-10-12",
+   "story": "Introduction to Modern Statistics",
+   "url": "https://news.ycombinator.com/item?id=37856395",
+   "text": "The modern approach, of which this textbook is an example, does start with simulation. In fact there is very little classical statistics (distributions, analytic tests) in the book. The Berkeley Data 8 book, which I link to in another comment, takes the same approach. I imagine there is still too much classical material for your tastes, but there is definitely change happening.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37855202",
+   "author": "noelwelsh",
+   "date": "2023-10-12",
+   "story": "Introduction to Modern Statistics",
+   "url": "https://news.ycombinator.com/item?id=37855202",
+   "text": "Depends where you are starting from and what you want to learn. The linked book is a first year introduction, and does a good job of that. If you want to go further there are many other options:\n\n* Statistical Inference by Casella and Berger. This book has a very good reputation for building statistics from first principles. I won't link to them, but you can find full PDF scans online with a simple search. Amazon reviews: https://www.amazon.com/Statistical-Inference-Roger-Berger/dp...\n\n* Statistics by Freedman, Pisani, and Purves has similarly very good reviews and can be easily found online. Amazon reviews: https://www.amazon.com/Statistics-Fourth-David-Freedman-eboo...\n\n* The majority of the Berkeley data science core curriculum books are online. This is not purely statistics but 1) is taught in a modern style that makes use of computation and randomization and 2) uses tools that may be useful to learn about.\n\n1. https://inferentialthinking.com/chapters/intro.html (Data 8)\n\n2. https://learningds.org/intro.html (Data 100)\n\n3. http://prob140.org/textbook/content/README.html (Data 140)\n\n4. https://data102.org/fa23/resources/#textbooks-from-previous-... (Data 102; this gets into machine learning and pure statistics)\n\nThe Berkeley curriculum is not the only one; there are tens, possibly hundreds, of online courses. The Berkeley curriculum is just 1) quite extensive and 2) the one I happened to read the most about when I was recently researching how data science is currently taug",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "modern computational style"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is taught in a modern style that makes use of computation and randomization"
+  },
+  {
+   "id": "35715255",
+   "author": "westurner",
+   "date": "2023-04-26",
+   "story": "Stanford, Harvard data science no more",
+   "url": "https://news.ycombinator.com/item?id=35715255",
+   "text": "Do Stanford or Harvard have a UC BIDS: UC Berkeley Institute of Data Science?\n\n> This is the [open] textbook for the Foundations of Data Science class at UC Berkeley: \"Computational and Inferential Thinking: The Foundations of Data Science\" http://inferentialthinking.com/ (JupyterBook w/ notebooks and MyST Markdown)\n\nhttps://data.berkeley.edu/ :\n\n> [#1 Undergrad Data Science program, #2 ranked Graduate Statistics program]",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24026223",
+   "author": "westurner",
+   "date": "2020-08-02",
+   "story": "Ask HN: How can I “work-out” critical thinking skills as I age?",
+   "url": "https://news.ycombinator.com/item?id=24026223",
+   "text": "Problem solving: https://en.wikipedia.org/wiki/Problem_solving\n\nCritical thinking: https://en.wikipedia.org/wiki/Critical_thinking\n\nComputational Thinking: https://en.wikipedia.org/wiki/Computational_thinking\n\n> 1. Problem formulation (abstraction);\n\n> 2. Solution expression (automation);\n\n> 3. Solution execution and evaluation (analyses).\n\nInterviewers may be more interested in demonstrating problem solving methods and f thinking aloud than an actual solution in an anxiety-producing scenario.\n\nhttps://en.wikipedia.org/wiki/Brilliant_(website) ;\n\n> Brilliant offers guided problem-solving based courses in math, science, and engineering, based on National Science Foundation research supporting active learning.[14]\n\nCoding Interview University: https://github.com/jwasham/coding-interview-university\n\nProgrammer Competency Matrix: https://github.com/hltbra/programmer-competency-checklist\n\nInference > See also: \nhttps://en.wikipedia.org/wiki/Inference\n\n- Deductive reasoning: https://en.wikipedia.org/wiki/Deductive_reasoning\n\n- Inductive reasoning: https://en.wikipedia.org/wiki/Inductive_reasoning\n\n> This is the [open] textbook for the Foundations of Data Science class at UC Berkeley: \"Computational and Inferential Thinking: The Foundations of Data Science\" http://inferentialthinking.com/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19755871",
+   "author": "charlysl",
+   "date": "2019-04-26",
+   "story": "Principles and Techniques of Data Science",
+   "url": "https://news.ycombinator.com/item?id=19755871",
+   "text": "You're welcome!\n\nI haven't done the course yet, I've just found it. But, from the rationale video, the course seems to be more about weaving recurrent fundamental data science concepts throughout, emphasizing one particular concept or technique in each chapter, so I guess that it would make more sense to take it as a whole.\n\nIt is intended as a \"glue\" course, having completed CS fundamentals and before core data science courses, like statistics, machine learning and databases, giving students a context for what lies ahead, and just enough to be dangerous and start doing data science stuff.\n\nIf this is what you are after, you may also want to consider CMU's \"Practical Data Science\", which seems to have a similar approach, videos, much more machine learning and big data, and is also very current, but doesn't have such a nice companion online book (but the notes look great) and has much less statistics: http://datasciencecourse.org\n\nBoth look like great DS intro courses from top universities, we are spoilt.\n\nAnd then, also from Berkeley, there is \"Data 8\", which is intended for those who want an intro to data science, but don't have any programming or college math knowledge yet; it also has a similar online book with working links to Jupyter notebooks: http://data8.org/sp19/ (and videos: https://www.youtube.com/playlist?list=PLXbeRfilLvMoC3QZKxRrp...)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18904328",
+   "author": "hodder",
+   "date": "2019-01-14",
+   "story": "Computational and Inferential Thinking: The Foundations of Data Science",
+   "url": "https://news.ycombinator.com/item?id=18904328",
+   "text": "\"The course uses a module for table manipulation, charts, and maps that provides an interface appropriate for an introductory course. The Table class is similar to a DataFrame in Pandas, but explicitly does not support row indexes, hierarchical indexes, time series data, missing values, slicing, and many other advanced features that can complicate table manipulation for novices. The charting features use Matplotlib, but customize the output to match the pedagogical goals of the course. The mapping features are implemented by Folium, but aim to simplify working with tables and geojson files. While the datascience module can certainly be used outside the context of the course, it was specifically designed to support the Data 8 curriculum, while setting up students to transition to more standard tools such as Pandas.\"\n\nI can't imagine anyone not migrating into pandas after the course, therefore I question the usefulness of teaching a simplified tool in advance. That said, the course looks well put together.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "well put together"
+   ],
+   "caveats": [
+    "simplified tool, pandas migration"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the course looks well put together"
+  },
+  {
+   "id": "17806204",
+   "author": "kumartanmay",
+   "date": "2018-08-21",
+   "story": "Ask HN: Has any naive coder benefitted from MOOCs of fast.ai?",
+   "url": "https://news.ycombinator.com/item?id=17806204",
+   "text": "I am a naive coder - I started coding in 1992 with Logo, Basic and then C/C++ until 2002. I started with Python last year and have enjoyed solving mathematical problems on Project Euler.\n\nNow, I am building a minor element of credit risk assessment of any borrower by analysing their bank statements. I aim to predict default behaviour of any borrower so that FIs could spend more time on decision-making by improving their turn-around-time in reading hundreds of lines of financial statements. For this, I started learning from Berkeley's Data 8.x\n\nNow I plan to switch to fast.ai and hence want to know if there is anything that I need to take care of. I won't have any problem in picking up linear algebra because I did enjoy Maths in high-school and engineering.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16769999",
+   "author": "QML",
+   "date": "2018-04-06",
+   "story": "Berkeley offers its data science course online for free",
+   "url": "https://news.ycombinator.com/item?id=16769999",
+   "text": "I think it’s because data science has a more immediate, broader applicability than computer science. Not everybody needs to know how to program a full application; but they should be able to load in a dataset and statistically analyze it. Looking at the type of people taking Data 8 compared to CS61A (the introductory programming course), I would say the former is a fairly diverse crowd (political science majors, economics majors, biology majors, etc.)\n\nIt is also a possibility that Data Science is an easier topic to learn than Computer Science, and thus more popular.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

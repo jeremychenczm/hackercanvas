@@ -1,0 +1,207 @@
+{
+ "course": "stanford-cs228",
+ "generated": "2026-11-03",
+ "scanned": 9,
+ "score": 0.5833,
+ "grade": "F",
+ "counts": {
+  "people": 4,
+  "recommend": 2,
+  "mixed": 1,
+  "warn": 1,
+  "strong": 1,
+  "reviews": 4,
+  "mention": 5,
+  "other": 0
+ },
+ "liked": [
+  {
+   "phrase": "rigorous math",
+   "count": 1
+  },
+  {
+   "phrase": "excellent lecture notes",
+   "count": 1
+  },
+  {
+   "phrase": "rigorous curriculum",
+   "count": 1
+  },
+  {
+   "phrase": "learned a lot",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "very demanding",
+   "count": 2
+  },
+  {
+   "phrase": "flaws in notes",
+   "count": 1
+  },
+  {
+   "phrase": "rough programming assignments",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2012": 1,
+  "2017": 2,
+  "2019": 1
+ },
+ "reviews": [
+  {
+   "id": "20302362",
+   "author": "espeed",
+   "date": "2019-06-28",
+   "story": "A general-purpose probabilistic programming system with programmable inference",
+   "url": "https://news.ycombinator.com/item?id=20302362",
+   "text": "MIT Probabilistic Computing Project http://probcomp.csail.mit.edu/\n\nThe Design and Implementation of Probabilistic Programming Languages (https://dippl.org) by Noah D. Goodman\nhttps://cocolab.stanford.edu/ndg.html\n\nStanford CS 228: Probabilistic Graphical Models\nhttps://cs228.stanford.edu and book by Daphne Koller http://openclassroom.stanford.edu/MainFolder/CoursePage.php?...\n\nProbTorch: Library for deep generative models that extends PyTorch https://github.com/probtorch/probtorch\n\nAnglican: Probabilistic programming language integrated with Clojure and ClojureScript https://probprog.github.io/anglican/index.html\n\nDiscussion: https://news.ycombinator.com/item?id=18585465",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19634556",
+   "author": "jotaf",
+   "date": "2019-04-11",
+   "story": "Ask HN: Best place to start learning about Markov Chains?",
+   "url": "https://news.ycombinator.com/item?id=19634556",
+   "text": "These are my favorite lecture notes, they assume almost no a-priori knowledge (with an awesome review of basic probabilities) and yet they don't shy away from explaining all the rigorous math.\n\nIf you have time to read step-by-step derivations and want to understand the fundamentals, I think this is an excellent self-contained resource.\n\nhttps://ermongroup.github.io/cs228-notes/",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent lecture notes",
+    "rigorous math"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think this is an excellent self-contained resource."
+  },
+  {
+   "id": "15031287",
+   "author": "smaddali",
+   "date": "2017-08-16",
+   "story": "Andrew Ng is raising a $150M AI Fund",
+   "url": "https://news.ycombinator.com/item?id=15031287",
+   "text": "i thought Daphne Koller taught CS228. probabilistic graphical models. It was very very grueling when i took it in 05.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14179882",
+   "author": "ilzmastr",
+   "date": "2017-04-23",
+   "story": "Stanford Lecture Notes on Probabilistic Graphical Models",
+   "url": "https://news.ycombinator.com/item?id=14179882",
+   "text": "If the notes only discuss discrete valued RVs there is no problem. This looks like the case since from greping for \"continuous\" there are few results: https://github.com/ermongroup/cs228-notes/search?l=Markdown&...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14179464",
+   "author": "graycat",
+   "date": "2017-04-23",
+   "story": "Stanford Lecture Notes on Probabilistic Graphical Models",
+   "url": "https://news.ycombinator.com/item?id=14179464",
+   "text": "In their \"Probability review\" at\n\nhttp://ermongroup.github.io/cs228-notes/preliminaries/probab...\n\nI see two problems:\n\n(1) First Problem -- Sample Space\n\nTheir definition of a sample space is\n\n\"The set of all the outcomes of a random\nexperiment.  Here, each outcome  ω can be thought of as a complete\ndescription of the state of the real world\nat the end of the experiment.\"\n\nThe \"complete description\" part\nis not needed and even if included\nhas meaning that is not clear.\n\nInstead, each possible experiment \nis one trial \nand one element in the\nset of all trials Ω. \nThat's it:  Ω is just\na set of trials, and each trial\nis just an element of that set.\nThere is nothing there about the\noutcomes of the trials.\n\nNext the text has\n\n\"The sample space is Ω = {1, 2, 3, 4, 5, 6}.\"\n\nThat won't work:  Too soon will find that \nneed an uncountably infinite sample\nspace.  Indeed an early exercise\nis that the set of all events\ncannot be countably infinite.\n\nIndeed, a big question was, can\nthere be a sample space big \nenough to discuss random variables\nas desired?  The answer is yes and\nis given in the famous Kolomogorov\nextension theorem.\n\n(2) Second Problem -- Notation\n\nAn event A is an element of\nthe set of all events F\nand a subset of the sample space\nΩ.\n\nThen a probability measure P\nor just a probability\nis a function P: F --> [0,1]\nthat is, the closed interval [0,1].\n\nSo, we can write the probability\nof event A by P(A).\nFine.\n\nOr, given events A and B, we can consider  the event C = A U B ",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "flaws in notes"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The \"complete description\" part"
+  },
+  {
+   "id": "13537751",
+   "author": "deepGem",
+   "date": "2017-02-01",
+   "story": "Artificial Intelligence Graduate Certificate",
+   "url": "https://news.ycombinator.com/item?id=13537751",
+   "text": "The toughest curriculum in any AI related MOOC I've seen so far. Just CS228 - Probabilistic Graphical Models is enough to bleed someone's brain. Wish Daphne Koller still taught that course.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous curriculum"
+   ],
+   "caveats": [
+    "very demanding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The toughest curriculum in any AI related MOOC I've seen so far."
+  },
+  {
+   "id": "3946232",
+   "author": "0ren",
+   "date": "2012-05-08",
+   "story": "Coursera/Stanford online algorithms I course – a retrospective",
+   "url": "https://news.ycombinator.com/item?id=3946232",
+   "text": "I agree. The PGM class is much more challenging than the machine learning and algorithm classes, even though (or perhaps, because) Tim and Andrew are doing such a terrific job with the videos of ML and Alg, respectively. One also notices a steep decline in the number of PGM quiz attempts in the published statistics. However, I think that some of the difficulty of the PGM class should be attributed to the rough edges in the programming assignments. We rely heavily on the forums to collaboratively decipher them (as well as some ambiguous questions on the problem sets).  But then, this also shows that Coursera's platform enables positive student interaction...\n\nI probably used every curse I know while working on the 5th PGM assignment, but I am the first to admit that I did learn a lot, and I'm sure they will fix the rough edges for the second run of the class. Moreover, the entrepreneur in me is very inspired to see fresh-from-the-oven code. Sure, I've already seen apps that were lacking some features because they were released fast, but here I have an opportunity to actually see some fresh code (since we are basically asked to \"fill in the blanks\" in Daphne's implementation). I admire Daphne's entrepreneurial courage to publish something even if is is not 100%.\n\nAlso note that the PGM class has many more pointers to recent research in the field [1], which I think the OP would find interesting.\n\nFinally, I think the OP is missing a bit of the bigger picture - comparison of unde",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "learned a lot"
+   ],
+   "caveats": [
+    "rough programming assignments",
+    "very demanding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I probably used every curse I know while working on the 5th PGM assignment, but I am the first to admit that I did learn a lot"
+  },
+  {
+   "id": "2313414",
+   "author": "econner",
+   "date": "2011-03-11",
+   "story": "Khan of Khan Academy at TED (video)",
+   "url": "https://news.ycombinator.com/item?id=2313414",
+   "text": "Ah, that's really cool and thanks for your reply.  You guys are doing some incredible work.\n\nOne thing you guys might be interested in:\nhttps://courseware.stanford.edu/pg/concept_map/index/41601\nDaphne Koller is a Stanford CS professor who has been teaching her course CS228 on Probabilistic Models in a similar format for a couple of years.  She has the lectures online by chunks of about 10 minutes and then uses in-class time for more interactive sessions.  (I'm not sure if you can access the videos if you don't have a Stanford login though)\n\nI really think this method of learning makes so much sense for any level student.  Can't wait to see it progress!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2091234",
+   "author": "endtime",
+   "date": "2011-01-11",
+   "story": "When A Game Designer teaches a College Course: No Grading, just Levelling Up",
+   "url": "https://news.ycombinator.com/item?id=2091234",
+   "text": "I've had plenty of classes that worked that way.  CS228 at Stanford has weekly quizzes; CS148 has weekly projects (and two exams).  154 has weekly problem sets (as well as two exams).  221 has 4 projects and 4 problem sets and a midterm.  And so on.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

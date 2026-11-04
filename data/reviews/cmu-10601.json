@@ -1,0 +1,221 @@
+{
+ "course": "cmu-10601",
+ "generated": "2026-11-03",
+ "scanned": 11,
+ "score": 0.5,
+ "grade": null,
+ "counts": {
+  "people": 2,
+  "recommend": 1,
+  "mixed": 0,
+  "warn": 1,
+  "strong": 0,
+  "reviews": 2,
+  "mention": 9,
+  "other": 0
+ },
+ "liked": [
+  {
+   "phrase": "solid ML foundation",
+   "count": 1
+  },
+  {
+   "phrase": "worth it",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "too advanced",
+   "count": 1
+  },
+  {
+   "phrase": "heavy workload",
+   "count": 1
+  },
+  {
+   "phrase": "hard",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2018": 2
+ },
+ "reviews": [
+  {
+   "id": "22384906",
+   "author": "dsiegel2275",
+   "date": "2020-02-21",
+   "story": "Gilbert Strang Teaches Linear Algebra",
+   "url": "https://news.ycombinator.com/item?id=22384906",
+   "text": "Strang is an excellent teacher and this an effective course for coming up to speed in Linear Algebra fundamentals.\n\nI watched every lecture and did most of the homeworks a couple of summers ago in preparation for taking grad ML courses at Carnegie Mellon (10-601 Intro and 10-605 Scalable ML).  The foundations that I built from Strang's course were essential to my success later.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19939877",
+   "author": "dsiegel2275",
+   "date": "2019-05-17",
+   "story": "Gilbert Strang's New Course on Linear Algebra+ for ML Now Online",
+   "url": "https://news.ycombinator.com/item?id=19939877",
+   "text": "Strang is an excellent lecturer - his videos for 18.06 (Linear Algebra) were instrumental for me in relearning the subject matter more than twenty years after I last studied it.\n\nI used 18.06 to learn the linear algebra necessary to prepare for further study in machine learning.  It was sufficient for that purpose, (I got a B and an A in CMU's 10-601 and 10-605 ML courses, respectively) but this 18.065 course is more specifically geared for that purpose. The companion book is quite good, as well.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18750663",
+   "author": "yogeshp",
+   "date": "2018-12-24",
+   "story": "Ask HN: What technologies did you learn in 2018?",
+   "url": "https://news.ycombinator.com/item?id=18750663",
+   "text": "Prof Tom Mitchell's video lectures for 10-601 are available online: http://www.cs.cmu.edu/~ninamf/courses/601sp15/lectures.shtml",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18749825",
+   "author": "PascLeRasc",
+   "date": "2018-12-24",
+   "story": "Ask HN: What technologies did you learn in 2018?",
+   "url": "https://news.ycombinator.com/item?id=18749825",
+   "text": "I'm also a CMU staff member and I audited 10-601 this past semester but had to stop halfway through because it was too over my head, props to you for doing well in it!",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "too advanced"
+   ],
+   "hours": null,
+   "background": "CMU staff member",
+   "quote": "I audited 10-601 this past semester but had to stop halfway through because it was too over my head"
+  },
+  {
+   "id": "18748934",
+   "author": "wholien",
+   "date": "2018-12-23",
+   "story": "Ask HN: What technologies did you learn in 2018?",
+   "url": "https://news.ycombinator.com/item?id=18748934",
+   "text": "When you say you enrolled in 10-601, what did you do? I assume you aren't actually a student at CMU.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18745967",
+   "author": "dsiegel2275",
+   "date": "2018-12-23",
+   "story": "Ask HN: What technologies did you learn in 2018?",
+   "url": "https://news.ycombinator.com/item?id=18745967",
+   "text": "Machine Learning.\n\nIn 2018 I went from \"zero to sixty\", so to speak. At the beginning of the year I knew nothing about ML, and my math skills had gotten so rusty I couldn't even remember how to do simple derivatives or multiply two matrices.\n\nIn the first half of 2018 I relearned the college math that I had forgotten by working through MIT OCW's Linear Algebra, Calculus, and Probability courses.\n\nIn the Fall, I enrolled in Carnegie Mellon's 10-601 course, graduate \"Introduction to Machine Learning\".  It was hard, it was a ton of work, but I did well and it was completely worth it as I now have a solid understanding of the basics of the field and can continue studying this upcoming year and into the future.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth it",
+    "solid ML foundation"
+   ],
+   "caveats": [
+    "hard",
+    "heavy workload"
+   ],
+   "hours": null,
+   "background": "self-studied ML, enrolled at CMU",
+   "quote": "It was hard, it was a ton of work, but I did well and it was completely worth it"
+  },
+  {
+   "id": "18681177",
+   "author": "dsiegel2275",
+   "date": "2018-12-14",
+   "story": "Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares",
+   "url": "https://news.ycombinator.com/item?id=18681177",
+   "text": "I agree, Strang's Linear Algebra course is excellent.  I worked through the entire course in March/April this year.\n\nI just completed my final exam at CMU in their graduate intro to ML class (10-601).  Having gone through the LA course was essential to my success.  But equally important (if not more) to ML is a solid foundation in probability.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17043781",
+   "author": "jabgrabdthrow",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=17043781",
+   "text": "At CMU plenty of undergraduates took grad machine learning (10-601 or 701), high achievers sometimes in sophomore year. CMUs ML grad program is a top grad program and be sure not to move the goal posts to PhDs defined as contributing new knowledge",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12786910",
+   "author": "seycombi",
+   "date": "2016-10-25",
+   "story": "[Lecture Videos] CMU 10-701 Introduction to Machine Learning",
+   "url": "https://news.ycombinator.com/item?id=12786910",
+   "text": "ML Introduction Courses Comparison\n\n10-715: this course is intended for PhD students in the Machine Learning Department.\n\n10-701: this course is intended for PhD students with a strong mathematical and programming background.\n\n10-601: students in this course have the most diverse collection of backgrounds.\n\n10-401: this course is intended for undergraduates with a strong computer science and mathematical background.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12680625",
+   "author": "gavman",
+   "date": "2016-10-10",
+   "story": "Statistical Machine Learning, Spring 2016",
+   "url": "https://news.ycombinator.com/item?id=12680625",
+   "text": "Recent CMU alum here ('15). 10-701/702 are the intense higher level courses meant for ML PhD students. If you want something a little less mathematically rigorous and a little more application focused, consider the masters version of the course, 10-601. All if its material is available here online as well [1]. That said, if you are willing to put in the effort and have the mathematical background to tackle 701/702, you definitely won't leave disappointed.\n\n[1] http://www.cs.cmu.edu/~roni/10601/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2645923",
+   "author": "kubrickslair",
+   "date": "2011-06-12",
+   "story": "Ask HN: How do I start with Machine Learning?",
+   "url": "https://news.ycombinator.com/item?id=2645923",
+   "text": "Yes, you are correct. Sorry for the confusion; I meant that courses like 10-702 should be the star course he should work at, to have some short at understanding and contributing to theory heavy side of ML.\n\nThe first basic course for the latter approach can be 10-601, it's a machine learning course meant for senior undergrads. Look at schedule and assignments.\n\nhttp://www.cs.cmu.edu/~roni/10601-s10/\n\nAlso since you have interest in text mining etc. and if you want to focus on that, you can skip a lot of courses, and go directly to language and statistics-1. It's a great course if you wish to work primarily with text, and it covers the prerequisite ML.\n\nhttp://www.cs.cmu.edu/~roni/11761/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

@@ -1,0 +1,967 @@
+{
+ "id": "stanford-cs224w",
+ "code": "CS224W",
+ "name": "Machine Learning with Graphs",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Machine Learning",
+ "term": "Fall 2026",
+ "termStart": "2026-09-22",
+ "firstOffered": "Winter 2018",
+ "firstOfferedYear": 2018,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Jure Leskovec",
+  "Charilaos Kanatsoulis"
+ ],
+ "language": "Python",
+ "prerequisites": "CS107 or CS145 or equivalent; basic probability (CS109 or Stat116); basic linear algebra",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs224w/",
+ "sourceUrl": "https://web.stanford.edu/class/cs224w/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers machine learning on graphs and networks: node embeddings, graph neural networks and their theory, graph transformers, heterogeneous and knowledge graphs, recommender systems, relational deep learning and generative models for graphs. Students do homeworks, Colab exercises and a course project.",
+ "hnAliases": [
+  "CS224W",
+  "cs224w",
+  "Stanford CS224W",
+  "Machine Learning with Graphs"
+ ],
+ "hnMatch": "\bcs ?224w\b|machine learning with graphs",
+ "video": {
+  "status": "older",
+  "term": "2021",
+  "playlist": "PLoROMvodv4rOP-ImU-O1rYRg2RFxomvFp",
+  "note": "Fall 2026 has no public videos. Videos come from Jure Leskovec's Stanford Online playlist, mostly the 2021 offering split into short topic videos (grouped here as parts) plus a few 2023 lectures; each lecture shows its term."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 0",
+     "url": "https://drive.google.com/file/d/1qTbwiSP_NwKs4wPHXMq3hxyef3Ze2PXk/view?usp=sharing"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 1",
+     "url": "https://drive.google.com/file/d/1eYSoXUcfTedojKCTJT7TqBFoqi4bUpUZ/view?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1",
+     "url": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW1.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 2",
+     "url": "https://drive.google.com/file/d/1xgEFfnXzmEaySuJrXdIf4L35ljU6HCnM/view?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2",
+     "url": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW2.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Proposal due"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 3",
+     "url": "https://drive.google.com/file/d/1p3PuiwAlhgFWTK2RPbw5j3ppvY1emgIN/view?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3",
+     "url": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW3.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Democracy Day - No Class"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Milestone due"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "Exam in-person, 6:00PM-8:00PM"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Break"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Report due"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · 2021 / 2023",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": "JAB_plj2rbA",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/01-intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "aBHC6xzx9YI",
+    "P-m1Qv6-8cI"
+   ]
+  },
+  "l02": {
+   "num": 2,
+   "title": "Node embeddings",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": "rMq21iY61SE",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/02-nodeemb.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DeepWalk: Online Learning of Social Representations",
+     "url": "https://arxiv.org/pdf/1403.6652.pdf"
+    },
+    {
+     "title": "node2vec: Scalable Feature Learning for Networks",
+     "url": "https://arxiv.org/pdf/1607.00653.pdf"
+    },
+    {
+     "title": "Network Embedding as Matrix Factorization",
+     "url": "https://arxiv.org/pdf/1710.02971.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "Xv0wRy66Big",
+    "eliMLfJeu7A"
+   ]
+  },
+  "l03": {
+   "num": 3,
+   "title": "Graph neural networks",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": "ZfK4FDk9uy8",
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/03-GNN1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Geometric Deep Learning: the Erlangen Programme of ML",
+     "url": "https://iclr.cc/virtual/2021/invited-talk/3717"
+    },
+    {
+     "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+     "url": "https://arxiv.org/pdf/1609.02907.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "A general perspective on GNNs",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": "RU9uTa_-ZOw",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/04-GNN2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Design Space of Graph Neural Networks",
+     "url": "https://arxiv.org/pdf/2011.08843.pdf"
+    },
+    {
+     "title": "Inductive Representation Learning on Large Graphs",
+     "url": "https://arxiv.org/pdf/1706.02216.pdf"
+    },
+    {
+     "title": "Graph Attention Networks",
+     "url": "https://arxiv.org/pdf/1710.10903.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "247Mkqj_wRM",
+    "ew1cnUjRgl4"
+   ]
+  },
+  "l05": {
+   "num": 5,
+   "title": "GNN augmentation and training",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": "1A6VoEkQnhQ",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/05-GNN3.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Hierarchical Graph Representation Learning with Differentiable Pooling",
+     "url": "https://arxiv.org/pdf/1806.08804.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "eXIIH8YVxKI",
+    "ewEW_EMzRuo"
+   ]
+  },
+  "l06": {
+   "num": 6,
+   "title": "Theory of GNNs",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": "5vMEgYbka0A",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/06-theory.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "How Powerful Are Graph Neural Networks?",
+     "url": "https://arxiv.org/pdf/1810.00826.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "Designing Powerful Graph Encoders",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": "B5y47gWt3co",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/07-theory2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Identity-aware Graph Neural Networks",
+     "url": "https://arxiv.org/pdf/2101.10320"
+    },
+    {
+     "title": "Graph Neural Networks are More Powerful than We Think",
+     "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10447704"
+    },
+    {
+     "title": "Counting Graph Substructures with Graph Neural Networks",
+     "url": "https://openreview.net/pdf?id=qaJxPhkYtD"
+    },
+    {
+     "title": "Position-aware Graph Neural Networks",
+     "url": "https://arxiv.org/pdf/1906.04817"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Graph Transformers",
+   "date": "2026-10-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224w/slides/08-graph-transformer1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Learning Efficient Positional Encodings with Graph Neural Networks",
+     "url": "https://openreview.net/pdf?id=AWg2tkbydO"
+    },
+    {
+     "title": "Do Transformers Really Perform Bad for Graph Representation?",
+     "url": "https://arxiv.org/pdf/2106.05234.pdf"
+    },
+    {
+     "title": "Sign and Basis Invariant Networks for Spectral Graph Representation Learning",
+     "url": "https://arxiv.org/pdf/2202.13013.pdf"
+    },
+    {
+     "title": "Attending to Graph Transformers",
+     "url": "https://arxiv.org/pdf/2302.04181.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "Heterogenous graphs",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": "uvrlKxj8HVU",
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/09-hetero.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Modeling Relational Data with Graph Convolutional Networks",
+     "url": "https://arxiv.org/pdf/1703.06103.pdf"
+    },
+    {
+     "title": "Heterogeneous Graph Transformer",
+     "url": "https://arxiv.org/pdf/2003.01332.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "Knowledge graphs",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": "isI_TUMoP60",
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/10-kg.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Translating Embeddings for Modeling Multi-relational Data",
+     "url": "https://papers.nips.cc/paper/2013/file/1cecc7a77928ca8133fa24680a88d2f9-Paper.pdf"
+    },
+    {
+     "title": "Learning Entity and Relation Embeddings for Knowledge Graph Completion",
+     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/9491"
+    },
+    {
+     "title": "Embedding Entities and Relations for Learning and Inference in Knowledge Bases",
+     "url": "https://arxiv.org/pdf/1412.6575.pdf"
+    },
+    {
+     "title": "Complex Embeddings for Simple Link Prediction",
+     "url": "https://arxiv.org/pdf/1606.06357.pdf"
+    },
+    {
+     "title": "RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space",
+     "url": "https://arxiv.org/pdf/1902.10197.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "GNNs for recommender systems",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": "OV2VUApLUio",
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": "https://web.stanford.edu/class/cs224w/slides/11-recsys.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Neural Graph Collaborative Filtering",
+     "url": "https://arxiv.org/pdf/1905.08108.pdf"
+    },
+    {
+     "title": "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation",
+     "url": "https://arxiv.org/pdf/2002.02126.pdf"
+    },
+    {
+     "title": "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
+     "url": "https://arxiv.org/pdf/1806.01973.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "Relational Deep Learning",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224w/slides/12-RDL.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Relational Deep Learning - Graph Representation Learning on Relational Databases",
+     "url": "https://arxiv.org/pdf/2312.04615"
+    },
+    {
+     "title": "RelBench: A Benchmark for Deep Learning on Relational Databases",
+     "url": "https://arxiv.org/pdf/2407.20060"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Advanced architectures in RDL",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "RelGNN: Composite Message Passing for Relational Deep Learning",
+     "url": "https://arxiv.org/abs/2502.06784"
+    },
+    {
+     "title": "Relational Graph Transformer",
+     "url": "https://arxiv.org/abs/2505.10960"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Advanced topics in GNNs",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": "xVQN2aSNQhU",
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data",
+     "url": "https://arxiv.org/abs/2510.06377"
+    },
+    {
+     "title": "PRODIGY: Enabling In-context Learning Over Graphs",
+     "url": "https://arxiv.org/abs/2305.12600"
+    },
+    {
+     "title": "Uncertainty Quantification over Graph with Conformalized Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2305.14535"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Towards Foundation Models for Knowledge Graphs",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Double Equivariance for Inductive Link Prediction for Both New Nodes and New Relation Types",
+     "url": "https://arxiv.org/abs/2302.01313"
+    },
+    {
+     "title": "Towards Foundation Models for Knowledge Graph Reasoning",
+     "url": "https://arxiv.org/abs/2310.04562"
+    },
+    {
+     "title": "InGram: Inductive Knowledge Graph Embedding via Relation Graphs",
+     "url": "https://arxiv.org/abs/2305.19987"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Frontiers in Graph AI",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Frontiers in Graph AI II",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "Deep generative models for graphs",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": "IMpkHvQ0LA4",
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "GraphRNN: Generating Realistic Graphs with Deep Auto-regressive Models",
+     "url": "https://arxiv.org/pdf/1802.08773.pdf"
+    },
+    {
+     "title": "Graph Convolutional Policy Network for Goal-Directed Molecular Graph Generation",
+     "url": "https://arxiv.org/pdf/1806.02473.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "xGDUYQGvRac",
+    "kDu5YY9d1TM",
+    "SdBk8fMmwUU"
+   ]
+  },
+  "l19": {
+   "num": 19,
+   "title": "Conclusion",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Design Space for Graph Neural Networks",
+     "url": "https://arxiv.org/abs/2011.08843"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Traditional feature-based methods",
+   "date": null,
+   "lecturer": null,
+   "youtube": "3IS7UhNMQ3U",
+   "videoParts": [
+    "4dVwlE9jYxY",
+    "buzsHTa4Hgs"
+   ],
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "PageRank and matrix factorization",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TU0ankRcHmo",
+   "videoParts": [
+    "rK2ZBmQHVVs",
+    "HbzQzUaJ_9I",
+    "r12qJZZVtqc"
+   ],
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Label propagation on graphs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "1E8fie5KSl0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Reasoning in knowledge graphs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "X9yl0pTP9fY",
+   "videoParts": [
+    "qaRIBNE-4Ho",
+    "Nt66M2OsbCw"
+   ],
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Subgraph matching and frequent subgraphs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "lRCDpfJoMiE",
+   "videoParts": [
+    "4Ia5QzQ_QNI",
+    "kUv4gY5e0hg"
+   ],
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Community detection in networks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "KXi4ha79o3s",
+   "videoParts": [
+    "mJQrtXZT5pw",
+    "0zuiLBOIcsw",
+    "SHcVHrsgj8w"
+   ],
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Scaling up graph neural networks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "2nPCw3yHlnI",
+   "videoParts": [
+    "LLUxwHc7O4A",
+    "RJkR8Ig6dXI",
+    "iTRW9Gh7yKI"
+   ],
+   "playlist": null,
+   "videoTerm": "2021",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r08": {
+   "num": 8,
+   "title": "Geometric graph learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "hDnlfTx4dZs",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r09": {
+   "num": 9,
+   "title": "Trustworthy graph AI",
+   "date": null,
+   "lecturer": null,
+   "youtube": "O6eTvxWy07A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Colab 0",
+   "url": "https://drive.google.com/file/d/1qTbwiSP_NwKs4wPHXMq3hxyef3Ze2PXk/view?usp=sharing",
+   "assigned": "2026-09-24",
+   "due": null
+  },
+  {
+   "title": "Colab 1",
+   "url": "https://drive.google.com/file/d/1eYSoXUcfTedojKCTJT7TqBFoqi4bUpUZ/view?usp=sharing",
+   "assigned": "2026-09-24",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "Homework 1",
+   "url": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW1.pdf",
+   "assigned": "2026-10-01",
+   "due": "2026-10-15"
+  },
+  {
+   "title": "Colab 2",
+   "url": "https://drive.google.com/file/d/1xgEFfnXzmEaySuJrXdIf4L35ljU6HCnM/view?usp=sharing",
+   "assigned": "2026-10-08",
+   "due": "2026-10-22"
+  },
+  {
+   "title": "Homework 2",
+   "url": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW2.pdf",
+   "assigned": "2026-10-15",
+   "due": "2026-10-29"
+  },
+  {
+   "title": "Colab 3",
+   "url": "https://drive.google.com/file/d/1p3PuiwAlhgFWTK2RPbw5j3ppvY1emgIN/view?usp=sharing",
+   "assigned": "2026-10-22",
+   "due": "2026-11-05"
+  },
+  {
+   "title": "Homework 3",
+   "url": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW3.pdf",
+   "assigned": "2026-10-29",
+   "due": "2026-11-12"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 28,
+  "videos": 21,
+  "olderVideos": 21,
+  "slides": 12,
+  "assignments": 7
+ }
+}

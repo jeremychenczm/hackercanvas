@@ -1,0 +1,842 @@
+{
+ "id": "stanford-cs246",
+ "code": "CS246",
+ "name": "Mining Massive Data Sets",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Data Science",
+ "term": "Winter 2026",
+ "termStart": "2026-01-06",
+ "firstOffered": "Winter 2010",
+ "firstOfferedYear": 2010,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Jure Leskovec",
+  "Charilaos Kanatsoulis"
+ ],
+ "language": "Python (Spark)",
+ "prerequisites": "CS107 or CS145, CS109, CS103, linear algebra, algorithmic analysis",
+ "formerly": "CS345A: Data Mining",
+ "officialUrl": "https://web.stanford.edu/class/cs246/",
+ "sourceUrl": "https://web.stanford.edu/class/cs246/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers data mining and machine learning algorithms for very large datasets, with MapReduce and Spark as the tools for parallel computation. Topics include frequent itemsets, locality-sensitive hashing, clustering, recommender systems, PageRank, graph neural networks, data streams and advertising. Students work through Colab exercises and four larger homeworks.",
+ "hnAliases": [
+  "CS246",
+  "Stanford CS246",
+  "MMDS",
+  "Mining Massive Datasets",
+  "CS345A"
+ ],
+ "hnMatch": "\\bcs ?246\\b|mining of massive|mining massive data|\\bmmds\\b|\\bcs ?345a\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Winter 2026 lecture videos are on Canvas (login required). The course pages only link the Coursera MOOC YouTube channel, not individual lecture videos."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 0",
+     "url": "https://colab.research.google.com/drive/1TUwrnggqW-90eckeyQaFWe8ZqgWnkPNj"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 1",
+     "url": "https://colab.research.google.com/drive/16rTSARfhmMGIKnFhqTrku_lNIqtkzhmv"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1",
+     "url": "https://web.stanford.edu/class/cs246/homework/hw1-bundle.zip"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Spark tutorial"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 2",
+     "url": "https://colab.research.google.com/drive/1g2iPmdeBmKmix2b7AhVM_ZNsVpHznSf7"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Linear Algebra"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Probability and Proof Techniques"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 3",
+     "url": "https://colab.research.google.com/drive/1UUJRRelh4bdz-a-3AT5siLRa7NFQuYUO"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2",
+     "url": "https://web.stanford.edu/class/cs246/homework/hw2-bundle.zip"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 4",
+     "url": "https://colab.research.google.com/drive/1osyDmJyFndnCXlQwEV23KUG9HE_Cw43A"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 5",
+     "url": "https://colab.research.google.com/drive/1-RMveqBjAbkLnThnFRpIp3VLqWdhgpN_?usp=sharing"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3",
+     "url": "https://web.stanford.edu/class/cs246/homework/hw3-bundle.zip"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 6",
+     "url": "https://colab.research.google.com/drive/1M4-dd_WvSu9jJMVtYSUdCJfE0ZKS9qzg?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 7",
+     "url": "https://colab.research.google.com/drive/1M0OsVRU5DdxRcEbbo4x8hE7Lh9dQD-HF?usp=sharing"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4",
+     "url": "https://web.stanford.edu/class/cs246/homework/hw4-bundle.zip"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 8",
+     "url": "https://colab.research.google.com/drive/114IiI2Bvo2r1hMimu8XatqCt29ADUryz?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Colab 9",
+     "url": "https://colab.research.google.com/drive/1TsH7JGeWyQ9ccLVF4LTrsGe2MdODhcy9?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam, 12:15-3:15 PM"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction; MapReduce and Spark",
+   "date": "2026-01-06",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/01-intro.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/01-intro.pdf"
+    },
+    {
+     "title": "Ch1: Data Mining",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch1n.pdf"
+    },
+    {
+     "title": "Ch2: Large-Scale File Systems and Map-Reduce",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch2n.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Frequent Itemsets Mining",
+   "date": "2026-01-08",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/02-assocrules.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/02-assocrules.pdf"
+    },
+    {
+     "title": "Ch6: Frequent itemsets",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch6.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Locality-Sensitive Hashing I",
+   "date": "2026-01-13",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/03-lsh.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/03-lsh.pdf"
+    },
+    {
+     "title": "Ch3: Finding Similar Items",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch3n.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Locality-Sensitive Hashing II",
+   "date": "2026-01-15",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/04-lsh_theory.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/04-lsh_theory.pdf"
+    },
+    {
+     "title": "Ch3: Finding Similar Items",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch3n.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Clustering",
+   "date": "2026-01-20",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/05-clustering.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/05-clustering.pdf"
+    },
+    {
+     "title": "Ch7: Clustering",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch7.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Dimensionality Reduction",
+   "date": "2026-01-22",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/06-dim_red.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/06-dim_red.pdf"
+    },
+    {
+     "title": "Ch11: Dimensionality Reduction",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch11.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Recommender Systems I",
+   "date": "2026-01-27",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/07-recsys1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/07-recsys1.pdf"
+    },
+    {
+     "title": "Ch9: Recommendation systems",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch9.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Recommender Systems II",
+   "date": "2026-01-29",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/08-recsys2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/08-recsys2.pdf"
+    },
+    {
+     "title": "Ch9: Recommendation systems",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch9.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "PageRank",
+   "date": "2026-02-03",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/09-pagerank.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/09-pagerank.pdf"
+    },
+    {
+     "title": "Ch5: Link Analysis",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch5.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Extensions of PageRank to Recommendations and Spam",
+   "date": "2026-02-05",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/10-spam.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/10-spam.pdf"
+    },
+    {
+     "title": "Ch5: Link Analysis",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch5.pdf"
+    },
+    {
+     "title": "Ch10: Analysis of Social Networks",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch10n.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Community Detection in Graphs",
+   "date": "2026-02-10",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/11-graphs.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/11-graphs.pdf"
+    },
+    {
+     "title": "Ch10: Analysis of Social Networks",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch10n.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Graph Representation Learning",
+   "date": "2026-02-12",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/12-graphemb.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/12-graphemb.pdf"
+    },
+    {
+     "title": "Inductive Representation Learning on Large Graphs",
+     "url": "https://arxiv.org/pdf/1706.02216.pdf"
+    },
+    {
+     "title": "Do Transformers Really Perform Bad for Graph Representation?",
+     "url": "https://arxiv.org/pdf/2106.05234.pdf"
+    },
+    {
+     "title": "Sign and Basis Invariant Networks for Spectral Graph Representation Learning",
+     "url": "https://arxiv.org/pdf/2202.13013.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Graph Neural Networks",
+   "date": "2026-02-17",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/13-GNNs.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/13-GNNs.pdf"
+    },
+    {
+     "title": "How Powerful Are Graph Neural Networks?",
+     "url": "https://arxiv.org/pdf/1810.00826.pdf"
+    },
+    {
+     "title": "Identity-aware Graph Neural Networks",
+     "url": "https://arxiv.org/pdf/2101.10320"
+    },
+    {
+     "title": "Graph Neural Networks are More Powerful than We Think",
+     "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10447704"
+    },
+    {
+     "title": "Position-aware Graph Neural Networks",
+     "url": "https://arxiv.org/pdf/1906.04817"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Relational Deep Learning",
+   "date": "2026-02-19",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/14-RDL.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/14-RDL.pdf"
+    },
+    {
+     "title": "Relational Deep Learning - Graph Representation Learning on Relational Databases",
+     "url": "https://arxiv.org/pdf/2312.04615"
+    },
+    {
+     "title": "RelBench: A Benchmark for Deep Learning on Relational Databases",
+     "url": "https://arxiv.org/pdf/2407.20060"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Decision Trees",
+   "date": "2026-02-24",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/15-dt.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/15-dt.pdf"
+    },
+    {
+     "title": "Ch12: Large-Scale Machine Learning",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch12.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Mining Data Streams I & II",
+   "date": "2026-02-26",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/16-streams.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/16-streams.pdf"
+    },
+    {
+     "title": "Ch4: Mining data streams",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch4.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Computational Advertising",
+   "date": "2026-03-03",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/17-advertising.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/17-advertising.pdf"
+    },
+    {
+     "title": "Ch8: Advertising on the Web",
+     "url": "http://infolab.stanford.edu/~ullman/mmds/ch8.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Optimizing Submodular Functions",
+   "date": "2026-03-05",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/18-submodular.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/18-submodular.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Bandits",
+   "date": "2026-03-10",
+   "lecturer": "Jure Leskovec",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/19-bandits.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/19-bandits.pdf"
+    },
+    {
+     "title": "Turning Down the Noise in the Blogosphere",
+     "url": "http://www.cs.cmu.edu/~kbe/tdn_kdd09.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Guest Lecture: Ruiyang Wang, Anthropic",
+   "date": "2026-03-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs246/slides/20-guest.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "[slides",
+     "url": "https://web.stanford.edu/class/cs246/slides/20-guest.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Colab 0",
+   "url": "https://colab.research.google.com/drive/1TUwrnggqW-90eckeyQaFWe8ZqgWnkPNj",
+   "assigned": "2026-01-08",
+   "due": "2026-01-15"
+  },
+  {
+   "title": "Colab 1",
+   "url": "https://colab.research.google.com/drive/16rTSARfhmMGIKnFhqTrku_lNIqtkzhmv",
+   "assigned": "2026-01-08",
+   "due": "2026-01-15"
+  },
+  {
+   "title": "Homework 1",
+   "url": "https://web.stanford.edu/class/cs246/homework/hw1-bundle.zip",
+   "assigned": "2026-01-08",
+   "due": "2026-01-22"
+  },
+  {
+   "title": "Colab 2",
+   "url": "https://colab.research.google.com/drive/1g2iPmdeBmKmix2b7AhVM_ZNsVpHznSf7",
+   "assigned": "2026-01-15",
+   "due": "2026-01-22"
+  },
+  {
+   "title": "Colab 3",
+   "url": "https://colab.research.google.com/drive/1UUJRRelh4bdz-a-3AT5siLRa7NFQuYUO",
+   "assigned": "2026-01-22",
+   "due": "2026-01-29"
+  },
+  {
+   "title": "Homework 2",
+   "url": "https://web.stanford.edu/class/cs246/homework/hw2-bundle.zip",
+   "assigned": "2026-01-22",
+   "due": "2026-02-05"
+  },
+  {
+   "title": "Colab 4",
+   "url": "https://colab.research.google.com/drive/1osyDmJyFndnCXlQwEV23KUG9HE_Cw43A",
+   "assigned": "2026-01-29",
+   "due": "2026-02-05"
+  },
+  {
+   "title": "Colab 5",
+   "url": "https://colab.research.google.com/drive/1-RMveqBjAbkLnThnFRpIp3VLqWdhgpN_?usp=sharing",
+   "assigned": "2026-02-05",
+   "due": "2026-02-12"
+  },
+  {
+   "title": "Homework 3",
+   "url": "https://web.stanford.edu/class/cs246/homework/hw3-bundle.zip",
+   "assigned": "2026-02-05",
+   "due": "2026-02-19"
+  },
+  {
+   "title": "Colab 6",
+   "url": "https://colab.research.google.com/drive/1M4-dd_WvSu9jJMVtYSUdCJfE0ZKS9qzg?usp=sharing",
+   "assigned": "2026-02-12",
+   "due": "2026-02-19"
+  },
+  {
+   "title": "Colab 7",
+   "url": "https://colab.research.google.com/drive/1M0OsVRU5DdxRcEbbo4x8hE7Lh9dQD-HF?usp=sharing",
+   "assigned": "2026-02-19",
+   "due": "2026-02-26"
+  },
+  {
+   "title": "Homework 4",
+   "url": "https://web.stanford.edu/class/cs246/homework/hw4-bundle.zip",
+   "assigned": "2026-02-19",
+   "due": "2026-03-05"
+  },
+  {
+   "title": "Colab 8",
+   "url": "https://colab.research.google.com/drive/114IiI2Bvo2r1hMimu8XatqCt29ADUryz?usp=sharing",
+   "assigned": "2026-02-26",
+   "due": "2026-03-05"
+  },
+  {
+   "title": "Colab 9",
+   "url": "https://colab.research.google.com/drive/1TsH7JGeWyQ9ccLVF4LTrsGe2MdODhcy9?usp=sharing",
+   "assigned": "2026-03-05",
+   "due": "2026-03-12"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1E8449",
+ "stats": {
+  "lectures": 20,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 20,
+  "assignments": 14
+ }
+}

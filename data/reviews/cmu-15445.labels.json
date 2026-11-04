@@ -1,0 +1,734 @@
+{
+ "course": "cmu-15445",
+ "labels": [
+  {
+   "id": "49967930",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "49158911",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "real-world relevance",
+    "free lecture videos",
+    "hands-on projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "working professional",
+   "quote": "Your course helped me stand my own during the interview and even though I had zero database experience apart from finishing the course, I felt adequately prepared."
+  },
+  {
+   "id": "46503630",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46401885",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46181756",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44460566",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43005411",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43001450",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42599587",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40969208",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39179083",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CMU's database courses are online and excellent"
+  },
+  {
+   "id": "38972056",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38610490",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38433827",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36360281",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36090768",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36007550",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35823681",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35766700",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35723889",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturer",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "web developer, 20 years",
+   "quote": "I’m 10x more knowledgable on databases having watched his courses during Covid."
+  },
+  {
+   "id": "35615711",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35543674",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It looks really good"
+  },
+  {
+   "id": "35180508",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34230693",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32914735",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32878242",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32649391",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on projects",
+    "autograder access"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It has challenging exercises. And they gave access to their automatic exercise checker."
+  },
+  {
+   "id": "32553673",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32227501",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32046590",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30611415",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I found https://15445.courses.cs.cmu.edu/fall2021/homework1/ to be a nice little way of consolidating the basic concepts."
+  },
+  {
+   "id": "30164862",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lecture videos",
+    "hands-on projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "implemented SimpleDB in 2019",
+   "quote": "Now CMU has published a full video lecture series (which MIT doesn't have) and their labs. So if I were starting again today, I would probably go with CMU's course."
+  },
+  {
+   "id": "30165304",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28408876",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28370890",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer",
+    "internals depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CMU’s Database course by Andy Pavlo is quite nice and they go in really in-depth explaining the internals. Really fun lectures!"
+  },
+  {
+   "id": "28145632",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27375895",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27246549",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26125194",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26099288",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "internals depth",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CMU 15-445 is a pretty good course from Carnegie Mellon about RDBMS internals."
+  },
+  {
+   "id": "25271880",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CMU 15-445 Database Course and accompanying Youtube lecture series is a great intro to understanding the inner mechanism of a relational database."
+  },
+  {
+   "id": "24985590",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24647712",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lecture videos",
+    "internals depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The course is appropriate for students that are prepared to flex their strong systems programming skills."
+  },
+  {
+   "id": "24495410",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23010567",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I recommend watching Andy Pavlo's courses"
+  },
+  {
+   "id": "22840512",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "internals depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "for general DB internals the CMU courses are top-notch."
+  },
+  {
+   "id": "22791998",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andy Pavlo made two of his great classes public. Class materials and videos are online."
+  },
+  {
+   "id": "22269440",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21336662",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21214073",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21036203",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andy Pavlo's database course videos at cmu"
+  },
+  {
+   "id": "19589667",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19589421",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19355414",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19166457",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19106365",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18760197",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17725685",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17270606",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15445876",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9973412",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8419664",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6484636",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6483479",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5255131",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3286708",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1951381",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1546072",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1546026",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Many matches are noise: numeric ID collisions (15445 in SO/Amazon/HN item ids, ISO 15445 HTML), Silk Road, Can't Hurt Me. Most true hits are link-only resource recommendations (counted as mention); explicit reviews are few and no hours were stated. Comment 21 quote is weak praise of the syllabus only."
+}

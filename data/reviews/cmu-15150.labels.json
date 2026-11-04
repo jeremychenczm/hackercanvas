@@ -1,0 +1,276 @@
+{
+ "course": "cmu-15150",
+ "labels": [
+  {
+   "id": "49668307",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40777944",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38353635",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38353253",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36322175",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good course materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are really as good as the notes, someplaces, even better"
+  },
+  {
+   "id": "36322104",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36322035",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear progression of topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "15-150 instructor",
+   "quote": "I feel like 15-150 has a very clear and obvious story to how it progresses."
+  },
+  {
+   "id": "36321579",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36319156",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34452419",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32514273",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28190458",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "exposure to many paradigms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "former CMU student",
+   "quote": "I was really happy to have been introduced to many different paradigms"
+  },
+  {
+   "id": "26924143",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22970521",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17768342",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17045361",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17042231",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17041983",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17041342",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14139503",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the notes from 15-150 at CMU are good for general FP concepts"
+  },
+  {
+   "id": "11081130",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9666367",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7083007",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "discourages operational reasoning"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I hear the course Bob Harper co-designed is doing really well at CMU."
+  },
+  {
+   "id": "4911775",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3484425",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2432485",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Many matches were numeric ranges like '15-150 events/people/students' (other). Links to the course's library or old-semester notes used only as references are other. #36322035 is from a 15-150 instructor."
+}

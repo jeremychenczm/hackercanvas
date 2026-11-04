@@ -1,0 +1,39 @@
+{
+ "course": "stanford-cs224w",
+ "generated": "2026-11-03",
+ "scanned": 1,
+ "score": 0,
+ "grade": null,
+ "counts": {
+  "people": 0,
+  "recommend": 0,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 0,
+  "mention": 1,
+  "other": 0
+ },
+ "liked": [],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {},
+ "reviews": [
+  {
+   "id": "27182428",
+   "author": "ArtWomb",
+   "date": "2021-05-17",
+   "story": "An Erlangen Programme to Establish the Geometric Foundations of Deep Learning",
+   "url": "https://news.ycombinator.com/item?id=27182428",
+   "text": "Direct link to 156pp paper (an absolutely elegant read):\n\nGeometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges\n\nhttps://arxiv.org/abs/2104.13478\n\nStanford CS224W: Machine Learning with Graphs\n\nhttps://www.youtube.com/playlist?list=PLoROMvodv4rPLKxIpqhjh...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "id": "cmu-15112",
+ "code": "15-112",
+ "name": "Fundamentals of Programming and Computer Science",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Intro CS",
+ "term": "Fall 2026",
+ "termStart": "2026-08-24",
+ "firstOffered": "Fall 2006",
+ "firstOfferedYear": 2006,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "David Kosbie",
+  "Mike Taylor"
+ ],
+ "language": "Python",
+ "prerequisites": "None",
+ "formerly": null,
+ "officialUrl": "https://www.cs.cmu.edu/~112/",
+ "sourceUrl": "https://www.cs.cmu.edu/~112/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A fast-paced, rigorous introduction to programming in Python for students with no prior experience. Covers loops, strings, lists, sets and dicts, objects, recursion and interactive graphics, ending in a term project.",
+ "hnAliases": [
+  "15-112",
+  "CMU 15-112",
+  "15112"
+ ],
+ "hnMatch": "\\b15-?112\\b|cmu 112",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Public pages link no YouTube lecture videos; one Fall 2025 lecture is on Panopto only."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w01"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw1",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw1.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab1",
+     "url": "https://www.cs.cmu.edu/~112/notes/Lab1.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w02"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw2",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw2.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w03"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw3",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw3.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab3",
+     "url": "https://www.cs.cmu.edu/~112/notes/Lab3.html"
+    },
+    {
+     "type": "event",
+     "title": "Labor Day: no class (Mon)"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w04"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw4",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw4.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w05"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw5",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw5.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab5",
+     "url": "https://www.cs.cmu.edu/~112/notes/Lab5.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w06"
+    },
+    {
+     "type": "event",
+     "title": "Midterm1 (Thu)"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w07"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw7",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw7.html"
+    }
+   ]
+  },
+  {
+   "title": "Fall Break · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w08"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw8",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw8.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab8",
+     "url": "https://www.cs.cmu.edu/~112/notes/Lab8.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w09"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw9",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw9.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w10"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw10",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw10.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab10",
+     "url": "https://www.cs.cmu.edu/~112/notes/Lab10.html"
+    },
+    {
+     "type": "event",
+     "title": "Democracy Day: Tue lecture replaced by required video"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w11"
+    },
+    {
+     "type": "assignment",
+     "title": "Hw11",
+     "url": "https://www.cs.cmu.edu/~112/notes/Hw11.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w12"
+    },
+    {
+     "type": "event",
+     "title": "Midterm2 (Thu)"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w13"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w14"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "w01": {
+   "num": 1,
+   "title": "Week 1: Basic Constructs",
+   "date": "2026-08-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week1.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w02": {
+   "num": 2,
+   "title": "Week 2: Loops",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week2.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w03": {
+   "num": 3,
+   "title": "Week 3: Strings",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week3.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w04": {
+   "num": 4,
+   "title": "Week 4: 1d Lists + Tuples",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week4.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w05": {
+   "num": 5,
+   "title": "Week 5: 2d Lists",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week5.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w06": {
+   "num": 6,
+   "title": "Week 6: Midterm1",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week6.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w07": {
+   "num": 7,
+   "title": "Week 7: Mini-Project",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week7.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w08": {
+   "num": 8,
+   "title": "Week 8: Sets + Dicts + Efficiency",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week8.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w09": {
+   "num": 9,
+   "title": "Week 9: OOP",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week9.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w10": {
+   "num": 10,
+   "title": "Week 10: Recursion",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week10.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w11": {
+   "num": 11,
+   "title": "Week 11: Advanced OOP + Recursion",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week11.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w12": {
+   "num": 12,
+   "title": "Week 12: Midterm2",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://www.cs.cmu.edu/~112/notes/Week12.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w13": {
+   "num": 13,
+   "title": "Week 13: Project + Thanks-giving",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w14": {
+   "num": 14,
+   "title": "Week 14: Project + Advanced Topics",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Hw1",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw1.html",
+   "assigned": "2026-08-24",
+   "due": "2026-08-29"
+  },
+  {
+   "title": "Lab1",
+   "url": "https://www.cs.cmu.edu/~112/notes/Lab1.html",
+   "assigned": "2026-08-24",
+   "due": null
+  },
+  {
+   "title": "Hw2",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw2.html",
+   "assigned": "2026-08-31",
+   "due": "2026-09-05"
+  },
+  {
+   "title": "Hw3",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw3.html",
+   "assigned": "2026-09-07",
+   "due": "2026-09-12"
+  },
+  {
+   "title": "Lab3",
+   "url": "https://www.cs.cmu.edu/~112/notes/Lab3.html",
+   "assigned": "2026-09-07",
+   "due": null
+  },
+  {
+   "title": "Hw4",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw4.html",
+   "assigned": "2026-09-14",
+   "due": "2026-09-20"
+  },
+  {
+   "title": "Hw5",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw5.html",
+   "assigned": "2026-09-21",
+   "due": "2026-09-26"
+  },
+  {
+   "title": "Lab5",
+   "url": "https://www.cs.cmu.edu/~112/notes/Lab5.html",
+   "assigned": "2026-09-21",
+   "due": null
+  },
+  {
+   "title": "Hw7",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw7.html",
+   "assigned": "2026-10-05",
+   "due": "2026-10-10"
+  },
+  {
+   "title": "Hw8",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw8.html",
+   "assigned": "2026-10-19",
+   "due": "2026-10-24"
+  },
+  {
+   "title": "Lab8",
+   "url": "https://www.cs.cmu.edu/~112/notes/Lab8.html",
+   "assigned": "2026-10-19",
+   "due": null
+  },
+  {
+   "title": "Hw9",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw9.html",
+   "assigned": "2026-10-26",
+   "due": "2026-10-31"
+  },
+  {
+   "title": "Hw10",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw10.html",
+   "assigned": "2026-11-02",
+   "due": "2026-11-07"
+  },
+  {
+   "title": "Lab10",
+   "url": "https://www.cs.cmu.edu/~112/notes/Lab10.html",
+   "assigned": "2026-11-02",
+   "due": null
+  },
+  {
+   "title": "Hw11",
+   "url": "https://www.cs.cmu.edu/~112/notes/Hw11.html",
+   "assigned": "2026-11-09",
+   "due": "2026-11-14"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#B9770E",
+ "stats": {
+  "lectures": 14,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 15
+ }
+}

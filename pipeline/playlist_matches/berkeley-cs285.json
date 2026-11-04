@@ -1,0 +1,180 @@
+{
+ "course": "berkeley-cs285",
+ "mode": "replace",
+ "note": "Spring 2026 has no public videos. Videos come from the lecture playlist linked by the Fall 2023 site; most lectures are recorded in several parts.",
+ "sources": [
+  {
+   "playlist": "PL_iWQOsE6TfVYGEGiAOMaOzzv41Jfm_Ps",
+   "term": "Fall 2023",
+   "lectures": {
+    "l01": [
+     1,
+     2,
+     3
+    ],
+    "l02": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "l04": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "l05": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "l06": [
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "l07": [
+     26,
+     27,
+     28,
+     29
+    ],
+    "l08": [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "l09": [
+     36,
+     37,
+     38,
+     39
+    ],
+    "l11": [
+     73,
+     74,
+     75,
+     76
+    ],
+    "l13": [
+     77,
+     78,
+     79,
+     80,
+     81
+    ],
+    "l14": [
+     88,
+     89,
+     90
+    ],
+    "l15": [
+     45,
+     46,
+     47,
+     48,
+     49
+    ],
+    "l16": [
+     50,
+     51,
+     52,
+     53
+    ],
+    "l17": [
+     64,
+     65,
+     66
+    ],
+    "l18": [
+     67,
+     68,
+     69,
+     70
+    ],
+    "l19": [
+     54,
+     55,
+     56,
+     57,
+     58,
+     59
+    ],
+    "l20": [
+     71,
+     72
+    ],
+    "l23": [
+     60,
+     61,
+     62,
+     63
+    ],
+    "l24": [
+     91,
+     92,
+     93,
+     94,
+     95
+    ],
+    "l25": [
+     96,
+     97
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      40,
+      41,
+      42,
+      43,
+      44
+     ],
+     "title": "Lecture 10: Optimal Control and Planning"
+    },
+    {
+     "positions": [
+      82,
+      83,
+      84,
+      85
+     ],
+     "title": "Lecture 20: Inverse Reinforcement Learning"
+    },
+    {
+     "positions": [
+      86
+     ]
+    },
+    {
+     "positions": [
+      87
+     ]
+    },
+    {
+     "positions": [
+      98
+     ]
+    },
+    {
+     "positions": [
+      99
+     ]
+    }
+   ]
+  }
+ ]
+}

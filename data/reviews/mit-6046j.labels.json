@@ -1,0 +1,329 @@
+{
+ "course": "mit-6046j",
+ "labels": [
+  {
+   "id": "42683553",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28823285",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28822922",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26789729",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24088078",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "lectures useful for teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "taught an algorithms course",
+   "quote": "Erik's 6.006 and 6.046 lectures were one of my main sources for lesson plans and other inspiration."
+  },
+  {
+   "id": "20978387",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "TA never implemented algorithm"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Better than the Fall 2015 6.046J where the TA admits he's never implemented the tree algorithm he's teaching in code."
+  },
+  {
+   "id": "12877142",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12875240",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "suitable without CS training"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.006 and 6.046 are much more suitable if you aren't formally trained in computer science."
+  },
+  {
+   "id": "12704159",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Demaine is a wonderful teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine is a wonderful teacher, I always enjoy refreshing algorithms with his 6.046J lectures"
+  },
+  {
+   "id": "11638102",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9879213",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth working through"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "OCW Courses:\n    6.172 (High performance engineering)\n    6.046 (Algorithms)"
+  },
+  {
+   "id": "9775920",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5536135",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good interview preparation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the MIT classes",
+   "quote": "Take some version of those classes (maybe OCW, edX, or Coursera) and you will be good to go"
+  },
+  {
+   "id": "4456714",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fun take-home test"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It was a lot of fun"
+  },
+  {
+   "id": "3748280",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3340763",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2730929",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2700436",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "3. 6.046J - Introduction to Algorithms"
+  },
+  {
+   "id": "2439603",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2414999",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1751259",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1290452",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "784743",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "667101",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603203",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603154",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602730",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great class",
+    "teaches fundamentals in depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.046 (Intro to Algorithms) were also great classes."
+  },
+  {
+   "id": "445452",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "297321",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for getting started"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd recommend MIT 6.046J (Introduction to Algorithms)"
+  },
+  {
+   "id": "184324",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "full materials online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "That way you get book, study plan, lectures, lecture notes, problem sets and exam questions."
+  }
+ ],
+ "notes": "Course-number-only matches; 6.046 as the old Introduction to Algorithms (Leiserson) counted as this course. Comments about 6.006, 6.854 or 6.00 labeled other unless they judge 6.046."
+}

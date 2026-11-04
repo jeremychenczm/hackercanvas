@@ -1,0 +1,611 @@
+{
+ "id": "cmu-15442",
+ "code": "15-442/642",
+ "name": "Machine Learning Systems",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "ML Systems",
+ "term": "Spring 2026",
+ "termStart": "2026-01-12",
+ "firstOffered": "Spring 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Tianqi Chen",
+  "Zhihao Jia"
+ ],
+ "language": "Python, C++, CUDA",
+ "prerequisites": "15-213; 21-240 or 21-241; 21-127 or 15-151",
+ "formerly": null,
+ "officialUrl": "https://mlsyscourse.org/",
+ "sourceUrl": "https://mlsyscourse.org/schedule",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers the design of modern machine learning systems: frameworks and automatic differentiation, GPU programming, parallel training, memory optimization, ML compilers, and LLM training and serving. Students complete three labs and a team course project.",
+ "hnAliases": [
+  "15-442",
+  "15-642",
+  "mlsyscourse",
+  "CMU ML Systems",
+  "CMU 15-442 MLSys"
+ ],
+ "hnMatch": "\b15-?[46]42\b|mlsyscourse",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos are linked."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "MLK Jr Day: no class"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1",
+     "url": "https://mlsyscourse.org/schedule"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Lab 1 due"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2",
+     "url": "https://mlsyscourse.org/schedule"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring Break: no class"
+    },
+    {
+     "type": "event",
+     "title": "Spring Break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3",
+     "url": "https://mlsyscourse.org/schedule"
+    },
+    {
+     "type": "event",
+     "title": "Lab 2 due"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "No class"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Lab 3 due"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Apr 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Poster Presentations (Apr 30)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Why ML Systems?",
+   "date": "2026-01-12",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/01-course-introduction.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Introduction to Machine Learning Systems",
+   "date": "2026-01-14",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/02-introduction-to-MLSys.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Intro to deep learning and programming abstraction",
+   "date": "2026-01-21",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/03-deep-learning-programming-abstraction.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Automatic Differentiation",
+   "date": "2026-01-26",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/04-automatic-differentiation.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Optimizing Linear Algbera",
+   "date": "2026-01-28",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/05-hardware-acceleration.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "GPU Architecture and CUDA Programming (1)",
+   "date": "2026-02-02",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/06-CUDA-programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "GPU Architecture and CUDA Programming (2)",
+   "date": "2026-02-04",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/06-CUDA-programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Case study: Transformer, Attention, Optimizations",
+   "date": "2026-02-09",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/07-transformers-attention.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "ML Parallelization (Data Parallelism and Zero Redundancy)",
+   "date": "2026-02-11",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/08-ML-parallelization-part1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "ML Parallelization (Model and Pipeline Parallelism)",
+   "date": "2026-02-16",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/09-ML-parallelization-part2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Memory Optimizations: Tensor Rematerialization and Offload",
+   "date": "2026-02-18",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/11-memory-optimization.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "ML Compiler - Data Layouts",
+   "date": "2026-02-23",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/data_layout/",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "ML Compiler -- GEMM on Modern GPUs",
+   "date": "2026-02-25",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/modern-gpu-gemm/",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "LLM Serving (Continuous Batching, PagedAttention, RadixAttention)",
+   "date": "2026-03-09",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/14-LLM-serving-part1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Blackwell GPU and TIRx",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/tirx-gemm/",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "LLM Serving (Speculative Decoding)",
+   "date": "2026-03-16",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/15-LLM-serving-part2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "LLMs: Training (PEFT)",
+   "date": "2026-03-18",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/16-LLM-finetuning.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "LLMs: Mixture of Experts",
+   "date": "2026-03-25",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/16-mixture-of-experts.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Advanced topics: ML Compilation",
+   "date": "2026-03-30",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/advanced-topic-mlc.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Advanced topics: ML Superoptimization",
+   "date": "2026-04-06",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/18-kernel-superoptimization.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Advanced topics: Mega-Kernel",
+   "date": "2026-04-08",
+   "lecturer": "Zhihao Jia",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mlsyscourse.org/slides/19-mega-kernel.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Guest Lecture: Google TPU",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Guest Lecture: LLM Agents",
+   "date": "2026-04-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1",
+   "url": "https://mlsyscourse.org/schedule",
+   "assigned": "2026-01-26",
+   "due": "2026-02-11"
+  },
+  {
+   "title": "Lab 2",
+   "url": "https://mlsyscourse.org/schedule",
+   "assigned": "2026-02-16",
+   "due": "2026-03-11"
+  },
+  {
+   "title": "Lab 3",
+   "url": "https://mlsyscourse.org/schedule",
+   "assigned": "2026-03-11",
+   "due": "2026-04-08"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#2E4053",
+ "stats": {
+  "lectures": 23,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 21,
+  "assignments": 3
+ }
+}

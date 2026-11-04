@@ -1,0 +1,779 @@
+{
+ "id": "cuboulder-csci700005",
+ "code": "CSCI 7000-05",
+ "name": "Building AI Agents",
+ "school": "University of Colorado Boulder",
+ "schoolShort": "CU Boulder",
+ "topic": "AI Agents",
+ "term": "Spring 2026",
+ "termStart": "2026-01-12",
+ "firstOffered": "Spring 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Danny Dig"
+ ],
+ "language": null,
+ "prerequisites": "Undergraduate software engineering, programming languages, systems and ML/AI",
+ "formerly": null,
+ "officialUrl": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/index.html",
+ "sourceUrl": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/index.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate seminar on building software systems from LLM-powered agents. Students read and present papers on agent surveys, tool use, multi-agent frameworks and agents for software engineering such as refactoring, and complete a team research or prototype project.",
+ "hnAliases": [
+  "CSCI 7000 Building AI Agents",
+  "CU Boulder AI agents course",
+  "Danny Dig agents course"
+ ],
+ "hnMatch": "csci[ -]?7000|danny dig",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos; the only YouTube link on the page is an unrelated MLK speech."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "MLK Day: no class"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Pitch Project Idea",
+     "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/projectProposal.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Milestone 1",
+     "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Milestone 2",
+     "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone2.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring Break: no class"
+    },
+    {
+     "type": "event",
+     "title": "Spring Break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Milestone 3",
+     "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone3.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Milestone 4",
+     "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone4.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "assignment",
+     "title": "Submit final project",
+     "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/finalProject.html"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Introduction",
+   "date": "2026-01-12",
+   "lecturer": "Danny Dig",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/CSCI_7000_005_W1L1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Read an Engineering Research paper",
+     "url": "http://cseweb.ucsd.edu/~wgg/CSE210/howtoread.html",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Survey of LLM-based Agents",
+   "date": "2026-01-14",
+   "lecturer": "Danny Dig",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/W1_L2_SurveyOfAgents.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A survey on large language model based autonomous agents",
+     "url": "https://link.springer.com/article/10.1007/s11704-024-40231-1?fromPaywallRec=true"
+    },
+    {
+     "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+     "url": "https://arxiv.org/pdf/2409.02977"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Agentic Software Engineering roadmap",
+   "date": "2026-01-21",
+   "lecturer": "Danny Dig",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/W2_L2_Roadmap.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Agentic Software Engineering: Foundational Pillars and a Research Roadmap",
+     "url": "https://arxiv.org/pdf/2509.06216"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Multi-Agent Coordinated Rename Refactoring / RefactorBench: Evaluating Stateful Reasoning in Language Agents through code.",
+   "date": "2026-01-26",
+   "lecturer": "Abhiram, Raihan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Multi-Agent Coordinated Rename Refactoring",
+     "url": "https://arxiv.org/abs/2601.00482"
+    },
+    {
+     "title": "RefactorBench: Evaluating Stateful Reasoning in Language Agents through code.",
+     "url": "https://openreview.net/pdf?id=NiNIthntx7"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Together We Are Better: LLM, IDE and Semantic Embedding to Assist Move Method Refactoring",
+   "date": "2026-01-28",
+   "lecturer": "Danny Dig",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/pdfs/W3_L2_MM-Mantra.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Together We Are Better: LLM, IDE and Semantic Embedding to Assist Move Method Refactoring",
+     "url": "https://danny.cs.colorado.edu/papers/ICSME25_MM-Assist.pdf"
+    },
+    {
+     "title": "MANTRA: Enhancing Automated Method-Level Refactoring with Contextual RAG and Multi-Agent LLM Collaboration",
+     "url": "https://arxiv.org/abs/2503.14340"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Project Bazaar",
+   "date": "2026-02-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Project Bazaar",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models / Benchmarking Web API Integration Code Generation",
+   "date": "2026-02-11",
+   "lecturer": "Manodnya, Ishika",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+     "title": "Benchmarking Web API Integration Code Generation",
+     "url": "https://arxiv.org/pdf/2509.20172v4"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+   "date": "2026-02-18",
+   "lecturer": "Dima, Manikandan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+     "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+     "url": "https://arxiv.org/pdf/2302.04761"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Gorilla: Large Language Model Connected with Massive APIs / PAL: Program-aided Language Models",
+   "date": "2026-02-23",
+   "lecturer": "Kevin, Rayaan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Gorilla: Large Language Model Connected with Massive APIs",
+     "url": "https://arxiv.org/pdf/2305.15334"
+    },
+    {
+     "title": "PAL: Program-aided Language Models",
+     "url": "https://arxiv.org/pdf/2211.10435"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+   "date": "2026-02-25",
+   "lecturer": "Sudhanva, Ved",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+     "url": "https://arxiv.org/pdf/2405.15793"
+    },
+    {
+     "title": "AutoCodeRover: Autonomous Program Improvement",
+     "url": "https://arxiv.org/pdf/2404.05427"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+   "date": "2026-03-02",
+   "lecturer": "Rutuja, Richard",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+     "url": "https://arxiv.org/pdf/2308.08155"
+    },
+    {
+     "title": "METAGPT: Meta Programming for a Multi-Agent Collaborative Framework",
+     "url": "https://arxiv.org/pdf/2308.00352"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+   "date": "2026-03-04",
+   "lecturer": "Soham, Jayanth",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+     "url": "https://openreview.net/pdf?id=zj7YuTE4t8"
+    },
+    {
+     "title": "Demystifying LLM-Based Software Engineering Agents",
+     "url": "https://dl.acm.org/doi/epdf/10.1145/3715754"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "LangGraph tutorial and OpenHands",
+   "date": "2026-03-09",
+   "lecturer": "Abhiram, Students",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+     "url": "https://arxiv.org/pdf/2407.16741"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "RefAgent: A Multi-agent LLM-based Framework for Automatic Software Refactoring",
+   "date": "2026-03-23",
+   "lecturer": "Raihan, Soham",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "RefAgent: A Multi-agent LLM-based Framework for Automatic Software Refactoring",
+     "url": "https://arxiv.org/pdf/2511.03153"
+    },
+    {
+     "title": "SoK: Agentic Skills — Beyond Tool Use in LLM Agents",
+     "url": "https://arxiv.org/pdf/2602.20867"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "AppAgent: Multimodal Agents as Smartphone Users / Decoding the Configuration of AI Coding Agents: Insights from Claude Code Projects",
+   "date": "2026-03-25",
+   "lecturer": "Dima, Ishika",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AppAgent: Multimodal Agents as Smartphone Users",
+     "url": "https://arxiv.org/pdf/2312.13771"
+    },
+    {
+     "title": "Decoding the Configuration of AI Coding Agents: Insights from Claude Code Projects",
+     "url": "https://arxiv.org/pdf/2511.09268"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+   "date": "2026-04-01",
+   "lecturer": "Manikandan, Rayaan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+     "url": "https://arxiv.org/abs/2602.02474"
+    },
+    {
+     "title": "More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents",
+     "url": "https://arxiv.org/pdf/2510.16786"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "MetaClaw: Just Talk -- An Agent That Meta-Learns and Evolves in the Wild",
+   "date": "2026-04-06",
+   "lecturer": "Sudhanva, Ved",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "MetaClaw: Just Talk -- An Agent That Meta-Learns and Evolves in the Wild",
+     "url": "https://arxiv.org/pdf/2603.17187"
+    },
+    {
+     "title": "A Causal Perspective on Measuring, Explaining and Mitigating Smells in LLM-Generated Code",
+     "url": "https://arxiv.org/abs/2511.15817"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "SafePro: Evaluating the Safety of Professional-Level AI Agents",
+   "date": "2026-04-08",
+   "lecturer": "Manodnya, Kevin",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "SafePro: Evaluating the Safety of Professional-Level AI Agents",
+     "url": "https://arxiv.org/pdf/2601.06663"
+    },
+    {
+     "title": "ToolDreamer: Instilling LLM Reasoning Into Tool Retrievers",
+     "url": "https://arxiv.org/pdf/2510.19791v2"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Swiss Cheese Model for AI Safety: A Taxonomy and Reference Architecture for Multi-Layered Guardrails of Foundation Model Based Agents",
+   "date": "2026-04-13",
+   "lecturer": "Rutuja, Richard",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Swiss Cheese Model for AI Safety: A Taxonomy and Reference Architecture for Multi-Layered Guardrails of Foundation Model Based Agents",
+     "url": "https://arxiv.org/abs/2408.02205"
+    },
+    {
+     "title": "From Tool Orchestration to Code Execution: A Study of MCP Design Choices",
+     "url": "https://arxiv.org/abs/2602.15945"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Industry talk: building AI agents (Ameya Ketkar, Uber)",
+   "date": "2026-04-15",
+   "lecturer": "Ameya Ketkar (Uber), Jayanth",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Intelligent Site Reliability Engineering: A Multi-agent LLM Framework for Automated Incident Analysis and Root Cause Determination",
+     "url": "https://www.researchgate.net/publication/399119176_Intelligent_Site_Reliability_Engineering_A_Multi-agent_LLM_Framework_for_Automated_Incident_Analysis_and_Root_Cause_Determination"
+    }
+   ],
+   "links": [
+    {
+     "title": "Ameya Ketkar (speaker)",
+     "url": "https://www.linkedin.com/in/ameya-ketkar/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Class summary and insights overview",
+   "date": "2026-04-20",
+   "lecturer": "Danny Dig",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Project Clinic",
+   "date": "2026-04-24",
+   "lecturer": "Danny Dig",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Pitch Project Idea",
+   "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/projectProposal.html",
+   "assigned": "2026-02-02",
+   "due": null
+  },
+  {
+   "title": "Milestone 1",
+   "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone1.html",
+   "assigned": "2026-02-16",
+   "due": null
+  },
+  {
+   "title": "Milestone 2",
+   "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone2.html",
+   "assigned": "2026-03-11",
+   "due": null
+  },
+  {
+   "title": "Milestone 3",
+   "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone3.html",
+   "assigned": "2026-03-30",
+   "due": null
+  },
+  {
+   "title": "Milestone 4",
+   "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/milestone4.html",
+   "assigned": "2026-04-22",
+   "due": null
+  },
+  {
+   "title": "Submit final project",
+   "url": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/finalProject.html",
+   "assigned": "2026-04-26",
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#0E6655",
+ "stats": {
+  "lectures": 23,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 4,
+  "assignments": 6
+ }
+}

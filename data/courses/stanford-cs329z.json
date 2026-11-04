@@ -1,0 +1,283 @@
+{
+ "id": "stanford-cs329z",
+ "code": "CS329Z",
+ "name": "Engineering AI Agents",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "AI Agents",
+ "term": "Fall 2026",
+ "termStart": "2026-09-01",
+ "firstOffered": "Fall 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 9,
+ "instructors": [],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs329z/",
+ "sourceUrl": "https://web.stanford.edu/class/cs329z/slides/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A Stanford course on engineering AI agents. The public site is only a file directory, so lecture titles are not listed; it exposes numbered lecture slide decks, a homework data set and a paper-video assignment sheet.",
+ "hnAliases": [
+  "CS329Z",
+  "Stanford CS329Z",
+  "Engineering AI Agents"
+ ],
+ "hnMatch": "\bcs-?329z\b|engineering ai agents",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public videos."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1 data (emails.jsonl.gz)",
+     "url": "https://web.stanford.edu/class/cs329z/hw1/emails.jsonl.gz"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Paper video assignment",
+     "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Lecture 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Lecture 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture02.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Lecture 3",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Lecture 4",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Lecture 5",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture05.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Lecture 6",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture06.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Lecture 7",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture07.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Lecture 8",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture08.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Lecture 9",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture09.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Lecture 10",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Lecture 11",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 1 data (emails.jsonl.gz)",
+   "url": "https://web.stanford.edu/class/cs329z/hw1/emails.jsonl.gz",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Paper video assignment",
+   "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 11,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 11,
+  "assignments": 2
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "id": "stanford-cs140e",
+ "code": "CS 140E",
+ "name": "Embedded Operating Systems",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Systems & OS",
+ "term": "Winter 2026",
+ "termStart": "2026-01-01",
+ "firstOffered": "2018",
+ "firstOfferedYear": 2018,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Dawson Engler"
+ ],
+ "language": "C",
+ "prerequisites": "Systems programming skill or lots of time; no hardware or OS background required",
+ "formerly": null,
+ "officialUrl": "https://cs140e.stanford.edu/",
+ "sourceUrl": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/README.md",
+ "license": "MIT license (stated on the course repository).",
+ "summary": "A lab-based introductory OS course with no lectures: students write all low-level code for a Raspberry Pi, from GPIO, bootloader and UART drivers through interrupts, threads and virtual memory. Labs build on each other and lean on primary sources such as the Broadcom and ARMv6 manuals.",
+ "hnAliases": [
+  "CS140E",
+  "cs140e",
+  "Stanford CS140E"
+ ],
+ "hnMatch": "\\bcs ?140e\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The course has no lectures and no public recordings; the schedule is a sequence of labs (Winter 2026 repository)."
+ },
+ "modules": [
+  {
+   "title": "Non-Pi hacking",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Going down to metal (part I)",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Execution: threads, interrupts, exceptions (part I)",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Going down to metal (part II)",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Execution: interrupts, exceptions, processes (part II)",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Virtual memory I",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Lab 0: Intro (non-lab lecture) and machine code examples",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/0-intro",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Lab 1: Trusting Trust",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/1-trusting-trust",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Lab 2: GPIO",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/2-gpio",
+   "readings": [],
+   "links": [
+    {
+     "title": "Pi setup (hardware handout)",
+     "url": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/0-pi-setup/README.md",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Lab 3: Cross-check",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/3-cross-check",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Lab 4: Interrupts",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/4-interrupts",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Lab 5: Threads",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/5-threads",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Lab 6: Bootloader",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/6-bootloader",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Lab 7: UART",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/7-uart",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Lab 8: Device Interrupts",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/8-device-int",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Lab 9: Mailbox",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/9-mailbox",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Lab 10: Interleave Checker",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/10-interleave-checker",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Lab 11: Debug Hardware",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/11-debug-hw",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Lab 12: Preemptive Threads",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/12-preemptive",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Lab 13: Pinned Virtual Memory",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://github.com/dddrrreee/cs140e-26win/blob/main/labs/13-pinned-vm",
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 14,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 0
+ }
+}

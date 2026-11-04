@@ -1,0 +1,1785 @@
+{
+ "id": "berkeley-data8",
+ "code": "Data 8",
+ "name": "The Foundations of Data Science",
+ "school": "University of California, Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "Data Science",
+ "term": "Fall 2026",
+ "termStart": "2026-08-26",
+ "firstOffered": "Fall 2015",
+ "firstOfferedYear": 2015,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Lisa Yan",
+  "Ani Adhikari",
+  "John DeNero"
+ ],
+ "language": "Python",
+ "prerequisites": "None",
+ "formerly": null,
+ "officialUrl": "https://data8.org/fa26/",
+ "sourceUrl": "https://data8.org/fa26/",
+ "license": "Course materials are open educational resources; the textbook is CC BY-NC-ND 4.0. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introductory data science combining programming, statistics and real-world data. Students learn Python tables, visualization, simulation, hypothesis testing, confidence intervals, regression and classification through weekly labs, homeworks and three projects, using a free online textbook.",
+ "hnAliases": [
+  "Data 8",
+  "Data8",
+  "Berkeley Data 8",
+  "Computational and Inferential Thinking"
+ ],
+ "hnMatch": "\\bdata ?8\\b|inferentialthinking|berkeley data 8",
+ "video": {
+  "status": "older",
+  "term": "Spring 2023",
+  "playlist": null,
+  "note": "Fall 2026 lectures are not posted on YouTube; videos are from Spring 2023, with Case Study: Health from Summer 2024."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Lab 1",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab01%2Flab01.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 1: By the Numbers"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Causality and Expressions",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw01%2Fhw01.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab02%2Flab02.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 2: Intro to Tables & Causation"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: Arrays and Tables",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw02%2Fhw02.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Academic Holiday"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab03%2Flab03.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 3: Visualizations, Data Types, Extending Tables"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: Table Manipulation and Visualization",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw03%2Fhw03.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab04%2Flab04.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 4: Histograms, Functions and Midterm 1 Review"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: Functions, Tables, and Groups",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw04%2Fhw04.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm 1, 8-10pm (Sep 21)"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1: World Population and Poverty",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fproject%2Fproject1%2Fproject1.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 5: Table Methods, Conditionals & Iteration"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab05%2Flab05.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 6: Chance & Models"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5: Chance, Empirical Probability Distribution",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw05%2Fhw05.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 6",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab06%2Flab06.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 7: Hypothesis and A/B Testing"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 6: Assessing Models and Testing Hypotheses",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw06%2Fhw06.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 7",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab07%2Flab07.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 8: The Bootstap and Confidence Intervals"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 7: Confidence Intervals",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw07%2Fhw07.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Homework 8: Sample Sizes and Confidence Intervals",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw08%2Fhw08.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 8",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab08%2Flab08.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 9: The Central Limit Theorem and Midterm 2 Review"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2, 8-10pm (Nov 4)"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 10: Midterm 2 Review"
+    },
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2",
+     "url": "https://data8.org/fa26/"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "event",
+     "title": "Academic Holiday"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 11: Correlation & Regression"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 9: Linear Regression",
+     "url": "https://data8.org/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 9",
+     "url": "https://data8.org/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 12: Residuals"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 10: Regression Inference",
+     "url": "https://data8.org/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3",
+     "url": "https://data8.org/fa26/"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "event",
+     "title": "Non-Instructional Day"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 13: Intervals for Predictions & kNN Classification"
+    },
+    {
+     "type": "event",
+     "title": "Academic Holiday"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Homework 11: Classification",
+     "url": "https://data8.org/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 10",
+     "url": "https://data8.org/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l37"
+    },
+    {
+     "type": "event",
+     "title": "Discussion 14: Bayes"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 12: Extra Credit",
+     "url": "https://data8.org/fa26/"
+    },
+    {
+     "type": "lecture",
+     "id": "l38"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "RRR Week"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Finals Week"
+    },
+    {
+     "type": "event",
+     "title": "Final Exam (Dec 15)"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2023",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2024",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r07"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-08-26",
+   "lecturer": "Lisa Yan",
+   "youtube": "kkC8qQEiaE0",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1EuHvq5udrxHUFR9mK3otXvMiCHMDzzrZP8C_VT7RT4M/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 1.1",
+     "url": "https://inferentialthinking.com/chapters/01/1/intro/index.html"
+    },
+    {
+     "title": "Textbook 1.2",
+     "url": "https://inferentialthinking.com/chapters/01/2/why-data-science/index.html"
+    },
+    {
+     "title": "Textbook 1.3",
+     "url": "https://inferentialthinking.com/chapters/01/3/plotting-the-classics/index.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flec%2Flec01%2Flec01.ipynb",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Cause and Effect",
+   "date": "2026-08-28",
+   "lecturer": "Ani Adhikari",
+   "youtube": "z72DoVmy3CM",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1pkslKrdsnkO5SmAY4mO-k5jYb8WZHqGHIPSA7sxmC8E/edit?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 2",
+     "url": "https://inferentialthinking.com/chapters/02/causality-and-experiments.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Python",
+   "date": "2026-08-31",
+   "lecturer": "Lisa Yan",
+   "youtube": "cDYG88h4f1c",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1r-2kzyyNXHROeK6Wldgei8cr1ZkwTeM1-MMsHqkrhbA/edit?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 3",
+     "url": "https://inferentialthinking.com/chapters/03/programming-in-python.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec03/lec03.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Data Types",
+   "date": "2026-09-02",
+   "lecturer": "Lisa Yan",
+   "youtube": "Mk5sFLu7G4o",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1hwalqUbeRblYuxI6xmuYe6s7nxgiAwieEbIWDLzesK4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 4",
+     "url": "https://inferentialthinking.com/chapters/04/Data_Types.html"
+    },
+    {
+     "title": "Textbook 5",
+     "url": "https://inferentialthinking.com/chapters/05/Sequences.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec04/lec04.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Tables",
+   "date": "2026-09-04",
+   "lecturer": "Lisa Yan",
+   "youtube": "YMhrI1-vEw0",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/15Hb88CieuZaKMa0CuCzieBrKbcAbaLsxaA5Qw2-lyos/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 6.1",
+     "url": "https://inferentialthinking.com/chapters/06/1/Sorting_Rows.html"
+    },
+    {
+     "title": "Textbook 6.2",
+     "url": "https://inferentialthinking.com/chapters/06/2/Selecting_Rows.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec05/lec05.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Case Study: Census",
+   "date": "2026-09-09",
+   "lecturer": "Lisa Yan",
+   "youtube": "GGhxFWd4mWc",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1esqS_0AHv1alY7yFL-KUytb0K3ANr48EJXqSO0NCj6o/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 6.3",
+     "url": "https://inferentialthinking.com/chapters/06/3/Example_Population_Trends.html"
+    },
+    {
+     "title": "Textbook 6.4",
+     "url": "https://inferentialthinking.com/chapters/06/4/Example_Sex_Ratios.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec06/lec06.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Data Visualizations",
+   "date": "2026-09-11",
+   "lecturer": "Lisa Yan",
+   "youtube": "o2WNBFB1Sv8",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1ZFXi9vpbZwFhCepBJp-5Xr8JtVCtQfQM5WD0FqWchiU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 7",
+     "url": "https://inferentialthinking.com/chapters/07/Visualization.html"
+    },
+    {
+     "title": "Textbook 7.1",
+     "url": "https://inferentialthinking.com/chapters/07/1/Visualizing_Categorical_Distributions.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec07/lec07.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Histograms",
+   "date": "2026-09-14",
+   "lecturer": "Lisa Yan",
+   "youtube": "7eWXrrSJfrU",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1Dpbkk9cdlZ25vd8GpuEqabKqodMhq5-hbSvLyrGU1As/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 7.2",
+     "url": "https://inferentialthinking.com/chapters/07/2/Visualizing_Numerical_Distributions.html"
+    },
+    {
+     "title": "Textbook 7.3",
+     "url": "https://inferentialthinking.com/chapters/07/3/Overlaid_Graphs.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec08/lec08.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Functions",
+   "date": "2026-09-16",
+   "lecturer": "Lisa Yan",
+   "youtube": "2-1JdRgg3k4",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1IFsdnxVjSSxAfdkrAwsrWz59C8c1zLxLNNfNtIS4AhQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 8",
+     "url": "https://inferentialthinking.com/chapters/08/Functions_and_Tables.html"
+    },
+    {
+     "title": "Textbook 8.1",
+     "url": "https://inferentialthinking.com/chapters/08/1/Applying_a_Function_to_a_Column.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec09/lec09.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Midterm 1 Review",
+   "date": "2026-09-18",
+   "lecturer": "Lisa Yan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/10JPQdJyV_f1IAAwolYrSvp4VJmCsWyN87JVIJ0q0OHk/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec10/lec10.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Groups",
+   "date": "2026-09-23",
+   "lecturer": "Lisa Yan",
+   "youtube": "Oo8RIDieK90",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/11nImgsOYrouieeSPMA1_S6xRunEXM__GlYcHfzZ18dg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 8.2",
+     "url": "https://inferentialthinking.com/chapters/08/2/Classifying_by_One_Variable.html"
+    },
+    {
+     "title": "Textbook 8.3",
+     "url": "https://inferentialthinking.com/chapters/08/3/Cross-Classifying_by_More_than_One_Variable.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec11/lec11.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Pivots and Joins",
+   "date": "2026-09-25",
+   "lecturer": "Lisa Yan",
+   "youtube": "2IiBxmOlq8E",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1RB2070nAz-89Yo-0uzOfN2m9KXdG384TgVysIcFLNq8/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 8.4",
+     "url": "https://inferentialthinking.com/chapters/08/4/Joining_Tables_by_Columns.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec12/lec12.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Conditionals and Iteration",
+   "date": "2026-09-28",
+   "lecturer": "John DeNero",
+   "youtube": "Xmks8ypAIcY",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1Xnyszmx2_cQMVr1nHMgDbNQ6DfaARNyr4f4fqZfhtTc/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 9",
+     "url": "https://inferentialthinking.com/chapters/09/Randomness.html"
+    },
+    {
+     "title": "Textbook 9.1",
+     "url": "https://inferentialthinking.com/chapters/09/1/Conditional_Statements.html"
+    },
+    {
+     "title": "Textbook 9.2",
+     "url": "https://inferentialthinking.com/chapters/09/2/Iteration.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec13/lec13.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Chance",
+   "date": "2026-09-30",
+   "lecturer": "Lisa Yan",
+   "youtube": "IE-jhx4nea4",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1-UwVxr74LCgOf_2m97Me8Ejb5GUOCkdvXpy6ca-fvEE/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 9.2",
+     "url": "https://inferentialthinking.com/chapters/09/2/Iteration.html"
+    },
+    {
+     "title": "Textbook 9.3",
+     "url": "https://inferentialthinking.com/chapters/09/3/Simulation.html"
+    },
+    {
+     "title": "Textbook 9.4",
+     "url": "https://inferentialthinking.com/chapters/09/4/Monty_Hall_Problem.html"
+    },
+    {
+     "title": "Textbook 9.5",
+     "url": "https://inferentialthinking.com/chapters/09/5/Finding_Probabilities.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec14/lec14.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Sampling",
+   "date": "2026-10-02",
+   "lecturer": "Lisa Yan",
+   "youtube": "hAhGnR1DkFE",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1uBZYkSSxak7cD8bJq1wmg9Aie8iAhhcHh3nJJlpc6ws/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 10",
+     "url": "https://inferentialthinking.com/chapters/10/Sampling_and_Empirical_Distributions.html"
+    },
+    {
+     "title": "Textbook 10.1",
+     "url": "https://inferentialthinking.com/chapters/10/1/Empirical_Distributions.html"
+    },
+    {
+     "title": "Textbook 10.2",
+     "url": "https://inferentialthinking.com/chapters/10/2/Sampling_from_a_Population.html"
+    },
+    {
+     "title": "Textbook 10.3",
+     "url": "https://inferentialthinking.com/chapters/10/3/Empirical_Distribution_of_a_Statistic.html"
+    },
+    {
+     "title": "Textbook 10.4",
+     "url": "https://inferentialthinking.com/chapters/10/4/Random_Sampling_in_Python.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec15/lec15.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Models",
+   "date": "2026-10-05",
+   "lecturer": "Lisa Yan",
+   "youtube": "HW45U90GR9o",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1jv9bvlo-0CXOdMdJlpfIiziQz-jQtG6m87mo2DGvV2w/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 11.1",
+     "url": "https://inferentialthinking.com/chapters/11/1/Assessing_a_Model.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec16/lec16.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Comparing Distributions",
+   "date": "2026-10-07",
+   "lecturer": "Lisa Yan",
+   "youtube": "L1wTDK6oc4M",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1T8jYt2JWb_oHcUb0hVsXVUaCOdStHMURdmuZ4RlaoY8/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 11.2",
+     "url": "https://inferentialthinking.com/chapters/11/2/Multiple_Categories.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec17/lec17.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Decisions and Uncertainty",
+   "date": "2026-10-09",
+   "lecturer": "Lisa Yan",
+   "youtube": "nwAz5hVhn3g",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1AcmJEfcZdtxG_spKVWonOj-4ERK-0dlX0-jLOlMWzG4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 11.3",
+     "url": "https://inferentialthinking.com/chapters/11/3/Decisions_and_Uncertainty.html"
+    },
+    {
+     "title": "Textbook 11.4",
+     "url": "https://inferentialthinking.com/chapters/11/4/Error_Probabilities.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec18/lec18.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "A/B Testing",
+   "date": "2026-10-12",
+   "lecturer": "Lisa Yan",
+   "youtube": "qDcMWGABSsU",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1PpOp6qHB-JCyIktiFPxhjzfuwgJ3yyXvALkXA478Bg0/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 11.4",
+     "url": "https://inferentialthinking.com/chapters/11/4/Error_Probabilities.html"
+    },
+    {
+     "title": "Textbook 12.1",
+     "url": "https://inferentialthinking.com/chapters/12/1/AB_Testing.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec19/lec19.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Causality",
+   "date": "2026-10-14",
+   "lecturer": "Lisa Yan",
+   "youtube": "mwgoCJZ-7XE",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1zpNWZVygXzx8a1DMKgvsBn-ScK5sKpCD--UKN_8ZG9U/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 12.2",
+     "url": "https://inferentialthinking.com/chapters/12/2/Causality.html"
+    },
+    {
+     "title": "Textbook 12.3",
+     "url": "https://inferentialthinking.com/chapters/12/3/Deflategate.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec20/lec20.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "The Bootstrap",
+   "date": "2026-10-16",
+   "lecturer": "Lisa Yan",
+   "youtube": "5Mb9RoO1pXY",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1SL7MvoUq5tODTs_yxYTQXPX14oT1PN5EHxcQjJGohtw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 13",
+     "url": "https://inferentialthinking.com/chapters/13/Estimation.html"
+    },
+    {
+     "title": "Textbook 13.1",
+     "url": "https://inferentialthinking.com/chapters/13/1/Percentiles.html"
+    },
+    {
+     "title": "Textbook 13.2",
+     "url": "https://inferentialthinking.com/chapters/13/2/Bootstrap.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec21/lec21.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Confidence Intervals",
+   "date": "2026-10-19",
+   "lecturer": "Lisa Yan",
+   "youtube": "8XPxVzSU_sI",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1Cw6aQxvqCV9HFreznp-BQx5twYD3_Ze05P9FyHvT9_Y/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 13.3",
+     "url": "https://inferentialthinking.com/chapters/13/3/Confidence_Intervals.html"
+    },
+    {
+     "title": "Textbook 13.4",
+     "url": "https://inferentialthinking.com/chapters/13/4/Using_Confidence_Intervals.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec22/lec22.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Center and Spread",
+   "date": "2026-10-21",
+   "lecturer": "Lisa Yan",
+   "youtube": "LDEGJVisOvA",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1lzq2aVs_PZgim7L7sZy9FCvl2BoCZ3DIfDRtree20do/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 14",
+     "url": "https://inferentialthinking.com/chapters/14/Why_the_Mean_Matters.html"
+    },
+    {
+     "title": "Textbook 14.1",
+     "url": "https://inferentialthinking.com/chapters/14/1/Properties_of_the_Mean.html"
+    },
+    {
+     "title": "Textbook 14.2",
+     "url": "https://inferentialthinking.com/chapters/14/2/Variability.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec23/lec23.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "The Normal Distribution",
+   "date": "2026-10-23",
+   "lecturer": "Lisa Yan",
+   "youtube": "WuT_NwGAvfQ",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1QiYmRMgL6l02axX3jORtG9b13AWKs94H0igceMyIs9U/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 14.3",
+     "url": "https://inferentialthinking.com/chapters/14/3/SD_and_the_Normal_Curve.html"
+    },
+    {
+     "title": "Textbook 14.4",
+     "url": "https://inferentialthinking.com/chapters/14/4/Central_Limit_Theorem.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec24/lec24.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Sample Means",
+   "date": "2026-10-26",
+   "lecturer": "Lisa Yan",
+   "youtube": "bB37NOEBnZM",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1E0F-mj1L0dZm6CKLcd7k81hZorP5lH_HdTOmsxLA2II/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 14.5",
+     "url": "https://inferentialthinking.com/chapters/14/5/Variability_of_the_Sample_Mean.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec25/lec25.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Case Study: Elections",
+   "date": "2026-10-28",
+   "lecturer": "Lisa Yan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1cV3gchFl-xJu6dgyHHWUhDUyJ4SVNM7MmJzHzxqzoY4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 14.6",
+     "url": "https://inferentialthinking.com/chapters/14/6/Choosing_a_Sample_Size.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec26/lec26.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Numerical Associations",
+   "date": "2026-10-30",
+   "lecturer": "Lisa Yan",
+   "youtube": "TKQLdYgDsnY",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": "https://docs.google.com/presentation/d/1JrpcSU9bOYqlCAE0Hj3h1cWNyHexvtjMjv_jcqiu6To/edit?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 15.1",
+     "url": "https://inferentialthinking.com/chapters/15/1/Correlation.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec27/lec27.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Midterm 2 Review",
+   "date": "2026-11-02",
+   "lecturer": "Lisa Yan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1T3MTiL-EYgZFuybxTxTUrC2qKzegzTkey6G5l1eONNE/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Demo notebook",
+     "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-8/materials-fa26&urlpath=tree/materials-fa26/lec/lec28/lec28.ipynb&branch=main",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Linear Regression",
+   "date": "2026-11-06",
+   "lecturer": "Lisa Yan",
+   "youtube": "FDMxeVosX0s",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 15.2",
+     "url": "https://inferentialthinking.com/chapters/15/2/Regression_Line.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Least Squares",
+   "date": "2026-11-09",
+   "lecturer": "Lisa Yan",
+   "youtube": "09sUGBPjrkk",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 15.3",
+     "url": "https://inferentialthinking.com/chapters/15/3/Method_of_Least_Squares.html"
+    },
+    {
+     "title": "Textbook 15.4",
+     "url": "https://inferentialthinking.com/chapters/15/4/Least_Squares_Regression.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Residuals",
+   "date": "2026-11-13",
+   "lecturer": "Lisa Yan",
+   "youtube": "G_uPkp-h0_o",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 15.5",
+     "url": "https://inferentialthinking.com/chapters/15/5/Visual_Diagnostics.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Regression Inference",
+   "date": "2026-11-16",
+   "lecturer": "Lisa Yan",
+   "youtube": "5Yvdw3PohOA",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 16",
+     "url": "https://inferentialthinking.com/chapters/16/Inference_for_Regression.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Classification",
+   "date": "2026-11-18",
+   "lecturer": "Lisa Yan",
+   "youtube": "FnbGyiKAk2g",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 17.1",
+     "url": "https://inferentialthinking.com/chapters/17/1/Nearest_Neighbors.html"
+    },
+    {
+     "title": "Textbook 17.2",
+     "url": "https://inferentialthinking.com/chapters/17/2/Training_and_Testing.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "Implementing Classifiers",
+   "date": "2026-11-20",
+   "lecturer": "Lisa Yan",
+   "youtube": "7yXUPGIBpIk",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 17.3",
+     "url": "https://inferentialthinking.com/chapters/17/3/Rows_of_Tables.html"
+    },
+    {
+     "title": "Textbook 17.4",
+     "url": "https://inferentialthinking.com/chapters/17/4/Implementing_the_Classifier.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "Evaluating Classifiers",
+   "date": "2026-11-23",
+   "lecturer": "Lisa Yan",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 17.5",
+     "url": "https://inferentialthinking.com/chapters/17/5/Accuracy_of_the_Classifier.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "Updating Probabilities",
+   "date": "2026-11-30",
+   "lecturer": "Lisa Yan",
+   "youtube": "l1KcSmWsvYU",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook 18",
+     "url": "https://inferentialthinking.com/chapters/18/updating-predictions/index.html"
+    },
+    {
+     "title": "Textbook 18.1",
+     "url": "https://inferentialthinking.com/chapters/18/1/more-likely-than-not-binary-classifier/index.html"
+    },
+    {
+     "title": "Textbook 18.2",
+     "url": "https://inferentialthinking.com/chapters/18/2/making-decisions/index.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "Case Study: Health",
+   "date": "2026-12-02",
+   "lecturer": "Lisa Yan",
+   "youtube": "0ic4Bjn-cE4",
+   "playlist": null,
+   "videoTerm": "Summer 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "Conclusion",
+   "date": "2026-12-04",
+   "lecturer": "Lisa Yan",
+   "youtube": "gegyy6cRL-c",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Table Examples",
+   "date": null,
+   "lecturer": null,
+   "youtube": "3nPNTPQrv0E",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Examples",
+   "date": null,
+   "lecturer": null,
+   "youtube": "kYVXoDq7aEg",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Midterm Review",
+   "date": null,
+   "lecturer": null,
+   "youtube": "B9ieo8iGHvQ",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Designing Experiments",
+   "date": null,
+   "lecturer": null,
+   "youtube": "v9pq8yDXE8I",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Guest Lecture: DJ Patil (US Chief Data Scientist under the Obama Administration)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "LiHMrn2AHpw",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Case Study: Tech",
+   "date": null,
+   "lecturer": null,
+   "youtube": "hue_-LJI2Hg",
+   "playlist": null,
+   "videoTerm": "Spring 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Privacy (pre-recorded)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "tmk-bnQrtik",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab01%2Flab01.ipynb",
+   "assigned": "2026-08-26",
+   "due": "2026-08-28"
+  },
+  {
+   "title": "Homework 1: Causality and Expressions",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw01%2Fhw01.ipynb",
+   "assigned": "2026-08-27",
+   "due": "2026-09-02"
+  },
+  {
+   "title": "Lab 2",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab02%2Flab02.ipynb",
+   "assigned": "2026-08-31",
+   "due": "2026-09-04"
+  },
+  {
+   "title": "Homework 2: Arrays and Tables",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw02%2Fhw02.ipynb",
+   "assigned": "2026-09-03",
+   "due": "2026-09-09"
+  },
+  {
+   "title": "Lab 3",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab03%2Flab03.ipynb",
+   "assigned": "2026-09-07",
+   "due": "2026-09-11"
+  },
+  {
+   "title": "Homework 3: Table Manipulation and Visualization",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw03%2Fhw03.ipynb",
+   "assigned": "2026-09-10",
+   "due": "2026-09-16"
+  },
+  {
+   "title": "Lab 4",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab04%2Flab04.ipynb",
+   "assigned": "2026-09-14",
+   "due": "2026-09-18"
+  },
+  {
+   "title": "Homework 4: Functions, Tables, and Groups",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw04%2Fhw04.ipynb",
+   "assigned": "2026-09-17",
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Project 1: World Population and Poverty",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fproject%2Fproject1%2Fproject1.ipynb",
+   "assigned": "2026-09-25",
+   "due": "2026-10-09"
+  },
+  {
+   "title": "Lab 5",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab05%2Flab05.ipynb",
+   "assigned": "2026-10-05",
+   "due": "2026-10-09"
+  },
+  {
+   "title": "Homework 5: Chance, Empirical Probability Distribution",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw05%2Fhw05.ipynb",
+   "assigned": "2026-10-08",
+   "due": "2026-10-14"
+  },
+  {
+   "title": "Lab 6",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab06%2Flab06.ipynb",
+   "assigned": "2026-10-12",
+   "due": "2026-10-16"
+  },
+  {
+   "title": "Homework 6: Assessing Models and Testing Hypotheses",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw06%2Fhw06.ipynb",
+   "assigned": "2026-10-15",
+   "due": "2026-10-21"
+  },
+  {
+   "title": "Lab 7",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab07%2Flab07.ipynb",
+   "assigned": "2026-10-19",
+   "due": "2026-10-23"
+  },
+  {
+   "title": "Homework 7: Confidence Intervals",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw07%2Fhw07.ipynb",
+   "assigned": "2026-10-22",
+   "due": "2026-10-28"
+  },
+  {
+   "title": "Homework 8: Sample Sizes and Confidence Intervals",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw08%2Fhw08.ipynb",
+   "assigned": "2026-10-26",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Lab 8",
+   "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab08%2Flab08.ipynb",
+   "assigned": "2026-10-26",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Project 2",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-06",
+   "due": "2026-11-20"
+  },
+  {
+   "title": "Homework 9: Linear Regression",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-12",
+   "due": "2026-11-18"
+  },
+  {
+   "title": "Lab 9",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-16",
+   "due": "2026-11-20"
+  },
+  {
+   "title": "Homework 10: Regression Inference",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-19",
+   "due": "2026-11-25"
+  },
+  {
+   "title": "Project 3",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-20",
+   "due": "2026-12-04"
+  },
+  {
+   "title": "Homework 11: Classification",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-30",
+   "due": "2026-12-06"
+  },
+  {
+   "title": "Lab 10",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-11-30",
+   "due": "2026-12-04"
+  },
+  {
+   "title": "Homework 12: Extra Credit",
+   "url": "https://data8.org/fa26/",
+   "assigned": "2026-12-04",
+   "due": "2026-12-09"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#943126",
+ "stats": {
+  "lectures": 45,
+  "videos": 41,
+  "olderVideos": 41,
+  "slides": 28,
+  "assignments": 25
+ }
+}

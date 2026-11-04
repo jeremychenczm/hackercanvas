@@ -1,0 +1,469 @@
+{
+ "course": "mit-6034",
+ "labels": [
+  {
+   "id": "49759473",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45099739",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Classic AI course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Though dated, they remind me of what was great about MIT."
+  },
+  {
+   "id": "44079380",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Accessible start"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Follow the Classical Artificial Intelligence course, MIT 6.034, from Prof. Patrick Winston - as a first step."
+  },
+  {
+   "id": "42357602",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40771829",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36034813",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34771652",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Classic AI course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The classic 6.034 of [Classic] Artificial Intelligence from the late Prof. Patrick Winston is \"mandatory\"."
+  },
+  {
+   "id": "29047868",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29047481",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28849370",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26789729",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26627426",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25595234",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23369886",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22850513",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I loved his AI class (MIT 6.034)."
+  },
+  {
+   "id": "21869805",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20485375",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Updated every year",
+    "Clear lectures",
+    "Intuition over math"
+   ],
+   "caveats": [
+    "Light on math",
+    "Not industry implementation focused"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "But it certainly didn't look like a textbook from the 90s! Professor Winston reworked the course a little bit every year."
+  },
+  {
+   "id": "20484718",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Well organized",
+    "Clear lectures"
+   ],
+   "caveats": [
+    "Seen as old-school AI"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I have no doubt that Winston's course was better organized, and had more enjoyable lectures."
+  },
+  {
+   "id": "20484386",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Empowering"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Thank you for delivering on 6.034's empowerment promise."
+  },
+  {
+   "id": "20484289",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Empowering"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Thanks for delivering on your 6.034 empowerment promise"
+  },
+  {
+   "id": "20483993",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20483707",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Caring teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I only had him for 6.034 and the overall encouragement he gave me and so many other students."
+  },
+  {
+   "id": "20483292",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Caring teacher",
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "He really did care about his students."
+  },
+  {
+   "id": "20482951",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Caring teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "He was a great scientist and a good person."
+  },
+  {
+   "id": "20482871",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Great teacher",
+    "Clear lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I love his MIT 6.034 lectures on youtube."
+  },
+  {
+   "id": "20007798",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20007126",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18748675",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Worth the time"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "One course I found very helpful was 6.034 by Prof. Patrick Henry Winston[0] . Worth the time."
+  },
+  {
+   "id": "16140400",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15694428",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Accessible start"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this one starts with simple stuff MIT 6.034 Artificial Intelligence"
+  },
+  {
+   "id": "11898354",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Intuition over math",
+    "Great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.034 emphasizes intuition over math, which might make it an easier alternative for those without a stats or calculus background. Also Prof. Winston is a phenomenal speaker."
+  },
+  {
+   "id": "9055024",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Classic AI course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This is an awesome EE course from MIT on AI"
+  },
+  {
+   "id": "8089161",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2439603",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "819797",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603203",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603197",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603167",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603154",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603138",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602468",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "90418",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Many comments are tributes to Winston after his 2019 death or discussions of the Scheme-to-Python switch; those are mention. Comments 7 and 33 never name 6.034 or Winston, so other. Comment 15 is about 6.844, a different grad course."
+}

@@ -1,0 +1,470 @@
+{
+ "course": "stanford-cs246",
+ "generated": "2026-11-03",
+ "scanned": 68,
+ "score": 0.7083,
+ "grade": "C-",
+ "counts": {
+  "people": 10,
+  "recommend": 6,
+  "mixed": 3,
+  "warn": 1,
+  "strong": 0,
+  "reviews": 12,
+  "mention": 10,
+  "other": 46
+ },
+ "liked": [
+  {
+   "phrase": "comprehensive data-mining survey",
+   "count": 2
+  },
+  {
+   "phrase": "interesting slides and homeworks",
+   "count": 2
+  },
+  {
+   "phrase": "strong advanced CS course",
+   "count": 1
+  },
+  {
+   "phrase": "covers MapReduce and PageRank",
+   "count": 1
+  },
+  {
+   "phrase": "enjoyed the material",
+   "count": 1
+  },
+  {
+   "phrase": "favorite online course",
+   "count": 1
+  },
+  {
+   "phrase": "excellent faculty",
+   "count": 1
+  },
+  {
+   "phrase": "taught by esteemed faculty",
+   "count": 1
+  },
+  {
+   "phrase": "thorough on data mining topics",
+   "count": 1
+  },
+  {
+   "phrase": "relevant for data mining",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "very fast-paced",
+   "count": 1
+  },
+  {
+   "phrase": "idiosyncratic topic choice",
+   "count": 1
+  },
+  {
+   "phrase": "not a good ML intro",
+   "count": 1
+  },
+  {
+   "phrase": "painful lectures",
+   "count": 1
+  },
+  {
+   "phrase": "dense, demanding lectures",
+   "count": 1
+  },
+  {
+   "phrase": "poor video quality",
+   "count": 1
+  },
+  {
+   "phrase": "content mostly in textbook",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2009": 1,
+  "2011": 1,
+  "2012": 1,
+  "2014": 3,
+  "2015": 2,
+  "2016": 1,
+  "2020": 2,
+  "2022": 1
+ },
+ "reviews": [
+  {
+   "id": "39585421",
+   "author": "skzv",
+   "date": "2024-03-03",
+   "story": "The $25B Eigenvector: The Linear Algebra behind Google (2006)",
+   "url": "https://news.ycombinator.com/item?id=39585421",
+   "text": "I just learned about this in the Mining Massive Datasets course at Stanford.\n\nThe gist is that you can formulate the PageRank problem as a flow equation r = Mr, where r is a vector of PageRanks and M is a stochastic adjacency matrix, which can be interpreted as the probability of visiting one page from another.\n\nThis matrix is huge and hence this is tough to solve.\n\nBut since M is a stochastic matrix, it has the property that its largest eigenvalue is exactly 1, and all other eigenvalues are < 1. And the equation r = Mr can be interpreted as r being the eigenvector of M with eigenvalue 1, as this equation implies multiplying by M is equivalent to multiplying by 1.\n\nRepeatedly multiplying by M hence shrinks every eigenvector except the eigenvector with eigenvalue 1. So you start with some initialization of r, and repeatedly multiply by M until it converges. The resulting value of r solves r = Mr since all other eigenvectors shrank towards zero.\n\nThis is a much more efficient way to compute r, and hence makes PageRank computationally feasible.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33077201",
+   "author": "minhmeoke",
+   "date": "2022-10-04",
+   "story": "Ask HN: Good content for learning computer science?",
+   "url": "https://news.ycombinator.com/item?id=33077201",
+   "text": "I recommend following either the MIT or Stanford curriculum. Many of the classes can be found online.\n\n1. Networking: Stanford CS144 (taught by McKeown and Levis) is excellent (I haven't watched newer versions)\n\nhttps://vixbob.github.io/cs144-web-page/\nhttps://www.youtube.com/watch?v=qAFI-2I7wPE&list=PLoCMsyE1cv...\n\n2. Mining Massive Datasets (by Jure Leskovic): very fast-paced but comprehensive  survey of data-mining techniques.\nhttps://www.youtube.com/watch?v=jofiaetm5bY&list=PLoCMsyE1cv...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "comprehensive data-mining survey"
+   ],
+   "caveats": [
+    "very fast-paced"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Mining Massive Datasets (by Jure Leskovic): very fast-paced but comprehensive  survey of data-mining techniques."
+  },
+  {
+   "id": "27261718",
+   "author": "ignoramous",
+   "date": "2021-05-24",
+   "story": "Counting Billion Distinct Objects Using Only 1.5KB of Memory (2012)",
+   "url": "https://news.ycombinator.com/item?id=27261718",
+   "text": "See also: http://mmds.org/ and their youtube channel https://www.youtube.com/channel/UCmLB71obuOBLMdWCQUI-DiA",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25273789",
+   "author": "snidane",
+   "date": "2020-12-02",
+   "story": "Ask HN: What are the best advanced computer science courses online?",
+   "url": "https://news.ycombinator.com/item?id=25273789",
+   "text": "Mining Massive DataSets (MMDS) from Stanford professors.\n\nVideos:\nhttps://www.youtube.com/playlist?list=PLLssT5z_DsK9JDLcT8T62...\n\nBook:\nhttp://www.mmds.org/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "strong advanced CS course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Mining Massive DataSets (MMDS) from Stanford professors."
+  },
+  {
+   "id": "22272871",
+   "author": "abhgh",
+   "date": "2020-02-08",
+   "story": "CS246: Mining Massive Data Sets",
+   "url": "https://news.ycombinator.com/item?id=22272871",
+   "text": "I agree that MMDS is probably not a good introduction for ML- pretty idiosyncratic choice of topics for that. If you are fine with lectures, I always recommend Abu Mostafas lectures [1]; I think they have an extremely good balance of intuition and math, and I love his teaching style. Pretty underrated imho. Since these are a bit dated, they don't cover Deep Learning. For this, I like Andrew Ngs lectures [2]. Hugo Larochelle has a pretty extensive course on NNs too - I have viewed segments from it, and liked them[3]. Have heard good recommendations for fast.ai [4] if you need hands-on experience.\n\n  [1] http://work.caltech.edu/lectures.html\n  [2] sample playlist - https://www.youtube.com/watch?v=UNmqTiOnRfg&list=PLFKog8qYYq0Fs6lQf0jOuQD4XUQWYANPy\n  [3] https://www.youtube.com/watch?v=SGZ6BttHMPw&list=PL6Xpj9I5qXYEcOhn7TqghAJ6NAPrNmUBH\n  [4] https://www.fast.ai/",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "not a good ML intro",
+    "idiosyncratic topic choice"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I agree that MMDS is probably not a good introduction for ML- pretty idiosyncratic choice of topics for that."
+  },
+  {
+   "id": "22263557",
+   "author": "koulvi",
+   "date": "2020-02-07",
+   "story": "CS246: Mining Massive Data Sets",
+   "url": "https://news.ycombinator.com/item?id=22263557",
+   "text": "They do have class video lectures available from 2019 (not from coursera) \nhttp://snap.stanford.edu/class/cs246-videos-2019/\n\nI really pray Stanford doesn't put them behind the paywall.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22266526",
+   "author": "commandlinefan",
+   "date": "2020-02-07",
+   "story": "CS246: Mining Massive Data Sets",
+   "url": "https://news.ycombinator.com/item?id=22266526",
+   "text": "> for an overview\n\nI’ve read this before - that MMDS is more of a survey of machine learning’s “greatest hits” than a place to learn AI concepts.  Out of curiosity, what would you recommend as something more beginner friendly?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16067926",
+   "author": "e15ctr0n",
+   "date": "2018-01-04",
+   "story": "Ask HN: What did you work on in 2017?",
+   "url": "https://news.ycombinator.com/item?id=16067926",
+   "text": "Thanks for the detailed reply. :-)\n\n> As for the aggregation (grouping) algorithm, I'll just say that it's straight out of the textbook http://infolab.stanford.edu/~ullman/mmds/ch3.pdf \n\nSo, in other words, you're using the MinHash algorithm as well as Locality-sensitive hashing (LSH)? How much volume are you able to process in how much time?\n\nBy the way, I first learned about this topic through Stanford’s “Mining of Massive Datasets” (MMDS) course that used to be free on Coursera. So it's thrilling to see someone put it to use in the real world and talk about it, too! :-)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12391846",
+   "author": "luisfoliv",
+   "date": "2016-08-30",
+   "story": "Ask HN: Best way to start and master Hadoop?",
+   "url": "https://news.ycombinator.com/item?id=12391846",
+   "text": "Do you want to learn how to use a tool or how to solve some specific kind of problem?\n\nIf resources are what you were expecting, Coursera used to have a course named \"Mining massive datasets\" that covers some of the topics I saw you mentioning in your comments (MapReduce, HDFS, PageRank etc). It was ministered by Jure Leskovec, Anand Rajaraman and Jeffrey D. Ullman.\n\nAlthough the course itself is not available anymore, the video lectures are still on Youtube, and a quick search returned me the following playlist: \nhttps://www.youtube.com/playlist?list=PLLssT5z_DsK9JDLcT8T62...\n\nIf you want some reading material by the same people, you should also check this book:\nhttp://infolab.stanford.edu/~ullman/mmds/book.pdf",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "covers MapReduce and PageRank"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Coursera used to have a course named \"Mining massive datasets\" that covers some of the topics I saw you mentioning in your comments (MapReduce, HDFS, PageRank etc)."
+  },
+  {
+   "id": "11884713",
+   "author": "babo",
+   "date": "2016-06-11",
+   "story": "Coursera shuts access to old platform courses",
+   "url": "https://news.ycombinator.com/item?id=11884713",
+   "text": "- algo-005\n\n- nlp\n\n- machlearning-001\n\n- maththink-004\n\n- mmds-002\n\n- pgm-003\n\n- gametheory-003\n\n- compilers-003",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10649370",
+   "author": "alkalait",
+   "date": "2015-11-30",
+   "story": "Ask HN: What's your favorite online course?",
+   "url": "https://news.ycombinator.com/item?id=10649370",
+   "text": "I enjoyed MMDS, but the lectures given by Ulman were painful to sit through. The man could simply not deliver a single sentence not read verbatim from a screen.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "enjoyed the material"
+   ],
+   "caveats": [
+    "painful lectures"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I enjoyed MMDS, but the lectures given by Ulman were painful to sit through."
+  },
+  {
+   "id": "10649325",
+   "author": "tmbsundar",
+   "date": "2015-11-30",
+   "story": "Ask HN: What's your favorite online course?",
+   "url": "https://news.ycombinator.com/item?id=10649325",
+   "text": "Learning from Data by  Caltech Professor Yaser Abu-Mostafa : https://work.caltech.edu/telecourse.html. There was an edX version last year\n\nMMDS: Mining Massive Datasets by Stanford professors Jure Leskovec, Anand Rajaraman,Jeff Ullman, Link: https://www.coursera.org/course/mmds\n\nNeural Networks for Machine Learning: Geoffrey Hinton, Link: https://www.coursera.org/course/neuralnets\n\nArtificial Intelligence for Robotics: Programming a Robotic Car, Sebastian Thrun Link: https://www.udacity.com/course/artificial-intelligence-for-r...\n\nIntro to Artificial Intelligence, Peter Norvig & Sebastian Thrun. This was the one which started it all in 2011, joined a little late by Andrew Ng's ML course which has been mentioned already.\n\nIntro to Artificial Intelligence link: https://www.udacity.com/course/intro-to-artificial-intellige...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite online course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MMDS: Mining Massive Datasets by Stanford professors Jure Leskovec, Anand Rajaraman,Jeff Ullman"
+  },
+  {
+   "id": "8622247",
+   "author": "krat0sprakhar",
+   "date": "2014-11-18",
+   "story": "Personalized Recommendations at Etsy",
+   "url": "https://news.ycombinator.com/item?id=8622247",
+   "text": "I was expecting yet another article on Collaborative filtering but was pleasantly surprised to find SVD and Locality-sensitive hashing mentioned. If you're looking for a more thorough understanding of these topics (& other algorithms related to mining data) checkout the course - Mining Massive DataSets at Coursera - http://coursera.org/course/mmds",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "thorough on data mining topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you're looking for a more thorough understanding of these topics (& other algorithms related to mining data) checkout the course - Mining Massive DataSets at Coursera"
+  },
+  {
+   "id": "8552307",
+   "author": "garyrob",
+   "date": "2014-11-03",
+   "story": "Mining of Massive Datasets",
+   "url": "https://news.ycombinator.com/item?id=8552307",
+   "text": "Thanks for your review. One question. You say: \"Difficulty: MMDS is a CS graduate level course (CS246) from Stanford.\"\n\nBut the post itself says: \"The book, like the course, is designed at the undergraduate computer science level with no formal prerequisites. \"\n\nAny thoughts about the discrepancy?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8551683",
+   "author": "krat0sprakhar",
+   "date": "2014-11-03",
+   "story": "Mining of Massive Datasets",
+   "url": "https://news.ycombinator.com/item?id=8551683",
+   "text": "I'm currently pursuing this course on Coursera. We are currently only halfway through the course but I think I can share a few thoughts on the course.\n\nPros\n\n- Faculty: Like most MOOCs, MMDS is taught by one of the best faculty from the field. I've been an avid follower of Anand Rajaraman's blog [0] before I joined this course and I have to say the enthusiasm of the faculty is infectious and their expertise with the material is markedly evident.\n\n- Difficulty: MMDS is a CS graduate level course (CS246) from Stanford. That means the topics are not trivial, the lectures are dense and you as a student are expected to invest significant time into understanding the material. Since this is hard, grasping the concepts and getting the quiz right is quite gratifying. Few lectures from every week are tagged as advanced and students who view and answer all advanced questions get a certificate of distinction [ not quite relevant but might provide the necessary incentive / motivation to a few students]\n\n- Material: The syllabus and the topics covered in this blog are extremely relevant for any one aspiring to work in the data mining / machine learning field. Having done Andrew Ng's ML course, this course acts a perfect supplement and covers a lot of practical aspects of implementing the algorithms when applied to massive data sets. For example, a recent lecture talked about how the BFR algorithm[1] for finding clusters works better than k-means for a very large dataset.\n\n- Book: The accom",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent faculty",
+    "relevant for data mining",
+    "comprehensive data-mining survey"
+   ],
+   "caveats": [
+    "dense, demanding lectures"
+   ],
+   "hours": null,
+   "background": "Coursera student, halfway through",
+   "quote": "the enthusiasm of the faculty is infectious and their expertise with the material is markedly evident."
+  },
+  {
+   "id": "8551315",
+   "author": "polskibus",
+   "date": "2014-11-03",
+   "story": "Mining of Massive Datasets",
+   "url": "https://news.ycombinator.com/item?id=8551315",
+   "text": "There's a related course on Coursera done by the book authors. https://class.coursera.org/mmds-001/lecture",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8441686",
+   "author": "krat0sprakhar",
+   "date": "2014-10-11",
+   "story": "Flipboard's Approach to Automatic Summarization",
+   "url": "https://news.ycombinator.com/item?id=8441686",
+   "text": "For those of you interested in learning more, do sign-up for the Mining Massive DataSets[0] course on Coursera. It started last week and we covered the exact same concepts i.e. PageRank, Jaccard Similarity etc. talked about in this blogpost all taught by Stanford's esteemed faculty - Anand Rajaraman, Jure Leskovic & Jeff Ullman.\n\n[0] - https://www.coursera.org/course/mmds",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "taught by esteemed faculty"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "do sign-up for the Mining Massive DataSets[0] course on Coursera."
+  },
+  {
+   "id": "4372345",
+   "author": "kyrre",
+   "date": "2012-08-12",
+   "story": "Mining of Massive Datasets",
+   "url": "https://news.ycombinator.com/item?id=4372345",
+   "text": "cs246 videos are available at http://snap.stanford.edu/class/cs246-videos/, but the quality is horrible.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "videos available free"
+   ],
+   "caveats": [
+    "poor video quality"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "cs246 videos are available at http://snap.stanford.edu/class/cs246-videos/, but the quality is horrible."
+  },
+  {
+   "id": "4371167",
+   "author": "binarysolo",
+   "date": "2012-08-11",
+   "story": "Mining of Massive Datasets",
+   "url": "https://news.ycombinator.com/item?id=4371167",
+   "text": "This book was used in CS246 -- here's the syllabus in case people were curious and wanted to follow it in a more class-like structure: http://www.stanford.edu/class/cs246/handouts.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3014856",
+   "author": "webspiderus",
+   "date": "2011-09-19",
+   "story": "Mining of Massive Datasets ",
+   "url": "https://news.ycombinator.com/item?id=3014856",
+   "text": "This is a course that went with this book: http://www.stanford.edu/class/cs246/cs246-11-mmds/\n\nSome interesting material in the presentations and the homeworks as well, although the bulk of the content is definitely in the textbook.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "interesting slides and homeworks"
+   ],
+   "caveats": [
+    "content mostly in textbook"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Some interesting material in the presentations and the homeworks as well, although the bulk of the content is definitely in the textbook."
+  },
+  {
+   "id": "2622455",
+   "author": "maurits",
+   "date": "2011-06-05",
+   "story": "Algorithms for Massive Data Sets",
+   "url": "https://news.ycombinator.com/item?id=2622455",
+   "text": "One can also have a look at the stanford course \"Mining Massive Datasets\". No video lectures (yet) but\ncourse information here:\n\nhttp://www.stanford.edu/class/cs246/cs246-11-mmds/handouts.h...\n\nThe book here:\nhttp://infolab.stanford.edu/~ullman/mmds.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "954762",
+   "author": "mrlebowski",
+   "date": "2009-11-21",
+   "story": "Ask HN: I want to learn statistics and data mining",
+   "url": "https://news.ycombinator.com/item?id=954762",
+   "text": "For DM, try http://cs345a.stanford.edu, just browse through the slides they are pretty good. Also, if you can find - go for some video lectures about the topic. [try MIT, Berkeley ocw sites].",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "interesting slides and homeworks"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "just browse through the slides they are pretty good."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "course": "cmu-10202",
+ "labels": [
+  {
+   "id": "49691978",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "revisit math"
+   ],
+   "caveats": [
+    "hard"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Interesting but hard as well."
+  },
+  {
+   "id": "49450025",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It was posted on HN a few months ago and has been great"
+  }
+ ],
+ "notes": ""
+}

@@ -1,0 +1,129 @@
+{
+ "course": "mit-18065",
+ "labels": [
+  {
+   "id": "36171956",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Linear algebra refresher",
+    "Julia notebook assignments"
+   ],
+   "caveats": [
+    "Few visual aids"
+   ],
+   "hours": null,
+   "background": "Self-studying; took 18.06 before",
+   "quote": "The course is great because it starts with a 6 lecture refresher that brings you back up to speed on the basics of Linear Algebra"
+  },
+  {
+   "id": "31424495",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "Repeats 18.06",
+    "Few real applications"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I don't know if 18.065 was worth the time, it felt like a repeat of 18.06 with hardly anything new"
+  },
+  {
+   "id": "25061038",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Free on OCW",
+    "ML-focused linear algebra"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Strang's MIT 18.065 course which is exactly what you're after"
+  },
+  {
+   "id": "23656627",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Application-based"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "a course called 18.065 that he is written that is about AI and is far more application-based"
+  },
+  {
+   "id": "23596123",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Clear explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I can highly recommend the lecture series to anyone interested in such topics."
+  },
+  {
+   "id": "22462224",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22389992",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Good follow-up to 18.06"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "follow up with Strang’s videos for his class 18.065"
+  },
+  {
+   "id": "19939877",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "ML-focused",
+    "Good companion book"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Took CMU ML courses",
+   "quote": "this 18.065 course is more specifically geared for that purpose. The companion book is quite good, as well."
+  },
+  {
+   "id": "19936482",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14242444",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Hands-on Julia coding",
+    "Applications emphasis"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Engineering background",
+   "quote": "a strong emphasis on applications and hands-on coding tasks (using Julia)"
+  }
+ ],
+ "notes": "Several comments praise Strang generally or 18.06; labeled by what they say about 18.065. 36171956 is positive with a minor lecture-style caveat."
+}

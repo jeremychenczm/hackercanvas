@@ -1,0 +1,53 @@
+{
+ "course": "oxford-ml2015",
+ "generated": "2026-11-03",
+ "scanned": 1,
+ "score": 0.6667,
+ "grade": null,
+ "counts": {
+  "people": 1,
+  "recommend": 1,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 1,
+  "mention": 0,
+  "other": 0
+ },
+ "liked": [
+  {
+   "phrase": "recent MOOC",
+   "count": 1
+  },
+  {
+   "phrase": "excellent resource",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2015": 1
+ },
+ "reviews": [
+  {
+   "id": "10029750",
+   "author": "paraschopra",
+   "date": "2015-08-09",
+   "story": "Classical music generation with recurrent neural networks",
+   "url": "https://news.ycombinator.com/item?id=10029750",
+   "text": "This is fantastic! I've been meaning to make an RNN to generate EDM.\n\nFor begineers, I'd like to summarize some excellent resources to start:\n\n- Coursera course by Andrew Ng (he explains everything magically. The best course I've done online) https://class.coursera.org/ml-003/lecture\n\n- Neural Networks and Deep Learning neuralnetworksanddeeplearning.com/ (I highly recommend trying to write your own backprop and MNIST dataset classifier. I wrote in JS and gave me a lot of confidence)\n\n- Oxford ML class (2015) https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearni... (perhaps the the most recent MOOC on ML online. Things are progressing so fast in deep learning that it's worthwhile to do multiple ML courses to get different perspectives)\n\n- I also enjoyed http://karpathy.github.io/2015/05/21/rnn-effectiveness/ for inspiration and the video https://www.youtube.com/watch?v=xKt21ucdBY0 is a FANTASTIC summary. HN earlier pointed our the course videos are out http://cs224d.stanford.edu/syllabus.html\n\n- Again for inspiration into big challenges, this talk from Andrew Ng is a good one https://www.youtube.com/watch?v=W15K9PegQt0",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent resource",
+    "recent MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Oxford ML class (2015)"
+  }
+ ]
+}

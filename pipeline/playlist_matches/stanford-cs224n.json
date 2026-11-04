@@ -1,0 +1,109 @@
+{
+ "course": "stanford-cs224n",
+ "mode": "replace",
+ "note": "Winter 2026 has no public videos. Videos come from the Spring 2024 playlist, which also holds some Winter 2023 recordings; each lecture shows which term its video is from.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",
+   "term": "Spring 2024",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     5
+    ],
+    "l05": [
+     8
+    ],
+    "l06": [
+     7
+    ],
+    "l07": [
+     9
+    ],
+    "l08": [
+     11
+    ],
+    "l11": [
+     12
+    ],
+    "l12": [
+     15
+    ],
+    "l15": [
+     20
+    ],
+    "l17": [
+     19
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      4
+     ]
+    },
+    {
+     "positions": [
+      6
+     ]
+    },
+    {
+     "positions": [
+      10
+     ]
+    },
+    {
+     "positions": [
+      13
+     ]
+    },
+    {
+     "positions": [
+      14
+     ]
+    },
+    {
+     "positions": [
+      16
+     ]
+    },
+    {
+     "positions": [
+      17
+     ]
+    },
+    {
+     "positions": [
+      18
+     ]
+    },
+    {
+     "positions": [
+      21
+     ]
+    },
+    {
+     "positions": [
+      22
+     ]
+    },
+    {
+     "positions": [
+      23
+     ]
+    }
+   ],
+   "termByTitle": {
+    "| 2023 |": "Winter 2023"
+   }
+  }
+ ]
+}

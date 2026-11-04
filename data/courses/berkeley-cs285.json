@@ -1,0 +1,928 @@
+{
+ "id": "berkeley-cs285",
+ "code": "CS 185/285",
+ "name": "Deep Reinforcement Learning",
+ "school": "University of California, Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "Robotics & RL",
+ "term": "Spring 2026",
+ "termStart": "2026-01-21",
+ "firstOffered": "Fall 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Sergey Levine"
+ ],
+ "language": "Python",
+ "prerequisites": "CS189 or equivalent",
+ "formerly": "CS294-112",
+ "officialUrl": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+ "sourceUrl": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Sergey Levine's course on deep reinforcement learning, from imitation learning and policy gradients through Q-learning, model-based RL, offline RL, exploration and RL for language models. Students complete five programming homeworks and a final project.",
+ "hnAliases": [
+  "CS285",
+  "CS 285",
+  "CS294-112",
+  "Berkeley deep RL"
+ ],
+ "hnMatch": "\\bcs ?285\\b|cs ?294-112|berkeley deep rl",
+ "video": {
+  "status": "older",
+  "term": "Fall 2023",
+  "playlist": "PL_iWQOsE6TfVYGEGiAOMaOzzv41Jfm_Ps",
+  "note": "Spring 2026 has no public videos. Videos come from the lecture playlist linked by the Fall 2023 site; most lectures are recorded in several parts."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 19 · Course Intro & Imitation Learning",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Imitation Learning",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 26 · Imitation Learning & RL Basics",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 2 · Policy Gradients & Actor Critic",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: Policy Gradients",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 9 · Value-Based RL",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 16 · Advanced Policy Gradients",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: Q-Learning and Actor Critic",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 23 · Variational Inference",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 2 · Finishing VI & LLM RL",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: LLM RL",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 9 · Model-Based RL",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 16 · Offline Reinforcement Learning",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5: Offline RL",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 23 · Exploration & RL Theory",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 6 · Midterm Review",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 13 · Exploration & Multi-task RL",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 20 · Open Problems & Guest Lecture",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 27 · Final Guest Lecture",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final guest lecture"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2023",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-01-21",
+   "lecturer": null,
+   "youtube": "SupFHGbytvA",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "BYh36cb92JQ",
+    "Ufww5pzc_N0"
+   ]
+  },
+  "l02": {
+   "num": 2,
+   "title": "Behavioral Cloning",
+   "date": "2026-01-23",
+   "lecturer": null,
+   "youtube": "tbLaFtYpWWU",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "YivJ9KDjn-o",
+    "ppN5ORNrMos",
+    "kLuJK6wDmEM",
+    "awfrsjYnJmw"
+   ]
+  },
+  "l03": {
+   "num": 3,
+   "title": "Behavioral Cloning Part 2",
+   "date": "2026-01-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-3.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 1: PyTorch Tutorial",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-1.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "RL Basics",
+   "date": "2026-01-30",
+   "lecturer": null,
+   "youtube": "jds0Wh9jTvE",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-4.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "Cip5UeGrCEE",
+    "Pua9zO_YmKA",
+    "eG9-F4r5k70",
+    "dFqoGAyofUQ",
+    "hfj9mS3nTLU"
+   ]
+  },
+  "l05": {
+   "num": 5,
+   "title": "Policy Gradients",
+   "date": "2026-02-04",
+   "lecturer": null,
+   "youtube": "GKoKNYaBvM0",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-5.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 2 Part 1: Probability Review",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-2-1.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Section 2 Part 2: BC Distributional Shift",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-2-2.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "VSPYKXm_hMA",
+    "VgdSubQN35g",
+    "KZd508qGFt0",
+    "QRLDAQbWc78",
+    "PEzuojy8lVo"
+   ]
+  },
+  "l06": {
+   "num": 6,
+   "title": "Actor Critic",
+   "date": "2026-02-06",
+   "lecturer": null,
+   "youtube": "wr00ef_TY6Q",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-6.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "KVHtuwVhULA",
+    "7C2DSdXX-kQ",
+    "quRjnkj-MA0",
+    "A99gFMZPw7w"
+   ]
+  },
+  "l07": {
+   "num": 7,
+   "title": "Value-Based RL",
+   "date": "2026-02-11",
+   "lecturer": null,
+   "youtube": "pP_67mTJbGw",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-7.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 3: Policy Gradients and Actor Critic",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-3.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "QUbuBEY12u0",
+    "Mz7XweEMCVI",
+    "9bOurz4aCbA"
+   ]
+  },
+  "l08": {
+   "num": 8,
+   "title": "Q-learning in Practice",
+   "date": "2026-02-13",
+   "lecturer": null,
+   "youtube": "7-D8RL3D6CI",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-8.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "lqC9w532erw",
+    "oKfUMzfpAw0",
+    "oMUSn1eRm7A",
+    "Q-Qwjz8Zmh0",
+    "cmGSnu-PIwU"
+   ]
+  },
+  "l09": {
+   "num": 9,
+   "title": "Advanced Policy Gradients Part 1",
+   "date": "2026-02-18",
+   "lecturer": null,
+   "youtube": "ySenCHPsKJU",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-9.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 4: DQN and SAC",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-4.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "LtAt5M_a0dI",
+    "WuPauZgX7BM",
+    "QWnpF0FaKL4"
+   ]
+  },
+  "l10": {
+   "num": 10,
+   "title": "Advanced Policy Gradients Part 2",
+   "date": "2026-02-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Variational Inference",
+   "date": "2026-02-25",
+   "lecturer": null,
+   "youtube": "UTMpM4orS30",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 5: Advanced Policy Gradients",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-5.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "VWb0ZywWpqc",
+    "4LuA5m5Hsxc",
+    "_W2eVLi8rQA"
+   ]
+  },
+  "l12": {
+   "num": 12,
+   "title": "VI in RL",
+   "date": "2026-02-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Control as Inference",
+   "date": "2026-03-04",
+   "lecturer": null,
+   "youtube": "MzVlYYGtg0M",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-13.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 6: Variational Inference",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-6.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "1NgU3EKHlpY",
+    "PAvT1Ypvmm4",
+    "LyG1lLf1BQc",
+    "QYY94MXgmnc"
+   ]
+  },
+  "l14": {
+   "num": 14,
+   "title": "LLM RL",
+   "date": "2026-03-06",
+   "lecturer": null,
+   "youtube": "egJgDbe5oaM",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-14.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "_CHrLrzTptg",
+    "UZS9jJUn8xo"
+   ]
+  },
+  "l15": {
+   "num": 15,
+   "title": "Model-Based RL Part 1",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": "LkTmiylbHYk",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 7: IRL and LLM RL",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-7.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "pSvjDO1B9WY",
+    "zKiyNUSLGbQ",
+    "7OjR-DSS7dM",
+    "2EWicx9uP1Q"
+   ]
+  },
+  "l16": {
+   "num": 16,
+   "title": "Model-Based RL Part 2",
+   "date": "2026-03-13",
+   "lecturer": null,
+   "youtube": "UQGS4ycGv8g",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-16.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "2POKgmzPAto",
+    "JnHoKjSvLjs",
+    "y2WXOeZ_tvc"
+   ]
+  },
+  "l17": {
+   "num": 17,
+   "title": "Offline RL Part 1",
+   "date": "2026-03-18",
+   "lecturer": null,
+   "youtube": "NV4oSWe1H9o",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-17.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 8: Model-Based RL",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-8.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "9HrN6nHoxD8",
+    "YNritd36FB0"
+   ]
+  },
+  "l18": {
+   "num": 18,
+   "title": "Offline RL Part 2",
+   "date": "2026-03-20",
+   "lecturer": null,
+   "youtube": "TCn26YClkCw",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-18.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "tKXMLG4FKpI",
+    "KG1MsrGlPwQ",
+    "0MBLPA4gZPA"
+   ]
+  },
+  "l19": {
+   "num": 19,
+   "title": "Exploration",
+   "date": "2026-03-25",
+   "lecturer": null,
+   "youtube": "RTLeJrp5Yp4",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-19.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Section 9: Offline RL",
+     "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/sections/section-9.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": [
+    "bb3Aus4R654",
+    "VR6no95qNts",
+    "85_0i1Ug1kg",
+    "9Y9lHFgiJZ0",
+    "40-_EclzZ5Q"
+   ]
+  },
+  "l20": {
+   "num": 20,
+   "title": "RL Theory",
+   "date": "2026-03-27",
+   "lecturer": null,
+   "youtube": "o1dB2xDcCuo",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-20.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "C0vnW9wkZRc"
+   ]
+  },
+  "l21": {
+   "num": 21,
+   "title": "Midterm Review Part 1",
+   "date": "2026-04-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-21.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l22": {
+   "num": 22,
+   "title": "Midterm Review Part 2",
+   "date": "2026-04-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-22.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l23": {
+   "num": 23,
+   "title": "Advanced Exploration",
+   "date": "2026-04-15",
+   "lecturer": null,
+   "youtube": "HnV3ed8wqPA",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-23.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "FxzreFYUkxo",
+    "N9I0jstOWCc",
+    "9O3GMntSL80"
+   ]
+  },
+  "l24": {
+   "num": 24,
+   "title": "Multi-task RL",
+   "date": "2026-04-17",
+   "lecturer": null,
+   "youtube": "y1BKW2PN4pU",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-24.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "ZQcznz2X0CQ",
+    "zRfEYSduARc",
+    "D6LGzeXK1_8",
+    "NgSMFMcT2Q4"
+   ]
+  },
+  "l25": {
+   "num": 25,
+   "title": "Challenges and Open Problems",
+   "date": null,
+   "lecturer": null,
+   "youtube": "nkl5FN3PMqs",
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://rail.eecs.berkeley.edu/deeprlcourse/static/slides/lec-25.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "K0sYKeM_3Is"
+   ]
+  },
+  "r01": {
+   "num": 1,
+   "title": "Lecture 10: Optimal Control and Planning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "4SL0DnxC1GM",
+   "videoParts": [
+    "pd9mKcH4kkk",
+    "gqTE8-tH3Iw",
+    "PHC2dm4E_VQ",
+    "4Km05TctgNw"
+   ],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Lecture 20: Inverse Reinforcement Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "EcxpbhDeuZw",
+   "videoParts": [
+    "82Sr9YqeQNc",
+    "OsO2nLfxZVQ",
+    "ubwJh6jx4Dc"
+   ],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Eric Mitchell: Reinforcement Learning from Human Feedback: Algorithms & Applications",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BqZC7mDSbIg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Andrea Zanette: Towards a Statistical Foundation for Reinforcement Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "hZNqpUfqwH0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Guest Lecture: Aviral Kumar",
+   "date": null,
+   "lecturer": null,
+   "youtube": "CMBUdjvM3TY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Guest Lecture: Dorsa Sadigh",
+   "date": null,
+   "lecturer": null,
+   "youtube": "5gZnuAa55gQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 1: Imitation Learning",
+   "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw1.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 2: Policy Gradients",
+   "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw2.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 3: Q-Learning and Actor Critic",
+   "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw3.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 4: LLM RL",
+   "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw4.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 5: Offline RL",
+   "url": "https://rail.eecs.berkeley.edu/deeprlcourse/static/homeworks/hw5.pdf",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7D3C98",
+ "stats": {
+  "lectures": 31,
+  "videos": 26,
+  "olderVideos": 26,
+  "slides": 25,
+  "assignments": 5
+ }
+}

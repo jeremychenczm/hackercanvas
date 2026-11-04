@@ -1,0 +1,311 @@
+{
+ "id": "stanford-cs230",
+ "code": "CS230",
+ "name": "Deep Learning",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Deep Learning",
+ "term": "Autumn 2025",
+ "termStart": null,
+ "firstOffered": "Fall 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Andrew Ng",
+  "Kian Katanforoosh"
+ ],
+ "language": "Python",
+ "prerequisites": "CS 109 or STATS 116, MATH 51, basic statistics and programming",
+ "formerly": null,
+ "officialUrl": "https://cs230.stanford.edu/",
+ "sourceUrl": "https://cs230.stanford.edu/lecture/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Flipped-classroom deep learning course: students work through the DeepLearning.AI Deep Learning Specialization on Coursera, attend weekly lectures and TA sections, and complete a team project. The public site lists the sections and project deadlines; the lecture schedule is in a private syllabus sheet, and the public lecture videos are from Fall 2018.",
+ "hnAliases": [
+  "CS230",
+  "Stanford CS230",
+  "CS 230",
+  "Andrew Ng deep learning course"
+ ],
+ "hnMatch": "\\bcs ?230\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X",
+  "note": "The Fall 2026 lectures are not public; videos come from the Autumn 2025 lecture playlist, which the lecture list is built from."
+ },
+ "modules": [
+  {
+   "title": "Lectures",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Fall 2026 · TA sections",
+   "items": [
+    {
+     "type": "event",
+     "title": "Section 1: Getting Started with Your Project"
+    },
+    {
+     "type": "event",
+     "title": "Section 2: Understanding Gradient Descent and Backpropagation"
+    },
+    {
+     "type": "event",
+     "title": "Section 3: Implementation First Steps - Codebases, Baselines, and AWS"
+    },
+    {
+     "type": "event",
+     "title": "Section 4: Xavier Initialization and Regularization"
+    },
+    {
+     "type": "event",
+     "title": "Section 5: PyTorch/Tensorflow"
+    },
+    {
+     "type": "event",
+     "title": "Section 6: Midterm Review Session"
+    },
+    {
+     "type": "event",
+     "title": "Section 7: Debugging DL Projects"
+    },
+    {
+     "type": "event",
+     "title": "Section 8: Advanced Evaluation Metrics"
+    },
+    {
+     "type": "event",
+     "title": "Section 9: Writing Your Final Report"
+    }
+   ]
+  },
+  {
+   "title": "Fall 2026 · Final project",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Project proposal",
+     "url": "https://cs230.stanford.edu/project"
+    },
+    {
+     "type": "assignment",
+     "title": "Project milestone",
+     "url": "https://cs230.stanford.edu/project"
+    },
+    {
+     "type": "assignment",
+     "title": "Project final report",
+     "url": "https://cs230.stanford.edu/project"
+    },
+    {
+     "type": "event",
+     "title": "Poster session: Wed Dec 9, 2026"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction to Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "_NLHFoVNlbg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Supervised, Self-Supervised, & Weakly Supervised Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "DNCn1BpCAUY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Full Cycle of a DL Project",
+   "date": null,
+   "lecturer": null,
+   "youtube": "MGqQuQEUXhk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Adversarial Robustness and Generative Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": "aWlRtOlacYM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Deep Reinforcement Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "4E27qlfYw0A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "AI Project Strategy",
+   "date": null,
+   "lecturer": null,
+   "youtube": "s6JVGzABKho",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Agents, Prompts, and RAG",
+   "date": null,
+   "lecturer": null,
+   "youtube": "k1njvbBmfsw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Career Advice in AI",
+   "date": null,
+   "lecturer": null,
+   "youtube": "AuZoDsNmG_s",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "What's Going On Inside My Model?",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Ozb1AR_F5MU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Project proposal",
+   "url": "https://cs230.stanford.edu/project",
+   "assigned": null,
+   "due": "2026-10-13"
+  },
+  {
+   "title": "Project milestone",
+   "url": "https://cs230.stanford.edu/project",
+   "assigned": null,
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Project final report",
+   "url": "https://cs230.stanford.edu/project",
+   "assigned": null,
+   "due": "2026-12-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7D3C98",
+ "stats": {
+  "lectures": 9,
+  "videos": 9,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 3
+ }
+}

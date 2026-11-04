@@ -1,0 +1,1036 @@
+{
+ "id": "mit-65660",
+ "code": "6.5660",
+ "name": "Computer Systems Security",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Security",
+ "term": "Spring 2026",
+ "termStart": "2026-02-03",
+ "firstOffered": "2004",
+ "firstOfferedYear": 2004,
+ "firstOfferedMonth": 9,
+ "instructors": [],
+ "language": "C",
+ "prerequisites": null,
+ "formerly": "6.858",
+ "officialUrl": "https://css.csail.mit.edu/6.5660/2026/",
+ "sourceUrl": "https://css.csail.mit.edu/6.5660/2026/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A survey of systems security: threat models, isolation and privilege separation, defenses against buggy code, web and network security, secure channels, authentication and anonymity. Students work through hands-on labs on buffer overflows, privilege separation, symbolic execution, browser security and HTTPS/WebAuthn.",
+ "hnAliases": [
+  "6.858",
+  "6.5660",
+  "6.566",
+  "MIT 6.858",
+  "MIT computer systems security"
+ ],
+ "hnMatch": "\\b6\\.(858|5660|566)\\b",
+ "video": {
+  "status": "older",
+  "term": "Fall 2014",
+  "playlist": null,
+  "note": "The Spring 2026 course page links each lecture recording on MIT Panopto (listed as links). YouTube videos are from 6.858 Fall 2014 on MIT OpenCourseWare, matched by topic."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: Buffer overflows",
+     "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Presidents day"
+    },
+    {
+     "type": "event",
+     "title": "Monday schedule"
+    },
+    {
+     "type": "event",
+     "title": "Hacking day: no class meeting, work on lab"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Privilege separation",
+     "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab2.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Snow day, lecture cancelled"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Symbolic execution",
+     "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab3.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1 (Covers lectures 1-10 and labs 1-2)"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Browser security",
+     "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab4.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring vacation (Mar 23-27)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 30",
+   "items": [
+    {
+     "type": "event",
+     "title": "Hacking day: no class meeting, work on lab"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: ACME + WebAuthn",
+     "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab5.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 20",
+   "items": [
+    {
+     "type": "event",
+     "title": "Patriots day"
+    },
+    {
+     "type": "event",
+     "title": "Hacking day: no class meeting, work on lab"
+    },
+    {
+     "type": "event",
+     "title": "Hacking day: no class meeting, work on lab"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · May 18",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final exam (Emphasis on lectures 11-20 and labs 3-5)"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2014",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    },
+    {
+     "type": "lecture",
+     "id": "r10"
+    },
+    {
+     "type": "lecture",
+     "id": "r11"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction, threat models",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": "GqmQg-cszw4",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l01-intro.txt",
+   "readings": [
+    {
+     "title": "what a modern vulnerability looks like",
+     "url": "https://projectzero.google/2026/01/pixel-0-click-part-1.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eeda3900-e754-4df8-8369-b3df013fdde3",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "OS and VM isolation",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l02-isolation.txt",
+   "readings": [
+    {
+     "title": "about OS and VM isolation",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/os-vm.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=83f9728a-9528-4acf-8f4d-b3df013fde3a",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Software fault isolation",
+   "date": "2026-02-10",
+   "lecturer": null,
+   "youtube": "I0Psvvky-44",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l03-wasm.txt",
+   "readings": [
+    {
+     "title": "about WebAssembly",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/wasm.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c60226f2-5550-49be-b6cd-b3df013fde56",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Trusted hardware",
+   "date": "2026-02-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l04-tpm.txt",
+   "readings": [
+    {
+     "title": "BitLocker",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/bitlocker.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e1af8f2-25ee-4916-bd65-b3df013fde73",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Privilege separation",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": "dNl22h1kW1k",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l06-openssh.txt",
+   "readings": [
+    {
+     "title": "OpenSSH",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/openssh-privsep.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dc27ef9e-ca4f-4758-8749-b3df013fdef5",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Data center infrastructure",
+   "date": "2026-03-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l07-google.txt",
+   "readings": [
+    {
+     "title": "Google Infrastructure Security",
+     "url": "https://cloud.google.com/docs/security/infrastructure/design"
+    },
+    {
+     "title": "BeyondProd",
+     "url": "https://cloud.google.com/docs/security/beyondprod"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1d2ca028-4cdd-4db3-93c2-b3df013fdf1f",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Mobile phone security",
+   "date": "2026-03-05",
+   "lecturer": null,
+   "youtube": "uT7BXusDgDM",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l08-ios.txt",
+   "readings": [
+    {
+     "title": "about iOS Security",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/ios-security.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5ad3ffee-5fcf-4345-98ec-b3df013fdf46",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Web security model",
+   "date": "2026-03-10",
+   "lecturer": null,
+   "youtube": "eRJ_r8WF1Y0",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l09-web-security.txt",
+   "readings": [
+    {
+     "title": "about web security",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/websec.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7f0feb36-5a25-445f-ae04-b3df013fdf67",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Buffer overflow defenses",
+   "date": "2026-03-12",
+   "lecturer": null,
+   "youtube": "xSQxaie_h1o",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l10-baggy.txt",
+   "readings": [
+    {
+     "title": "Baggy bounds checking",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/baggy.pdf"
+    },
+    {
+     "title": "errata",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/baggy-errata.txt"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1cbf1300-6d01-4a2b-ba56-b3df013fdf87",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Symbolic execution",
+   "date": "2026-03-17",
+   "lecturer": null,
+   "youtube": "yRVZPvHYHzw",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l11-exe.txt",
+   "readings": [
+    {
+     "title": "EXE: Automatically generating inputs of death",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/exe.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ab15073d-72d5-4dc9-9c2d-b3df013fdfa3",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Supply chain security",
+   "date": "2026-04-02",
+   "lecturer": "Guest lecture",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://css.csail.mit.edu/6.5660/2026/lec/supply-chain-2026.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "50 years of open-source supply chain",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/supply-chain.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3d79f7ec-1567-413f-b45d-b3df013fe03a",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Network security",
+   "date": "2026-04-07",
+   "lecturer": null,
+   "youtube": "BZTWXl9QNK8",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l14-tcpip.txt",
+   "readings": [
+    {
+     "title": "network security",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/network.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c9e474c9-37d9-4351-b952-b3df013fe052",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Secure channels",
+   "date": "2026-04-09",
+   "lecturer": null,
+   "youtube": "q1OF_0ICt9A",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l15-tls.txt",
+   "readings": [
+    {
+     "title": "TLS 1.3 blog post",
+     "url": "https://blog.cloudflare.com/rfc-8446-aka-tls-1-3/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8e3380ab-6108-43a6-bbdf-b3df013fe06f",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Certificates",
+   "date": "2026-04-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l16-certs.txt",
+   "readings": [
+    {
+     "title": "Let's Encrypt",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/lets-encrypt.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=39776a24-2068-4664-8ea3-b3df013fe086",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "User authentication",
+   "date": "2026-04-16",
+   "lecturer": null,
+   "youtube": "MT7X17ZRo1U",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l17-user-auth.txt",
+   "readings": [
+    {
+     "title": "U2F",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/u2f-fc.pdf"
+    },
+    {
+     "title": "from U2F to passkeys",
+     "url": "https://www.imperialviolet.org/2023/07/23/u2f-to-passkeys.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7671a0e-f647-468f-9875-b3df013fe0a0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Decentralized key management",
+   "date": "2026-04-28",
+   "lecturer": "Guest lecture",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://css.csail.mit.edu/6.5660/2026/lec/foks.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "FOKS",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/foks.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=57c397c6-8ab6-4ef9-982e-b3df013fe0ed",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "AI agent security",
+   "date": "2026-04-30",
+   "lecturer": "Guest lecture",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CaMeL",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/camel.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture materials",
+     "url": "https://github.com/anishathalye/ai-agent-security-lecture",
+     "kind": "link"
+    },
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1ef8e5b1-a076-4300-b9fb-b3df013fe10a",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Messaging security",
+   "date": "2026-05-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l18-messaging.txt",
+   "readings": [
+    {
+     "title": "Analysis of Signal",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/signal-formal.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=380df83e-b536-4176-8455-b3df013fe127",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Information security in real life",
+   "date": "2026-05-07",
+   "lecturer": "Guest lecture",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d7890e88-de3b-47a2-a4ce-b3df013fe14b",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Anonymous communication",
+   "date": "2026-05-12",
+   "lecturer": null,
+   "youtube": "OgGTJIgNewE",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": "https://css.csail.mit.edu/6.5660/2026/lec/l20-tor.txt",
+   "readings": [
+    {
+     "title": "Tor",
+     "url": "https://css.csail.mit.edu/6.5660/2026/readings/tor-design.pdf"
+    },
+    {
+     "title": "1",
+     "url": "https://blog.torproject.org/blog/top-changes-tor-2004-design-paper-part-1"
+    },
+    {
+     "title": "2",
+     "url": "https://blog.torproject.org/blog/top-changes-tor-2004-design-paper-part-2"
+    },
+    {
+     "title": "3",
+     "url": "https://blog.torproject.org/blog/top-changes-tor-2004-design-paper-part-3"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://mit.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f8d5245c-21cb-46a6-bc02-b3df013fe17f",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Lecture 2: Control Hijacking Attacks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "r4KjHEgg9Wg",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Lecture 6: Capabilities",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TQhmua7Z2cY",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Lecture 9: Securing Web Applications",
+   "date": null,
+   "lecturer": null,
+   "youtube": "WlmKwIe9z1Q",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Lecture 11: Ur/Web",
+   "date": null,
+   "lecturer": null,
+   "youtube": "XMEFdofERLI",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Lecture 13: Network Protocols",
+   "date": null,
+   "lecturer": null,
+   "youtube": "QOtA76ga_fY",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Lecture 15: Medical Software",
+   "date": null,
+   "lecturer": null,
+   "youtube": "bA3xCpYLA34",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Lecture 16: Side-Channel Attacks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "3v5Von-oNUg",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r08": {
+   "num": 8,
+   "title": "Lecture 18: Private Browsing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "YTWXAFJf8bw",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r09": {
+   "num": 9,
+   "title": "Lecture 21: Data Tracking",
+   "date": null,
+   "lecturer": null,
+   "youtube": "WG5UbMrUiLU",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r10": {
+   "num": 10,
+   "title": "Lecture 22: Guest Lecture by MIT IS&T",
+   "date": null,
+   "lecturer": null,
+   "youtube": "2PO8h1pVW50",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r11": {
+   "num": 11,
+   "title": "Lecture 23: Security Economics",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8PdnOZI7H5E",
+   "playlist": null,
+   "videoTerm": "Fall 2014",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1: Buffer overflows",
+   "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab1.html",
+   "assigned": "2026-02-03",
+   "due": "2026-02-20"
+  },
+  {
+   "title": "Lab 2: Privilege separation",
+   "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab2.html",
+   "assigned": "2026-02-19",
+   "due": "2026-03-13"
+  },
+  {
+   "title": "Lab 3: Symbolic execution",
+   "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab3.html",
+   "assigned": "2026-03-10",
+   "due": "2026-04-10"
+  },
+  {
+   "title": "Lab 4: Browser security",
+   "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab4.html",
+   "assigned": "2026-03-20",
+   "due": "2026-04-24"
+  },
+  {
+   "title": "Lab 5: ACME + WebAuthn",
+   "url": "https://css.csail.mit.edu/6.5660/2026/labs/lab5.html",
+   "assigned": "2026-04-10",
+   "due": "2026-05-08"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1F618D",
+ "stats": {
+  "lectures": 31,
+  "videos": 22,
+  "olderVideos": 22,
+  "slides": 2,
+  "assignments": 5
+ }
+}

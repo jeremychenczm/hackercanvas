@@ -1,0 +1,779 @@
+{
+ "id": "mit-65840",
+ "code": "6.5840",
+ "name": "Distributed Systems",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Distributed Systems",
+ "term": "Spring 2026",
+ "termStart": "2026-02-03",
+ "firstOffered": "1999",
+ "firstOfferedYear": 1999,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Robert Morris",
+  "Frans Kaashoek"
+ ],
+ "language": "Go",
+ "prerequisites": "6.1910 (6.004) and at least one of 6.1800 (6.033) or 6.1810",
+ "formerly": "6.824",
+ "officialUrl": "https://pdos.csail.mit.edu/6.824/",
+ "sourceUrl": "https://pdos.csail.mit.edu/6.824/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Studies the design of fault-tolerant, scalable distributed systems through classic papers such as MapReduce, GFS, Raft, ZooKeeper, Spanner and Bitcoin. Students build a MapReduce framework, a replicated key/value service on Raft, and a sharded key/value store in Go.",
+ "hnAliases": [
+  "6.824",
+  "6.5840",
+  "MIT 6.824",
+  "MIT 6.5840",
+  "Raft labs",
+  "MIT distributed systems"
+ ],
+ "hnMatch": "\\b6\\.?(824|5840)\\b|mit distributed systems",
+ "video": {
+  "status": "older",
+  "term": "Spring 2025",
+  "playlist": null,
+  "note": "Spring 2026 lectures are not posted with video; videos are from Spring 2025."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: MapReduce",
+     "url": "https://pdos.csail.mit.edu/6.824/labs/lab-mr.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Key/Value server",
+     "url": "https://pdos.csail.mit.edu/6.824/labs/lab-kvsrv1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "President's Day: no class"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Raft",
+     "url": "https://pdos.csail.mit.edu/6.824/labs/lab-raft1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Snow day: no lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Project",
+     "url": "https://pdos.csail.mit.edu/6.824/project.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: KV Raft",
+     "url": "https://pdos.csail.mit.edu/6.824/labs/lab-kvraft1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Mid-term exam, 1:00-2:30"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: Sharded KV",
+     "url": "https://pdos.csail.mit.edu/6.824/labs/lab-shard1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 13",
+   "items": [
+    {
+     "type": "event",
+     "title": "Hacking day: no lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 20",
+   "items": [
+    {
+     "type": "event",
+     "title": "Patriot's Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · May 4",
+   "items": [
+    {
+     "type": "event",
+     "title": "Hacking day: no lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Final exam, 9-11am"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2025",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-02-03",
+   "lecturer": "Robert Morris",
+   "youtube": "WtZ7pcRSkOA",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l01.txt",
+   "readings": [
+    {
+     "title": "MapReduce (2004)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/mapreduce.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "RPC and Threads",
+   "date": "2026-02-05",
+   "lecturer": "Frans Kaashoek",
+   "youtube": "oZR76REwSyA",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-rpc.txt",
+   "readings": [
+    {
+     "title": "Online Go tutorial",
+     "url": "http://tour.golang.org/"
+    }
+   ],
+   "links": [
+    {
+     "title": "crawler.go",
+     "url": "https://pdos.csail.mit.edu/6.824/notes/crawler.go",
+     "kind": "code"
+    },
+    {
+     "title": "kv.go",
+     "url": "https://pdos.csail.mit.edu/6.824/notes/kv.go",
+     "kind": "code"
+    },
+    {
+     "title": "vote examples",
+     "url": "https://pdos.csail.mit.edu/6.824/notes/condvar.tar.gz",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "GFS",
+   "date": "2026-02-10",
+   "lecturer": "Frans Kaashoek",
+   "youtube": "6ETFk1-53qU",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-gfs.txt",
+   "readings": [
+    {
+     "title": "GFS (2003)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/gfs.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Paxos",
+   "date": "2026-02-12",
+   "lecturer": "Robert Morris",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-paxos.txt",
+   "readings": [
+    {
+     "title": "Paxos",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/paxos-simple.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Pseudo-code",
+     "url": "https://pdos.csail.mit.edu/6.824/notes/paxos-code.html",
+     "kind": "link"
+    },
+    {
+     "title": "Faq",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/paxos-faq.txt",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Go patterns",
+   "date": "2026-02-19",
+   "lecturer": "Russ Cox",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://pdos.csail.mit.edu/6.824/notes/Go-MIT6824-2026.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Go Programming Language and Environment",
+     "url": "https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Fault Tolerance: Raft (1)",
+   "date": "2026-02-26",
+   "lecturer": "Frans Kaashoek",
+   "youtube": "R2-9bsKmEbo",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-raft.txt",
+   "readings": [
+    {
+     "title": "Raft (extended) (2014), to end of Section 5",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/raft-extended.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Fault Tolerance: Raft (2)",
+   "date": "2026-03-03",
+   "lecturer": "Frans Kaashoek",
+   "youtube": "h3JiQ_lnkE8",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-raft2.txt",
+   "readings": [
+    {
+     "title": "Raft (extended) (2014), Section 7 to end (but not Section 6)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/raft-extended.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Consistency and Linearizability",
+   "date": "2026-03-05",
+   "lecturer": "Robert Morris",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-linearizability.txt",
+   "readings": [
+    {
+     "title": "Linearizability",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/p463-herlihy.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Zookeeper",
+   "date": "2026-03-10",
+   "lecturer": "Frans Kaashoek",
+   "youtube": "HYTDDLo2vSE",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-zookeeper.txt",
+   "readings": [
+    {
+     "title": "ZooKeeper (2010)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/zookeeper.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Q&A Lab 3A+B",
+   "date": "2026-03-12",
+   "lecturer": "Frans Kaashoek",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-raft-QA.txt",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Distributed Transactions",
+   "date": "2026-03-17",
+   "lecturer": "Robert Morris",
+   "youtube": "B6btpukqHpM",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-2pc.txt",
+   "readings": [
+    {
+     "title": "6.033 Chapter 9",
+     "url": "https://ocw.mit.edu/resources/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/online-textbook/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Spanner",
+   "date": "2026-03-31",
+   "lecturer": "Robert Morris",
+   "youtube": "ZulDvY429B8",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-spanner.txt",
+   "readings": [
+    {
+     "title": "Spanner (2012)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/spanner.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Chain Replication",
+   "date": "2026-04-02",
+   "lecturer": "Frans Kaashoek",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-cr.txt",
+   "readings": [
+    {
+     "title": "CR (2004)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/cr-osdi04.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Optimistic Concurrency Control",
+   "date": "2026-04-07",
+   "lecturer": "Frans Kaashoek",
+   "youtube": "07xsfL5E8Ck",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-farm.txt",
+   "readings": [
+    {
+     "title": "FaRM (2015)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/farm-2015.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Spring 2025 video, continued (YouTube)",
+     "url": "https://youtu.be/XwU4jKhBxws",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Verification of distributed systems",
+   "date": "2026-04-09",
+   "lecturer": "Upamanyu Sharma",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-ironfleet.txt",
+   "readings": [
+    {
+     "title": "IronFleet (2015)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/ironfleet.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Cache Consistency: Memcached at Facebook",
+   "date": "2026-04-16",
+   "lecturer": "Robert Morris",
+   "youtube": "eYZg0YJtFEE",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-memcached.txt",
+   "readings": [
+    {
+     "title": "Memcached at Facebook (2013)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/memcache-fb.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "AWS Lambda",
+   "date": "2026-04-21",
+   "lecturer": "Marc Brooker",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://pdos.csail.mit.edu/6.824/notes/mbrooker_cs_slides_2026.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "On-demand Container Loading (2023)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/atc23-brooker.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Ray",
+   "date": "2026-04-23",
+   "lecturer": "Frans Kaashoek",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-ray.txt",
+   "readings": [
+    {
+     "title": "Ray (2021)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/ray.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Fork Consistency, SUNDR",
+   "date": "2026-04-28",
+   "lecturer": "Robert Morris",
+   "youtube": "FxwjSs_xSBM",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-sundr.txt",
+   "readings": [
+    {
+     "title": "SUNDR (2004)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/li-sundr.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Peer-to-peer: Bitcoin",
+   "date": "2026-04-30",
+   "lecturer": "Robert Morris",
+   "youtube": "yB6m8EjAqPU",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-bitcoin.txt",
+   "readings": [
+    {
+     "title": "Bitcoin (2008)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/bitcoin.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Byzantine Fault Tolerance",
+   "date": "2026-05-07",
+   "lecturer": "Derek Leung",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://pdos.csail.mit.edu/6.824/notes/65840-pbft.pdf",
+   "notes": "https://pdos.csail.mit.edu/6.824/notes/l-bft.txt",
+   "readings": [
+    {
+     "title": "Practical BFT (1999)",
+     "url": "https://pdos.csail.mit.edu/6.824/papers/castro-practicalbft.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Project demos",
+   "date": "2026-05-12",
+   "lecturer": null,
+   "youtube": "bu41Qt9G5Qo",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Primary-Backup Replication (Fault-Tolerant Virtual Machines)",
+   "date": null,
+   "lecturer": "Frans Kaashoek",
+   "youtube": "gXiDmq1zDq4",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1: MapReduce",
+   "url": "https://pdos.csail.mit.edu/6.824/labs/lab-mr.html",
+   "assigned": "2026-02-03",
+   "due": "2026-02-13"
+  },
+  {
+   "title": "Lab 2: Key/Value server",
+   "url": "https://pdos.csail.mit.edu/6.824/labs/lab-kvsrv1.html",
+   "assigned": "2026-02-10",
+   "due": "2026-02-20"
+  },
+  {
+   "title": "Lab 3: Raft",
+   "url": "https://pdos.csail.mit.edu/6.824/labs/lab-raft1.html",
+   "assigned": "2026-02-17",
+   "due": "2026-04-03"
+  },
+  {
+   "title": "Lab 4: KV Raft",
+   "url": "https://pdos.csail.mit.edu/6.824/labs/lab-kvraft1.html",
+   "assigned": "2026-03-10",
+   "due": "2026-04-17"
+  },
+  {
+   "title": "Lab 5: Sharded KV",
+   "url": "https://pdos.csail.mit.edu/6.824/labs/lab-shard1.html",
+   "assigned": "2026-04-07",
+   "due": "2026-05-08"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://pdos.csail.mit.edu/6.824/project.html",
+   "assigned": "2026-03-03",
+   "due": "2026-05-08"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#AF601A",
+ "stats": {
+  "lectures": 23,
+  "videos": 14,
+  "olderVideos": 14,
+  "slides": 3,
+  "assignments": 6
+ }
+}

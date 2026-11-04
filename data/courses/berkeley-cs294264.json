@@ -1,0 +1,493 @@
+{
+ "id": "berkeley-cs294264",
+ "code": "CS294-264",
+ "name": "Disrupting Systems Research with AI",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "ML Systems",
+ "term": "Fall 2025",
+ "termStart": "2025-09-08",
+ "firstOffered": "Fall 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Ion Stoica",
+  "Koushik Sen"
+ ],
+ "language": "Python",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://ucbsky.github.io/ucbsky-cs294-264-fall2025/course-website.html",
+ "sourceUrl": "https://ucbsky.github.io/ucbsky-cs294-264-fall2025/course-website.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate seminar on AI tools that autonomously discover algorithms matching or beating human-designed systems solutions, and on the researcher's changing role. Students present papers, do hands-on labs with OpenEvolve-like tools, and complete a substantial final project.",
+ "hnAliases": [
+  "CS294-264",
+  "Disrupting Systems Research with AI",
+  "Berkeley AI systems research course",
+  "OpenEvolve course"
+ ],
+ "hnMatch": "cs ?294-?264|disrupting systems research with ai",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The course site lists no public lecture videos or slides."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w01"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework (released Sep 8)",
+     "url": "https://docs.google.com/document/d/1tRuFCDHPwFR6iy1MAphuoCZf5ltcumCm3I4Ccc6wxBM/edit?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w02"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 29",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w04"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w05"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w06"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w07"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w08"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w09"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w10"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w11"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w12"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Dec 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w13"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "w01": {
+   "num": 1,
+   "title": "Opening remarks",
+   "date": "2025-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bowen: Expert Parallelism Load Balancing",
+     "url": null
+    },
+    {
+     "title": "Andy: Cloud Job Scheduling",
+     "url": null
+    },
+    {
+     "title": "Audrey: Transaction Scheduling",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "w02": {
+   "num": 2,
+   "title": "Introduction: The AI Revolution in Systems Research",
+   "date": "2025-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Bitter Lesson",
+     "url": "https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf"
+    },
+    {
+     "title": "Mathematical discoveries from program search with large language models (FunSearch)",
+     "url": "https://www.nature.com/articles/s41586-023-06924-6"
+    },
+    {
+     "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+     "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Presentation Signup",
+     "url": "https://docs.google.com/spreadsheets/d/1oEJY71Q0H1iTfN3md5vpXjKHQSUWC5DHZ5nWr2vvHD4/edit?gid=0#gid=0",
+     "kind": "link"
+    },
+    {
+     "title": "Paper Review Form 1",
+     "url": "https://forms.gle/aGZamA7pMVKwLCbG6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w03": {
+   "num": 3,
+   "title": "Project discussions (I)",
+   "date": "2025-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project Group Signup",
+     "url": "https://docs.google.com/spreadsheets/d/1mwrYsBJ0lYis9xE73869U7SSlN0R1Q4Qukx5dUDfKgA/edit?gid=0#gid=0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w04": {
+   "num": 4,
+   "title": "Project discussions (II)",
+   "date": "2025-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w05": {
+   "num": 5,
+   "title": "“Pre-history”",
+   "date": "2025-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AlphaGo",
+     "url": "https://www.nature.com/articles/nature16961"
+    },
+    {
+     "title": "AlphaGo Zero",
+     "url": "https://discovery.ucl.ac.uk/id/eprint/10045895/1/agz_unformatted_nature.pdf"
+    },
+    {
+     "title": "AlphaFold: Highly accurate protein structure prediction with AlphaFold",
+     "url": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+     "title": "AlphaDev: Faster sorting algorithms discovered using deep reinforcement learning",
+     "url": "https://www.nature.com/articles/s41586-023-06004-9"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "w06": {
+   "num": 6,
+   "title": "End-to-end research with AI",
+   "date": "2025-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+     "url": "https://arxiv.org/pdf/2408.06292"
+    },
+    {
+     "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+     "url": "https://arxiv.org/pdf/2504.08066"
+    },
+    {
+     "title": "AI4Research: A Survey of Artificial Intelligence for Scientific Research",
+     "url": "https://arxiv.org/pdf/2507.01903"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "w07": {
+   "num": 7,
+   "title": "Problem specification",
+   "date": "2025-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Autoformalization with Large Language Models",
+     "url": "https://arxiv.org/pdf/2205.12615"
+    },
+    {
+     "title": "Specifications: The missing link to making the development of LLM systems an engineering discipline",
+     "url": "https://arxiv.org/abs/2412.05299"
+    },
+    {
+     "title": "Autonomous Code Evolution Meets NP-Completeness",
+     "url": "https://arxiv.org/pdf/2509.07367"
+    }
+   ],
+   "links": [
+    {
+     "title": "Paper Review Form",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc-E_ZBp8PuQ227Pkbbhf2yQMc69jcAPVtZ21dZuAiep6nhOA/viewform?usp=sharing&ouid=101231452315253136143",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w08": {
+   "num": 8,
+   "title": "AI-Driven Algorithm Discovery Frameworks",
+   "date": "2025-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+     "url": "https://arxiv.org/pdf/2309.08532"
+    },
+    {
+     "title": "LLM-SR: Scientific Equation Discovery via Programming with Large Language Models",
+     "url": "https://arxiv.org/pdf/2404.18400"
+    },
+    {
+     "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2507.19457"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "w09": {
+   "num": 9,
+   "title": "Project checkpoint (I)",
+   "date": "2025-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w10": {
+   "num": 10,
+   "title": "Project checkpoint (II)",
+   "date": "2025-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "w11": {
+   "num": 11,
+   "title": "AI-Driven Coding Agent Results",
+   "date": "2025-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Gemini 2.5 Pro Capable of Winning Gold at IMO 2025",
+     "url": "https://arxiv.org/pdf/2507.15855"
+    },
+    {
+     "title": "MLGym: A New Framework and Benchmark for Advancing AI Research Agents",
+     "url": "https://arxiv.org/pdf/2502.14499"
+    },
+    {
+     "title": "Code Researcher: Deep Research Agent for Large Systems Code and Commit History",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/06/Code_Researcher-1.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "w12": {
+   "num": 12,
+   "title": "AI-Driven AI Systems",
+   "date": "2025-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Automated Design of Agentic Systems",
+     "url": "https://arxiv.org/pdf/2408.08435"
+    },
+    {
+     "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+     "url": "https://arxiv.org/pdf/2505.22954"
+    },
+    {
+     "title": "An AI system to help scientists write expert-level empirical software",
+     "url": "https://arxiv.org/pdf/2509.06503"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "w13": {
+   "num": 13,
+   "title": "Final Presentations",
+   "date": "2025-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework (released Sep 8)",
+   "url": "https://docs.google.com/document/d/1tRuFCDHPwFR6iy1MAphuoCZf5ltcumCm3I4Ccc6wxBM/edit?usp=sharing",
+   "assigned": "2025-09-08",
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#B9770E",
+ "stats": {
+  "lectures": 13,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 1
+ }
+}

@@ -1,0 +1,703 @@
+{
+ "id": "hkust-comp4901b",
+ "code": "COMP 4901B",
+ "name": "Large Language Models",
+ "school": "Hong Kong University of Science and Technology",
+ "schoolShort": "HKUST",
+ "topic": "NLP & LLMs",
+ "term": "Fall 2025",
+ "termStart": "2025-09-03",
+ "firstOffered": "Fall 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Junxian He"
+ ],
+ "language": "Python",
+ "prerequisites": "Machine learning and deep learning basics",
+ "formerly": null,
+ "officialUrl": "https://jxhe.github.io/teaching/comp4901bf25",
+ "sourceUrl": "https://jxhe.github.io/teaching/comp4901bf25",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An undergraduate course on the basics and latest advances of large language models, from language modeling and transformers through pretraining, instruction tuning, RLHF, reasoning models, agents, safety, RAG and mixture-of-experts. Students learn to use LLMs in practice and train models in simple settings.",
+ "hnAliases": [
+  "COMP4901B",
+  "COMP 4901B",
+  "HKUST LLM course",
+  "Junxian He LLM course"
+ ],
+ "hnMatch": "\\bcomp ?-?4901b\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos found."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l00"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 22",
+   "items": [
+    {
+     "type": "event",
+     "title": "HW1 out"
+    },
+    {
+     "type": "event",
+     "title": "Lecture canceled due to weather conditions"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 29",
+   "items": [
+    {
+     "type": "event",
+     "title": "The National Day Holiday"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 6",
+   "items": [
+    {
+     "type": "event",
+     "title": "HW1 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 20",
+   "items": [
+    {
+     "type": "event",
+     "title": "HW2 out"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Chung Yeung Festival"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 3",
+   "items": [
+    {
+     "type": "event",
+     "title": "HW2 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "HW3 out"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "HW3 due"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l00": {
+   "num": 0,
+   "title": "Introduction to Large Language Models",
+   "date": "2025-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture0.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l01": {
+   "num": 1,
+   "title": "Machine Learning Basics",
+   "date": "2025-09-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Language Model",
+   "date": "2025-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture2_annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Neural Networks and Transformers",
+   "date": "2025-09-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture3.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Annotated Transformer",
+     "url": "https://nlp.seas.harvard.edu/annotated-transformer/"
+    },
+    {
+     "title": "Illustrated Transformer",
+     "url": "https://jalammar.github.io/illustrated-transformer/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture3_annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Transformers",
+   "date": "2025-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture4_transformer.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Annotated Transformer",
+     "url": "https://nlp.seas.harvard.edu/annotated-transformer/"
+    },
+    {
+     "title": "Illustrated Transformer",
+     "url": "https://jalammar.github.io/illustrated-transformer/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture4_transformer_annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Pretraining: Objectives and Data Curation",
+   "date": "2025-09-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture5_pretraining.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture5_pretraining-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Adapting Large Language Models",
+   "date": "2025-09-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture6_finetune.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture6_finetune-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Evaluation of Large Language Models",
+   "date": "2025-10-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture7_eval.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Instruction Tuning and Alignment",
+   "date": "2025-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture8_sft.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture8_sft-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Instruction Tuning and Alignment",
+   "date": "2025-10-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture9_sft2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture9_sft2-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Reinforcement Learning Basics",
+   "date": "2025-10-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture10-rl.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture10-rl-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Reinforcement Learning from Human Feedback (RLHF)",
+   "date": "2025-10-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture11-rl2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture11-rl2-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Scaling Up LLMs: Scaling Laws",
+   "date": "2025-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture12-scaling.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture12-scaling-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Chain-of-Thought Reasoning",
+   "date": "2025-10-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture13-reasoning.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture13-reasoning-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Deep Reasoning Models",
+   "date": "2025-10-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture14-reasoning2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture14-reasoning2-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Synthetic Data Training: Data Synthesis and Distillation",
+   "date": "2025-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture15-synthetic-data.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture15-synthetic-data-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "LLM Agents",
+   "date": "2025-11-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture16-agent-tool.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture16-agent-tool-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "LLM Agents",
+   "date": "2025-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture17-agent-tool2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture17-agent-tool2-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "LLM Bias and Safety",
+   "date": "2025-11-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture18-bias.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture18-bias-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "LLM Safety, Attack, and Defense",
+   "date": "2025-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture19-bias2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture19-bias2-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Hallucination and RAG",
+   "date": "2025-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture20-rag.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture20-rag-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "RAG and MoE LLMs",
+   "date": "2025-11-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture21-rag-sparse.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture21-rag-sparse-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "MoE LLMs, Vibe Coding, and Review",
+   "date": "2025-11-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://jxhe.github.io/teaching/comp4901Bf25/lecture22-sparse.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Annotated slides",
+     "url": "https://jxhe.github.io/teaching/comp4901Bf25/lecture22-sparse-annotated.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#1E8449",
+ "stats": {
+  "lectures": 23,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 23,
+  "assignments": 0
+ }
+}

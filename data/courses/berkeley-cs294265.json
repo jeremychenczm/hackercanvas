@@ -1,0 +1,383 @@
+{
+ "id": "berkeley-cs294265",
+ "code": "CS294-265",
+ "name": "Building Real-World Systems with AI from Scratch",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "AI Agents",
+ "term": "Spring 2026",
+ "termStart": "2026-01-26",
+ "firstOffered": "Spring 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Ion Stoica"
+ ],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://ucbsky.github.io/ucbsky-cs294-265-spring2026/course-website.html",
+ "sourceUrl": "https://ucbsky.github.io/ucbsky-cs294-265-spring2026/course-website.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate seminar asking whether AI tools can let a small team build real systems far faster. Weekly paper discussions cover AI-driven program evolution, repo-level repair, formal verification, simulation, kernel, networking and database optimization, plus a hands-on systems project.",
+ "hnAliases": [
+  "CS294-265",
+  "CS 294-265",
+  "Sky Computing course",
+  "Berkeley Building Real-World Systems with AI"
+ ],
+ "hnMatch": "cs ?294-?265",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos are linked."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Academic Holiday: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Academic Holiday: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring Recess: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Class overview, logistics, project suggestions\n|\n[AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131)\n[OpenEvolve: Automated Discovery of Algorithms and Systems](https://github.com/algorithmicsuperintelligence/openevolve)\n[ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution](https://arxiv.org/abs/2509.19349)\n[Glia: A Human-Inspired AI for Automated Systems Design and Optimization](https://people.csail.mit.edu/pkarimib/papers/Glia.pdf)",
+   "date": "2026-01-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Ongoing projects\n|\n\nAdaEvolve: Adaptive LLM Driven Zeroth-Order Optimization\n\nEvolve^2\n\n[Evolving SkyRL into a Highly-Modular RL Framework](https://novasky-ai.notion.site/skyrl-v01)\n[SkyRL-Agent: Efficient RL Training for Multi-turn LLM Agent](https://arxiv.org/pdf/2511.16108)\n[GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457)\n[KISS: A Language Model-based Interactive Software Development Environment](https://dev.to/koushik_sen_d549bf321e6fb/meet-the-kiss-agent-framework-2ij6)",
+   "date": "2026-02-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Project proposals presentations",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Repo-level coding and repair\n|\n[SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)\n[SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](https://arxiv.org/abs/2405.15793)\n[Empirical Evaluation of Generalizable Automated Program Repair with Large Language Models](https://arxiv.org/abs/2506.03283)\n[OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?](https://proceedings.iclr.cc/paper_files/paper/2025/file/d29b8d53678015079e1d245c023e49d2-Paper-Conference.pdf)\n[Rethinking Verification for LLM Code Generation: From Generation to Testing](https://arxiv.org/abs/2507.06920)\n\nOptional:\n\n[NExT: Teaching Large Language Models to Reason about Code Execution](https://arxiv.org/pdf/2404.14662)\n[Code Repair with LLMs gives an Exploration-Exploitation Tradeoff](https://arxiv.org/pdf/2405.17503)",
+   "date": "2026-02-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Koushik Sen",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Formal Verification & Reliability\n|\n[Chain-of-Verification Reduces Hallucination in Large Language Models](https://arxiv.org/abs/2309.11495)\n[Dafny as Verification-Aware Intermediate Language for Code Generation](https://arxiv.org/pdf/2501.06283)\n[Solving a Million-Step LLM Task with Zero Errors](https://arxiv.org/abs/2511.09030)\n[Models That Prove Their Own Correctness](https://arxiv.org/pdf/2405.15722)\n[Verifying LLM-Generated Code in the Context of Software Verification with Ada/SPARK](https://arxiv.org/abs/2502.07728)\n\nOptional:\n\n[Don't Trust: Verify — Grounding LLM Quantitative Reasoning with Autoformalization](https://arxiv.org/pdf/2403.18120)\n[Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Stepaware Formal Verification](https://arxiv.org/pdf/2506.04592)\n[Position: Trustworthy AI Agents Require the Integration of Large Language Models and Formal Methods](https://zhehou.github.io/papers/Position-Trustworthy-AI-Agents-Require-the-Integration-of-Large-Language-Models-and-Formal-Methods.pdf)\n[Specifications: The missing link to making the development of LLM systems an engineering discipline](https://arxiv.org/abs/2412.05299)",
+   "date": "2026-03-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Simulations\n|\n[Fast End-to-End Performance Simulation of Accelerated Hardware-Software Stacks](https://dl.acm.org/doi/epdf/10.1145/3731569.3764825)\n[Analyzing Metastable Failures](https://dl.acm.org/doi/epdf/10.1145/3713082.3730380)\n[SimAI: Unifying Architecture Design and Performance Tuning for Large-Scale Large Language Model Training](https://www.usenix.org/conference/nsdi25/presentation/wang-xizheng-simai)\n[Zero-Shot Cost Models for Out-of-Distribution Query Workloads](https://arxiv.org/pdf/2201.00561)\n[CausalSim: A Causal Framework for Unbiased Trace-Driven Simulation](https://arxiv.org/abs/2201.01811)",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Rishabh Iyer",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "AI-driven kernel optimizations\n|\n[KernelBench: Can LLMs Write Efficient GPU Kernels?](https://openreview.net/forum?id=yeoN1iQT1x)\n[Astra: A multi-agent system for gpu kernel performance optimization](https://arxiv.org/pdf/2509.07506)\n[Automating GPU Kernel Generation with DeepSeek-R1 and Inference Time Scaling](https://developer.nvidia.com/blog/automating-gpu-kernel-generation-with-deepseek-r1-and-inference-time-scaling/)\n[EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models](https://arxiv.org/pdf/2510.03760)\n[Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization](https://arxiv.org/pdf/2509.14279)\n[VibeTensor: System Software for Deep Learning, Fully Generated by AI Agents](https://arxiv.org/abs/2601.16238)",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bing Xu",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "AI-driven training and inference optimizations\n|\n[REASONING COMPILER: LLM-Guided Optimizations for Efficient Model Serving](https://arxiv.org/pdf/2506.01374)\n[PUZZLE: Distillation-based NAS for inference-Optimized LLMs](https://arxiv.org/pdf/2411.19146)\n[Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling](https://arxiv.org/pdf/2408.16737)\n[BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute](https://arxiv.org/pdf/2506.22716)\n[KernelBlaster: Continual Cross-Task CUDA Optimization via Memory-Augmented In-Context Reinforcement Learning](https://arxiv.org/abs/2602.14293)",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Amir Yazdan Bakhsh",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "From academia to industry and everything in between",
+   "date": "2026-04-06",
+   "lecturer": "Eric Liang, Martin Casado, Azalia Mirhoseini",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "AI-driven networking optimizations\n|\n[AutoCCL: Automated Collective Communication Tuning for Accelerating Distributed and Parallel DNN Training](https://www.usenix.org/conference/nsdi25/presentation/xu-guanbin)\n[Learning Production-Optimized Congestion Control Selection for Alibaba Cloud CDN](https://www.usenix.org/conference/nsdi25/presentation/zeng)\n[NetLLM: Adapting Large Language Models for Networking](https://arxiv.org/pdf/2402.02338)\n[TACCL: Guiding Collective Algorithm Synthesis using Communication Sketches](https://www.usenix.org/conference/nsdi23/presentation/shah)",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Christopher Fletcher",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "AI for databases and databases for AI\n|\n[Conformal Prediction for Verifiable Learned Query Optimization](https://arxiv.org/abs/2505.02284)\n[Data-Agnostic Cardinality Learning from Imperfect Workloads](https://arxiv.org/pdf/2506.16007)\n[NeurDB: On the Design and Implementation of an AI-powered Autonomous Database](https://mail.vldb.org/cidrdb/papers/2025/p29-zhao.pdf)\n[ZeroCard: Cardinality Estimation with Zero Dependence on Target Databases - No Data, No Query, No Retraining](https://arxiv.org/pdf/2510.07983)\n[𝜆-Tune: Harnessing Large Language Models for Automated Database System Tuning](https://arxiv.org/pdf/2411.03500)\n\nOptional:\n\n[Palimpzest: Optimizing AI-Powered Analytics with Declarative Query Processing](https://vldb.org/cidrdb/papers/2025/p12-liu.pdf)\n[Supporting Our AI Overlords: Redesigning Data Systems to be Agent-First](https://arxiv.org/abs/2509.00997)",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Aditya Parameswaran",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Project presentations",
+   "date": "2026-04-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#196F3D",
+ "stats": {
+  "lectures": 12,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 0
+ }
+}

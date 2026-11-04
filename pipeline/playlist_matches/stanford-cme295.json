@@ -1,0 +1,54 @@
+{
+ "course": "stanford-cme295",
+ "mode": "merge",
+ "note": "Autumn 2026 lectures 1-4 come from the course page and the 2026 playlist; later lectures fall back to the Autumn 2025 recordings where one matches.",
+ "sources": [
+  {
+   "playlist": "PLakGfbKCei80",
+   "term": "Autumn 2026",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ]
+   }
+  },
+  {
+   "playlist": "PLoROMvodv4rOCXd21gf0CF4xr35yINeOy",
+   "term": "Autumn 2025",
+   "lectures": {
+    "l06": [
+     7
+    ],
+    "l07": [
+     8
+    ],
+    "l09": [
+     9
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      5
+     ],
+     "title": "LLM tuning"
+    },
+    {
+     "positions": [
+      6
+     ],
+     "title": "LLM Reasoning"
+    }
+   ]
+  }
+ ]
+}

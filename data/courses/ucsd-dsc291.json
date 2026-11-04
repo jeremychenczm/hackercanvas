@@ -1,0 +1,811 @@
+{
+ "id": "ucsd-dsc291",
+ "code": "CSE 234",
+ "name": "Data Systems for Machine Learning",
+ "school": "University of California San Diego",
+ "schoolShort": "UCSD",
+ "topic": "ML Systems",
+ "term": "Winter 2025",
+ "termStart": "2025-01-07",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Hao Zhang"
+ ],
+ "language": "Python",
+ "prerequisites": null,
+ "formerly": "DSC 291 (Machine Learning Systems)",
+ "officialUrl": "https://haoailab.com/cse234-w25/",
+ "sourceUrl": "https://haoailab.com/cse234-w25/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A systems course on how machine learning models are built and served: computational graphs and autodiff, GPUs and CUDA, Triton and compilers, memory, quantization, data/tensor/pipeline parallelism, and LLM training and inference (scaling laws, MoE, paged attention, speculative decoding). Three programming assignments cover autodiff, kernels and parallelism, and LLM systems topics; guest lectures include Tianqi Chen.",
+ "hnAliases": [
+  "CSE 234",
+  "CSE234",
+  "DSC 291",
+  "Hao Zhang ML Systems",
+  "UCSD ML Systems"
+ ],
+ "hnMatch": "\bcse ?-?234\b|\bdsc ?-?291\b|ucsd.{0,20}(ml|machine learning) systems",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "This site is the newest public offering. Recordings are on UCSD Podcast and Google Drive, not YouTube; they are linked per lecture."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "PA1: Automatic Differentiation and Transformers",
+     "url": "https://github.com/hao-ai-lab/cse234-w25-PA/tree/main/pa1"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Jan 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "PA2: Matmul Kernel Optimization & Tensor Parallel Communication",
+     "url": "https://github.com/hao-ai-lab/cse234-w25-PA/tree/main/pa2"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Feb 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "PA3: MoE, Scaling Law, Speculative Decoding, and Future of LLMs",
+     "url": "https://github.com/hao-ai-lab/cse234-w25-PA/tree/main/pa3"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2025-01-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan7.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Required: 1.1 - MLSys : Intro",
+     "url": "https://mlsysbook.ai/contents/core/introduction/introduction.html"
+    },
+    {
+     "title": "Required: 1.2 - DNN",
+     "url": "https://mlsysbook.ai/contents/core/dnn_architectures/dnn_architectures.html#sec-deep-learning-primer-resource"
+    },
+    {
+     "title": "Optional: 1.3 - Petuum",
+     "url": "https://arxiv.org/abs/1312.7651"
+    },
+    {
+     "title": "Optional: 1.4 - Systems Challenges for AI",
+     "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2017/EECS-2017-159.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Basics: Modern DL, computational graph, frameworks",
+   "date": "2025-01-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan9.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan9_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/1",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Basics: autodiff, ML system architecture overview",
+   "date": "2025-01-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan14.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan14_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 2.1 - TensorFlow",
+     "url": "https://arxiv.org/abs/1605.08695"
+    },
+    {
+     "title": "Required: 2.2 - PyTorch",
+     "url": "https://arxiv.org/abs/1912.01703"
+    },
+    {
+     "title": "Optional: 2.3 - AudoDiff (Chapter 1 - 3)",
+     "url": "https://arxiv.org/pdf/1502.05767"
+    },
+    {
+     "title": "Optional: 2.4 - DyNet",
+     "url": "https://arxiv.org/pdf/1701.03980"
+    },
+    {
+     "title": "Optional: 2.5 - Tensorflow Control Flow Implementation",
+     "url": "https://download.tensorflow.org/paper/white_paper_tf_control_flow_implementation_2017_11_1.pdf"
+    },
+    {
+     "title": "Optional: 2.6 - Dynamic Control Flow",
+     "url": "https://arxiv.org/pdf/1805.01772"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/2",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Tensor format, matmul deep dive, accelerators",
+   "date": "2025-01-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan16.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan16_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/3",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "GPUs and CUDA",
+   "date": "2025-01-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan21.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan21_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 3.1 - GPU Performance",
+     "url": "https://docs.nvidia.com/deeplearning/performance/index.html#performance-background"
+    },
+    {
+     "title": "Required: 3.2 - MI300X vs H100",
+     "url": "https://semianalysis.com/2024/12/22/mi300x-vs-h100-vs-h200-benchmark-part-1-training/"
+    },
+    {
+     "title": "Optional: 3.3 - Moore’s Law",
+     "url": "https://www.cs.utexas.edu/~fussell/courses/cs352h/papers/moore.pdf"
+    },
+    {
+     "title": "Optional: 3.4 - The Future of Moore’s Law",
+     "url": "https://royalsocietypublishing.org/doi/epdf/10.1098/rsta.2019.0061"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/4",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "GPU matmul, operator compilation",
+   "date": "2025-01-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan23.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan23_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/5",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Triton, graph optimization and compilation",
+   "date": "2025-01-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan28.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan28_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 4.1 - TVM",
+     "url": "https://arxiv.org/pdf/1802.04799"
+    },
+    {
+     "title": "Required: 4.2 - Triton",
+     "url": "https://www.eecs.harvard.edu/~htk/publication/2019-mapl-tillet-kung-cox.pdf"
+    },
+    {
+     "title": "Optional: 4.3 - TASO",
+     "url": "https://www.wisdom.weizmann.ac.il/~padon/taso-sosp19.pdf"
+    },
+    {
+     "title": "Optional: 4.4 - DL Compiler",
+     "url": "https://arxiv.org/pdf/2002.03794"
+    },
+    {
+     "title": "Optional: 4.5 - Tensor Comprehensions",
+     "url": "https://arxiv.org/abs/1802.04730"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Memory",
+   "date": "2025-01-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/jan30.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/jan30_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/7",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Quantization",
+   "date": "2025-02-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb4.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb4_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 5.1 - Deep Compression",
+     "url": "https://arxiv.org/abs/1510.00149"
+    },
+    {
+     "title": "Required: 5.2 - Quantization Survey",
+     "url": "https://arxiv.org/abs/2103.13630"
+    },
+    {
+     "title": "Optional: 5.3 - AWQ",
+     "url": "https://arxiv.org/abs/2306.00978"
+    },
+    {
+     "title": "Optional: 5.4 - QLoRA",
+     "url": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+     "title": "Optional: 5.5 - Scaling Laws for Mixed quantization",
+     "url": "https://arxiv.org/abs/2410.06722"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/8",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Guest Lecture by Tianqi Chen",
+   "date": "2025-02-06",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb6.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb6_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (Google Drive)",
+     "url": "https://drive.google.com/file/d/1nRh5R8iEt0I7zEFuN5sAIEcioCwGBloV/view?usp=sharing",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Parallelization",
+   "date": "2025-02-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb11.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb11_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 6.1 - ML Parallelism Blog",
+     "url": "https://sumanthrh.com/post/distributed-and-efficient-finetuning/"
+    },
+    {
+     "title": "Required: 6.2 - Megatron",
+     "url": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+     "title": "Optional: 6.3 - Pytorch DDP",
+     "url": "https://arxiv.org/abs/2006.15704"
+    },
+    {
+     "title": "Optional: 6.4 - Parameter Server",
+     "url": "https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-li_mu.pdf"
+    },
+    {
+     "title": "Optional: 6.5 - Megatron v2",
+     "url": "https://arxiv.org/abs/2104.04473"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/10",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Parallelization - 2, collective communication",
+   "date": "2025-02-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb13.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb13_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/11",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Parallelization - 3, data, inter- and intra-op parallelism",
+   "date": "2025-02-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb18.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb_18_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 7.1 - GPipe",
+     "url": "https://arxiv.org/abs/1811.06965"
+    },
+    {
+     "title": "Required: 7.2 - Alpa",
+     "url": "https://arxiv.org/abs/2201.12023"
+    },
+    {
+     "title": "Optional: 7.3 - Megatron v3",
+     "url": "https://arxiv.org/pdf/2205.05198"
+    },
+    {
+     "title": "Optional: 7.4 - PipeDream",
+     "url": "https://arxiv.org/pdf/1806.03377"
+    },
+    {
+     "title": "Optional: 7.5 - Chimera",
+     "url": "https://arxiv.org/abs/2107.06925"
+    },
+    {
+     "title": "Optional: 7.6 - GShard",
+     "url": "https://arxiv.org/abs/2006.16668"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/12",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Guest Lecture by Hector Liu",
+   "date": "2025-02-20",
+   "lecturer": "Hector Liu",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb20.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb20_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (Google Drive)",
+     "url": "https://drive.google.com/file/d/1DLO-xCIIxUOsfv-WMidEMvSUkuKR8V83/view?usp=sharing",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Parallelization - 4",
+   "date": "2025-02-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb25.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb25_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 8.1 - GPT3",
+     "url": "https://arxiv.org/pdf/2005.14165"
+    },
+    {
+     "title": "Required: 8.2 - Chinchilla Scaling Law",
+     "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+     "title": "Optional: 8.3 - Attention is All You Need",
+     "url": "https://arxiv.org/pdf/1706.03762"
+    },
+    {
+     "title": "Optional: 8.4 - MoE",
+     "url": "https://arxiv.org/pdf/1701.06538"
+    },
+    {
+     "title": "Optional: 8.5 - GQA",
+     "url": "https://arxiv.org/pdf/2305.13245"
+    },
+    {
+     "title": "Optional: 8.6 - Deepseek v3",
+     "url": "https://arxiv.org/pdf/2412.19437"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/14",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "LLM - 1: transformers, attention",
+   "date": "2025-02-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/feb27.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/feb27_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/15",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "LLM - 2: Scaling law, MoE",
+   "date": "2025-03-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/mar4.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/mar_4_scribe.pdf",
+   "readings": [
+    {
+     "title": "Required: 9.1 - Paged Attention",
+     "url": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+     "title": "Required: 9.2 - FlashAttention",
+     "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+     "title": "Optional: 9.3 - Orca",
+     "url": "https://www.usenix.org/system/files/osdi22-yu.pdf"
+    },
+    {
+     "title": "Optional: 9.4 - Speculative Decoding",
+     "url": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+     "title": "Optional: 9.5 - Distserve",
+     "url": "https://arxiv.org/abs/2401.09670"
+    },
+    {
+     "title": "Optional: 9.6 - Eagle",
+     "url": "https://arxiv.org/abs/2401.15077"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/16",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest Lecture by Hongyang Zhang",
+   "date": "2025-03-06",
+   "lecturer": "Hongyang Zhang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/mar6.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/mar6_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (Google Drive)",
+     "url": "https://drive.google.com/drive/u/1/folders/1vKUc5xmVE0T90K4nL13CVzDb9yrFDfgE",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "LLM - 3: Continuous batching, paged attention, Disaggreged prefill and decoding",
+   "date": "2025-03-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/mar11.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/march11_scribe.pdf",
+   "readings": [
+    {
+     "title": "Optional: 10.1 - Situational Awareness AI",
+     "url": "https://situational-awareness.ai/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/18",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "LLM - 4: flash attention, deepseek-v3 review, ending words",
+   "date": "2025-03-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://haoailab.com/cse234-w25/assets/slides/mar13.pdf",
+   "notes": "https://haoailab.com/cse234-w25/assets/scribe_notes/mar13_scribe.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Recording (UCSD Podcast)",
+     "url": "https://podcast.ucsd.edu/watch/wi25/cse234_a00/19",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "PA1: Automatic Differentiation and Transformers",
+   "url": "https://github.com/hao-ai-lab/cse234-w25-PA/tree/main/pa1",
+   "assigned": "2025-01-19",
+   "due": "2025-02-09"
+  },
+  {
+   "title": "PA2: Matmul Kernel Optimization & Tensor Parallel Communication",
+   "url": "https://github.com/hao-ai-lab/cse234-w25-PA/tree/main/pa2",
+   "assigned": "2025-02-11",
+   "due": "2025-03-04"
+  },
+  {
+   "title": "PA3: MoE, Scaling Law, Speculative Decoding, and Future of LLMs",
+   "url": "https://github.com/hao-ai-lab/cse234-w25-PA/tree/main/pa3",
+   "assigned": "2025-02-27",
+   "due": "2025-03-20"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#117A65",
+ "stats": {
+  "lectures": 20,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 20,
+  "assignments": 3
+ }
+}

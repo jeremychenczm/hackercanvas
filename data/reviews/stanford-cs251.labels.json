@@ -1,0 +1,113 @@
+{
+ "course": "stanford-cs251",
+ "labels": [
+  {
+   "id": "34964392",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34437538",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27609636",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16160248",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I have heard some good things about Stanford video lectures on Cryptocurrency"
+  },
+  {
+   "id": "15196735",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14536813",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14433762",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great readings",
+    "good textbook draft"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There's a draft of the textbook for the course that's a great place to start imo."
+  },
+  {
+   "id": "12571779",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11077591",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "accessible reading list"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the course last fall",
+   "quote": "I recommend going through the CS251 reading list"
+  },
+  {
+   "id": "10779605",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "one comment is about IIT Kanpur CS251, one Wellesley, one UIC; the rest are mostly link pointers to the Stanford course."
+}

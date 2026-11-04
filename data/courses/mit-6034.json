@@ -1,0 +1,825 @@
+{
+ "id": "mit-6034",
+ "code": "6.034",
+ "name": "Artificial Intelligence",
+ "school": "MIT",
+ "schoolShort": "MIT",
+ "topic": "Machine Learning",
+ "term": "Fall 2010",
+ "termStart": "2010-09-01",
+ "firstOffered": "Fall 1970",
+ "firstOfferedYear": 1970,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Patrick Winston"
+ ],
+ "language": "Python",
+ "prerequisites": "6.01, 6.042",
+ "formerly": null,
+ "officialUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/calendar/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Patrick Winston's classic introduction to artificial intelligence covers goal trees and rule-based expert systems, search, constraint propagation, and machine learning from nearest neighbors and decision trees to neural nets, SVMs and boosting. It closes with cognitive architectures and probabilistic inference, with Python programming labs.",
+ "hnAliases": [
+  "6.034",
+  "MIT 6.034",
+  "Patrick Winston AI",
+  "Winston MIT AI lectures"
+ ],
+ "hnMatch": "\\b6\\.034\\b|winston.{0,30}(ai|artificial intelligence)",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2010 OpenCourseWare is the newest public offering; its lecture videos are on YouTube. Lecture 20 (the AI business) is not published; Lecture 12 has two videos (12A, 12B)."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 0: Python programming, symbolic algebra",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab0/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1: Forward chaining, backward chaining and goal trees",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab1/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2: Search, using heuristics, optimal search, graph heuristics",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab2/"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3: Game search",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab3/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4: Constraint satisfaction problems, k-nearest neighbors, decision trees",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab4/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 17–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 21–23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 4"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5: Neural nets, boosting",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab5/"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction and scope",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "TjZBTDzGeGg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-1-introduction-and-scope/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Reasoning: goal trees and problem solving",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "PNKj529yY5c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Application: Symbolic Integration, p. 61.",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-2-reasoning-goal-trees-and-problem-solving/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Reasoning: goal trees and rule-based expert systems",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "leXa7EKUPFk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 3, pp. 53–60.",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-3-reasoning-goal-trees-and-rule-based-expert-systems/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Search: depth-first, hill climbing, beam",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "j1H3jAAGlEA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-4-search-depth-first-hill-climbing-beam/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Search: optimal, branch and bound, A*",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "gGQ-vAmdAOI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-5-search-optimal-branch-and-bound-a/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Search: games, minimax, and alpha-beta",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "STjW3eH0Cik",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-6-search-games-minimax-and-alpha-beta/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Constraints: interpreting line drawings",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "l-tzjenXrvI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-7-constraints-interpreting-line-drawings/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Constraints: search, domain reduction",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "dARl_gGrS4o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-8-constraints-search-domain-reduction/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Constraints: visual object recognition",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "gvmfbePC2pc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 26",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-9-constraints-visual-object-recognition/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Introduction to learning, nearest neighbors",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "09mb78oiPkA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 19",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-10-introduction-to-learning-nearest-neighbors/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Learning: identification trees, disorder",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "SXBG3RGr_Rc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 21",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-11-learning-identification-trees-disorder/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Learning: neural nets, back propagation",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "uXt8qF2Zzfo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Neural net notes",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_netmath/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-12a-neural-nets/",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture 12B: Deep Neural Nets",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-12b-deep-neural-nets/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Learning: genetic algorithms",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "kHyNqSnzP8Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 25",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-13-learning-genetic-algorithms/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Learning: sparse spaces, phonology",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "L73hY1pBcQI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "“Sparse Representations for Fast, One-Shot Learning.”",
+     "url": "http://courses.csail.mit.edu/6.803/pdf/yip.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-14-learning-sparse-spaces-phonology/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Learning: near misses, felicity conditions",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "sh3EPjhhd40",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 16",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-15-learning-near-misses-felicity-conditions/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Learning: support vector machines",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "_PwhiWxHK8o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Support vector machine slides",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_svm/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-16-learning-support-vector-machines/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Learning: boosting",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "UHBmv7qCey4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Boosting notes",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_boosting/"
+    },
+    {
+     "title": "“The Boosting Approach to Machine Learning: An Overview.” MSRI Workshop on Nonlinear Estimation and Classification, 2002",
+     "url": "http://courses.csail.mit.edu/6.034f/ai3/msri.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-17-learning-boosting/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Representations: classes, trajectories, transitions",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "bQI0OmJPby4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 9",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-18-representations-classes-trajectories-transitions/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Architectures: GPS, SOAR, Subsumption, Society of Mind",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "PimSbFGrwXM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "“A Gentle Introduction to Soar, An Architecture for Human Cognition: 2006 Update.”",
+     "url": "http://courses.csail.mit.edu/6.034f/ai3/SOAR.pdf"
+    },
+    {
+     "title": "Brooks, Rodney. “Intelligence Without Representation.” Artificial Intelligence 47 (1991): 139–59.",
+     "url": null
+    },
+    {
+     "title": "“S3, Taking Machine Intelligence to the Next, Much Higher Level.”",
+     "url": "http://courses.csail.mit.edu/6.034f/ai3/Genesis.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-19-architectures-gps-soar-subsumption-society-of-mind/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "The AI business",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Probabilistic inference I",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "A6Ud6oUCRak",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-21-probabilistic-inference-i/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Probabilistic inference II",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "EC6bf8JCpDQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Probabilistic inference notes",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_bayes/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-22-probabilistic-inference-ii/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Model merging, cross-modal coupling, course summary",
+   "date": null,
+   "lecturer": "Patrick Winston",
+   "youtube": "XPEJg_6Cg6o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "“Self-Supervised Acquisition of Vowels in American English.” (PDF - 4.8MB)",
+     "url": "http://people.csail.mit.edu/mhcoen/Coen-AAAI06.pdf"
+    },
+    {
+     "title": "##",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture video page (OCW)",
+     "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-23-model-merging-cross-modal-coupling-course-summary/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0: Python programming, symbolic algebra",
+   "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab0/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 1: Forward chaining, backward chaining and goal trees",
+   "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 2: Search, using heuristics, optimal search, graph heuristics",
+   "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 3: Game search",
+   "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab3/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 4: Constraint satisfaction problems, k-nearest neighbors, decision trees",
+   "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 5: Neural nets, boosting",
+   "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab5/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 23,
+  "videos": 22,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 6
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "course": "stanford-cs221",
+ "mode": "replace",
+ "note": "Autumn 2026 has no public videos. Videos come from the Autumn 2025 lecture playlist.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN",
+   "term": "Autumn 2025",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7
+    ],
+    "l08": [
+     8
+    ],
+    "l09": [
+     9
+    ],
+    "l11": [
+     10
+    ],
+    "l12": [
+     11
+    ],
+    "l13": [
+     12
+    ],
+    "l14": [
+     13
+    ],
+    "l15": [
+     14
+    ],
+    "l16": [
+     15
+    ],
+    "l17": [
+     16
+    ],
+    "l18": [
+     18
+    ],
+    "l19": [
+     20
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      17
+     ],
+     "title": "Language Models"
+    },
+    {
+     "positions": [
+      19
+     ],
+     "title": "AI Supply Chains"
+    }
+   ]
+  }
+ ]
+}

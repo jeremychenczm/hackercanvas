@@ -1,0 +1,26 @@
+{
+ "course": "cmu-11785",
+ "labels": [
+  {
+   "id": "27298916",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9988881",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Both are unrelated (VAX 11/785; MIT 18.786)."
+}

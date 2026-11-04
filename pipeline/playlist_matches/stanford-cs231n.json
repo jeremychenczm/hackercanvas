@@ -1,0 +1,72 @@
+{
+ "course": "stanford-cs231n",
+ "mode": "replace",
+ "note": "Spring 2026 has no public videos. Videos come from the Stanford Online Spring 2025 playlist, replacing the 2017 recordings.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16",
+   "term": "Spring 2025",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7
+    ],
+    "l08": [
+     8
+    ],
+    "l09": [
+     9
+    ],
+    "l10": [
+     10
+    ],
+    "l11": [
+     11
+    ],
+    "l12": [
+     12
+    ],
+    "l13": [
+     13
+    ],
+    "l14": [
+     14
+    ],
+    "l15": [
+     15
+    ],
+    "l16": [
+     16
+    ],
+    "l18": [
+     18
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      17
+     ],
+     "title": "Robot Learning"
+    }
+   ]
+  }
+ ]
+}

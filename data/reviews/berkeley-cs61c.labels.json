@@ -1,0 +1,367 @@
+{
+ "course": "berkeley-cs61c",
+ "labels": [
+  {
+   "id": "45719284",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37346567",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35965271",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35438196",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32672680",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "next step after 61A/61B"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "if you want to dive deeper you should also do CS61C"
+  },
+  {
+   "id": "32518116",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "best intro series"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C"
+  },
+  {
+   "id": "32282120",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32189187",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28060875",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "project-based"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "for us outsiders the projects are the meat"
+  },
+  {
+   "id": "26390994",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25454176",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25447659",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25095818",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24067047",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22951531",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great slide decks"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I regularly go through the CS61C, CS152 and CS252 decks; those are great Berkeley classes."
+  },
+  {
+   "id": "22529145",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22356859",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21933942",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18828970",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good labs"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They're good starting points for playing with the simulator."
+  },
+  {
+   "id": "17865494",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15492427",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15290328",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14540956",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11295762",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "demystifies the machine"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It is empowering to understand what the machine is really doing."
+  },
+  {
+   "id": "11161480",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10558241",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8594636",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8356812",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I suggest Berkeley's CS 61C video lectures"
+  },
+  {
+   "id": "7543722",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "cache blocking project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley alum",
+   "quote": "The best cache-aware programming lesson I ever received was in the CS61C course at Berkeley"
+  },
+  {
+   "id": "6602218",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good video lectures",
+    "MIPS simulator"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would recommend the CS 61C course videos from Berkeley"
+  },
+  {
+   "id": "6534234",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5479032",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5155683",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "staff out of sync"
+   ],
+   "hours": null,
+   "background": "Berkeley student",
+   "quote": "Professors and graduate students are out of sync about the material and assignments, which leads to situations where nobody can answer your questions. See cs162, cs61c."
+  },
+  {
+   "id": "1522241",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Older MIPS-era 61C and current RISC-V 61C both counted. 5155683 criticizes the whole CS program, with 61C named as one example."
+}

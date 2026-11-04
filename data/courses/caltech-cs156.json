@@ -1,0 +1,519 @@
+{
+ "id": "caltech-cs156",
+ "code": "CS 156",
+ "name": "Learning From Data",
+ "school": "Caltech",
+ "schoolShort": "Caltech",
+ "topic": "Machine Learning",
+ "term": "Spring 2012 (telecourse)",
+ "termStart": "2012-04-01",
+ "firstOffered": "Spring 2012",
+ "firstOfferedYear": 2012,
+ "firstOfferedMonth": 4,
+ "instructors": [
+  "Yaser Abu-Mostafa"
+ ],
+ "language": null,
+ "prerequisites": "Basic probability, matrices, and calculus",
+ "formerly": null,
+ "officialUrl": "https://work.caltech.edu/telecourse",
+ "sourceUrl": "https://work.caltech.edu/lectures.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An introductory machine learning course covering the theory, algorithms and applications of learning from data. Eighteen lectures move from whether learning is feasible, through linear models, VC theory, neural networks and regularization, to SVMs and kernels. Homework is eight multiple-choice sets plus a final exam.",
+ "hnAliases": [
+  "CS 156",
+  "Learning From Data",
+  "Abu-Mostafa",
+  "Caltech machine learning course"
+ ],
+ "hnMatch": "\\bcs ?156\\b|learning from data|abu-mostafa",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLD63A284B7615313A",
+  "note": "Lectures were recorded live in April and May 2012; all 18 are on YouTube."
+ },
+ "modules": [
+  {
+   "title": "Week 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1",
+     "url": "https://work.caltech.edu/homework/hw1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2",
+     "url": "https://work.caltech.edu/homework/hw2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3",
+     "url": "https://work.caltech.edu/homework/hw3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4",
+     "url": "https://work.caltech.edu/homework/hw4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5",
+     "url": "https://work.caltech.edu/homework/hw5.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 6",
+     "url": "https://work.caltech.edu/homework/hw6.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 7",
+     "url": "https://work.caltech.edu/homework/hw7.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 8",
+     "url": "https://work.caltech.edu/homework/hw8.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Final",
+     "url": "https://work.caltech.edu/homework/final.pdf"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "The Learning Problem",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "mbyG85GZ0PI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides01.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Introduction; supervised, unsupervised, and reinforcement learning. Components of the learning problem."
+  },
+  "l02": {
+   "num": 2,
+   "title": "Is Learning Feasible?",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "MEG35RDD7RA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides02.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Can we generalize from a limited sample to the entire space? Relationship between in-sample and out-of-sample."
+  },
+  "l03": {
+   "num": 3,
+   "title": "The Linear Model I",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "FIbVs5GbBlQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides03.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Linear classification and linear regression. Extending linear models through nonlinear transforms."
+  },
+  "l04": {
+   "num": 4,
+   "title": "Error and Noise",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "L_0efNkdGMc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides04.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "The principled choice of error measures. What happens when the target we want to learn is noisy."
+  },
+  "l05": {
+   "num": 5,
+   "title": "Training versus Testing",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "SEYAnnLazMU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides05.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "The difference between training and testing in mathematical terms. What makes a learning model able to generalize?"
+  },
+  "l06": {
+   "num": 6,
+   "title": "Theory of Generalization",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "6FWRijsmLtE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides06.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "How an infinite model can learn from a finite sample. The most important theoretical result in machine learning."
+  },
+  "l07": {
+   "num": 7,
+   "title": "The VC Dimension",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "Dc0sr0kdBVI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides07.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "A measure of what it takes a model to learn. Relationship to the number of parameters and degrees of freedom."
+  },
+  "l08": {
+   "num": 8,
+   "title": "Bias-Variance Tradeoff",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "zrEyxfl2-a8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides08.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Breaking down the learning performance into competing quantities. The learning curves."
+  },
+  "l09": {
+   "num": 9,
+   "title": "The Linear Model II",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "qSTHZvN8hzs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides09.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "More about linear models. Logistic regression, maximum likelihood, and gradient descent."
+  },
+  "l10": {
+   "num": 10,
+   "title": "Neural Networks",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "Ih5Mr93E-2c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "A biologically inspired model. The efficient backpropagation learning algorithm. Hidden layers."
+  },
+  "l11": {
+   "num": 11,
+   "title": "Overfitting",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "EQWr3GGCdzw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Fitting the data too well; fitting the noise. Deterministic noise versus stochastic noise."
+  },
+  "l12": {
+   "num": 12,
+   "title": "Regularization",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "I-VfYXzC5ro",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Putting the brakes on fitting the noise. Hard and soft constraints. Augmented error and weight decay."
+  },
+  "l13": {
+   "num": 13,
+   "title": "Validation",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "o7zzaKd0Lkk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides13.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Taking a peek out of sample. Model selection and data contamination. Cross validation."
+  },
+  "l14": {
+   "num": 14,
+   "title": "Support Vector Machines",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "eHsErlPJWUU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides14.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "One of the most successful learning algorithms; getting a complex model at the price of a simple one."
+  },
+  "l15": {
+   "num": 15,
+   "title": "Kernel Methods",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "XUj5JbQihlU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Extending SVM to infinite-dimensional spaces using the kernel trick, and to non-separable data using soft margins."
+  },
+  "l16": {
+   "num": 16,
+   "title": "Radial Basis Functions",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "O8CfrnOPtLc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides16.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "An important learning model that connects several machine learning models and techniques."
+  },
+  "l17": {
+   "num": 17,
+   "title": "Three Learning Principles",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "EZBUDG12Nr0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides17.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Major pitfalls for machine learning practitioners; Occam's razor, sampling bias, and data snooping."
+  },
+  "l18": {
+   "num": 18,
+   "title": "Epilogue",
+   "date": null,
+   "lecturer": "Yaser Abu-Mostafa",
+   "youtube": "ihLwJPHkMRY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://work.caltech.edu/slides/slides18.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "The map of machine learning. Brief views of Bayesian learning and aggregation methods."
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 1",
+   "url": "https://work.caltech.edu/homework/hw1.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 2",
+   "url": "https://work.caltech.edu/homework/hw2.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 3",
+   "url": "https://work.caltech.edu/homework/hw3.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 4",
+   "url": "https://work.caltech.edu/homework/hw4.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 5",
+   "url": "https://work.caltech.edu/homework/hw5.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 6",
+   "url": "https://work.caltech.edu/homework/hw6.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 7",
+   "url": "https://work.caltech.edu/homework/hw7.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Homework 8",
+   "url": "https://work.caltech.edu/homework/hw8.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Final",
+   "url": "https://work.caltech.edu/homework/final.pdf",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#196F3D",
+ "stats": {
+  "lectures": 18,
+  "videos": 18,
+  "olderVideos": 0,
+  "slides": 18,
+  "assignments": 9
+ }
+}

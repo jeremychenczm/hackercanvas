@@ -1,0 +1,223 @@
+{
+ "id": "mit-missing",
+ "code": "Missing Semester",
+ "name": "The Missing Semester of Your CS Education",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Tools",
+ "term": "IAP 2026",
+ "termStart": "2026-01-12",
+ "firstOffered": "IAP 2020",
+ "firstOfferedYear": 2020,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Anish Athalye",
+  "Jon Gjengset",
+  "Jose Javier Gonzalez Ortiz"
+ ],
+ "language": "Shell",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://missing.csail.mit.edu/",
+ "sourceUrl": "https://missing.csail.mit.edu/2026/",
+ "license": "CC BY-NC-SA (stated on the course site).",
+ "summary": "The tools that regular classes never teach: the shell, editors, version control, debugging and profiling, packaging and code quality. The 2026 edition folds AI tools into every lecture and adds a lecture on agentic coding.",
+ "hnAliases": [
+  "missing semester",
+  "MIT missing semester",
+  "missing.csail.mit.edu"
+ ],
+ "hnMatch": "missing[ -]semester|missing\\.csail\\.mit\\.edu",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "All IAP 2026 lectures are recorded and embedded on each lecture page."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview + Introduction to the Shell",
+   "date": "2026-01-12",
+   "lecturer": null,
+   "youtube": "MSgoeuMqUmU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/course-shell/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Command-line Environment",
+   "date": "2026-01-13",
+   "lecturer": null,
+   "youtube": "ccBGsPedE9Q",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/command-line-environment/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Development Environment and Tools",
+   "date": "2026-01-14",
+   "lecturer": null,
+   "youtube": "QnM1nVzrkx8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/development-environment/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Debugging and Profiling",
+   "date": "2026-01-15",
+   "lecturer": null,
+   "youtube": "8VYT9TcUmKs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/debugging-profiling/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Version Control and Git",
+   "date": "2026-01-16",
+   "lecturer": null,
+   "youtube": "9K8lB61dl3Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/version-control/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Packaging and Shipping Code",
+   "date": "2026-01-20",
+   "lecturer": null,
+   "youtube": "KBMiB-8P4Ns",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/shipping-code/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Agentic Coding",
+   "date": "2026-01-21",
+   "lecturer": null,
+   "youtube": "sTdz6PZoAnw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/agentic-coding/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Beyond the Code",
+   "date": "2026-01-22",
+   "lecturer": null,
+   "youtube": "2DOEATfXT8k",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/beyond-code/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Code Quality",
+   "date": "2026-01-23",
+   "lecturer": null,
+   "youtube": "XBiLUNx84CQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://missing.csail.mit.edu/2026/code-quality/",
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#117A65",
+ "stats": {
+  "lectures": 9,
+  "videos": 9,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 0
+ }
+}

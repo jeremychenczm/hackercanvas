@@ -1,0 +1,175 @@
+{
+ "course": "princeton-cos126",
+ "generated": "2026-11-03",
+ "scanned": 11,
+ "score": 0.75,
+ "grade": null,
+ "counts": {
+  "people": 2,
+  "recommend": 2,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 2,
+  "mention": 7,
+  "other": 2
+ },
+ "liked": [
+  {
+   "phrase": "beginner friendly",
+   "count": 1
+  },
+  {
+   "phrase": "nice intro course",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2012": 1,
+  "2022": 1
+ },
+ "reviews": [
+  {
+   "id": "30338570",
+   "author": "am3101",
+   "date": "2022-02-14",
+   "story": "Why won’t anyone teach me math?",
+   "url": "https://news.ycombinator.com/item?id=30338570",
+   "text": "I went to Princeton and actually found the \"COS\" department was excellent at introductory programming. A lot of people took COS 126 (the introductory class—equivalent of AP Computer Science) with no programming background and did fine. There was also a COS 109 class that was way easier that _Brian Kernighan_ (of K&R) taught that was explicitly targeted at humanities majors. https://www.cs.princeton.edu/courses/archive/fall21/cos109/ . I think classes beyond COS 126 were _not_ like this and similar to what you describe re: meaningful hours outside of class, but if you are just exploring, 126 probably scratched your itch.\n\nI had a very similar impression of non-COS STEM classes while I was at Princeton, however... both course descriptions and other students pretty strongly discouraged me from exploring STEM classes.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Princeton alum",
+   "quote": "A lot of people took COS 126 (the introductory class"
+  },
+  {
+   "id": "29197060",
+   "author": "8589934591",
+   "date": "2021-11-12",
+   "story": "Ask HN: What are some of the best well-written books on computer science?",
+   "url": "https://news.ycombinator.com/item?id=29197060",
+   "text": "If the person has some good-ish math background, then a good intro book for CS would be Sedgewick/Kayne's https://introcs.cs.princeton.edu/java/home/. The exposition is succinct.\n\nIf math is not a strong suit then https://htdp.org/ and https://dcic-world.org/ are good books to take up. The exposition is really good.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13252329",
+   "author": "gregsadetsky",
+   "date": "2016-12-25",
+   "story": "Die photos and analysis of the revolutionary 8008 microprocessor, 45 years old",
+   "url": "https://news.ycombinator.com/item?id=13252329",
+   "text": "Great question! I found this after a bit of searching:\n\nhttp://www.cs.princeton.edu/courses/archive/fall09/cos126/le...\n(see next to last page)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12579661",
+   "author": "junyanz",
+   "date": "2016-09-26",
+   "story": "iGAN – Deep learning software that generates images with a few brushstrokes",
+   "url": "https://news.ycombinator.com/item?id=12579661",
+   "text": "Yes! In 1948, Shannon proposed using a Markov chain to create a statistical model of the sequences of letters in a piece of English text and this model can be used to generate random text given some existing text. (http://www.cs.princeton.edu/courses/archive/spr05/cos126/ass...).  Here is a GitHub implementation: https://github.com/jsvine/markovify   Deep models like LSTM/RNN can probably produce better results.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10279048",
+   "author": "dev1n",
+   "date": "2015-09-25",
+   "story": "The Python Paradox",
+   "url": "https://news.ycombinator.com/item?id=10279048",
+   "text": "Here is a good resource to check out to learn more about the command line [1].\n\n[1]:http://www.cs.princeton.edu/courses/archive/spr05/cos126/cmd...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9384248",
+   "author": "giech",
+   "date": "2015-04-15",
+   "story": "The Deceptive Anagram Question",
+   "url": "https://news.ycombinator.com/item?id=9384248",
+   "text": "The idea is that as time goes by, computers become twice as fast (Moore's law), but problems also become twice as big. With a quadratic algorithm, you will need twice as much time to solve the problems of the bigger size, even on the faster computer. See page 22 of http://www.cs.princeton.edu/courses/archive/spr15/cos126/lec...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7776953",
+   "author": "jamesmiller5",
+   "date": "2014-05-21",
+   "story": "Questions for Donald Knuth",
+   "url": "https://news.ycombinator.com/item?id=7776953",
+   "text": "I believe tilde notation is meant to bridge the gap between a pure mathmatical behaviour analysis and realistic expectations when using an algorithm. Analysing an algorithm and determining that say for 2x input size expect 8x resource usage gives more information that would otherwise be hidden in big O notation.\n\nhttp://introcs.cs.princeton.edu/java/41analysis/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6621901",
+   "author": "mrcactu5",
+   "date": "2013-10-27",
+   "story": "C--",
+   "url": "https://news.ycombinator.com/item?id=6621901",
+   "text": "this seems really awesome, but I have no idea what it does?\n\nI know that Python compiles to C and that Clojure compiles to JVM (or even to JavaScript).\n\nMy cartoon:\n\n  scripting lang --> programming lang --> native code\n\nHonestly, I have never experimented with Assembly language much except for COOL (http://en.wikipedia.org/wiki/Cool_(programming_language)) and TOY (http://introcs.cs.princeton.edu/java/52toy/).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4026632",
+   "author": "stiff",
+   "date": "2012-05-26",
+   "story": "So You Want to be a Programmer",
+   "url": "https://news.ycombinator.com/item?id=4026632",
+   "text": "If you look at other articles at CodingHorror, I don't think Jeff Atwood associates coding with things like \"algorithmic thinking\" (which is not necessarily bad, he just has a different focus), but do courses of \"learning to code\" teach it all that much? For beginners learning to code is more about just learning to \"make the computer do\" simple things via learning all the terminology, syntax, the deciphering of compiler error messages etc. It takes plenty more effort to learn some theory along the way and this is most likely to happen in an academic setting and the popular courses are really more about craftsmanship.\n\nRobert Sedgewick has a nice \"Introduction to programming\" course followed by an \"Introduction to CS\":\n\nhttp://introcs.cs.princeton.edu/java/cs/\n\nIt sure could be useful to a wide audience, especially for people in science. For people in general? I think not more than hundreds of other skills. People in every discipline tend to think what they do is the pinnacle of all understanding, this is especially visible in academia and in schools, but in the end you cannot know every thing that potentially could be useful. Of course this shouldn't stop people _interested_ in programming from learning it.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "nice intro course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Robert Sedgewick has a nice \"Introduction to programming\" course"
+  }
+ ]
+}

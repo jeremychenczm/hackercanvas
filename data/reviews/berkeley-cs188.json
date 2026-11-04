@@ -1,0 +1,624 @@
+{
+ "course": "berkeley-cs188",
+ "generated": "2026-11-03",
+ "scanned": 39,
+ "score": 0.875,
+ "grade": "B+",
+ "counts": {
+  "people": 14,
+  "recommend": 13,
+  "mixed": 0,
+  "warn": 1,
+  "strong": 6,
+  "reviews": 16,
+  "mention": 19,
+  "other": 4
+ },
+ "liked": [
+  {
+   "phrase": "good AI intro",
+   "count": 3
+  },
+  {
+   "phrase": "fascinating and enjoyable",
+   "count": 3
+  },
+  {
+   "phrase": "Pac-Man projects",
+   "count": 3
+  },
+  {
+   "phrase": "neat programming exercises",
+   "count": 2
+  },
+  {
+   "phrase": "great lecturer",
+   "count": 2
+  },
+  {
+   "phrase": "low math requirement",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "not very useful",
+   "count": 1
+  },
+  {
+   "phrase": "online version half the material",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2011": 2,
+  "2012": 2,
+  "2013": 1,
+  "2014": 3,
+  "2015": 1,
+  "2016": 3,
+  "2017": 2,
+  "2018": 2
+ },
+ "reviews": [
+  {
+   "id": "50356868",
+   "author": "pera",
+   "date": "2026-11-03",
+   "story": "LLMs are not superhuman at reading and writing neural network weights",
+   "url": "https://news.ycombinator.com/item?id=50356868",
+   "text": "Maybe because the picture you have in your mind is for the classic maze. There is a very famous AI course from UC Berkeley, CS 188, that uses Pac-Man with variable grid size to introduce Q-learning:\n\nhttps://inst.eecs.berkeley.edu/~cs188/textbook/rl/mfl.html\n\n(material: https://inst.eecs.berkeley.edu/~cs188/sp26/projects/proj1/)\n\nI think that after seeing that layout, plus the fact that the prompt mentions game and neural network training, you would have answered that the most likely game was Pac-Man :)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27779902",
+   "author": "vladTheInhaler",
+   "date": "2021-07-09",
+   "story": "An AI wolf that preferred suicide over eating sheep",
+   "url": "https://news.ycombinator.com/item?id=27779902",
+   "text": "The example you're thinking of is actually in gridworld [1].  As you allud to, one of the parameters of the model is the cost of simply being alive for an additional time-step.  If the cost is negative (a reward), then the agent will just sit there forever and accumulate infinite points.  If it is zero, it might still just sit there to avoid falling into the hole, which has a large penalty and ends the simulation.  As you turn up the dial on the cost of living, the agent starts using more and more aggressive strategies to reach the goal quickly.  But if you make it too big, it will just jump in the hole.\n\n[1] https://inst.eecs.berkeley.edu/~cs188/fa18/assets/slides/lec...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23728309",
+   "author": "bhntr3",
+   "date": "2020-07-03",
+   "story": "Ask HN: Did you take any fresh MOOCs as of 2020?",
+   "url": "https://news.ycombinator.com/item?id=23728309",
+   "text": "That's a great story! Thanks for taking the time to answer my question. You make good points.\n\nI've experienced links not working. In fact, Berkeley's AI course (https://berkeleyai.github.io/cs188-website/) includes 3 contests but the server no longer accepts submissions for testing let alone actually competing against other students.\n\nThere have to be a lot of other people like you and I out there reading textbooks and looking at OCW but never talking to each other. A simple discord server for MIT OCW would be something. I'm currently frustrated because I'm working through the text, lecture notes and problem sets for MIT 6.045J: Automata, Computability and Complexity[0]. But there are no solutions to the problem sets! It's a proof based course and I just want to sanity check if my logic is actually valid.\n\n[0]https://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18792576",
+   "author": "pfooti",
+   "date": "2018-12-31",
+   "story": "CS 188 – Introduction to Artificial Intelligence",
+   "url": "https://news.ycombinator.com/item?id=18792576",
+   "text": "Heh, I took that class in 1999. I was a grad student in a different program, and CS 188 was the start of me sort of sneaking in to the ucb engineering / cs program. I took a lot of coursework (there was so much fun learning to do) and eventually managed to convince someone to sponsor me as a transfer MS student (I still got my PhD in the other field too).\n\nAt the time, it was a lot of computer vision. We read Russell and norvig's AI: Modern Approach. Lots of matlab assignments at the time. Ahh, nostalgia.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18744902",
+   "author": "rosstex",
+   "date": "2018-12-23",
+   "story": "The Wavefunction Collapse Algorithm Explained",
+   "url": "https://news.ycombinator.com/item?id=18744902",
+   "text": "This seems similar to Constraint Satisfaction Problems.\n\nhttps://inst.eecs.berkeley.edu/~cs188/fa18/assets/notes/n2.p...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16783666",
+   "author": "gnulinux",
+   "date": "2018-04-07",
+   "story": "Berkeley offers its data science course online for free",
+   "url": "https://news.ycombinator.com/item?id=16783666",
+   "text": "Meh, I disagree. CS 188 is not a very useful course. You can learn 188 material very quickly (i.e. reading Wikipedia for a couple hours) if you do well in CS170 and CS 189.\n\nI think for data science: Stats 134, CS 189, EE 127, EE 126 are most useful (in this order). Of course, in order to do well in CS 189 you need to have a good background in probability which can either be CS 70/Math 55 (if very well understood), or Stats 134, or EE 126.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "not very useful"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "CS 188 is not a very useful course. You can learn 188 material very quickly"
+  },
+  {
+   "id": "16168094",
+   "author": "nrjames",
+   "date": "2018-01-17",
+   "story": "Ask HN: How to Seriously Start with Machine Learning and AI",
+   "url": "https://news.ycombinator.com/item?id=16168094",
+   "text": "IMO, to start with AI, it's best to start as simple as possible so that you understand the algorithms that drive things that are accessible to tweak. If you are a gamer, think about the various AI routines that control pathfinding, resource collection, and strategy for computer players in strategy games. Some of the concepts of BFS and DFS build into Minimax strategies and other types of \"simple\" approaches to searching decision spaces/states for optimal approaches to problem solving. This gets into the development of heuristics for approximating outcomes. All of this is fantastic baseline for understanding more complex AI and machine learning algorithms. While it's easy to jump into ML or AI at a higher level, without the baseline understanding of the search algorithms and probability landscapes that are underpinnings to advanced work in these fields, you'll probably never feel like you understand what is going on.\n\nYou can find some fun tutorials here: https://www.redblobgames.com\n\nThe CS 188 \"Intro to AI\" class at Berkeley is excellent: http://ai.berkeley.edu/home.html\n\nIt used to be on edx.org but I think a lawsuit about accessibility required them to remove it? Perhaps you can find it in the edX archives.\n\nEdit: looks like you can find the lecture videos and other resources on the Berkeley site: http://ai.berkeley.edu/lecture_videos.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good AI intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The CS 188 \"Intro to AI\" class at Berkeley is excellent"
+  },
+  {
+   "id": "14630540",
+   "author": "CalChris",
+   "date": "2017-06-25",
+   "story": "CS61A Structure and Interpretation of Computer Programs",
+   "url": "https://news.ycombinator.com/item?id=14630540",
+   "text": "Yeah, I liked Scheme but that was the last I ever saw of it. They didn't even use it in CS 188. Now they beat Python into your head like a catechism. And while I really liked Scheme, I didn't like SICP which like the bible we actually never read and only worshipped.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13900345",
+   "author": "iamlucaswolf",
+   "date": "2017-03-18",
+   "story": "Ask HN: Best books on AI?",
+   "url": "https://news.ycombinator.com/item?id=13900345",
+   "text": "This.\n\nIf you're also looking for a course that goes alongside the book, I highly recommend UC Berkley's CS188 (you can find it at http://ai.berkeley.edu).\n\nThe lecturer Pieter Abbeel does such a good job explaining stuff and the programming exercises are really neat.\n\nEdit: Formatting",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturer",
+    "neat programming exercises"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend UC Berkley's CS188"
+  },
+  {
+   "id": "13514835",
+   "author": "lngnmn",
+   "date": "2017-01-29",
+   "story": "Ask HN: Is a master degree in CS worth it",
+   "url": "https://news.ycombinator.com/item?id=13514835",
+   "text": "It, obviously, depends. If you went through really good courses and extraordinary teachers, like old-school scheme-based Berkeley CS61A, then, perhaps, some AIMA based course with CL code, leave alone original SICP courses at MIT, then it definitely worth it. Berkeley CS188 (Python-based) is very good one too.\n\nBut if you just passed through some crappy courses which ends with \"in Java\" in some third-rate school, then you have, probably, wasted your time and money.\n\nGood schools which still taught fundamental principles, like MIT, will always worth it.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley CS188 (Python-based) is very good one too."
+  },
+  {
+   "id": "13316796",
+   "author": "varelse",
+   "date": "2017-01-04",
+   "story": "DeepMind’s work in 2016: a round-up",
+   "url": "https://news.ycombinator.com/item?id=13316796",
+   "text": "Conventional AI can clean up at Pacman if it can do tree search on the game state, source: CS188 out of Berkeley.\n\nhttp://ai.berkeley.edu/lecture_videos.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13306823",
+   "author": "mehrdadn",
+   "date": "2017-01-03",
+   "story": "CS 294 Deep Reinforcement Learning, Spring 2017",
+   "url": "https://news.ycombinator.com/item?id=13306823",
+   "text": "Yes, the basics of MDPs, value/policy iteration, etc. are covered in the undergraduate Artificial Intelligence class (CS 188).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11901548",
+   "author": "fitzwatermellow",
+   "date": "2016-06-14",
+   "story": "CS188 Intro to AI – Course Materials",
+   "url": "https://news.ycombinator.com/item?id=11901548",
+   "text": "After finishing CS188, if you want to \"go deeper\", check out Berkeley's CS 294: Deep Reinforcement Learning, Fall 2015:\n\nhttp://rll.berkeley.edu/deeprlcourse/\n\nAnd you should be well on your way to being able to read and comprehend the Google DeepMind papers posted on Arxiv ;)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11898936",
+   "author": "NamTaf",
+   "date": "2016-06-14",
+   "story": "CS188 Intro to AI – Course Materials",
+   "url": "https://news.ycombinator.com/item?id=11898936",
+   "text": "I did the first half of this as an edX course (CS188.1x) and it covered up to and including the reinforcement learning content. It was really fascinating and enjoyable - definitely one of my favourite courses that I've done.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fascinating and enjoyable"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It was really fascinating and enjoyable - definitely one of my favourite courses that I've done."
+  },
+  {
+   "id": "11898247",
+   "author": "BucketSort",
+   "date": "2016-06-13",
+   "story": "CS188 Intro to AI – Course Materials",
+   "url": "https://news.ycombinator.com/item?id=11898247",
+   "text": "Haven't taken Udacity's offering. I took CS188 on when it was offered on edx and loved it! I hope the bring the course back!",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fascinating and enjoyable"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I took CS188 on when it was offered on edx and loved it!"
+  },
+  {
+   "id": "11149152",
+   "author": "mindcrime",
+   "date": "2016-02-22",
+   "story": "Ask HN: AI is going to be big. How should we learn?",
+   "url": "https://news.ycombinator.com/item?id=11149152",
+   "text": "Assuming that you consider Machine Learning to be either a subset of AI (as I do) or a sibling field, and want to learn aspects of ML, then consider Andrew Ng's Machine Learning course on Coursera.  It's a great introduction and doesn't require a ton in terms of prerequisites.  You'll see some multi-variable calculus and linear algebra, but he does the calculus derivations for you, and there's a pretty adequate review of the relevant parts of Linear Algebra.\n\nIn addition, if you don't already have a background in Calculus and Linear Algebra, then supplement the Ng course with the Khan Academy stuff on Calculus and Linear Algebra, or other courses you can pick up on Coursera or Edx or whatever.\n\nIf you get really interested in neural networks (which are all the rage these days) after the Ng class, there's a freely available book on Neural Network design that you could look at.  It doesn't cover all the very latest techniques, but it would help you build the foundation of understanding.\n\nhttp://hagan.okstate.edu/nnd.html\n\nThere's also a MOOC around the Learning From Data book that you could check out.\n\nhttp://amlbook.com/\n\nhttps://work.caltech.edu/telecourse.html\n\nOTOH, if you're making a sharp distinction between \"Classic AI\" and \"Machine Learning\" and you really care mainly about the classical stuff, then you might want to start with the Berkeley CS188 class.  You can take it through EdX (https://www.edx.org/course/artificial-intelligence-uc-berkel...) or just watch the video",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "you might want to start with the Berkeley CS188 class"
+  },
+  {
+   "id": "10647491",
+   "author": "kenrick95",
+   "date": "2015-11-30",
+   "story": "Ask HN: What's your favorite online course?",
+   "url": "https://news.ycombinator.com/item?id=10647491",
+   "text": "CS188.1x Artificial Intelligence by BerkeleyX at edx.org. [1] I took this course back in Spring 2013 and I really enjoy the course project of making an intelligent Pac-Man. :) Through this course, besides learning AI, I also learned Python (before this, I didn't know how to code in Python at all). And with the knowledge from this course, I made a simple connect four game with AI implementation as the player's opponent. [2]\n\n[1] https://www.edx.org/course/artificial-intelligence-uc-berkel...\n\n[2] http://kenrick95.github.io/c4/demo/",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Pac-Man projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I really enjoy the course project of making an intelligent Pac-Man."
+  },
+  {
+   "id": "9616114",
+   "author": "koopuluri",
+   "date": "2015-05-28",
+   "story": "PathFinding.js",
+   "url": "https://news.ycombinator.com/item?id=9616114",
+   "text": "This is really cool! Reminds me of the Berkeley PACMAN Ai project: (http://ai.berkeley.edu/project_overview.html), but seems easier to customize, try out different edge cases and compare algorithms.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8887268",
+   "author": "kenrick95",
+   "date": "2015-01-14",
+   "story": "Show HN: C4 – Connect Four, with AI",
+   "url": "https://news.ycombinator.com/item?id=8887268",
+   "text": "How I build this project: It was mid-2013 when I wanted to apply what I've learned from the MOOC CS188.1x Artificial Intelligence offered at edx.org. Around December 2013, I joined a bootcamp held in my university (Nanyang Technological University, Singapore) in which some of the speaker came from Mozilla. Here, I learned a lot of stuffs on JavaScript (they also introduced us to HN). Later, I thought of applying what I've learned to a game. I then started the project and finished it during January 2014.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8837719",
+   "author": "dlwh",
+   "date": "2015-01-05",
+   "story": "The Game AI Programmer's Bookshelf",
+   "url": "https://news.ycombinator.com/item?id=8837719",
+   "text": "(I'm one of the authors of Overmind.)\n\nFirst, it's important to know that AI is a very broad term. Roughly, there's \"modern\" AI (machine learning and statistical modeling) and \"classical\" AI (mostly logic and search). Game AI (as I understand it) falls more into the \"classical\" AI camp, and classes these days are focusing more and more on modern non-game techniques.\n\nkaybe's link is a good starter class for modern AI. Norvig quite literally (co)wrote the text book on AI, and Sebastian Thrun. The PI on Overmind (Dan Klein) co-taught a class on edX (https://courses.edx.org/courses/BerkeleyX/CS188.1x/2012_Fall...) that you might also want to check out. They're all based on the same underlying book, just different focuses.\n\nOvermind itself is a collection of some reasonably sophisticated ML/modern AI, classical AI (which is more common in games), and a lot of horrible hacks. Really, tons of them.\n\nIf you want, I can try to dig up the lecture slides for the \"advanced\" AI class we taught once that specifically focused on the kinds of techniques one would want to write StarCraft bot AIs.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8735126",
+   "author": "duckworthd",
+   "date": "2014-12-11",
+   "story": "Ask HN: Where to start on creating AI for games?",
+   "url": "https://news.ycombinator.com/item?id=8735126",
+   "text": "The best start I ever had to Artificial Intelligence was via UC Berkeley's CS188 course[1]. This course takes you through the very foundations of AI, from search to planning to basic probability theory. It's been imitated at universities around the world with its open lectures, slides, homework assignments and project code.\n\nThe projects are the very best part of this course. You start with a blank slate PacMan agent trying to pick up dots to something able to track & dodge ghosts without even seeing them (!). It's what inspired me to continue AI research 7 years down the road!\n\n[1]: http://inst.eecs.berkeley.edu/~cs188/fa11/lectures.html",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Pac-Man projects",
+    "good AI intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The best start I ever had to Artificial Intelligence was via UC Berkeley's CS188 course"
+  },
+  {
+   "id": "8180249",
+   "author": "kriro",
+   "date": "2014-08-14",
+   "story": "Facebook’s Quest to Build an Artificial Brain Depends on Yann LeCun",
+   "url": "https://news.ycombinator.com/item?id=8180249",
+   "text": "The pricey but standard recommendation would be buying and working through \"Artificial Intelligence - A Modern Approach\". It's one of my favourite IT books :)\n\nThere's a pretty fun/good course on one of the free MOOCs that pretty much follows the book and uses pacman as an example. It uses Python. It's the course that has a cute robot on the slides :)\nEdit (found it, this one): https://www.edx.org/course/uc-berkeleyx/uc-berkeleyx-cs188-1...\n\nEdit2: There's also this one but it's not the one I'm thinking of (it's also good though, Norvig is one of the authors of AI-AMA): https://www.udacity.com/course/cs271",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Pac-Man projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There's a pretty fun/good course on one of the free MOOCs that pretty much follows the book and uses pacman as an example."
+  },
+  {
+   "id": "7215260",
+   "author": "NamTaf",
+   "date": "2014-02-11",
+   "story": "GitHub goes to school",
+   "url": "https://news.ycombinator.com/item?id=7215260",
+   "text": "Consider getting involved in some of the edX courses.\n\nCS169.1 and CS169.2 draw from UC Berkeley's CS169 - Software Engineering and present a course in SaaS. They extensively use Github as the code repository and are really cool assignments to boot.\n\nCS188.1x covers the first half of an AI subject and whilst not using github, certianly was really enjoyable from solving machine learning puzzles. It's in fact probably one of my favourite courses I've done.\n\nIt's a great way to stretch your brain by either learning new skills or revisiting old, possibly rusty ones. I try to keep doing 1 or 2 at a time.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fascinating and enjoyable"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS188.1x covers the first half of an AI subject and whilst not using github, certianly was really enjoyable"
+  },
+  {
+   "id": "6709117",
+   "author": "011011100",
+   "date": "2013-11-11",
+   "story": "Programming classes for a 13yr old",
+   "url": "https://news.ycombinator.com/item?id=6709117",
+   "text": "Depends on how motivated she is to learn (or how good of a teacher you are). If you expose too much complexity in the very beginning, you may risk her not liking it from an early age.\n\nI can come up with one idea which would have been super fun for me as a kid (game AI with python, look at Berkeley CS188). But I would have needed a lot of direction. And maybe that idea is overrrkilll.\n\nThere are also some flash games which let you do things like programming. But it may not be fun and it exposes no complexity.\n\nThere's also this sort of thing:\nhttp://en.wikipedia.org/wiki/Scratch_(programming_language)\n\nI have no experience with it and I can't say whether a kid would find it fun.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6300294",
+   "author": "joshAg",
+   "date": "2013-08-30",
+   "story": "CS 161 – Computer Security – Syllabus and important notes [pdf]",
+   "url": "https://news.ycombinator.com/item?id=6300294",
+   "text": "this is highly atypical.\n\nhere are the syllabi for two other similar classes at Cal:\nhttp://inst.eecs.berkeley.edu/~cs188/sp12/information.html\nhttp://inst.eecs.berkeley.edu/~ee122/fa12/grading.html\n\nhere are syllabi for the the first two intro cs classes:\nhttp://inst.eecs.berkeley.edu/~cs61a/fa13/about.html (this class has 1000 people in it)\nhttp://inst.eecs.berkeley.edu/~cs61b/fa13/handout0.pdf",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5808106",
+   "author": "notimetorelax",
+   "date": "2013-06-02",
+   "story": "I Wasn’t Prepared to Work",
+   "url": "https://news.ycombinator.com/item?id=5808106",
+   "text": "If you have difficulty reading AI book, I highly recommend taking this course:\n\nhttps://www.edx.org/course/uc-berkeley/cs188-1x/artificial-i...\n\nJust read the chapters that are being covered in the course and you will have read one third of it! Second part will start early next year with further chapters covered.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend taking this course"
+  },
+  {
+   "id": "4866036",
+   "author": "Mutinix",
+   "date": "2012-12-03",
+   "story": "My Education in Machine Learning via Cousera, A Review So Far",
+   "url": "https://news.ycombinator.com/item?id=4866036",
+   "text": "All Coursera courses are deadline based. Some of the courses remove their material at the end of the course. Others, such as the database one, are later opened up as self-study but do not offer a certificate of completion.\n\nIn the case of edX, MIT's 6.00x course is strictly deadline based. CS50x allows you to take the course at your own pace as long as you finish everything before the 13th of April, 2013.\n\nBut those aren't the ones you're looking for. Udacity meets all your requirements. They have open enrollment, meaning you can join in at any time. Furthermore, they have no deadlines. As long as you complete all the problem sets and give the final exam, you get a certificate.\n\nHere are some Udacity courses that might interest you:\n\nStatistics 101 - http://www.udacity.com/overview/Course/st101 - Taught by Sebastian Thrun\n\nCS271 Introduction to Artificial Intelligence - http://www.udacity.com/overview/Course/cs271 - Taught by Sebastian Thrun and Peter Norvig\n\nCS373 Artificial Intelligence for Robotics - http://www.udacity.com/overview/Course/cs373 - Taught by Sebastian Thrun\n\nHope that helps.\n\nEdit:\nThere's CS188.1x by Berkeley on edX - https://www.edx.org/courses/BerkeleyX/CS188.1x/2012_Fall/abo...\n\nIt's deadline based, but I don't know whether they will remove their material at the end of the course or not.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4864682",
+   "author": "dschiptsov",
+   "date": "2012-12-03",
+   "story": "My Education in Machine Learning via Cousera, A Review So Far",
+   "url": "https://news.ycombinator.com/item?id=4864682",
+   "text": "There are courses definitely worth trying:\n\n  ML is the general introductory course.\n  PGM is more about applied knowledge.\n  NN is a specialized and very good one.\n\nScala is just a buzzword. Lisp is a language for AI for many reasons - it has almost no clutter, so you can read it.\n\nThere is also Berkeley CS188.1 on edX, which covers search.\n\nOf course, just courses are not enough. You need textbooks, AIMA, PAIP and PGM are highly recommended.\n\nBut most importantly you need practice. One cannot learn how to swim, ride a bicycle or wrestling just by reading books and watching movies.\n\nVery few regions of your brain learn something just by watching and listening. Those which are active when you actually do something must be trained by doing. It is how you will form your own intuitions, timing, etc. Non-verbal parts of the brain are doing the most of the job. Neural networks need to be trained on real data to learn its behavior.)\n\nThis simple idea is a cornerstone of MIT approach in teaching CS. They do lots of projects and labs, working in groups. This is real training. Recent version of 6.01 is a good example.\n\nSo, start your own project or join some Open Source. Then you will get real practice, training and feedback from other people. It is not meeting that matters, it is practice.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4289662",
+   "author": "tikhonj",
+   "date": "2012-07-25",
+   "story": "Edx Announced 7 Free Courses",
+   "url": "https://news.ycombinator.com/item?id=4289662",
+   "text": "I took CS188 (the AI course) recently and it was really great. Dan Klein is easily one of the favorite CS professors among the students--everyone really loves his class. He is, critically, a great educator. And, naturally, great fun. The lectures were certainly fun to attend even when the material was relatively easy.\n\nThe online version only has half the material. However, this makes sense; the class is naturally divided into two parts. The first half was focused more on AI and search problems and the second part was more about machine learning. I suspect the only reason it is one class is because it has to fit in the semester system. Online, naturally, it's liberated from this constraint.\n\nAnyhow, I definitely recommend this for anyone interested in AI. And even if you're not interested in the field as much, it's a fun course and only lasts three months.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturer",
+    "fascinating and enjoyable"
+   ],
+   "caveats": [
+    "online version half the material"
+   ],
+   "hours": null,
+   "background": "former student",
+   "quote": "I took CS188 (the AI course) recently and it was really great."
+  },
+  {
+   "id": "4021597",
+   "author": "tikhonj",
+   "date": "2012-05-25",
+   "story": "Scribd says: Beat our programmers at a coding challenge",
+   "url": "https://news.ycombinator.com/item?id=4021597",
+   "text": "You should look at the basics of AI and various search algorithms.\n\nThe first priority would be to quickly pick up the vocabulary: what is a state, what is a utility function and so on.\n\nI recently took a class on AI and we used the (rather popular) Artificial Intelligence: A Modern Approach by Russell and Norvig [1]. I didn't actually read the book, but I've heard good things about it so it's definitely worth a look.\n\n[1]: http://aima.cs.berkeley.edu/\n\nAll the lectures for the course are available online as well[2]. The professor my semester (Dan Klein) was a brilliant lecturer, so the lectures are worth watching if you have the time. The lecture notes[3] are also online.\n\n[2]: http://webcast.berkeley.edu/playlist#c,d,Computer_Science,9C...\n\n[3]: http://inst.eecs.berkeley.edu/~cs188/fa11/lectures.html\n\nOf course, if you want to participate in this game, you are doubtless in a hurry. So you might want to skim through lectures 2, 3, 6, 7, 10, 11 in roughly that order--they seem to be the most pertinent.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "recent student",
+   "quote": "The professor my semester (Dan Klein) was a brilliant lecturer, so the lectures are worth watching"
+  },
+  {
+   "id": "3911192",
+   "author": "davmre",
+   "date": "2012-04-30",
+   "story": "Resumes are dangerous",
+   "url": "https://news.ycombinator.com/item?id=3911192",
+   "text": "A lot of university coding assignments are based on starter code provided by an instructor, often with step-by-step instructions for how to proceed. For example, the Pac-Man projects used in Berkeley's AI class (http://www-inst.eecs.berkeley.edu/~cs188/pacman/pacman.html) consist of a lot of pre-written scaffolding to set up a GUI, handle user input, etc., and even the AI portions are broken down in a well-thought-out way into just a few well-specified methods that students have to implement. This is an extreme example but the general pattern is common; my undergrad classes in compilers, OS, architecture, and networks all had project specifications provided by the instructor, sometimes with significant starter code.\n\nI don't know how this works legally -- whether the code written belongs to the student or is considered a derivative work of the course materials -- but if you're trying to evaluate someone's abilities to design and build interesting programs, code written in this fashion is certainly less valuable than a project done entirely independently.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3370716",
+   "author": "joshAg",
+   "date": "2011-12-19",
+   "story": "List of best free online learning sites",
+   "url": "https://news.ycombinator.com/item?id=3370716",
+   "text": "Course material (lecture notes, projects, some have links to videos of lecture, &c). for every undergrad berkeley cs course is available for free if you know the website!\n\nhttp://inst.eecs.berkeley.edu/classes-eecs.html has links to all course websites and archives.\n\nyou can look at what courses descriptions here:\nhttp://sis.berkeley.edu/catalog/gcc_list_crse_req?p_dept_nam...\n\nthe main courses are:\n\n/cs61[abc]/ # intro cs\n\n/cs70/      # discrete math\n\n/ee122/     # networking with a cs bent in fall and an ee bent in spring\n\n/cs160/     # ui\n\n/cs161/     # security\n\n/cs162/     # systems and os (not recommended right now; the class is going through a restructuring and completely sucks)\n\n/cs164/     # compilers\n\n/cs169/     # software engineering\n\n/cs170/     # algorithms, this class usually doesn't have a website aside from homework assignments; i'd recommend just buying the textbook since its only $30 and the course very closely follows the entire text (save for the quantum chapter at the end)\n\n/cs172/     # Computability and Complexity\n\n/cs174/     # Combinatorics and Discrete Probability\n\n/cs184/     # graphics\n\n/cs186/     # databases\n\n/cs188/     # AI\n\nLower division classes are numbered between 0 and 100, upper division classes are 100 to 199, and grad classes are 200 and up. A tens digit above 4 indicates a cs class, and a tens digit below five indicates an ee class.\n\nTo get to the archive for a class without having to navigate to the first link first, go to inst.eecs.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3269526",
+   "author": "sravfeyn",
+   "date": "2011-11-23",
+   "story": "Stanford class on Information Theory",
+   "url": "https://news.ycombinator.com/item?id=3269526",
+   "text": "Is it just me that doesn't like these stanford offerings? I find it very, 'to the point' kind of teaching, AI and ML. I prefer to watch Profs teach to a live audience. They normally fill a sense of energy in live classes. The style of teaching in lumps of 5-6 mins on youtube is very boring. And also the assignments here lack a serious effort compared to their original offerings.\n\nI started my learning way back with http://www.cs50.net. I thought it would be great watching ai-class.org, but it isn't. Anyway, I found a very good AI course from UC-Berkeley (CS188). It's a streaming of live class sessions and is very interesting. And the assignments are top-notch as they are original class room psets.\n\nIt would be great if the videos are sessions to live audience.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "neat programming exercises"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I found a very good AI course from UC-Berkeley (CS188). It's a streaming of live class sessions and is very interesting."
+  },
+  {
+   "id": "2645902",
+   "author": "sameep",
+   "date": "2011-06-12",
+   "story": "Ask HN: How do I start with Machine Learning?",
+   "url": "https://news.ycombinator.com/item?id=2645902",
+   "text": "For a broad(er) perspective on AI, checkout UC Berkeley's CS188 http://inst.eecs.berkeley.edu/~cs188. I think it's a good entry course into AI. One advantage is that the math requirement is not as high as Stanford's CS229 or EE263 (both of which are fantastic courses to be clear, but are easier to appreciate with the correct background).",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good AI intro",
+    "low math requirement"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think it's a good entry course into AI."
+  },
+  {
+   "id": "198699",
+   "author": "randy",
+   "date": "2008-05-24",
+   "story": "Ask YC: Machine learning course recommendation.",
+   "url": "https://news.ycombinator.com/item?id=198699",
+   "text": "Some similar resources coming from Berkeley are:\n\n[CS 188] Artificial Intelligence - http://inst.eecs.berkeley.edu/~cs188/sp08/lectures.html\n\n[CS 294] Practical Machine Learning - http://www.cs.berkeley.edu/~pliang/cs294-spring08/#administr...\n\n[CS 281A] Statistical Learning Theory - http://www.cs.berkeley.edu/~jordan/courses/281A-fall07/\n\n[CS 281B] More Statistical Learning Theory - \nhttp://www.cs.berkeley.edu/~bartlett/courses/281b-sp06/\n\nThere may be more that I don't know of, but I know these courses are fairly well regarded (I'm planning to take 188 and 281A next semester).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

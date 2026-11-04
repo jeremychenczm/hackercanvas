@@ -1,0 +1,622 @@
+{
+ "course": "stanford-cs106a",
+ "labels": [
+  {
+   "id": "46098742",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34556095",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32766204",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32045922",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32049567",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Take CS 106A! It is the best intro to CS I've ever seen."
+  },
+  {
+   "id": "25533777",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "engaging assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've really clicked with cs106a/b homework assignments"
+  },
+  {
+   "id": "23750093",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23267661",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16813487",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford's Cs106a taught by Mehran Sahami and it changed my life forever"
+  },
+  {
+   "id": "15626535",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Karel the Robot",
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I consider it a work of art"
+  },
+  {
+   "id": "14809426",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14809521",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14311854",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14186196",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14185996",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12097872",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10075831",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free online materials",
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the Stanford courses (CS106A and CS106B) which are on iTunes U are good starting points"
+  },
+  {
+   "id": "9927385",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9618979",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford's CS106A is where I finally started to \"get\" programming"
+  },
+  {
+   "id": "9215615",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9211909",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8943305",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8444633",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS106a (how I learned programming at Stanford)"
+  },
+  {
+   "id": "7288936",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturer",
+    "engaging assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Mehran Sahami is a great teacher and he presented lectures in a very digestible fashion"
+  },
+  {
+   "id": "6371116",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5777530",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would recommend CS106A Programming Methodology from Stanford"
+  },
+  {
+   "id": "5293458",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I really liked the Stanford CS106a course videos"
+  },
+  {
+   "id": "5202178",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also believe the Stanford courses (such as CS106A) is a great resource"
+  },
+  {
+   "id": "5138222",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4882985",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4735413",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS106A is good for now or a little later"
+  },
+  {
+   "id": "4658339",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3912033",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3841241",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3821483",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the excellent CS106A paper at Stanford, free on iTunesU"
+  },
+  {
+   "id": "3692436",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3578851",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I second Stanford's CS106A/B"
+  },
+  {
+   "id": "3471489",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Karel the Robot",
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I was hooked from the very first lecture."
+  },
+  {
+   "id": "3394164",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches methodology",
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford CS106A class which has been online for some time now is one of the better intro classes I've seen"
+  },
+  {
+   "id": "3248066",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I find it far easier to listen to Professor Sahami's recorded lessons (CS 106A) for an hour"
+  },
+  {
+   "id": "3247083",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3204783",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3173850",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "teaches methodology",
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the only thing that's really clicked for me so far"
+  },
+  {
+   "id": "2899162",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "free online materials",
+    "world class"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Start with CS106A through Stanford's Engineering Everywhere initiative. It's free and world class."
+  },
+  {
+   "id": "2746244",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2745646",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2714622",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "watch Stanford's CS106a lectures on youtube"
+  },
+  {
+   "id": "2457253",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check out CS 106A"
+  },
+  {
+   "id": "2444315",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2443305",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2442723",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2355650",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "world class"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are both top notch!"
+  },
+  {
+   "id": "2212297",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturer",
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Amazing Amazing AMAZING lecturer, and a wonderful introduction to programming"
+  },
+  {
+   "id": "2141813",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS106A at Stanford is great"
+  },
+  {
+   "id": "1138151",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "308993",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Includes Java-era Sahami/Roberts offerings and Code in Place (Python). Many comments only reference CS106A as a prerequisite or in enrollment/language debates. Comment 29 is about CS106X."
+}

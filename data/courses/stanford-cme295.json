@@ -1,0 +1,322 @@
+{
+ "id": "stanford-cme295",
+ "code": "CME 295",
+ "name": "Transformers & Large Language Models",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "NLP & LLMs",
+ "term": "Autumn 2026",
+ "termStart": "2026-09-25",
+ "firstOffered": "Spring 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Afshine Amidi",
+  "Shervine Amidi"
+ ],
+ "language": null,
+ "prerequisites": "Calculus, linear algebra and basic machine learning",
+ "formerly": null,
+ "officialUrl": "https://cme295.stanford.edu/",
+ "sourceUrl": "https://cme295.stanford.edu/syllabus",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A weekly lecture course on the Transformer architecture and how it grows into modern LLMs: training, reinforcement learning, systems, agents, evaluation and diffusion LLMs. There is no homework; grading is a midterm and a final exam, and lectures are recorded.",
+ "hnAliases": [
+  "CME295",
+  "CME 295",
+  "Stanford LLM course",
+  "Stanford transformers course"
+ ],
+ "hnMatch": "\\bcme ?-?295\\b|stanford.{0,20}transformers (course|class)",
+ "video": {
+  "status": "mixed",
+  "term": "Autumn 2025",
+  "playlist": "PLakGfbKCei80",
+  "note": "Autumn 2026 lectures 1-4 come from the course page and the 2026 playlist; later lectures fall back to the Autumn 2025 recordings where one matches."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Autumn 2025",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Transformers",
+   "date": "2026-09-25",
+   "lecturer": null,
+   "youtube": "114i2Kz-LZA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cme295.stanford.edu/slides/fall26-cme295-lecture1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Background on NLP and tasks, tokenization, embeddings, word2vec/RNN/LSTM, attention, the Transformer architecture, an end-to-end example."
+  },
+  "l02": {
+   "num": 2,
+   "title": "Large Language Models",
+   "date": "2026-10-02",
+   "lecturer": null,
+   "youtube": "GaIeu3npx04",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cme295.stanford.edu/slides/fall26-cme295-lecture2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Transformer model families, LLM architecture, mixture of experts, MHA/MQA/GQA, RoPE, context length, temperature and sampling."
+  },
+  "l03": {
+   "num": 3,
+   "title": "LLM training",
+   "date": "2026-10-09",
+   "lecturer": null,
+   "youtube": "S3bCDcJhz4s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cme295.stanford.edu/slides/fall26-cme295-lecture3.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Pretraining, SFT, LoRA, preference tuning (RLHF, DPO), reasoning, on-policy distillation and distillation to smaller models."
+  },
+  "l04": {
+   "num": 4,
+   "title": "Reinforcement learning with LLMs",
+   "date": "2026-10-16",
+   "lecturer": null,
+   "youtube": "3Vaj0Oka_t4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cme295.stanford.edu/slides/fall26-cme295-lecture4.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Reward design, policy gradients, PPO for RLHF, GRPO for reasoning (RLVR), on-policy distillation."
+  },
+  "l05": {
+   "num": 5,
+   "title": "LLM systems",
+   "date": "2026-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cme295.stanford.edu/slides/fall26-cme295-lecture5.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "AI Agents",
+   "date": "2026-11-06",
+   "lecturer": null,
+   "youtube": "h-7S6HNq0Vg",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "LLM evaluation",
+   "date": "2026-11-13",
+   "lecturer": null,
+   "youtube": "8fNP4N46RRo",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Diffusion LLMs",
+   "date": "2026-11-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Trending topics",
+   "date": "2026-12-04",
+   "lecturer": null,
+   "youtube": "Q86qzJ1K1Ss",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "LLM tuning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "PmW_TMQ3l0I",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "LLM Reasoning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "k5Fh-UgTuCo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 11,
+  "videos": 9,
+  "olderVideos": 5,
+  "slides": 5,
+  "assignments": 0
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "id": "cmu-10202",
+ "code": "10-202",
+ "name": "Introduction to Modern AI",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-01-12",
+ "firstOffered": "Spring 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Zico Kolter"
+ ],
+ "language": "Python",
+ "prerequisites": "15-112 or 15-122; 21-111 or 21-120",
+ "formerly": null,
+ "officialUrl": "https://modernaicourse.org/",
+ "sourceUrl": "https://modernaicourse.org/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An introduction to how modern AI systems work, from supervised learning, linear models and neural networks to transformers, tokenizers, post-training and reasoning models. Students build a minimal chatbot through eight programming assignments, with a free online version of the course.",
+ "hnAliases": [
+  "10-202",
+  "CMU Modern AI",
+  "modernaicourse",
+  "Zico Kolter AI course"
+ ],
+ "hnMatch": "\b10-?202\b|modernaicourse|introduction to modern ai",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are public on YouTube; later lectures are posted as the term progresses."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0: Autograding and programming basics",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw0/blob/main/hw0.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "MLK Day - no class"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Introduction to linear algebra and PyTorch",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw1/blob/main/hw1.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: Automatic differentiation and training a linear model",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw2/blob/main/hw2.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm 1 - Supervised machine learning"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: Training a neural network",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw3/blob/main/hw3.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring break - no class"
+    },
+    {
+     "type": "event",
+     "title": "Spring break - no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: Implementing a Transformer",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw4/blob/main/hw4.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2 - Large Language Models"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5: Implementing an minimal LLM",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw5/blob/main/hw5.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 6: Supervised finetuning and chat training",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw6/blob/main/hw6.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Homework 7: Reasoning models and reinforcement learning",
+     "url": "https://colab.research.google.com/github/modernaicourse/hw7/blob/main/hw7.ipynb"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Class logistics and a brief history of AI",
+   "date": "2026-01-12",
+   "lecturer": null,
+   "youtube": "37mSOtgYIjM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video part 2",
+     "url": "https://youtu.be/dPvIArnLMU4",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Intro to supervised learning",
+   "date": "2026-01-14",
+   "lecturer": null,
+   "youtube": "xIQkf7ZGQhM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Linear algebra and PyTorch",
+   "date": "2026-01-21",
+   "lecturer": null,
+   "youtube": "tlbLH77GFLQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Linear models",
+   "date": "2026-01-28",
+   "lecturer": null,
+   "youtube": "CkIlroMWW18",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Loss functions and probability",
+   "date": "2026-01-30",
+   "lecturer": null,
+   "youtube": "v3-kn7ErcE4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Optimization and gradient descent",
+   "date": "2026-02-02",
+   "lecturer": null,
+   "youtube": "zKSghsymDdc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Putting it together: Training a linear model",
+   "date": "2026-02-06",
+   "lecturer": null,
+   "youtube": "DaZFJ1tKbAQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Neural networks models",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": "9ukf-DPcqcQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Neural network implementation",
+   "date": "2026-02-11",
+   "lecturer": null,
+   "youtube": "dvpWqU13Jdo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Structured input models",
+   "date": "2026-02-18",
+   "lecturer": null,
+   "youtube": "MKb7RDDbfns",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Self attention",
+   "date": "2026-02-23",
+   "lecturer": null,
+   "youtube": "fxxDBiIvGDw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Transformers",
+   "date": "2026-02-25",
+   "lecturer": null,
+   "youtube": "Uvrg8GEQ8NE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Efficient inference and key-value caching",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": "yB52_53xzAw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Tokenization",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": "ut4xScslN-k",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "LLM Training + Adam",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": "u3xL6HN1MVc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Introduction to post-training",
+   "date": "2026-03-23",
+   "lecturer": null,
+   "youtube": "LJoPhcXEc0k",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Chat and instruction tuning",
+   "date": "2026-03-25",
+   "lecturer": null,
+   "youtube": "8Oxc6_W-l8k",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest lecture",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Guest lecture",
+   "date": "2026-04-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Reinforcement learning",
+   "date": "2026-04-06",
+   "lecturer": null,
+   "youtube": "kSBcPVS7H28",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "RLHF and reasoning models",
+   "date": "2026-04-08",
+   "lecturer": null,
+   "youtube": "njTJZfDN4O4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "AI Safety and security",
+   "date": "2026-04-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "The future: AGI and beyond",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Instructor Q&A",
+   "date": "2026-04-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 0: Autograding and programming basics",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw0/blob/main/hw0.ipynb",
+   "assigned": "2026-01-12",
+   "due": "2026-01-21"
+  },
+  {
+   "title": "Homework 1: Introduction to linear algebra and PyTorch",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw1/blob/main/hw1.ipynb",
+   "assigned": "2026-01-28",
+   "due": "2026-02-04"
+  },
+  {
+   "title": "Homework 2: Automatic differentiation and training a linear model",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw2/blob/main/hw2.ipynb",
+   "assigned": "2026-02-06",
+   "due": "2026-02-11"
+  },
+  {
+   "title": "Homework 3: Training a neural network",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw3/blob/main/hw3.ipynb",
+   "assigned": "2026-02-16",
+   "due": "2026-02-25"
+  },
+  {
+   "title": "Homework 4: Implementing a Transformer",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw4/blob/main/hw4.ipynb",
+   "assigned": "2026-03-09",
+   "due": "2026-03-16"
+  },
+  {
+   "title": "Homework 5: Implementing an minimal LLM",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw5/blob/main/hw5.ipynb",
+   "assigned": "2026-03-23",
+   "due": "2026-04-06"
+  },
+  {
+   "title": "Homework 6: Supervised finetuning and chat training",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw6/blob/main/hw6.ipynb",
+   "assigned": "2026-04-06",
+   "due": "2026-04-13"
+  },
+  {
+   "title": "Homework 7: Reasoning models and reinforcement learning",
+   "url": "https://colab.research.google.com/github/modernaicourse/hw7/blob/main/hw7.ipynb",
+   "assigned": "2026-04-13",
+   "due": "2026-04-20"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#943126",
+ "stats": {
+  "lectures": 24,
+  "videos": 19,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 8
+ }
+}

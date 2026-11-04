@@ -1,0 +1,54 @@
+{
+ "course": "berkeley-cs294277",
+ "mode": "replace",
+ "note": "Spring 2026 has no public videos. Videos come from the Fall 2024 playlist; the Fall 2024 introduction and the Spring 2026 guest lectures were not posted.",
+ "sources": [
+  {
+   "playlist": "PLPaC96j0xdLcYLTSoSk9PO1Yg-1udJd-S",
+   "term": "Fall 2024",
+   "lectures": {
+    "l02": [
+     1
+    ],
+    "l04": [
+     2
+    ],
+    "l05": [
+     4,
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7,
+     8
+    ],
+    "l08": [
+     9,
+     10
+    ],
+    "l09": [
+     11
+    ],
+    "l10": [
+     12
+    ],
+    "l11": [
+     13,
+     14
+    ],
+    "l12": [
+     15
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      3
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "candidates": [
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS329Z",
+   "name": "Engineering AI Agents",
+   "topic": "AI Agents",
+   "firstOffered": "Fall 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Blog coverage of Fall 2026 debut; page is a directory index with slides/lecture01.pdf",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://web.stanford.edu/class/cs329z/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS329Z",
+    "Engineering AI Agents"
+   ],
+   "notes": "Newest; page is directory listing with slides; first-offered from secondary blogs"
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "10-202",
+   "name": "Introduction to Modern AI",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "https://modernaicourse.org says offered for the first time in Spring 2026",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://modernaicourse.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "10-202",
+    "Modern AI",
+    "modernaicourse"
+   ],
+   "notes": "Zico Kolter; free online version; HN-popular"
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "11-766",
+   "name": "Large Language Model Applications",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Site Previous Offerings list only 11-667 (2023-25); 11-766 is new number",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://cmu-llms.org",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "11-766",
+    "CMU LLM Applications"
+   ],
+   "notes": "Renumbered from 11-667; likely same lineage, so borderline"
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "15-442/642",
+   "name": "Machine Learning Systems",
+   "topic": "ML Systems",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Schedule starts Mon 01/12 (2026); Plaksha mirror says first offering",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://mlsyscourse.org/schedule",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "15-442",
+    "mlsyscourse",
+    "CMU ML Systems"
+   ],
+   "notes": "Tianqi Chen; slides per lecture; first-offered inferred"
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS329A",
+   "name": "Self-Improving AI Agents",
+   "topic": "AI Agents",
+   "firstOffered": "Autumn 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Course site titled Autumn 2025 (only offering listed)",
+   "latestTerm": "Autumn 2025",
+   "latestUrl": "https://cs329a.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS329A",
+    "Self-Improving AI Agents"
+   ],
+   "notes": "Schedule with papers; lecture videos reportedly on YouTube, unconfirmed"
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS294-265",
+   "name": "Building Real-World Systems with AI from Scratch",
+   "topic": "AI Agents",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Sibling of CS294-264 Fall 2025; new number",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://ucbsky.github.io/ucbsky-cs294-265-spring2026/course-website.html",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS294-265",
+    "Sky Computing course"
+   ],
+   "notes": "Ion Stoica group seminar; reading-based"
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS294-277",
+   "name": "Robots That Learn",
+   "topic": "Robotics & RL",
+   "firstOffered": "Fall 2024",
+   "firstOfferedYear": 2024,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Course site has Fall 2024 and Spring 2026 semester tabs",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://robots-that-learn.github.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS294-277",
+    "Robots That Learn"
+   ],
+   "notes": "Has YouTube playlist link"
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS294-264",
+   "name": "Disrupting Systems Research with AI",
+   "topic": "ML Systems",
+   "firstOffered": "Fall 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Course site Fall 2025 (ucbsky-cs294-264-fall2025)",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://ucbsky.github.io/ucbsky-cs294-264-fall2025/course-website.html",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS294-264"
+   ],
+   "notes": "Seminar: AI-driven systems research (AlphaDev etc.)"
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS294/194-196",
+   "name": "Agentic AI (LLM Agents MOOC)",
+   "topic": "AI Agents",
+   "firstOffered": "Fall 2024",
+   "firstOfferedYear": 2024,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "https://rdi.berkeley.edu/llm-agents/f24 (Fall 2024 site)",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://rdi.berkeley.edu/agentic-ai/f25",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": "https://rdi.berkeley.edu/llm-agents/f24",
+   "hnAliases": [
+    "LLM Agents MOOC",
+    "Agentic AI MOOC",
+    "CS294-196",
+    "Berkeley Agentic AI"
+   ],
+   "notes": "Fall 2024 LLM Agents; Fall 2025 Agentic AI; YouTube lectures"
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS294/194-280",
+   "name": "Advanced Large Language Model Agents",
+   "topic": "AI Agents",
+   "firstOffered": "Spring 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+   "latestTerm": "Spring 2025",
+   "latestUrl": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "Advanced LLM Agents",
+    "CS294-280",
+    "Advanced LLM Agents MOOC"
+   ],
+   "notes": "Dawn Song; YouTube lectures"
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "INFO 290",
+   "name": "Fundamentals of Generative AI",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Only Spring 2026 site seen",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://corneliailin.github.io/website-info290-genai-spring2026/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "INFO 290 GenAI"
+   ],
+   "notes": "First-offered unverified; slides linked"
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS336",
+   "name": "Language Modeling from Scratch",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2024",
+   "firstOfferedYear": 2024,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "cs336.stanford.edu previous offerings list Spring 2025 | Spring 2024",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://cs336.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": "https://cs336.stanford.edu/spring2025/",
+   "hnAliases": [
+    "CS336",
+    "Language Modeling from Scratch",
+    "Stanford CS336"
+   ],
+   "notes": "Hugely popular; YouTube playlist"
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CME295",
+   "name": "Transformers & Large Language Models",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Instructors teaching page says taught since Spring 2025 (secondary)",
+   "latestTerm": "Autumn 2025",
+   "latestUrl": "https://cme295.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CME295",
+    "Stanford LLM course"
+   ],
+   "notes": "Amidi twins; YouTube lectures; first term uncertain (maybe Autumn 2024)"
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.S184",
+   "name": "Flow Matching and Diffusion Models",
+   "topic": "Deep Learning",
+   "firstOffered": "Winter 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "diffusion.csail.mit.edu/2025 is earliest edition (IAP 2025)",
+   "latestTerm": "Winter 2026",
+   "latestUrl": "https://diffusion.csail.mit.edu/2026/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "6.S184",
+    "MIT diffusion course",
+    "flow matching course"
+   ],
+   "notes": "IAP; lecture notes arXiv 2506.02070; videos on YouTube (unverified)"
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "MAS.S60",
+   "name": "How to AI (Almost) Anything",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Site spring2025 path; earliest offering seen",
+   "latestTerm": "Spring 2025",
+   "latestUrl": "https://mit-mi.github.io/how2ai-course/spring2025/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "How to AI Almost Anything",
+    "MAS.S60"
+   ],
+   "notes": "Paul Liang; multimodal AI; YouTube lectures; first offering unverified"
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "11-868",
+   "name": "Large Language Model Systems",
+   "topic": "ML Systems",
+   "firstOffered": "Spring 2024",
+   "firstOfferedYear": 2024,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "https://llmsystem.github.io/llmsystem2024spring (earliest site)",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://llmsystem.github.io/llmsystem2026fall/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "11-868",
+    "LLM Systems",
+    "CMU LLM Systems"
+   ],
+   "notes": "Lei Li; GPU/serving/training; per-term sites"
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "17-316/616",
+   "name": "AI Tools for Software Development",
+   "topic": "Programming & SWE",
+   "firstOffered": "Fall 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "HN post Oct 2025 (secondary); first offering likely",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://ai-developer-tools.github.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "AI Tools for Software Development",
+    "17-316"
+   ],
+   "notes": "First-offered inferred; slides"
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "17-356",
+   "name": "Software Engineering for Startups",
+   "topic": "Programming & SWE",
+   "firstOffered": "Spring 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "HN post Mar 2025 (secondary); likely first",
+   "latestTerm": "Spring 2025",
+   "latestUrl": "https://cmu-17-356.github.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "17-356",
+    "Software Engineering for Startups"
+   ],
+   "notes": "First-offered inferred; slides"
+  },
+  {
+   "school": "Princeton University",
+   "schoolShort": "Princeton",
+   "code": "COS568",
+   "name": "Systems and Machine Learning",
+   "topic": "ML Systems",
+   "firstOffered": "Spring 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "cs.princeton.edu spring25 archive; builds on COS 598D seminar",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://www.cs.princeton.edu/courses/archive/spring26/cos568/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "COS568",
+    "Systems and ML"
+   ],
+   "notes": "New course number in 2025"
+  },
+  {
+   "school": "UC San Diego",
+   "schoolShort": "UCSD",
+   "code": "DSC 291 / CSE 234",
+   "name": "Machine Learning Systems",
+   "topic": "ML Systems",
+   "firstOffered": "Spring 2024",
+   "firstOfferedYear": 2024,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "https://hao-ai-lab.github.io/dsc291-s24/syllabus",
+   "latestTerm": "Winter 2025",
+   "latestUrl": "https://hao-ai-lab.github.io/cse234-w25/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CSE 234",
+    "DSC 291",
+    "Hao Zhang ML Systems"
+   ],
+   "notes": "Hao Zhang; slides; renumbered CSE 234 in 2025"
+  },
+  {
+   "school": "University of Texas at Austin",
+   "schoolShort": "UT Austin",
+   "code": "CS395T",
+   "name": "Foundations of ML for Systems Researchers",
+   "topic": "ML Systems",
+   "firstOffered": "Fall 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Only Fall 2025 site found",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://www.cs.utexas.edu/~pingali/CS395TFall25/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS395T"
+   ],
+   "notes": "Pingali; first-offered unverified"
+  },
+  {
+   "school": "University of North Carolina at Chapel Hill",
+   "schoolShort": "UNC",
+   "code": "COMP 790-199",
+   "name": "Machine Learning for Systems",
+   "topic": "ML Systems",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Special topic page Spring 2026 only",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://sishuaigong.github.io/teaching/COMP-790-199-2026-spring.html",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "COMP 790 ML for Systems"
+   ],
+   "notes": "Special-topics; slides"
+  },
+  {
+   "school": "University of Minnesota",
+   "schoolShort": "UMN",
+   "code": "CSCI 8980",
+   "name": "Special Topics in Large Language Models",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Site path S26; first offering unverified",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://dykang.github.io/classes/csci8980/S26/index.html",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CSCI 8980 LLMs"
+   ],
+   "notes": "Dongyeop Kang; special topic"
+  },
+  {
+   "school": "Washington University in St. Louis",
+   "schoolShort": "WashU",
+   "code": "CSE 5610",
+   "name": "Large Language Models",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Fall 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Only Fall 2025 site seen",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://teapot123.github.io/CSE561A_2025fl/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CSE 5610",
+    "CSE561A"
+   ],
+   "notes": "Jiaxin Huang; research-oriented; first-offered unverified"
+  },
+  {
+   "school": "Hong Kong University of Science and Technology",
+   "schoolShort": "HKUST",
+   "code": "COMP 4901B",
+   "name": "Large Language Models",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Fall 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "Course page Fall 2025 (comp4901bf25)",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://jxhe.github.io/teaching/comp4901bf25",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "COMP4901B"
+   ],
+   "notes": "Undergrad LLM course; first-offered inferred from URL"
+  },
+  {
+   "school": "Northwestern University",
+   "schoolShort": "Northwestern",
+   "code": "CS 396",
+   "name": "Reasoning and Planning in the Foundation Model Era",
+   "topic": "AI Agents",
+   "firstOffered": "Winter 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Course page lists Winter 2025",
+   "latestTerm": "Winter 2025",
+   "latestUrl": "https://limanling.github.io/teaching/cs396-reasoning-planning/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS 396 Reasoning and Planning"
+   ],
+   "notes": "Manling Li; guest talks; videos flagged on page"
+  },
+  {
+   "school": "California Institute of Technology",
+   "schoolShort": "Caltech",
+   "code": "CS 159",
+   "name": "Advanced Topics in ML: LLMs for Reasoning",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2025",
+   "firstOfferedYear": 2025,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Google Sites page Spring 2025",
+   "latestTerm": "Spring 2025",
+   "latestUrl": "https://sites.google.com/view/cs-159-spring2025/home",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "CS 159"
+   ],
+   "notes": "Topic varies by year; first-offered of this topic"
+  },
+  {
+   "school": "University of Colorado Boulder",
+   "schoolShort": "CU Boulder",
+   "code": "CSCI 7000-05",
+   "name": "Building AI Agents",
+   "topic": "AI Agents",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Spring 2026 site only",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/index.html",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "Building AI Agents"
+   ],
+   "notes": "YouTube link on page"
+  },
+  {
+   "school": "University of Virginia",
+   "schoolShort": "UVA",
+   "code": "CS GenAI-Overview",
+   "name": "GenAI Agents Overview",
+   "topic": "AI Agents",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Spring 2026 site only",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course/About/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "UVA GenAI Agents"
+   ],
+   "notes": "Qi Yanjun; first-offered unverified"
+  },
+  {
+   "school": "New York University (Stern)",
+   "schoolShort": "NYU Stern",
+   "code": "Foundations of AI Agents",
+   "name": "Foundations of AI Agents",
+   "topic": "AI Agents",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Search summary: offered starting Spring 2026",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://aiagents.stern.nyu.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "Foundations of AI Agents"
+   ],
+   "notes": "Business school; syllabus site"
+  },
+  {
+   "school": "Leiden University",
+   "schoolShort": "Leiden",
+   "code": "TBD",
+   "name": "Agentic Large Language Models",
+   "topic": "AI Agents",
+   "firstOffered": "Spring 2026",
+   "firstOfferedYear": 2026,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "Course code TBD; brand-new, term unverified",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://agenticllms.liacs.nl/syllabus/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "hnAliases": [
+    "Agentic LLM course"
+   ],
+   "notes": "Term guessed from search; low confidence"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "course": "stanford-cs251",
+ "generated": "2026-11-03",
+ "scanned": 10,
+ "score": 0.8,
+ "grade": "B-",
+ "counts": {
+  "people": 3,
+  "recommend": 3,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 3,
+  "mention": 4,
+  "other": 3
+ },
+ "liked": [
+  {
+   "phrase": "good video lectures",
+   "count": 1
+  },
+  {
+   "phrase": "good textbook draft",
+   "count": 1
+  },
+  {
+   "phrase": "great readings",
+   "count": 1
+  },
+  {
+   "phrase": "accessible reading list",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2016": 1,
+  "2017": 1,
+  "2018": 1
+ },
+ "reviews": [
+  {
+   "id": "34437538",
+   "author": "lazzlazzlazz",
+   "date": "2023-01-19",
+   "story": "Coinbase halts operations in Japan",
+   "url": "https://news.ycombinator.com/item?id=34437538",
+   "text": "Academics have a lot of positive things to say about crypto research.[1],[2],[3]\n\n[1]: https://www.youtube.com/watch?v=EfsSV7ni2ZM\n\n[2]: https://techcrunch.com/2022/04/21/a16z-debuts-new-crypto-res...\n\n[3]: https://cs251.stanford.edu",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16160248",
+   "author": "vthallam",
+   "date": "2018-01-16",
+   "story": "Beyond the Bitcoin bubble",
+   "url": "https://news.ycombinator.com/item?id=16160248",
+   "text": "I have heard some good things about Stanford video lectures on Cryptocurrency https://crypto.stanford.edu/cs251/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I have heard some good things about Stanford video lectures on Cryptocurrency"
+  },
+  {
+   "id": "15196735",
+   "author": "baby",
+   "date": "2017-09-07",
+   "story": "Cryptographic vulnerabilities in IOTA",
+   "url": "https://news.ycombinator.com/item?id=15196735",
+   "text": "Dan Boneh has a course on the subject https://crypto.stanford.edu/cs251/\n\nLots of cryptographers hate cryptocurrencies, lots of them don't. Alessandro Chiesa is being Zcash for example.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14433762",
+   "author": "random_moonwalk",
+   "date": "2017-05-28",
+   "story": "Ask HN: Best resources to to understand BTC/Blockchain and its implications?",
+   "url": "https://news.ycombinator.com/item?id=14433762",
+   "text": "Check out the readings for Stanford's Bitcoin and Cryptocurrencies course (https://crypto.stanford.edu/cs251/syllabus.html). There's a draft of the textbook for the course that's a great place to start imo.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great readings",
+    "good textbook draft"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There's a draft of the textbook for the course that's a great place to start imo."
+  },
+  {
+   "id": "12571779",
+   "author": "fitzwatermellow",
+   "date": "2016-09-24",
+   "story": "Ask HN: What's the best way to learn about the blockchain?",
+   "url": "https://news.ycombinator.com/item?id=12571779",
+   "text": "Stanford CS 251: Cryptocurrencies, blockchains, and smart contracts\n\nhttps://crypto.stanford.edu/cs251/syllabus.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11077591",
+   "author": "mgraczyk",
+   "date": "2016-02-11",
+   "story": "Princeton Bitcoin textbook is now freely available",
+   "url": "https://news.ycombinator.com/item?id=11077591",
+   "text": "I read this book when I took CS251 last fall. It is an accessible, mostly nontechnical overview of Bitcoin and cryptocurrencies. For those interested in reading the book and learning more about cryptocurrencies, I recommend going through the CS251 reading list which includes this book.\n\nhttps://crypto.stanford.edu/cs251/syllabus.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "accessible reading list"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the course last fall",
+   "quote": "I recommend going through the CS251 reading list"
+  },
+  {
+   "id": "10779605",
+   "author": "nemild",
+   "date": "2015-12-22",
+   "story": "Bitcoin's mining difficulty has increased by 41.9% over the last 30 days",
+   "url": "https://news.ycombinator.com/item?id=10779605",
+   "text": "Sure, take a look at the syllabus here:\nhttps://crypto.stanford.edu/cs251/syllabus.html\n\n(all are hyperlinked)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

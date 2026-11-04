@@ -1,0 +1,775 @@
+{
+ "id": "berkeley-cs169",
+ "code": "CS 169A",
+ "name": "Introduction to Software Engineering",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UCB",
+ "topic": "Programming & SWE",
+ "term": "Fall 2026",
+ "termStart": "2026-08-27",
+ "firstOffered": "2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Michael Ball"
+ ],
+ "language": "Ruby",
+ "prerequisites": "CS 61A & CS 61B, or equivalent",
+ "formerly": null,
+ "officialUrl": "https://cs169.org/fa26/",
+ "sourceUrl": "https://cs169.org/fa26/schedule/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Teaches how to design, build and maintain large software systems with Agile techniques: user stories, behavior-driven and test-driven development, design patterns, and refactoring legacy code. Students build and deploy Software as a Service apps with Ruby on Rails through weekly CHIPS assignments and a team project, following the Engineering Software as a Service textbook.",
+ "hnAliases": [
+  "CS169",
+  "CS 169",
+  "Berkeley CS169",
+  "Engineering Software as a Service",
+  "saasbook"
+ ],
+ "hnMatch": "\\bcs ?169a?\\b|saasbook|engineering software as a service",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lecture and module videos are on Berkeley Kaltura (campus login). The textbook site lists YouTube playlists by topic, not by lecture, so none are attached."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "CHIPS 2.5: Ruby Intro",
+     "url": "https://cs169.org/fa26/hw/chips-2-5/"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 3.3: HTTP and URIs",
+     "url": "https://cs169.org/fa26/hw/chips-3-3/"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Labor Day: no classes"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 0: Orientation Quiz (in class)"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 3.7: Wordguesser",
+     "url": "https://cs169.org/fa26/hw/chips-3-7/"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "CHIPS 4.3: ActiveRecord Basics",
+     "url": "https://cs169.org/fa26/hw/chips-4-3/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1: Modules 1-2 (in class)"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 4.6: Wordguesser on Rails",
+     "url": "https://cs169.org/fa26/hw/chips-4-6/"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 4.8: Hello Rails (group)",
+     "url": "https://cs169.org/fa26/hw/chips-4-8/"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Reading 1",
+     "url": "https://cs169.org/fa26/hw/reading-1/"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 2: Modules 3-4 (in class)"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 5.3: Rails Intro",
+     "url": "https://cs169.org/fa26/hw/chips-5-3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 7.7: Intro to BDD and Cucumber",
+     "url": "https://cs169.org/fa26/hw/chips-7-7/"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIPS 8.5: Intro to RSpec",
+     "url": "https://cs169.org/fa26/hw/chips-8-5-part1/"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Reading 2: Conway's Law & Brooks's Law",
+     "url": "https://cs169.org/fa26/hw/reading-2/"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3: Modules 4 (part 2) & 5 (in class)"
+    },
+    {
+     "type": "assignment",
+     "title": "CHIP 10.5: Final project",
+     "url": "https://cs169.org/fa26/projects/chip-10-5/"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 4: Modules 7-8 (in class)"
+    },
+    {
+     "type": "event",
+     "title": "Veterans Day: no classes"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving: no classes Wed-Fri"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 5: Modules 9-11 (in class)"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "RRR Week"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam, 9:00-11:00am"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Welcome & Module 1",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1XW3McVXsWE3Q-BewEX_OA2pGh6N6iGQ-0j1W0dR-_6s/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Module 2",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1APbd2Z-xenwyzwcQqStZPWSLXkDZ0dT9WFkFPjzKAok/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Modules 3",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1YfOzL1tUJdDiXDpcGz3n0eX43it6goi4Gf6V0CwTKjo/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Module 3 Part 2",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1vrKovVlXs_fxp0EiTm8L8FU7gXhTBlnjSWy4eZzLYqM/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Module 3 Wrap Up",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/18tyH21IgoTAHj-qQZTfZe705E-RNraaULI8MPjNhMQw/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Module 4: Introduction to Rails Part 1",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/17etLphrTtLe4lacSbddFgcGR4eFLIx2ndHnOwHR6VKc/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Module 4 Part 2",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1kohyQyxxuoYncIJqrBsQKOlfObzjKEEy12IT1vAjqIA/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Module 4 Part 3; Module 5 Advanced Rails Part 1 (ON ZOOM)",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1WMIO0ddiLGb2YQCnd-MfWBCQMaOuax-b/view?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Module 5 Part 1",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1E7fiDlCTZIGed8mKIufjfyrq6U1S8tYJSN9uIS-FxGQ/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Module 5 Part 2",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1emT96obqEG30b_7285vu6i-8Z8Pw_dTT4XlUs4TmRT8/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Module 6 Part 1",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1yCTK5-RrZQABzKbT6RbcLS0vuZfAR_HNrSCEEEwgybY/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Module 6 Part 2, Module 7",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1pMx5YHsz8UgxksB-MmmkgVJNotgpfxxwnY_ZLiTaplo/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Module 7",
+   "date": "2026-10-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/12O6i1MqIzl8sfG42KyHPJ8k_90a_p8BkoC0ZKz1tCGw/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Module 7",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1JRNuZ7wkHTphLC0iiQ1zk5zXqrh589mE1KPiRFBVYJ0/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Module 8: RSpec and Testing",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/130Tsev3bUqXdQ5dqjb5ftHHVhalzreRDMCvfVsfIzwQ/edit?usp=share_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Module 8 Part 2 / Module 9",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Module 9",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Modules 9–10",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Module 10",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Module 11",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Module 11",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Module 12",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Wrap-Up",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "All slides (shared drive folder)",
+     "url": "https://drive.google.com/drive/folders/1Dmr-VXvP5ww-ppxBSOhU_J6YaNiJV5S0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "CHIPS 2.5: Ruby Intro",
+   "url": "https://cs169.org/fa26/hw/chips-2-5/",
+   "assigned": "2026-08-26",
+   "due": "2026-09-02"
+  },
+  {
+   "title": "CHIPS 3.3: HTTP and URIs",
+   "url": "https://cs169.org/fa26/hw/chips-3-3/",
+   "assigned": "2026-09-02",
+   "due": "2026-09-09"
+  },
+  {
+   "title": "CHIPS 3.7: Wordguesser",
+   "url": "https://cs169.org/fa26/hw/chips-3-7/",
+   "assigned": "2026-09-09",
+   "due": "2026-09-16"
+  },
+  {
+   "title": "CHIPS 4.3: ActiveRecord Basics",
+   "url": "https://cs169.org/fa26/hw/chips-4-3/",
+   "assigned": "2026-09-14",
+   "due": "2026-09-23"
+  },
+  {
+   "title": "CHIPS 4.6: Wordguesser on Rails",
+   "url": "https://cs169.org/fa26/hw/chips-4-6/",
+   "assigned": "2026-09-16",
+   "due": "2026-09-30"
+  },
+  {
+   "title": "CHIPS 4.8: Hello Rails (group)",
+   "url": "https://cs169.org/fa26/hw/chips-4-8/",
+   "assigned": "2026-09-23",
+   "due": "2026-10-07"
+  },
+  {
+   "title": "Reading 1",
+   "url": "https://cs169.org/fa26/hw/reading-1/",
+   "assigned": "2026-09-29",
+   "due": "2026-10-07"
+  },
+  {
+   "title": "CHIPS 5.3: Rails Intro",
+   "url": "https://cs169.org/fa26/hw/chips-5-3/",
+   "assigned": "2026-10-08",
+   "due": "2026-10-14"
+  },
+  {
+   "title": "CHIPS 7.7: Intro to BDD and Cucumber",
+   "url": "https://cs169.org/fa26/hw/chips-7-7/",
+   "assigned": "2026-10-13",
+   "due": "2026-10-21"
+  },
+  {
+   "title": "CHIPS 8.5: Intro to RSpec",
+   "url": "https://cs169.org/fa26/hw/chips-8-5-part1/",
+   "assigned": "2026-10-21",
+   "due": "2026-10-28"
+  },
+  {
+   "title": "Reading 2: Conway's Law & Brooks's Law",
+   "url": "https://cs169.org/fa26/hw/reading-2/",
+   "assigned": "2026-10-26",
+   "due": "2026-11-06"
+  },
+  {
+   "title": "CHIP 10.5: Final project",
+   "url": "https://cs169.org/fa26/projects/chip-10-5/",
+   "assigned": "2026-10-28",
+   "due": "2026-12-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#148F77",
+ "stats": {
+  "lectures": 23,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 15,
+  "assignments": 12
+ }
+}

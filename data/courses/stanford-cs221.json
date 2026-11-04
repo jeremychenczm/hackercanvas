@@ -1,0 +1,682 @@
+{
+ "id": "stanford-cs221",
+ "code": "CS221",
+ "name": "Artificial Intelligence: Principles and Techniques",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Machine Learning",
+ "term": "Autumn 2026",
+ "termStart": "2026-09-22",
+ "firstOffered": "Autumn 2010",
+ "firstOfferedYear": 2010,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Percy Liang"
+ ],
+ "language": "Python",
+ "prerequisites": "CS 106A/B, CS 103, CS 109, Math 51",
+ "formerly": null,
+ "officialUrl": "https://cs221.stanford.edu/",
+ "sourceUrl": "https://stanford-cs221.github.io/autumn2026/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A fast-paced introduction to AI built on rigorous mathematical tools: machine learning, search, Markov decision processes and reinforcement learning, game playing, Bayesian networks and logic. Seven weekly homeworks pair written problems with auto-graded programming, such as sentiment classification, route planning and Pac-Man.",
+ "hnAliases": [
+  "CS221",
+  "Stanford CS221",
+  "Stanford AI course",
+  "Percy Liang AI"
+ ],
+ "hnMatch": "\\bcs ?221\\b",
+ "video": {
+  "status": "older",
+  "term": "Autumn 2025",
+  "playlist": "PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN",
+  "note": "Autumn 2026 has no public videos. Videos come from the Autumn 2025 lecture playlist."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "HW1: Foundations",
+     "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw1_foundations/index.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "HW2: Sentiment classification",
+     "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw2_sentiment/index.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "HW3: Route planning",
+     "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw3_route/index.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "HW4: Controlling mountaincar",
+     "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw4_mountaincar/index.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "HW5: Pac-Man",
+     "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw5_pacman/index.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "HW6: Bayesian Networks",
+     "url": "https://stanford-cs221.github.io/autumn2026/"
+    },
+    {
+     "type": "event",
+     "title": "Democracy Day: no classes"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "HW7: From Language to Logic",
+     "url": "https://stanford-cs221.github.io/autumn2026/"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving recess: no classes"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final exam, 12:15-3:15 PM"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Autumn 2025",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Overview",
+   "date": "2026-09-22",
+   "lecturer": "Percy Liang",
+   "youtube": "yaLEGZuIIgE",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/history.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Learning I",
+   "date": "2026-09-24",
+   "lecturer": "Percy Liang",
+   "youtube": "ypZJaTqrNdk",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Learning II",
+   "date": "2026-09-29",
+   "lecturer": "Percy Liang",
+   "youtube": "Mbe5ICIUw5Q",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "Learning III",
+   "date": "2026-10-01",
+   "lecturer": "Percy Liang",
+   "youtube": "89NND-Ca0yY",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l05": {
+   "num": 5,
+   "title": "Search I",
+   "date": "2026-10-06",
+   "lecturer": "Percy Liang",
+   "youtube": "fPESauMaJYA",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/search.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l06": {
+   "num": 6,
+   "title": "Search II",
+   "date": "2026-10-08",
+   "lecturer": "Percy Liang",
+   "youtube": "4Iu4KPVbnAY",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/search.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "RL I",
+   "date": "2026-10-13",
+   "lecturer": "Percy Liang",
+   "youtube": "2ZtF1j3n6XE",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/mdp.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "RL II",
+   "date": "2026-10-15",
+   "lecturer": "Percy Liang",
+   "youtube": "34Hk2v2kwg4",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/reinforcement_learning.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "RL III",
+   "date": "2026-10-20",
+   "lecturer": "Percy Liang",
+   "youtube": "lOMNskWVeD8",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "RL IV",
+   "date": "2026-10-22",
+   "lecturer": "Percy Liang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Games I",
+   "date": "2026-10-27",
+   "lecturer": "Percy Liang",
+   "youtube": "SMOD_GiRzb8",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/games.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "Games II",
+   "date": "2026-10-29",
+   "lecturer": "Percy Liang",
+   "youtube": "9CKRoKFdS5Y",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/games.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Bayesian Networks I",
+   "date": "2026-11-05",
+   "lecturer": "Percy Liang",
+   "youtube": "ec2rCf4iIqU",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/bayes.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Bayesian Networks II",
+   "date": "2026-11-10",
+   "lecturer": "Percy Liang",
+   "youtube": "Dk7Kqqehzjk",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/bayes.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Bayesian Networks III",
+   "date": "2026-11-12",
+   "lecturer": "Percy Liang",
+   "youtube": "4d9V6Sxa6gU",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/bayes.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Logic I",
+   "date": "2026-11-17",
+   "lecturer": "Percy Liang",
+   "youtube": "Q7V13XriJEc",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/propositional_logic.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Logic II",
+   "date": "2026-11-19",
+   "lecturer": "Percy Liang",
+   "youtube": "x9Mbqu06OVo",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/first_order_logic.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "AI & Society",
+   "date": "2026-12-01",
+   "lecturer": "Percy Liang",
+   "youtube": "071zJXhvNfM",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/stanford-cs221/lectures/blob/main/society.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l19": {
+   "num": 19,
+   "title": "Fireside Chat, Conclusion",
+   "date": "2026-12-03",
+   "lecturer": "Percy Liang",
+   "youtube": "5u5I5jvWR5k",
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Language Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": "3orP3u2-jcg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "AI Supply Chains",
+   "date": null,
+   "lecturer": null,
+   "youtube": "lPx5PF1ttkc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Autumn 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW1: Foundations",
+   "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw1_foundations/index.html",
+   "assigned": "2026-09-21",
+   "due": "2026-09-28"
+  },
+  {
+   "title": "HW2: Sentiment classification",
+   "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw2_sentiment/index.html",
+   "assigned": "2026-09-28",
+   "due": "2026-10-05"
+  },
+  {
+   "title": "HW3: Route planning",
+   "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw3_route/index.html",
+   "assigned": "2026-10-05",
+   "due": "2026-10-12"
+  },
+  {
+   "title": "HW4: Controlling mountaincar",
+   "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw4_mountaincar/index.html",
+   "assigned": "2026-10-13",
+   "due": "2026-10-26"
+  },
+  {
+   "title": "HW5: Pac-Man",
+   "url": "https://stanford-cs221.github.io/autumn2026/assignments/hw5_pacman/index.html",
+   "assigned": "2026-10-26",
+   "due": "2026-11-02"
+  },
+  {
+   "title": "HW6: Bayesian Networks",
+   "url": "https://stanford-cs221.github.io/autumn2026/",
+   "assigned": "2026-11-04",
+   "due": "2026-11-16"
+  },
+  {
+   "title": "HW7: From Language to Logic",
+   "url": "https://stanford-cs221.github.io/autumn2026/",
+   "assigned": "2026-11-16",
+   "due": "2026-11-30"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 21,
+  "videos": 20,
+  "olderVideos": 20,
+  "slides": 0,
+  "assignments": 7
+ }
+}

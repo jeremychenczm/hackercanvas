@@ -1,0 +1,1341 @@
+{
+ "course": "mit-missing",
+ "labels": [
+  {
+   "id": "47137918",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "47142749",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "too shallow"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I was somewhat disappointed by the code quality section"
+  },
+  {
+   "id": "47075563",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46846430",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [
+    "too shallow"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it's nothing compared to what's actually needed"
+  },
+  {
+   "id": "46675175",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46299337",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46277110",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46276081",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46276021",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45702971",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45113677",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45047497",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Take a look at MIT's \"Missing Semester\". It'll expose you to a panoply of tools that will get you \"semi-operational\"."
+  },
+  {
+   "id": "44239317",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43671525",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "should be mandatory for high schools in 2025"
+  },
+  {
+   "id": "42694422",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "finishing this helped me a lot to learn better and build up on tech stuff I use at my day job"
+  },
+  {
+   "id": "42643024",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the MIT Missing Semester MUST be a high-schools mandatory course"
+  },
+  {
+   "id": "41594202",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "moved from science to software",
+   "quote": "I really like Rzor's suggestion of https://missing.csail.mit.edu to start with."
+  },
+  {
+   "id": "41593780",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41118598",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41096545",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which is a fantastic idea about providing context that's missing from CS courses"
+  },
+  {
+   "id": "40960562",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40804459",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the MIT Missing Semester should be considered the NORM for ALL \"middle-level\""
+  },
+  {
+   "id": "40690899",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I used to recommend a lot the MIT's Missing Semester of your CS Education"
+  },
+  {
+   "id": "40690760",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "supplement it with the MIT \"Missing Semester\" course"
+  },
+  {
+   "id": "40690419",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "most CS grads go into software engineering, and thus should try and learn these essential skills"
+  },
+  {
+   "id": "40608039",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I frequently recommend MIT's missing semester to students"
+  },
+  {
+   "id": "38333583",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38119341",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great git lecture",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "self-taught developer",
+   "quote": "As a self-taught developer, I found it to be an ideal introduction to git."
+  },
+  {
+   "id": "38018918",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37456101",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37455667",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I wish I had these when I first started"
+  },
+  {
+   "id": "36088770",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "self-taught, no CS degree",
+   "quote": "it has filled many gaps in my self-teaching journey"
+  },
+  {
+   "id": "35397054",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35230509",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35193163",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35193095",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35183954",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [
+    "not comprehensive"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "There are some efforts to change this at least"
+  },
+  {
+   "id": "34960863",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34945545",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34940148",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34939042",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34938957",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [
+    "too broad for intro"
+   ],
+   "hours": null,
+   "background": "CS professor, systems programming",
+   "quote": "The MIT course offers probably too much info for our purposes"
+  },
+  {
+   "id": "34938657",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34936736",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "easy to self-learn"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "learning bash is easy and one can learn it by oneself without a professor"
+  },
+  {
+   "id": "34936376",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34934835",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "technical inaccuracies"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The metaprogramming lecture [0] perpetuates the common misunderstanding of what “mocking” is"
+  },
+  {
+   "id": "34898394",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34674354",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "practical everyday tools",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this course is a godsend"
+  },
+  {
+   "id": "34230520",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33944867",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which I highly recommend regardless of technical level"
+  },
+  {
+   "id": "33180790",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33068844",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32371182",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great git lecture",
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I found the \"Missing Semester\" lectures on YouTube to be pretty helpful"
+  },
+  {
+   "id": "32351231",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32222889",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's also worth remembering that many universities will publish entire courses for free."
+  },
+  {
+   "id": "31877148",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great git lecture"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've recommended it here previously, and I'll do it again, because it's so fantastic"
+  },
+  {
+   "id": "31858760",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31698928",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31698172",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31290979",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31290860",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30966568",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools",
+    "well structured"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "mentors interns",
+   "quote": "a nice balance of pragmatism and the classroom structure"
+  },
+  {
+   "id": "30959843",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked the Missing Semester by MIT."
+  },
+  {
+   "id": "30924190",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "does a good job of articulating this stuff, and is quite thorough"
+  },
+  {
+   "id": "30870222",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The courses that teach SE tools (MIT's Missing semester) are well received."
+  },
+  {
+   "id": "30859203",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Could be useful"
+  },
+  {
+   "id": "30497339",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "self-described beginner",
+   "quote": "Just wanna mention 'The Missing Semester of Your CS Education by MIT."
+  },
+  {
+   "id": "30346139",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30317520",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great git lecture"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I personally find this to be the best video on git by far"
+  },
+  {
+   "id": "30145161",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly",
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "has a lot of great materials and videos to get started with basics of command line, shell, and git"
+  },
+  {
+   "id": "29656078",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Missing Semester is one of the best resources i've come across on youtube"
+  },
+  {
+   "id": "29654853",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's the \"Missing Semester\" which is all about practicum"
+  },
+  {
+   "id": "29615678",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29540370",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "free online materials",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are extremely valuable and easy to follow"
+  },
+  {
+   "id": "29247050",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29237022",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29236135",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29236081",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29052926",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28992610",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28586838",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great git lecture"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "My favourite video explaining Git"
+  },
+  {
+   "id": "28530872",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28393612",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great git lecture"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the entire series is a must watch"
+  },
+  {
+   "id": "28330647",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27662913",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27661176",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27295630",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think https://missing.csail.mit.edu is more of an answer."
+  },
+  {
+   "id": "27162692",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27159447",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "too basic for experienced"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "\"The Missing Semester of CS ed\" would be laughably basic to most boot campers"
+  },
+  {
+   "id": "27157740",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27157470",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27156352",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26478124",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26131308",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "https://missing.csail.mit.edu/ is on point here."
+  },
+  {
+   "id": "25466945",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25413947",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [
+    "not comprehensive"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Thanks for sharing, very insightful! Wish there was more languages approached!"
+  },
+  {
+   "id": "24674514",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24377020",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly",
+    "good reference"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Great introduction to computer science and basic programming skills. Good as a reference."
+  },
+  {
+   "id": "24356341",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24355617",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24281192",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23937015",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23855536",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Missing Semester: https://missing.csail.mit.edu/"
+  },
+  {
+   "id": "23720302",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23448689",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "college student",
+   "quote": "One of the best courses I have taken as a college student!"
+  },
+  {
+   "id": "23375755",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "practical everyday tools"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "will help you so much"
+  },
+  {
+   "id": "23375013",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "practical everyday tools",
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend the MIT Missing Semester Course."
+  },
+  {
+   "id": "23385210",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free online materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "GNU/Linux user",
+   "quote": "an excellent MIT course by MacOS users"
+  },
+  {
+   "id": "23374144",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Maybe you can check out this course from MIT to get a head start"
+  },
+  {
+   "id": "23373453",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23119526",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good reference"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think this course page does a great job of collating them by topic"
+  },
+  {
+   "id": "22832415",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this one from MIT is amazing. Covers all the basics."
+  },
+  {
+   "id": "22649917",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "good reference"
+   ],
+   "caveats": [
+    "technical inaccuracies"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Some tutorials aren't perfect (e.g., an earlier version had things like `for f in $(ls)` [3]), but at least they link to good tools and resources."
+  },
+  {
+   "id": "22649754",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here's a couple of tutorials on various tools that might be useful for a beginner"
+  },
+  {
+   "id": "22637642",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22569279",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Most colleges would do well to get this into their curriculum at some point"
+  },
+  {
+   "id": "22305827",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22235514",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22232277",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "technical inaccuracies"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Metaprogramming has an actual meaning and it means something completely different from what it is used for on this website"
+  },
+  {
+   "id": "22233667",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "outdated content"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Can we please stop presenting SHA1 as a valid choice for a hash function anytime now?"
+  },
+  {
+   "id": "22230135",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fills curriculum gap"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alumnus",
+   "quote": "\"Missing Semester\" describes it perfectly. Wish there had been something like this back in my day"
+  }
+ ],
+ "notes": "Most comments are bare links or passing recommendations in university/bootcamp threads; several 'missing semester' uses are generic. The course authors' own announcement is labeled mention, and several comments (74/75/76/79) repeat the same bootcamp passage."
+}

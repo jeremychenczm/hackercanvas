@@ -1,0 +1,548 @@
+{
+ "id": "stanford-cs107",
+ "code": "CS 107",
+ "name": "Computer Organization and Systems",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Systems & OS",
+ "term": "Autumn 2026",
+ "termStart": "2026-09-01",
+ "firstOffered": "~1990s",
+ "firstOfferedYear": 1992,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Jerry Cain"
+ ],
+ "language": "C, x86-64 assembly",
+ "prerequisites": "CS 106B",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs107/",
+ "sourceUrl": "https://web.stanford.edu/class/cs107/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers how programs run on real machines: bits and bytes, C strings, pointers, the stack and heap, generics with void pointers and function pointers, and x86-64 assembly. Students work in C on Unix with gdb and valgrind through weekly labs and programming assignments.",
+ "hnAliases": [
+  "CS107",
+  "CS 107",
+  "Stanford CS107"
+ ],
+ "hnMatch": "\\bcs ?107\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lectures are recorded for CGOE students on Canvas (login required); no public YouTube videos found on any course offering."
+ },
+ "modules": [
+  {
+   "title": "Week 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Assign0: Intro to Unix and C",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign0/"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab1/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab2/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Assign1: A Bit of Fun",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign1/"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Assign2: C Strings",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign2/"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab4/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Assign3: A Heap of Fun",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign3/"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab5/"
+    }
+   ]
+  },
+  {
+   "title": "Week 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Assign4: Into the void*",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign4/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Assign5: Banking on Security",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign5/"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Welcome to CS107!",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/01/Lecture01.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Unix and C",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/02/Lecture02.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Integers, Bits and Bytes",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/03/Lecture03.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture extras",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/03/Lecture03Extras.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Bitwise Operators",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/04/Lecture04.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture extras",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/04/Lecture04Extras.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "More Bitwise Operators",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/05/Lecture05.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Chars and C Strings",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/06/Lecture06.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "C Strings, Buffer Overflows and Security",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/07/Lecture07.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Introduction to Pointers",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/08/Lecture08.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture extras",
+     "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/08/Lecture08Extras.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Stack and Heap",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/09/Lecture09.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Heap Wrap, Generics and void *",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/10/Lecture10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Generics, void *, and Function Pointers",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/11/Lecture11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Function Pointers, Continued",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/12/Lecture12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Introduction to x86-64",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/13/Lecture13.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Introduction to x86-64, Take II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/14/Lecture14.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Introduction to x86-64, Take III",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/15/Lecture15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Introduction to x86-64 ALU Operations",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/16/Lecture16.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "x86-64 Condition Codes and Control Flow",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/17/Lecture17.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "x86-64 Function Call and Return",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/18/Lecture18.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assign0: Intro to Unix and C",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign0/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Assign1: A Bit of Fun",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Assign2: C Strings",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Assign3: A Heap of Fun",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign3/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Assign4: Into the void*",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Assign5: Banking on Security",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign5/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 1",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 2",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 3",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab3/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 4",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 5",
+   "url": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lab5/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#117A65",
+ "stats": {
+  "lectures": 18,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 18,
+  "assignments": 11
+ }
+}

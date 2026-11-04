@@ -1,0 +1,1459 @@
+{
+ "id": "berkeley-cs61c",
+ "code": "CS 61C",
+ "name": "Great Ideas in Computer Architecture (Machine Structures)",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UCB",
+ "topic": "Architecture",
+ "term": "Fall 2026",
+ "termStart": "2026-08-26",
+ "firstOffered": "1993",
+ "firstOfferedYear": 1993,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Dan Garcia"
+ ],
+ "language": "C, RISC-V assembly",
+ "prerequisites": "CS 61B, CS 61A",
+ "formerly": null,
+ "officialUrl": "https://cs61c.org/fa26/",
+ "sourceUrl": "https://cs61c.org/fa26/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "How software meets hardware: C and memory, number representation and floating point, RISC-V assembly, the compile-and-load pipeline, digital logic, a single-cycle and pipelined CPU, caches, parallelism (SIMD, threads, MIMD) and virtual memory. Projects include a snek interpreter in C, a RISC-V classifier and a CPU built in Logisim.",
+ "hnAliases": [
+  "CS61C",
+  "CS 61C",
+  "Berkeley CS61C",
+  "Dan Garcia",
+  "Great Ideas in Computer Architecture"
+ ],
+ "hnMatch": "\\bcs ?61c\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lecture recordings are in bCourses (login). The course page links only discussion-section videos (SP24), not lectures."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Number Representation",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722782"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 0: Intro, Setup",
+     "url": "https://cs61c.org/fa26/labs/lab00/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: C",
+     "url": "https://cs61c.org/fa26/labs/lab01/"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: C",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722787"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Lab 2: C Debugging",
+     "url": "https://cs61c.org/fa26/labs/lab02/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1: snek",
+     "url": "https://cs61c.org/fa26/projects/proj1/"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: C, Floating Point Warm Up",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722788"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Exam: Quest: 9/16-9/18"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: RISC-V, Venus",
+     "url": "https://cs61c.org/fa26/labs/lab03/"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2: CS61Classify",
+     "url": "https://cs61c.org/fa26/projects/proj2/"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: RISC-V",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722789"
+    },
+    {
+     "type": "event",
+     "title": "Exam: Quest Retake: 9/24-9/25"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: RISC-V Calling Convention",
+     "url": "https://cs61c.org/fa26/labs/lab04/"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5: CALL, SDS",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722790"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3: CS61CPU",
+     "url": "https://cs61c.org/fa26/projects/proj3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: Logisim",
+     "url": "https://cs61c.org/fa26/labs/lab05/"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 6: RISC-V Single-Cycle Datapath",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722791"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 7: RISC-V 5-Stage Pipeline",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722792"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "event",
+     "title": "Exam: Midterm Part 1: 10/28-10/30"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 6: CPU, Pipelining",
+     "url": "https://cs61c.org/fa26/labs/lab06/"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "event",
+     "title": "Exam: Midterm Part 1 Retake: 11/2-11/3"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 8: Hardware Performance, Caching",
+     "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722793"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "event",
+     "title": "Exam: Midterm Part 2: 11/9-11/13"
+    },
+    {
+     "type": "event",
+     "title": "Homework 9: Parallelism (not yet posted)"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "event",
+     "title": "Lab 7: Parallelism (not yet posted)"
+    },
+    {
+     "type": "event",
+     "title": "Homework 10: Virtual Memory (not yet posted)"
+    },
+    {
+     "type": "event",
+     "title": "Exam: Midterm Part 2 Retake: 11/19-11/20"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l37"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l38"
+    },
+    {
+     "type": "lecture",
+     "id": "l39"
+    },
+    {
+     "type": "lecture",
+     "id": "l40"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam: 12/14 11:30AM - 2:30PM PT"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Intro, Great Ideas",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1oqljbqJaxbIyMliAiunTNgDIJlbwi_G-gBnYaV-Sc24/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec01/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Number Representation",
+   "date": "2026-08-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1kKp62QvdOan8Q68Txz6yRBA_AL08Liwl6OlBAQN6zyM/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L02 Course Notes",
+     "url": "https://notes.cs61c.org/content/number-rep/"
+    },
+    {
+     "title": "Comparing Integer Representations Handout: Binary",
+     "url": "https://drive.google.com/file/d/1s3PPtErCftTzHUzzQhdb362AmDHi1AxU/view?usp=sharing"
+    },
+    {
+     "title": "Negation and Zeroes",
+     "url": "https://drive.google.com/file/d/1UgnNkEwYUdjCJFgujwiF5X2pkC3egA8W/view?usp=sharing"
+    },
+    {
+     "title": "Increments and Monotonicity",
+     "url": "https://drive.google.com/file/d/1M7ADd7XN5QjuCfeDLFcp6YyapUunYkPl/view?usp=sharing"
+    },
+    {
+     "title": "The Thrilling Conclusion!",
+     "url": "https://drive.google.com/file/d/1XaBLHBEwtjekK2lTSMAJ--ISBjTJ4ykf/view?usp=sharing"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec02/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "C Intro - Basics",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1UUfYXfJNMs-0CMxObINJncHcKN7Sg3l-r-yv4lWqG9U/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L03 Notes",
+     "url": "https://notes.cs61c.org/content/c-basics/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec03/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "C Intro - Pointers, Arrays, Strings",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/16An_Qh5KVyT_FA2lCvTsosyNoMAHbl_lImbp9AOxTo0/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L04 Notes",
+     "url": "https://notes.cs61c.org/content/c-pointers-arrays-strings/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec04/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "C Memory Management",
+   "date": "2026-09-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1iCXs1cROWsU1He1hQsdmJRij8aUN3DKo6RlkraBELQQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L05 Notes",
+     "url": "https://notes.cs61c.org/content/c-memory-management/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec05/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "C Generics",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1oOwSbLSlW9xXoyFA4xRNmfWqKYroo10Q6LWUe7SmXYU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L06 Notes",
+     "url": "https://notes.cs61c.org/content/c-odds-and-ends/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec06/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "C Abstract Data Types",
+   "date": "2026-09-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1gZrDrvjgH8vdlU3Bk5wp1jnynikM8oSeRwyu5A0LXC4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L07 Notes",
+     "url": "https://notes.cs61c.org/content/c-generics/"
+    },
+    {
+     "title": "IEC Prefixes Notes",
+     "url": "https://notes.cs61c.org/content/misc/iec-prefixes/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec07/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Floating Point",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1slo37xlZh3lX9igxzWvRkLz6d_fMKtEZ4GYRnSWdb84/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L08 Notes",
+     "url": "https://notes.cs61c.org/content/floating-point/"
+    },
+    {
+     "title": "IEEE 754 Simulator",
+     "url": "https://www.h-schmidt.net/FloatConverter/IEEE754.html"
+    },
+    {
+     "title": "Floating-Point Numbers",
+     "url": "https://drive.google.com/file/d/1nfm8ybC4223Sgz9v1YU4wnPOC1b6WwRZ/view?usp=sharing"
+    },
+    {
+     "title": "Floating-Point Numbers: Examples & Special Numbers",
+     "url": "https://drive.google.com/file/d/10zg9OCmQWxiGET1YwpTKRtdyb1BkTdy-/view?usp=sharing"
+    },
+    {
+     "title": "Floating-Point Number Line",
+     "url": "https://drive.google.com/file/d/1qXX68MpAV0pUo8U4rjUGzCOvuTcmgMEG/view?usp=sharing"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec08/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "RISC-V Basics",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1zPKZsmPJniroSG4-uWHY5l745V-nZT6KFCT61OVIlUU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L09 Notes",
+     "url": "https://notes.cs61c.org/content/rv-intro/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec09/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "RISC-V Data Transfer",
+   "date": "2026-09-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1C4gaW8fyAyR2VNA3JsOBnyhWpiWVm8mxn1fh8S5gt6Y/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L10 Notes",
+     "url": "https://notes.cs61c.org/content/rv-data-transfer/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec10/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "RISC-V Decision Making",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1CUwsbcxTUwb3q9c9GcwTflGQ6bZScKnQ5XU9jqFY37Q/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L11 Notes",
+     "url": "https://notes.cs61c.org/content/rv-decision-making/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec11/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "RISC-V Procedures",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1gt9Gl_wxOCVUV3uZ2v7qhe61kfrDwX_lNtZUsSDo1jo/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L12 Notes",
+     "url": "https://notes.cs61c.org/content/rv-procs/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec12/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "RISC-V Instruction Formats I",
+   "date": "2026-09-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1xodUXF_ypjbaW2w7ni9oa_9q1ZwgfrJuWISLnx_hwyw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L13 Notes",
+     "url": "https://notes.cs61c.org/content/rv-isa-formats-i/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec13/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "RISC-V Instruction Formats II",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/18b22c9g44DnIxopF159Na0_frz3CHSXROtt9J7_WlO4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L14 Notes",
+     "url": "https://notes.cs61c.org/content/rv-isa-formats-ii/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec14/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Compiler, Assembler, Linker, Loader",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1t_lhWC1MyVcGPo_9nSdPeKRiDUR2mxVmHgTGVdBwtA8/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L15 Notes",
+     "url": "https://notes.cs61c.org/content/call/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec15/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Intro to SDS",
+   "date": "2026-10-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1q1Jm18oKK0YsQeq9WoUupHmREYPPQa17KwN3ygHgNK4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L16 Notes",
+     "url": "https://notes.cs61c.org/content/sds-intro/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec16/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Combinational Logic",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Bo_IjIUxOTmgbXXVzMars4xOZhb0Q-vKVlCZXJ8MXBI/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L17 Notes",
+     "url": "https://notes.cs61c.org/content/sds-combinational-logic/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec17/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "State",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1whJnqtQrN9vdsJNfDr1wUCkb2C8BoMFVCDJfFiOnL6A/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "L18 Notes",
+     "url": "https://notes.cs61c.org/content/sds-state/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec18/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Blocks and ALU",
+   "date": "2026-10-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1yTMS6Fa0buS5Q3Bt9hhfgimXn2UfGbPecrGyi918Tzs/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "SDS Blocks Notes",
+     "url": "https://notes.cs61c.org/content/sds-blocks/"
+    },
+    {
+     "title": "Adder Subtractor Notes",
+     "url": "https://notes.cs61c.org/content/sds-blocks/adder-subtractor/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec19/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "RISC-V Single-Cycle Datapath I",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1ElDgNc2d7JyT-ZUE9ATy-Xqy0yhCHOev/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Datapath Notes",
+     "url": "https://notes.cs61c.org/content/datapath/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec20/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "RISC-V Single-Cycle Datapath II",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1zUzCU_5TytNYp6OId1kDvdsf7TbDkzMw/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Datapath II Notes",
+     "url": "https://notes.cs61c.org/content/datapath/load-store/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec21/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "RISC-V Single-Cycle Control",
+   "date": "2026-10-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1bdlGjC3QVeVXJdoMhc1GZXggy5IUpRMS/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Control Notes",
+     "url": "https://notes.cs61c.org/content/datapath/control/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec22/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "RISC-V 5-Stage Pipeline I",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1H3AQ5sggGZwZEi-2bZC6Sf0_upYCq36WUUSguLDRYIw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Pipeline I Notes",
+     "url": "https://notes.cs61c.org/content/pipeline/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec23/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "RISC-V 5-Stage Pipeline II - Hazards",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/12S6IoDzNudgKIa_d5Fb4DodhX43iB1T-s6X0IO4AgU4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Pipeline II Notes",
+     "url": "https://notes.cs61c.org/content/pipeline-hazards/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec24/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "RISC-V 5-Stage Pipeline III - Hazards, Continued",
+   "date": "2026-10-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1yP6v3bdGAG8Gs9-RMSeefU5ihB4xXW9mcV4hW0YDkNQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Pipeline III Notes",
+     "url": "https://notes.cs61c.org/content/pipeline-hazards/control-hazards/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec25/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Caches I: Performance",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1Ht3hC5Z_1PdFlePwzXX4q7sN59MxWaMQ/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Caches I Notes",
+     "url": "https://notes.cs61c.org/content/caches-intro/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec26/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Caches II",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1DhB1LKIq711nwMWu4GSuaCeDYn7tzNkW/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Caches II Notes",
+     "url": "https://notes.cs61c.org/content/caches-ii/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec27/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Caches III",
+   "date": "2026-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1pgF_0d9fe_ev4e8WGmvVYI3vaC4RDcCO/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Caches III Notes",
+     "url": "https://notes.cs61c.org/content/caches-ii/direct-mapped/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec28/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Caches IV",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1D9l5neHdwdc6ETJ4YmdvdePNNSDOLtjN/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Caches IV Notes",
+     "url": "https://notes.cs61c.org/content/caches-iii/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec29/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Parallelism I - Performance, Amdahl's Law",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Xc5lLEg2uG3XkKyfjzYZehEaNq8otkHRcG_cd8WkHTM/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "OpenMP Summary Card",
+     "url": "https://inst.eecs.berkeley.edu/~cs61c/sp21/resources-pdfs/OpenMP3.0-SummarySpec.pdf"
+    },
+    {
+     "title": "Performance Programming Notes",
+     "url": "https://notes.cs61c.org/content/parallel-performance/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61c.org/fa26/lectures/lec30/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Parallelism II - SIMD",
+   "date": "2026-11-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Parallelism III - TLP",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Parallelism IV - Concurrency",
+   "date": "2026-11-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "Parallelism V - MIMD",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "[Guest Lecture] - Parallelism VI",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "Virtual Memory I",
+   "date": "2026-11-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "Virtual Memory II",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "[Guest Lecture] - Saving the World with Computing - Kathy Yelick",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l39": {
+   "num": 39,
+   "title": "[Guest Lecture] - Dave Patterson",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l40": {
+   "num": 40,
+   "title": "Summary, What's Next?",
+   "date": "2026-12-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 1: Number Representation",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722782",
+   "assigned": "2026-08-27",
+   "due": "2026-09-01"
+  },
+  {
+   "title": "Lab 0: Intro, Setup",
+   "url": "https://cs61c.org/fa26/labs/lab00/",
+   "assigned": "2026-08-28",
+   "due": "2026-09-03"
+  },
+  {
+   "title": "Lab 1: C",
+   "url": "https://cs61c.org/fa26/labs/lab01/",
+   "assigned": "2026-09-02",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "Homework 2: C",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722787",
+   "assigned": "2026-09-02",
+   "due": "2026-09-12"
+  },
+  {
+   "title": "Lab 2: C Debugging",
+   "url": "https://cs61c.org/fa26/labs/lab02/",
+   "assigned": "2026-09-08",
+   "due": "2026-09-15"
+  },
+  {
+   "title": "Project 1: snek",
+   "url": "https://cs61c.org/fa26/projects/proj1/",
+   "assigned": "2026-09-08",
+   "due": "2026-09-20"
+  },
+  {
+   "title": "Homework 3: C, Floating Point Warm Up",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722788",
+   "assigned": "2026-09-14",
+   "due": "2026-09-22"
+  },
+  {
+   "title": "Lab 3: RISC-V, Venus",
+   "url": "https://cs61c.org/fa26/labs/lab03/",
+   "assigned": "2026-09-16",
+   "due": "2026-09-22"
+  },
+  {
+   "title": "Project 2: CS61Classify",
+   "url": "https://cs61c.org/fa26/projects/proj2/",
+   "assigned": "2026-09-21",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "Homework 4: RISC-V",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722789",
+   "assigned": "2026-09-23",
+   "due": "2026-10-02"
+  },
+  {
+   "title": "Lab 4: RISC-V Calling Convention",
+   "url": "https://cs61c.org/fa26/labs/lab04/",
+   "assigned": "2026-09-30",
+   "due": "2026-10-06"
+  },
+  {
+   "title": "Homework 5: CALL, SDS",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722790",
+   "assigned": "2026-10-05",
+   "due": "2026-10-13"
+  },
+  {
+   "title": "Project 3: CS61CPU",
+   "url": "https://cs61c.org/fa26/projects/proj3/",
+   "assigned": "2026-10-09",
+   "due": "2026-11-05"
+  },
+  {
+   "title": "Lab 5: Logisim",
+   "url": "https://cs61c.org/fa26/labs/lab05/",
+   "assigned": "2026-10-14",
+   "due": "2026-10-20"
+  },
+  {
+   "title": "Homework 6: RISC-V Single-Cycle Datapath",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722791",
+   "assigned": "2026-10-14",
+   "due": "2026-10-20"
+  },
+  {
+   "title": "Homework 7: RISC-V 5-Stage Pipeline",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722792",
+   "assigned": "2026-10-21",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Lab 6: CPU, Pipelining",
+   "url": "https://cs61c.org/fa26/labs/lab06/",
+   "assigned": "2026-10-28",
+   "due": "2026-11-03"
+  },
+  {
+   "title": "Homework 8: Hardware Performance, Caching",
+   "url": "https://us.prairielearn.com/pl/course_instance/228082/assessment/2722793",
+   "assigned": "2026-11-02",
+   "due": "2026-11-10"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#21618C",
+ "stats": {
+  "lectures": 40,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 30,
+  "assignments": 18
+ }
+}

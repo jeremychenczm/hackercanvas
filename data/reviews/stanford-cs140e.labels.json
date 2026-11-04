@@ -1,0 +1,289 @@
+{
+ "course": "stanford-cs140e",
+ "labels": [
+  {
+   "id": "45420864",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Hands-on bare-metal OS"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Teaching team member",
+   "quote": "Students write a bare metal OS for a Raspberry Pi Zero W (ARMv6) in a series of labs, and we open source each year's code."
+  },
+  {
+   "id": "41127519",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38759579",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33179900",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25461886",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25327606",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25281882",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25272229",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22941051",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Learned a lot",
+    "Rust and systems"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "cs140e was a phenomenal class that I learned a lot doing, highly recommend to anyone that wants to learn more Rust or systems topics"
+  },
+  {
+   "id": "22940779",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22940627",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22511787",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21904401",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21897576",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18037009",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17475275",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Writing an OS on Pi"
+   ],
+   "caveats": [
+    "Rust can be cumbersome"
+   ],
+   "hours": null,
+   "background": "Took the course",
+   "quote": "There are actually some benefits to using Rust at this level, though it can be a bit cumbersome at times."
+  },
+  {
+   "id": "17286720",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16977129",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16414005",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Good Rust practice"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The \"Ferris Wheel\" portion of assignment #1 was particularly useful for language knowledge"
+  },
+  {
+   "id": "16151852",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16151806",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16143924",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16139419",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16135514",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16135359",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16135120",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Useful Rust cheat sheet"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "extremely illustrative for intermediate Rust programmers"
+  },
+  {
+   "id": "16134935",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Mostly links and mentions across the Rust (2018-2019) and C/Pi (2020+) editions; both count. 17286720 says the author LOVED a different course, only toyed with CS140e."
+}

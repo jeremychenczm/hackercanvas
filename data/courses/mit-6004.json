@@ -1,0 +1,1250 @@
+{
+ "id": "mit-6004",
+ "code": "6.004",
+ "name": "Computation Structures",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Architecture",
+ "term": "Spring 2017",
+ "termStart": "2017-02-01",
+ "firstOffered": "~1990s",
+ "firstOfferedYear": 1990,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Chris Terman"
+ ],
+ "language": "Assembly (Beta)",
+ "prerequisites": "6.002 or 6.01",
+ "formerly": null,
+ "officialUrl": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+ "license": "MIT OpenCourseWare content is licensed under CC BY-NC-SA 4.0. HackerCanvas links to it; it does not copy files.",
+ "summary": "Builds a computer from the ground up: information encoding, CMOS gates, combinational and sequential logic, then the Beta instruction set, its pipelined implementation, caches, virtual memory and operating-system topics. Each unit has annotated slides, short topic videos and a worksheet.",
+ "hnAliases": [
+  "6.004",
+  "MIT 6.004",
+  "6.1910",
+  "Computation Structures",
+  "MIT Beta processor course"
+ ],
+ "hnMatch": "6\\.004|6\\.1910|computation structures",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Each unit has several short topic videos; the lecture video shown is the first, the rest are linked."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 17–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Lecture 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Basics of Information",
+   "date": null,
+   "lecturer": null,
+   "youtube": "R0tFDXBZvKI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 1.2.2: Quantifying Information",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.3: Entropy",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.4: Encoding",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.5: Fixed-length Encodings",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.6: Signed Integers: 2’s complement",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.7: Variable-length Encoding",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.8: Huffman’s Algorithm",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.9: Huffman Code",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v9/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.10: Error Detection and Correction",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v10/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.11: Error Correction",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v11/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 1.2.12: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s2/c1s2v12/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "The Digital Abstraction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "pUmMZqwzZ10",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 2.2.2: Analog Signaling",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 2.2.3: Using Voltages Digitally",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 2.2.4: Combinational Devices",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 2.2.5: Dealing with Noise",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 2.2.6: Voltage Transfer Characteristic",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 2.2.7: VTC Example",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 2.2.8: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s2/c2s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c2/c2s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "CMOS",
+   "date": null,
+   "lecturer": null,
+   "youtube": "wP-ODG_e1i0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 3.2.2: MOSFET: Electrical View",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 3.2.3: CMOS Recipe",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 3.2.4: Beyond Inverters",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 3.2.5: CMOS Gates",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 3.2.6: CMOS Timing",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 3.2.7: Lenient Gates",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 3.2.8: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s2/c3s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c3/c3s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Combinational Logic",
+   "date": null,
+   "lecturer": null,
+   "youtube": "1eIFnKOZ-oY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 4.2.2: Useful Logic Gates",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 4.2.3: Inverting Logic",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 4.2.4: Logic Simplification",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 4.2.5: Karnaugh Maps",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 4.2.6: Multiplexers",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 4.2.7: Read-only Memories",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 4.2.8: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s2/c4s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c4/c4s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Sequential Logic",
+   "date": null,
+   "lecturer": null,
+   "youtube": "z3DEmSG8kPk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 5.2.2: D Latch",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 5.2.3: D Register",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 5.2.4: D Register Timing",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 5.2.5: Sequential Circuit Timing",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 5.2.6: Timing Example",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 5.2.7: WE5.1",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 5.2.8: WE5.2",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s2/c5s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c5/c5s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Finite State Machines",
+   "date": null,
+   "lecturer": null,
+   "youtube": "5mJd--JCwBI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 6.2.2: State Transition Diagrams",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/c6s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 6.2.3: FSM States",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/c6s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 6.2.4: Roboant Example",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/c6s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 6.2.5: Equivalent States; Implementation",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/c6s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 6.2.6: Synchronization and Metastability",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/c6s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 6.2.7: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s2/c6s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Performance Measures",
+   "date": null,
+   "lecturer": null,
+   "youtube": "3HIV4MnLGCw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 7.2.2: Pipelined Circuits",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/c7s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 7.2.3: Pipelining Methodology",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/c7s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 7.2.4: Circuit Interleaving",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/c7s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 7.2.5: Self-timed Circuits",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/c7s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 7.2.6: Control Structures",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/c7s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 7.2.7: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s2/c7s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c7/c7s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Design Tradeoffs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "9M0dd86FUoA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 8.2.2: Carry-select Adders",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s2/c8s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 8.2.3: Carry-lookahead Adders",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s2/c8s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 8.2.4: Binary Multiplication",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s2/c8s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 8.2.5: Multiplier Tradeoffs",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s2/c8s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 8.2.6: Part 1 Wrap-up",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s2/c8s2v6/",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Designing an Instruction Set",
+   "date": null,
+   "lecturer": null,
+   "youtube": "oi1Jb-dGsWU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 9.2.2: Programmable Datapaths",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.3: The von Neumann Model",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.4: Storage",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.5: ALU Instructions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.6: Constant Operands",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.7: Memory Access",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.8: Branches",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.9: Jumps",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v9/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 9.2.10: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s2/c9s2v10/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c9/c9s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Assembly Language, Models of Computation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "j35fYO_ASeY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 10.2.2: Symbols and Labels",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 10.2.3: Instruction Macros",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 10.2.4: Assembly Wrap-up",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 10.2.5: Models of Computation",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 10.2.6: Computability, Universality",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 10.2.7: Uncomputable Functions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 10.2.8: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c10/c10s2/c10s2v8/",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Compilers",
+   "date": null,
+   "lecturer": null,
+   "youtube": "F5-87RM_zHA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 11.2.2: Compiling Expressions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s2/c11s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 11.2.3: Compiling Statements",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s2/c11s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 11.2.4: Compiler Frontend",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s2/c11s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 11.2.5: Optimization and Code Generation",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s2/c11s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 11.2.6: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s2/c11s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Procedures and Stacks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ZUWb9HHXGHM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 12.2.2: Activation Records and Stacks",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s2/c12s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 12.2.3: Stack Frame Organization",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s2/c12s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 12.2.4: Compiling a Procedure",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s2/c12s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 12.2.5: Stack Detective",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s2/c12s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 12.2.6: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s2/c12s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c12/c12s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Building the Beta",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Um6UH_PRJ4k",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 13.2.2: ALU Instructions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s2/c13s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 13.2.3: Load and Store",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s2/c13s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 13.2.4: Jumps and Branches",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s2/c13s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 13.2.5: Exceptions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s2/c13s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 13.2.6: Summary",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s2/c13s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 13.2.7: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s2/c13s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Caches and the Memory Hierarchy",
+   "date": null,
+   "lecturer": null,
+   "youtube": "6OKvJRyeKUQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 14.2.2: SRAM",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.3: DRAM",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.4: Non-volatile Storage; Using the Hierarchy",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.5: The Locality Principle",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.6: Caches",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.7: Direct-mapped Caches",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.8: Block Size; Cache Conflicts",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.9: Associative Caches",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v9/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.10: Write Strategies",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v10/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 14.2.11: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s2/c14s2v11/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Pipelining the Beta",
+   "date": null,
+   "lecturer": null,
+   "youtube": "IE9cFQ9b33U",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 15.2.2: Basic 5-Stage Pipeline",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 15.2.3: Data Hazards",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 15.2.4: Control Hazards",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 15.2.5: Exceptions and Interrupts",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 15.2.6: Pipelining Summary",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 15.2.7: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s2/c15s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Virtual Memory",
+   "date": null,
+   "lecturer": null,
+   "youtube": "5oOdsbRPb2Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 16.2.2: Basics of Virtual Memory",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s2/c16s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 16.2.3: Page Faults",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s2/c16s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 16.2.4: Building the MMU",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s2/c16s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 16.2.5: Contexts",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s2/c16s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 16.2.6: MMU Improvements",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s2/c16s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 16.2.7: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s2/c16s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c16/c16s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Virtualizing the Processor",
+   "date": null,
+   "lecturer": null,
+   "youtube": "muLn57VrGAA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 17.2.2: Processes",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s2/c17s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 17.2.3: Timesharing",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s2/c17s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 17.2.4: Handling Illegal Instructions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s2/c17s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 17.2.5: Supevisor Calls",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s2/c17s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 17.2.6: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s2/c17s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c17/c17s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Devices and Interrupts",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8MWU1PxvaDY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 18.2.2: SVCs for Input/Output",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 18.2.3: Example: Match Handler with OS",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 18.2.4: Real Time",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 18.2.5: Weak Priorities",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 18.2.6: Strong Priorities",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 18.2.7: Example: Priorities in Action!",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v7/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 18.2.8: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s2/c18s2v8/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c18/c18s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Concurrency and Synchronization",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Y_PNOmL_yqY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 19.2.2: Semaphores",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s2/c19s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 19.2.3: Atomic Transactions",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s2/c19s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 19.2.4: Semaphore Implementation",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s2/c19s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 19.2.5: Deadlock",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s2/c19s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 19.2.6: Worked Examples",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s2/c19s2v6/",
+     "kind": "video"
+    },
+    {
+     "title": "Worksheet",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c19/c19s3/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "System-level Communication",
+   "date": null,
+   "lecturer": null,
+   "youtube": "sd-ZVAw8qB0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c20/c20s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 20.2.2: Wires",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c20/c20s2/c20s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 20.2.3: Buses",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c20/c20s2/c20s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 20.2.4: Point-to-point Communication",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c20/c20s2/c20s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 20.2.5: System-level Interconnect",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c20/c20s2/c20s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 20.2.6: Communication Topologies",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c20/c20s2/c20s2v6/",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Parallel Processing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "IK9OVbj_Ir0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c21/c21s1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video 21.2.2: Data-level Parallelism",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c21/c21s2/c21s2v2/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 21.2.3: Thread-level Parallelism",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c21/c21s2/c21s2v3/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 21.2.4: Shared Memory & Caches",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c21/c21s2/c21s2v4/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 21.2.5: Cache Coherence",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c21/c21s2/c21s2v5/",
+     "kind": "video"
+    },
+    {
+     "title": "Video 21.2.66: .004 Wrap-up",
+     "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c21/c21s2/c21s2v6/",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#1F618D",
+ "stats": {
+  "lectures": 21,
+  "videos": 21,
+  "olderVideos": 0,
+  "slides": 21,
+  "assignments": 0
+ }
+}

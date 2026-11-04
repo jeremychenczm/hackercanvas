@@ -1,0 +1,40 @@
+{
+ "course": "stanford-cs230",
+ "mode": "replace",
+ "note": "The Fall 2026 lectures are not public; videos come from the Autumn 2025 lecture playlist, which the lecture list is built from.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X",
+   "term": "Autumn 2025",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7
+    ],
+    "l08": [
+     8
+    ],
+    "l09": [
+     9
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1099 @@
+{
+ "id": "cmu-11868",
+ "code": "11-868",
+ "name": "Large Language Model Systems",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "ML Systems",
+ "term": "Fall 2026",
+ "termStart": "2026-08-24",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Lei Li"
+ ],
+ "language": "Python, CUDA",
+ "prerequisites": "Linear algebra, calculus, probability and statistics; programming in Python and C, C++ or Java (15-122 or equivalent)",
+ "formerly": null,
+ "officialUrl": "https://llmsystem.github.io/llmsystem2026fall/",
+ "sourceUrl": "https://llmsystem.github.io/llmsystem2026fall/docs/Syllabus",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A course on the hardware and software stack behind large language models: GPU and TPU programming, deep learning frameworks and autodiff, distributed training, mixture-of-experts, quantization, fine-tuning, FlashAttention, and serving engines such as vLLM and SGLang. Homework builds a MiniTorch-style framework with CUDA kernels, and students complete a course project.",
+ "hnAliases": [
+  "11-868",
+  "11868",
+  "LLM Systems",
+  "CMU LLM Systems",
+  "CMU 11-868"
+ ],
+ "hnMatch": "\b11-?868\b|cmu.{0,20}llm systems",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture recordings were found. Mon/Wed lectures are listed; Friday recitations are omitted."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: CUDA Programming",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_1/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class (Labor Day)"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Minitorch Framework",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_2/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Transformer Architecture",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project proposal",
+     "url": "https://llmsystem.github.io/llmsystem2026fall/docs/Projects"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Transformer CUDA Acceleration",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_4/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 5: Distributed Training and Fine-Tuning",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_5/"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Project mid-term report",
+     "url": "https://llmsystem.github.io/llmsystem2026fall/docs/Projects"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 6: Introduction to RLHF",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_6/"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "No class"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 7: TBD",
+     "url": "https://llmsystem.github.io/llmsystemhomework/assignment_7/"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "Final project presentation"
+    },
+    {
+     "type": "assignment",
+     "title": "Project final report",
+     "url": "https://llmsystem.github.io/llmsystem2026fall/docs/Projects"
+    }
+   ]
+  },
+  {
+   "title": "Topics not yet scheduled",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    },
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    },
+    {
+     "type": "lecture",
+     "id": "l34"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction to LLM",
+   "date": "2026-08-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-01-intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "GPU Programming Basics 1",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-02-gpu-programming.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Programming Massively Parallel Processors, 4th Ed",
+     "url": "https://learning.oreilly.com/library/view/programming-massively-parallel/9780323984638/?sso_link=yes&sso_link_from=cmu-edu"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "GPU Acceleration",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-03-gpu-acceleration.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Programming Massively Parallel Processors, 4th Ed",
+     "url": "https://learning.oreilly.com/library/view/programming-massively-parallel/9780323984638/?sso_link=yes&sso_link_from=cmu-edu"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Deep Learning Frameworks and Auto Differentiation",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-04-dlframework.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Tensorflow",
+     "url": "https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf"
+    },
+    {
+     "title": "Auto Diff survey",
+     "url": "https://arxiv.org/abs/1502.05767"
+    },
+    {
+     "title": "Differentiable Programming",
+     "url": "https://arxiv.org/abs/2403.14606"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "LLM Architecture and Pre-training",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-05-LLM-architecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Attention is all you need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "Deepseek-V2",
+     "url": "https://arxiv.org/abs/2405.04434"
+    },
+    {
+     "title": "GPT3",
+     "url": "https://arxiv.org/abs/2005.14165"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Tokenization and Embedding",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-06-tokenization.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "BPE",
+     "url": "https://aclanthology.org/P16-1162/"
+    },
+    {
+     "title": "Sentence-Piece",
+     "url": "https://aclanthology.org/D18-2012/"
+    },
+    {
+     "title": "VOLT",
+     "url": "https://aclanthology.org/2021.acl-long.571/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Generation and Speculative Decoding",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-07-decoding.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Speculative Decoding",
+     "url": "https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Accelerating Transformer on GPU Part 1",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-08-transformer-acc.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "LightSeq",
+     "url": "https://arxiv.org/abs/2010.13887"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Accelerating Transformer on GPU Part 2",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-08-transformer-acc.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "LightSeq2",
+     "url": "https://arxiv.org/abs/2110.05722"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "TPU and JAX",
+   "date": "2026-09-28",
+   "lecturer": "Srinath Mandalapu (Google)",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-10-Introduction_to_JAX_XLA_TPU.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Pallas and Splash Attention",
+   "date": "2026-09-30",
+   "lecturer": "Srinath Mandalapu (Google)",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-11-pallas_splash_attention_srinath_mandalapu.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Distributed Data Parallel Training",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-12-data-parallel-training.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DDP",
+     "url": "https://www.vldb.org/pvldb/vol13/p3005-li.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Model Parallel Training",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-13-model-parallel.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "GPipe",
+     "url": "https://arxiv.org/abs/1811.06965"
+    },
+    {
+     "title": "Megatron-LM",
+     "url": "https://arxiv.org/abs/2104.04473"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Systems for Mixture-of-Expert Models",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-14-MoE.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "GShard",
+     "url": "https://openreview.net/forum?id=qrwe7XHTmYb"
+    },
+    {
+     "title": "Switch Transformer",
+     "url": "https://arxiv.org/abs/2101.03961"
+    },
+    {
+     "title": "DeepSpeed-MOE",
+     "url": "https://arxiv.org/pdf/2201.05596.pdf"
+    },
+    {
+     "title": "Deepseek-MoE",
+     "url": "https://arxiv.org/abs/2401.06066"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Memory Optimization in Distributed Training",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-15-zero.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ZeRO (DeepSpeed)",
+     "url": "https://arxiv.org/pdf/1910.02054.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Model Quantization",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-16-quantization.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "NN Quantization",
+     "url": "https://arxiv.org/abs/2106.08295"
+    },
+    {
+     "title": "AdaQuant",
+     "url": "https://arxiv.org/abs/2006.10518"
+    },
+    {
+     "title": "LLM.int8()",
+     "url": "https://arxiv.org/abs/2208.07339"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Model Quantization II",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-17-quantization2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "GPTQ",
+     "url": "https://arxiv.org/abs/2210.17323"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Efficient fine-tuning for Large Models",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-18-peft.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CIAT",
+     "url": "https://arxiv.org/abs/2104.08154"
+    },
+    {
+     "title": "LORA",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "QLoRA",
+     "url": "https://arxiv.org/abs/2305.14314"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Optimizing Attention for Modern Hardware",
+   "date": "2026-11-04",
+   "lecturer": "Tri Dao",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-19-FlashAttention_tridao2026.4.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "FlashAttention",
+     "url": "https://arxiv.org/pdf/2205.14135.pdf"
+    },
+    {
+     "title": "FlashAttention2",
+     "url": "https://arxiv.org/abs/2307.08691"
+    },
+    {
+     "title": "FlashAttention3",
+     "url": "https://arxiv.org/abs/2407.08608"
+    },
+    {
+     "title": "FlashAttention4",
+     "url": "https://arxiv.org/abs/2603.05451"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "LLM serving with SGL",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-20-llm-serving-scheduler-radixattention.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ORCA",
+     "url": "https://www.usenix.org/system/files/osdi22-yu.pdf"
+    },
+    {
+     "title": "SGLang",
+     "url": "https://arxiv.org/abs/2312.07104"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Efficient LLM Inference with Paged Attention and vLLM",
+   "date": "2026-11-11",
+   "lecturer": "Woosuk Kwon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-21-vLLM_woosuk_kwon.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "vLLM",
+     "url": "https://arxiv.org/abs/2309.06180"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Acceleration on TPU1",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Acceleration on TPU2",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Efficient Reinforcement Learning System for LLMs",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "ReaLHF",
+     "url": "https://arxiv.org/abs/2406.14088"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Serving with Disaggregated Prefill-Decoding",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-25-dynamo-vikram_mailthody.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DistServe",
+     "url": "https://arxiv.org/abs/2401.09670"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Better KV Cache for LLM Serving",
+   "date": "2026-12-02",
+   "lecturer": "Junchen Jiang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-26-LMCache_junchenjiang.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CacheGen",
+     "url": "https://arxiv.org/abs/2310.07240"
+    },
+    {
+     "title": "CacheBlend",
+     "url": "https://arxiv.org/abs/2405.16444"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "DistServe: Disaggregated Prefill-Decoding (Hao Zhang)",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-29-disaggregating_prefill_decode_hao_zhang.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DistServe",
+     "url": "https://arxiv.org/abs/2401.09670"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "App Stack and Model Serving",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-30-serving.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Triton",
+     "url": "https://developer.nvidia.com/triton-inference-server"
+    },
+    {
+     "title": "LightLLM",
+     "url": "https://github.com/ModelTC/lightllm/blob/main/docs/LightLLM.md"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Triton for Kernel Optimization",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "JAX",
+     "url": "https://mlsys.org/Conferences/doc/2018/146.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Retrieval-augmented Language Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "RAG",
+     "url": "https://arxiv.org/abs/2005.11401"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Nearest Vector Search for Embeddings",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "HNSW",
+     "url": "https://arxiv.org/abs/1603.09320"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Multimodal LLMs",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Flamingo",
+     "url": "https://arxiv.org/abs/2204.14198"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Efficient Streaming Language Models with Attention Sinks",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Attention Sink",
+     "url": "https://arxiv.org/abs/2309.17453"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "LLM Serving on Heterogeneous Hardware",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://llmsystem.github.io/llmsystem2026fall/slides/llmsys-28-mooncake-kTransformer.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Mooncake",
+     "url": "https://arxiv.org/abs/2407.00079"
+    },
+    {
+     "title": "kTransformer",
+     "url": "https://dl.acm.org/doi/10.1145/3731569.3764843"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: CUDA Programming",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_1/",
+   "assigned": null,
+   "due": "2026-09-02"
+  },
+  {
+   "title": "Assignment 2: Minitorch Framework",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_2/",
+   "assigned": null,
+   "due": "2026-09-09"
+  },
+  {
+   "title": "Assignment 3: Transformer Architecture",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_3/",
+   "assigned": null,
+   "due": "2026-09-23"
+  },
+  {
+   "title": "Assignment 4: Transformer CUDA Acceleration",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_4/",
+   "assigned": null,
+   "due": "2026-10-07"
+  },
+  {
+   "title": "Assignment 5: Distributed Training and Fine-Tuning",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_5/",
+   "assigned": null,
+   "due": "2026-10-26"
+  },
+  {
+   "title": "Assignment 6: Introduction to RLHF",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_6/",
+   "assigned": null,
+   "due": "2026-11-13"
+  },
+  {
+   "title": "Assignment 7: TBD",
+   "url": "https://llmsystem.github.io/llmsystemhomework/assignment_7/",
+   "assigned": null,
+   "due": "2026-11-30"
+  },
+  {
+   "title": "Project proposal",
+   "url": "https://llmsystem.github.io/llmsystem2026fall/docs/Projects",
+   "assigned": null,
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Project mid-term report",
+   "url": "https://llmsystem.github.io/llmsystem2026fall/docs/Projects",
+   "assigned": null,
+   "due": "2026-11-04"
+  },
+  {
+   "title": "Project final report",
+   "url": "https://llmsystem.github.io/llmsystem2026fall/docs/Projects",
+   "assigned": null,
+   "due": "2026-12-06"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1F618D",
+ "stats": {
+  "lectures": 34,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 26,
+  "assignments": 10
+ }
+}

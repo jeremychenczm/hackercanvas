@@ -1,0 +1,493 @@
+{
+ "id": "berkeley-cs294194280",
+ "code": "CS294/194-280",
+ "name": "Advanced Large Language Model Agents",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "AI Agents",
+ "term": "Spring 2025",
+ "termStart": "2025-01-27",
+ "firstOffered": "Spring 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Dawn Song",
+  "Xinyun Chen",
+  "Kaiyu Yang"
+ ],
+ "language": null,
+ "prerequisites": "Experience with machine learning and deep learning (e.g. CS182, CS188, CS189)",
+ "formerly": null,
+ "officialUrl": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+ "sourceUrl": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A guest-lecture series on advanced LLM agents: inference-time reasoning, post-training for reasoning, search and planning, multimodal and coding agents, and LLMs for mathematics and theorem proving, closing with safe and secure agentic AI. Students write reading summaries and, depending on units, a lab and a project.",
+ "hnAliases": [
+  "Advanced LLM Agents",
+  "CS294-280",
+  "CS194-280",
+  "Advanced LLM Agents MOOC",
+  "Berkeley LLM agents course"
+ ],
+ "hnMatch": "advanced (large language model|llm) agents|cs-?(294|194)-?280",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": null
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "event",
+     "title": "Released: Project group formation (due 2/24)"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "event",
+     "title": "Released: Project proposal (due 2/24)"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 17",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Class - Presidents’ Day"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "Released: Project milestone (due 3/31)"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 24",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Class - Spring Recess"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Released: Lab (due 4/28)"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Released: Project final poster presentation (due 5/5)"
+    },
+    {
+     "type": "event",
+     "title": "Released: Project final presentation recording (due 5/16)"
+    },
+    {
+     "type": "event",
+     "title": "Released: Project final report (due 5/16)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Inference-Time Techniques for LLM Reasoning",
+   "date": "2025-01-27",
+   "lecturer": "Xinyun Chen, Google DeepMind",
+   "youtube": "g0Dwtf3BH-0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/inference_time_techniques_lecture_sp25.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+     "url": "https://arxiv.org/abs/2310.01798"
+    },
+    {
+     "title": "Teaching Large Language Models to Self-Debug",
+     "url": "https://arxiv.org/abs/2304.05128"
+    }
+   ],
+   "links": [
+    {
+     "title": "Course intro slides",
+     "url": "https://rdi.berkeley.edu/adv-llm-agents/slides/llm-agents-berkeley-intro-sp25.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Learning to reason with LLMs",
+   "date": "2025-02-03",
+   "lecturer": "Jason Weston, Meta",
+   "youtube": "_MNlLhU33H0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/Jason-Weston-Reasoning-Alignment-Berkeley-Talk.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Iterative Reasoning Preference Optimization",
+     "url": "https://arxiv.org/abs/2404.19733"
+    },
+    {
+     "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+     "url": "https://arxiv.org/abs/2309.11495"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "On Reasoning, Memory, and Planning of Language Agents",
+   "date": "2025-02-10",
+   "lecturer": "Yu Su, Ohio State University",
+   "youtube": "zvI4UN2_i-w",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/language_agents_YuSu_Berkeley.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+     "url": "https://arxiv.org/abs/2405.14831"
+    },
+    {
+     "title": "Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents",
+     "url": "https://arxiv.org/abs/2411.06559"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Open Training Recipes for Reasoning in Language Models",
+   "date": "2025-02-24",
+   "lecturer": "Hanna Hajishirzi, University of Washington",
+   "youtube": "cMiu3A7YBks",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/OLMo-Tulu-Reasoning-Hanna.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback",
+     "url": "https://arxiv.org/abs/2406.09279"
+    },
+    {
+     "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
+     "url": "https://arxiv.org/abs/2411.14199"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Coding Agents and AI for Vulnerability Detection",
+   "date": "2025-03-03",
+   "lecturer": "Charles Sutton, Google DeepMind",
+   "youtube": "JCk6qJtaCSU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/Code Agents and AI for Vulnerability Detection.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code",
+     "url": "https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Multimodal Autonomous AI Agents",
+   "date": "2025-03-10",
+   "lecturer": "Ruslan Salakhutdinov, CMU/Meta",
+   "youtube": "RPINOYM12RU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/ruslan-multimodal.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+     "url": "https://arxiv.org/abs/2307.13854"
+    },
+    {
+     "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
+     "url": "https://jykoh.com/vwa"
+    },
+    {
+     "title": "Tree Search for Language Model Agents",
+     "url": "https://jykoh.com/search-agents"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Multimodal Agents – From Perception to Action",
+   "date": "2025-03-17",
+   "lecturer": "Caiming Xiong, Salesforce AI Research",
+   "youtube": "n__Tim8K2IY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/Multimodal_Agent_caiming.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AGUVIS: Unified Pure Vision Agents For Autonomous GUI Interaction",
+     "url": "https://arxiv.org/pdf/2412.04454"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "AlphaProof: when reinforcement learning meets formal mathematics",
+   "date": "2025-03-31",
+   "lecturer": "Thomas Hubert, Google DeepMind",
+   "youtube": "3gaEMscOMAU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/alphaproof.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+     "url": "https://arxiv.org/pdf/1712.01815"
+    },
+    {
+     "title": "The Future of Mathematics?",
+     "url": "https://www.youtube.com/watch?v=Dp-mQ3HxgDE"
+    },
+    {
+     "title": "Building the Mathematical Library of the Future",
+     "url": "https://www.quantamagazine.org/building-the-mathematical-library-of-the-future-20201001/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Language models for autoformalization and theorem proving",
+   "date": "2025-04-07",
+   "lecturer": "Kaiyu Yang, Meta FAIR",
+   "youtube": "cLhWEyMQ4mQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/mathverification.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Autoformalization with Large Language Models",
+     "url": "https://arxiv.org/abs/2205.12615"
+    },
+    {
+     "title": "Autoformalizing Euclidean Geometry",
+     "url": "https://arxiv.org/abs/2405.17216"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Advanced topics in theorem proving",
+   "date": "2025-04-14",
+   "lecturer": "Sean Welleck, CMU",
+   "youtube": "Gy5Nm17l9oo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/welleck2025_berkeley_bridging.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "miniCTX: Neural Theorem Proving with Long-Contexts",
+     "url": "https://www.arxiv.org/pdf/2408.03350"
+    },
+    {
+     "title": "Lean-STaR: Learning to Interleave Thinking and Proving",
+     "url": "https://arxiv.org/abs/2407.10040"
+    },
+    {
+     "title": "ImProver: Agent-Based Automated Proof Optimization",
+     "url": "https://arxiv.org/abs/2410.04753"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Abstraction and Discovery with Large Language Model Agents",
+   "date": "2025-04-21",
+   "lecturer": "Swarat Chaudhuri, UT Austin",
+   "youtube": "IHc0TEMrEdY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/swarat.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Symbolic Regression with a Learned Concept Library",
+     "url": "https://arxiv.org/abs/2409.09359"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Towards building safe and secure agentic AI",
+   "date": "2025-04-28",
+   "lecturer": "Dawn Song, UC Berkeley",
+   "youtube": "ti6yPE2VPZc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://rdi.berkeley.edu/adv-llm-agents/slides/dawn-agentic-ai.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DataSentinel: A Game-Theoretic Detection of Prompt Injection Attacks",
+     "url": "https://arxiv.org/abs/2504.11358"
+    },
+    {
+     "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+     "url": "https://arxiv.org/abs/2407.12784"
+    },
+    {
+     "title": "Progent: Programmable Privilege Control for LLM Agents",
+     "url": "https://arxiv.org/html/2504.11703v1"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#2E4053",
+ "stats": {
+  "lectures": 12,
+  "videos": 12,
+  "olderVideos": 0,
+  "slides": 12,
+  "assignments": 0
+ }
+}

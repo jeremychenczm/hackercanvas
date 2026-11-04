@@ -1,0 +1,461 @@
+{
+ "course": "stanford-cs140e",
+ "generated": "2026-11-03",
+ "scanned": 27,
+ "score": 0.8571,
+ "grade": "B",
+ "counts": {
+  "people": 5,
+  "recommend": 5,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 1,
+  "reviews": 5,
+  "mention": 21,
+  "other": 1
+ },
+ "liked": [
+  {
+   "phrase": "Hands-on bare-metal OS",
+   "count": 1
+  },
+  {
+   "phrase": "Rust and systems",
+   "count": 1
+  },
+  {
+   "phrase": "Learned a lot",
+   "count": 1
+  },
+  {
+   "phrase": "Writing an OS on Pi",
+   "count": 1
+  },
+  {
+   "phrase": "Good Rust practice",
+   "count": 1
+  },
+  {
+   "phrase": "Useful Rust cheat sheet",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "Rust can be cumbersome",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2018": 3,
+  "2020": 1,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "45420864",
+   "author": "shetaye",
+   "date": "2025-09-30",
+   "story": "How to create an OS from scratch",
+   "url": "https://news.ycombinator.com/item?id=45420864",
+   "text": "People interested in a \"read the manual and code it up on real hardware\"-type guide should take a look at Stanford's CS140E[1] repo! Students write a bare metal OS for a Raspberry Pi Zero W (ARMv6) in a series of labs, and we open source each year's code.\n\nDisclaimer: I'm on the teaching team\n\n[1]https://github.com/dddrrreee/cs140e-25win",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Hands-on bare-metal OS"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Teaching team member",
+   "quote": "Students write a bare metal OS for a Raspberry Pi Zero W (ARMv6) in a series of labs, and we open source each year's code."
+  },
+  {
+   "id": "41127519",
+   "author": "AdrianoKF",
+   "date": "2024-08-01",
+   "story": "Baking Pi – Operating Systems Development (2012)",
+   "url": "https://news.ycombinator.com/item?id=41127519",
+   "text": "Reminds me of the experimental version of Stanford's CS 140/212, CS 140e, which used Rust to develop a simple operating system kernel for the Raspberry Pi 3B:\n\n- Course web page: https://cs140e.sergio.bz/\n\n- Accompanying material by the instructor: https://github.com/dddrrreee/cs140e-24win\n\nDisclaimer: I've only worked through the course materials when it launched in '18, haven't actually taken the course physically, so YMMV.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38759579",
+   "author": "Manuel_D",
+   "date": "2023-12-25",
+   "story": "x86-64 Assembly Language Programming with Ubuntu (2022)",
+   "url": "https://news.ycombinator.com/item?id=38759579",
+   "text": "Operating systems and hardware drivers are big ones. Compilers do a lot of silent stuff behind the scene that can interfere when bare metal is involved.\n\nExample: https://github.com/dddrrreee/cs140e-23win/blob/85b9ae3bd46c7...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33179900",
+   "author": "jonjacky",
+   "date": "2022-10-12",
+   "story": "Ask HN: Where to start writing a OS/kernel?",
+   "url": "https://news.ycombinator.com/item?id=33179900",
+   "text": "Here are some sites that provide instructions and examples for building operating systems:\n\n[6.S081](https://pdos.csail.mit.edu/6.828/2019/index.html) (MIT, xv6 RISC-V, 2019),\n[6.828](http://pdos.csail.mit.edu/6.828/2018/xv6.html) (MIT, xv6 x86, 2018),\n[CS140e](http://web.stanford.edu/class/cs140e/) (Stanford, RPi C, 2019),\n[CS140e](https://downey.io/blog/cs140e-writing-an-operating-system-in...) (Stanford, RPi Rust, 2018,\nmore on [HN](https://news.ycombinator.com/item?id=16134618),\n[Andre](https://github.com/rust-embedded/rust-raspi3-OS-tutorials) (RPi Rust, 2019),\n[CS140](http://www.scs.stanford.edu/12au-cs140/) (Stanford, 2012),\n[CS194-24](http://www.cs.berkeley.edu/~kubitron/courses/cs194-24-S13/in...) (Berkeley),\n[Baking Pi](http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/)\n(Cambridge, RPi asm, 2012), \n[OS from Scratch](http://www.cs.bham.ac.uk/~exr/lectures/opsys/10_11/lectures/...) (Birmingham, more in [HN](https://news.ycombinator.com/item?id=8380822)),\n[OS Development](http://littleosbook.github.io/), (RIT Stockholm, more on [HN](https://news.ycombinator.com/item?id=13258063)),\n [these](http://news.ycombinator.com/item?id=4834008)\n(CMU, UMD, MIT, Stanford, Harvard),\n[BrokenThorn](http://www.brokenthorn.com/Resources/OSDevIndex.html),\n[bkerndev](http://www.osdever.net/bkerndev/index.php),\n[JamesM](http://www.jamesmolloy.co.uk/tutorial_html/) ...\n[OSDev.org](http://wiki.osdev.org/) is recommended in many sources.\nHere is a recent roundup on [HN](https://news.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25461886",
+   "author": "init",
+   "date": "2020-12-17",
+   "story": "Ask HN: I got a Raspberry Pi what should I do?",
+   "url": "https://news.ycombinator.com/item?id=25461886",
+   "text": "Things I did recently:\n\n* Control the lights on the christmas tree\n\n* Install Pi-Hole\n\n* Run nginx and flask to serve videos of courses I've downloaded over the years.\n\nThings I plan to do:\n\n* Build an embedded operating system by following Stanford's CS140E course: https://news.ycombinator.com/item?id=25272229\n\n* Control more LED lights",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25327606",
+   "author": "throw14082020",
+   "date": "2020-12-06",
+   "story": "Ask HN: What are the best advanced computer science courses online?",
+   "url": "https://news.ycombinator.com/item?id=25327606",
+   "text": "It doesn't have video lectures. \n> This is a lab-based class with no explicit lectures. \n[source](https://github.com/dddrrreee/cs140e-20win/)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25281882",
+   "author": "faitswulff",
+   "date": "2020-12-02",
+   "story": "Ask HN: What are the best advanced computer science courses online?",
+   "url": "https://news.ycombinator.com/item?id=25281882",
+   "text": "The actual page seems to be here now: https://cs140e.sergio.bz/syllabus/\n\nAlso of note is that it seems to be in Rust now.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25272229",
+   "author": "ipnon",
+   "date": "2020-12-02",
+   "story": "Ask HN: What are the best advanced computer science courses online?",
+   "url": "https://news.ycombinator.com/item?id=25272229",
+   "text": "Stanford's experimental operating systems course[0], where you buy a Raspberry Pi and write your operating system on the bare metal by using the reference specifications.\n\n\"You should take this class if: 1. You write code well OR (you don't yet write code well AND have a lot of time to devote to the class); 2. AND you find these systems topics interesting.\n\nThe people that found the class valuable in the past were entirely drawn from this demographic. (In particular: I would not take this course if you were looking for an easier way to satisfy a cs140 requirement.) We are trying to go as far as possible as quickly as possible with a group interested in doing so.\" [emphasis mine]\n\n[0] https://github.com/dddrrreee/cs140e-20win/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22941051",
+   "author": "leshow",
+   "date": "2020-04-22",
+   "story": "Labs for Rust OS – CS-3210 at Georgia Tech",
+   "url": "https://news.ycombinator.com/item?id=22941051",
+   "text": "cs140e was a phenomenal class that I learned a lot doing, highly recommend to anyone that wants to learn more Rust or systems topics",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Learned a lot",
+    "Rust and systems"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "cs140e was a phenomenal class that I learned a lot doing, highly recommend to anyone that wants to learn more Rust or systems topics"
+  },
+  {
+   "id": "22940779",
+   "author": "Smerity",
+   "date": "2020-04-22",
+   "story": "Labs for Rust OS – CS-3210 at Georgia Tech",
+   "url": "https://news.ycombinator.com/item?id=22940779",
+   "text": "On the linked page it's noted:\n\n> The labs used in CS3210 are largely based on the materials originally developed for CS140e: An Experimental Course on Operating Systems by Sergio Benitez.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22940627",
+   "author": "musicale",
+   "date": "2020-04-22",
+   "story": "Labs for Rust OS – CS-3210 at Georgia Tech",
+   "url": "https://news.ycombinator.com/item?id=22940627",
+   "text": "It looks like it's based on Stanford's CS140e.\n\nhttps://github.com/dddrrreee/cs140e-20win/\n\nhttps://cs140e.sergio.bz/syllabus/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22511787",
+   "author": "ipnon",
+   "date": "2020-03-07",
+   "story": "Xv6, a simple Unix-like teaching operating system",
+   "url": "https://news.ycombinator.com/item?id=22511787",
+   "text": "Similar teaching operating systems include:\n\nBlog OS, an operating system written in Rust constructed through a series of independent tutorials.[0]\n\nThe CS140E embedded operating system.[1] This OS comes from an experimental course taught by Dawson Engler at Standford. The instruction is lab-based with no lectures. The student builds the OS on a Raspberry Pi through the use of primary-source technical references like datasheets and ARM manuals.\n\n[0] https://os.phil-opp.com/\n[1] https://github.com/dddrrreee/cs140e-20win/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21904401",
+   "author": "jonjacky",
+   "date": "2019-12-29",
+   "story": "Ask HN: Any good tutorials on how to make an OS",
+   "url": "https://news.ycombinator.com/item?id=21904401",
+   "text": "RPi + Rust, Stanford, Winter 2018: https://downey.io/blog/cs140e-writing-an-operating-system-in...\n\nHN comments linked in my other post actually refer to the 2018 Rust class: \nhttps://news.ycombinator.com/item?id=16134618",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21897576",
+   "author": "jonjacky",
+   "date": "2019-12-28",
+   "story": "Ask HN: Any good tutorials on how to make an OS",
+   "url": "https://news.ycombinator.com/item?id=21897576",
+   "text": "RPi + C, Stanford, Winter 2019: http://web.stanford.edu/class/cs140e/\n\nmore in HN: https://news.ycombinator.com/item?id=16134618",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18037009",
+   "author": "charlysl",
+   "date": "2018-09-21",
+   "story": "How to create an OS from scratch – tutorial",
+   "url": "https://news.ycombinator.com/item?id=18037009",
+   "text": "Stanford CS140e - An Experimental Course on Operating Systems [1]: students implement a simple, clean operating system (virtual memory, processes, file system) on a Raspberry Pi 3 in the Rust programming language and use the result to run a variety of devices\n\nMIT 6.828 - Operating System Engineering [2]: This course studies fundamental design and implementation ideas in the engineering of operating systems. Lectures are based on a study of UNIX and research papers. Topics include virtual memory, threads, context switches, kernels, interrupts, system calls, interprocess communication, coordination, and the interaction between software and hardware. Individual laboratory assignments involve implementation of a small operating system in C, with some x86 assembly\n\n[1] https://web.stanford.edu/class/cs140e/about/\n\n[2] https://pdos.csail.mit.edu/6.828/2018/schedule.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17475275",
+   "author": "blintzing",
+   "date": "2018-07-06",
+   "story": "The State of Rust on Haiku",
+   "url": "https://news.ycombinator.com/item?id=17475275",
+   "text": "There’s a nice Stanford class I took called CS 140E that had students write an OS for the Raspeberry Pi in Rust. There are actually some benefits to using Rust at this level, though it can be a bit cumbersome at times.\n\nCheck it out here: https://web.stanford.edu/class/cs140e/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Writing an OS on Pi"
+   ],
+   "caveats": [
+    "Rust can be cumbersome"
+   ],
+   "hours": null,
+   "background": "Took the course",
+   "quote": "There are actually some benefits to using Rust at this level, though it can be a bit cumbersome at times."
+  },
+  {
+   "id": "17286720",
+   "author": "SilasX",
+   "date": "2018-06-11",
+   "story": "Learning operating system development using Linux kernel and Raspberry Pi",
+   "url": "https://news.ycombinator.com/item?id=17286720",
+   "text": "I actually took that early this year and LOVED it, and was looking for a good followup course.  I was toying around with CS140e (also uses RPi 3 and Rust)[1] but this one looks more appropriate.\n\n[1] https://web.stanford.edu/class/cs140e/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16977129",
+   "author": "steveklabnik",
+   "date": "2018-05-02",
+   "story": "KRust: A Formal Executable Semantics of Rust",
+   "url": "https://news.ycombinator.com/item?id=16977129",
+   "text": "There’s been a few over the years, one of the first was an OS class before Rust 1.0. As you’ve mentioned downthread, sometimes they stick with it, sometimes they don’t. Often classes that are run by grad students or adjuncts change when the teachers change.\n\nTwo classes off the top of my head from this spring:\n\nhttps://www.cs.umd.edu/class/spring2018/cmsc330/\n\nhttps://web.stanford.edu/class/cs140e/assignments/0-blinky/\n\nHearing rumbles of some more in the future...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16414005",
+   "author": "chucksmash",
+   "date": "2018-02-19",
+   "story": "Rust things I miss in C",
+   "url": "https://news.ycombinator.com/item?id=16414005",
+   "text": "Tangential, but if you're looking for a project to do as you learn Rust, there's an ongoing Operating Systems class being taught at Stanford in Rust right now[1]. The \"Ferris Wheel\" portion of assignment #1 was particularly useful for language knowledge; 25 source files which you must make compile/not compile/pass tests (along the lines of the Ruby/Kotlin Koans), along with a test harness you can run locally.\n\n[1]: https://web.stanford.edu/class/cs140e/syllabus/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Good Rust practice"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The \"Ferris Wheel\" portion of assignment #1 was particularly useful for language knowledge"
+  },
+  {
+   "id": "16151852",
+   "author": "vardhanw",
+   "date": "2018-01-15",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16151852",
+   "text": "FWIW I created a subreddit [0] for folks (not from Stanford) wanting a forum to study, follow and discuss on this course.\n\n[0] http://www.reddit.com/r/cs140e",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16151806",
+   "author": "vardhanw",
+   "date": "2018-01-15",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16151806",
+   "text": "For anyone interested in following up on the course, I have created a cs140e subreddit [0] as I think it will be useful for those interested. Feel free to join.\n\n[0] http://www.reddit.com/r/cs140e",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16143924",
+   "author": "wolfgke",
+   "date": "2018-01-14",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16143924",
+   "text": "To quote from the slides (Jan 8): https://web.stanford.edu/class/cs140e/notes/lec1/slides.pdf Slide 3:\n\n\"A modern approach\n\n- Multicore, 64-bit ARMv8 platform.\n\n- Modern programming languages and tools.\"\n\nThe Raspberry Pi Zero W does not support 64 bit mode, since it uses a BCM2835 instead of a BCM2837. Even more: the BCM2835 does not even support ARMv7 instructions (only ARMv6).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16139419",
+   "author": "mark_l_watson",
+   "date": "2018-01-13",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16139419",
+   "text": "Thanks for that call-out for Rocket. I skimmed a Rust book over the holidays so I could experiment with the Exonum blockchain platform. I had tentatively decided to not pursue an interest in Rust but looking through the docs for Rocket has changed my mind.\n\nLooking through the CS140e class description made me a little envious of students who are both able to take the class live and also have 20 hours a week or so to really get the most out of the class.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16135359",
+   "author": "Dowwie",
+   "date": "2018-01-12",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16135359",
+   "text": "If anyone has looked at web frameworks in Rust, they'll have noticed one known as Rocket (http://rocket.rs).  The Rocket project is authored by none other than Sergio Benitez, who is teaching Stanford CS140e.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16135120",
+   "author": "_nalply",
+   "date": "2018-01-12",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16135120",
+   "text": "Have a look at the cheat sheet, it's extremely illustrative for intermediate Rust programmers:\n\nhttps://web.stanford.edu/class/cs140e/notes/lec3/cheat-sheet...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Useful Rust cheat sheet"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "extremely illustrative for intermediate Rust programmers"
+  },
+  {
+   "id": "16134935",
+   "author": "krat0sprakhar",
+   "date": "2018-01-12",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16134935",
+   "text": "Well, the lecture notes and assignments seem are available online, so one can follow at your own pace\n\nAssignment 0: https://web.stanford.edu/class/cs140e/assignments/0-blinky/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

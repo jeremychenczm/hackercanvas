@@ -1,0 +1,619 @@
+{
+ "id": "stanford-cs336",
+ "code": "CS336",
+ "name": "Language Modeling from Scratch",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-03-30",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Tatsunori Hashimoto",
+  "Percy Liang"
+ ],
+ "language": "Python",
+ "prerequisites": "Proficiency in Python, PyTorch and basic systems concepts, calculus, linear algebra, probability, and machine learning",
+ "formerly": null,
+ "officialUrl": "https://cs336.stanford.edu/",
+ "sourceUrl": "https://cs336.stanford.edu/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An implementation-heavy course on building a language model end to end: tokenizer, Transformer, GPU kernels and parallel training, scaling laws, data pipelines, and alignment with reasoning RL. Five assignments with minimal scaffolding mirror the stages of the pipeline.",
+ "hnAliases": [
+  "CS336",
+  "Language Modeling from Scratch",
+  "Stanford CS336",
+  "CS 336"
+ ],
+ "hnMatch": "\bcs ?-?336\b|language modeling from scratch",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+  "note": "All lectures are in one YouTube playlist, listed in schedule order."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Basics",
+     "url": "https://github.com/stanford-cs336/assignment1-basics/tree/main"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Systems",
+     "url": "https://github.com/stanford-cs336/assignment2-systems/tree/main"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Scaling",
+     "url": "https://github.com/stanford-cs336/assignment3-scaling/tree/main"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Data",
+     "url": "https://github.com/stanford-cs336/assignment4-data/tree/main"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 5: Alignment and Reasoning RL",
+     "url": "https://github.com/stanford-cs336/assignment5-alignment/tree/main"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class (Memorial Day)"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Jun 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Overview, tokenization",
+   "date": "2026-03-30",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 1
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_01.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_01",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "PyTorch (einops), resource accounting (FLOPs, memory, arithmetic intensity)",
+   "date": "2026-04-01",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 2
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_02.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_02",
+     "kind": "code"
+    },
+    {
+     "title": "lecture_02.py (recording version)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_02_recording",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Architectures, hyperparameters",
+   "date": "2026-04-06",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 3
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_03.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Attention alternatives and mixture of experts",
+   "date": "2026-04-08",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 4
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_04.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "GPUs, TPUs",
+   "date": "2026-04-13",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 5
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_05.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Kernels, Triton",
+   "date": "2026-04-15",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 6
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_06.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_06",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Parallelism",
+   "date": "2026-04-20",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 7
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_07.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_07",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Parallelism",
+   "date": "2026-04-22",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 8
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_08.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Scaling laws",
+   "date": "2026-04-27",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 9
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_09.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Inference",
+   "date": "2026-04-29",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 10
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_10.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_10",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Scaling laws",
+   "date": "2026-05-04",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 11
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Evaluation",
+   "date": "2026-05-06",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 12
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_12.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_12",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Data (sources, datasets)",
+   "date": "2026-05-11",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 13
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_13.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_13",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Data (filtering, deduplication, mixing, synthetic data)",
+   "date": "2026-05-13",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 14
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_14.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_14",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Mid/post-training (SFT/RLHF)",
+   "date": "2026-05-18",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 15
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Post-training - RLVR",
+   "date": "2026-05-20",
+   "lecturer": "Tatsu",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 16
+   },
+   "videoTerm": null,
+   "slides": "https://github.com/stanford-cs336/lectures/blob/main/lecture_16.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Alignment - multimodality",
+   "date": "2026-05-27",
+   "lecturer": "Percy",
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 17
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "lecture_17.py (executable lecture)",
+     "url": "https://cs336.stanford.edu/lectures/?trace=lecture_17",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest lecture: Daniel Selsam",
+   "date": "2026-06-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 18
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Guest lecture: Dan Fu",
+   "date": "2026-06-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": {
+    "list": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+    "index": 19
+   },
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Basics",
+   "url": "https://github.com/stanford-cs336/assignment1-basics/tree/main",
+   "assigned": "2026-03-30",
+   "due": "2026-04-15"
+  },
+  {
+   "title": "Assignment 2: Systems",
+   "url": "https://github.com/stanford-cs336/assignment2-systems/tree/main",
+   "assigned": "2026-04-15",
+   "due": "2026-04-29"
+  },
+  {
+   "title": "Assignment 3: Scaling",
+   "url": "https://github.com/stanford-cs336/assignment3-scaling/tree/main",
+   "assigned": "2026-04-29",
+   "due": "2026-05-06"
+  },
+  {
+   "title": "Assignment 4: Data",
+   "url": "https://github.com/stanford-cs336/assignment4-data/tree/main",
+   "assigned": "2026-05-06",
+   "due": "2026-05-20"
+  },
+  {
+   "title": "Assignment 5: Alignment and Reasoning RL",
+   "url": "https://github.com/stanford-cs336/assignment5-alignment/tree/main",
+   "assigned": "2026-05-20",
+   "due": "2026-06-03"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1F618D",
+ "stats": {
+  "lectures": 19,
+  "videos": 19,
+  "olderVideos": 0,
+  "slides": 8,
+  "assignments": 5
+ }
+}

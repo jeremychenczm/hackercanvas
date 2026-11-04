@@ -1,0 +1,1853 @@
+{
+ "id": "eth-digitaldesign",
+ "code": "227-0003-10V",
+ "name": "Digital Design and Computer Architecture",
+ "school": "ETH Zurich",
+ "schoolShort": "ETH",
+ "topic": "Architecture",
+ "term": "Spring 2026",
+ "termStart": "2026-02-19",
+ "firstOffered": "2015",
+ "firstOfferedYear": 2015,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Onur Mutlu",
+  "Mohammad Sadrosadati"
+ ],
+ "language": "Verilog",
+ "prerequisites": "None",
+ "formerly": "227-0003-10L",
+ "officialUrl": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=start",
+ "sourceUrl": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=schedule",
+ "license": "Wiki content is CC BY-NC-SA 4.0; HackerCanvas links to it and does not copy files.",
+ "summary": "A first course in digital circuits and computer architecture, built from the bottom up: transistors and logic, Verilog, instruction set architectures, pipelined and out-of-order processors, GPUs and SIMD, and memory hierarchy. Students do FPGA labs that end in a working simple processor.",
+ "hnAliases": [
+  "ETH digital design",
+  "Onur Mutlu lectures",
+  "ETH DDCA",
+  "Digital Design and Computer Architecture ETH",
+  "227-0003-10L"
+ ],
+ "hnMatch": "\\bddca\\b|onur mutlu|227-0003|eth(?: zurich)? digital design",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Spring 2026 lectures are livestreamed or premiered on YouTube; one video per lecture."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: Drawing a Basic Circuit",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab1_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Mapping Your Circuit to FPGA",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab2_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Verilog for Combinational Circuits",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab3_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Finite State Machines",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab4_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "No lecture (Apr) 3"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Apr 6",
+   "items": [
+    {
+     "type": "event",
+     "title": "No lecture (Apr) 9"
+    },
+    {
+     "type": "event",
+     "title": "No lecture (Apr) 10"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: Implementing an ALU",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab5_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 6: Testing the ALU",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab6_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    },
+    {
+     "type": "lecture",
+     "id": "l34"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    },
+    {
+     "type": "lecture",
+     "id": "l37"
+    },
+    {
+     "type": "lecture",
+     "id": "l38"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 7: Writing Assembly Code",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab7_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l39"
+    },
+    {
+     "type": "lecture",
+     "id": "l40"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 8.1: Full System Integration (Part I)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab8-1_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l41"
+    },
+    {
+     "type": "lecture",
+     "id": "l42"
+    },
+    {
+     "type": "lecture",
+     "id": "l43"
+    },
+    {
+     "type": "lecture",
+     "id": "l44"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 8.2: Full System Integration (Part II)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab8-2_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · May 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l45"
+    },
+    {
+     "type": "lecture",
+     "id": "l46"
+    },
+    {
+     "type": "lecture",
+     "id": "l47"
+    },
+    {
+     "type": "lecture",
+     "id": "l48"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 9: The Performance of MIPS",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab9_manual.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Jun 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l49"
+    }
+   ]
+  },
+  {
+   "title": "Week 21 · Jul 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l50"
+    }
+   ]
+  },
+  {
+   "title": "Week 22 · Jul 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l51"
+    },
+    {
+     "type": "lecture",
+     "id": "l52"
+    }
+   ]
+  },
+  {
+   "title": "Week 23 · Jul 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l53"
+    },
+    {
+     "type": "lecture",
+     "id": "l54"
+    }
+   ]
+  },
+  {
+   "title": "Week 24 · Jul 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l55"
+    },
+    {
+     "type": "lecture",
+     "id": "l56"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "L1: Introduction: Fundamentals, Transistors, Gates",
+   "date": "2026-02-19",
+   "lecturer": null,
+   "youtube": "M2rdcGH53k4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture1-intro-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#suggested_readings_lecture_1"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_1"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture1-intro-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "L2: Combinational Logic",
+   "date": "2026-02-20",
+   "lecturer": null,
+   "youtube": "EbvYrjx26QI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture2-combinational-logic-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#suggested_readings_lecture_2"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_2"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture2-combinational-logic-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "L3: Combinational Logic II & Sequential Logic",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": "F0bK_Wu71i4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture3-combinational-logic-ii-and-sequential-logic-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#suggested_readings_lecture_3"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_3"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture3-combinational-logic-ii-and-sequential-logic-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "L4a: Sequential Logic Design II & Finite State Machines",
+   "date": "2026-02-27",
+   "lecturer": null,
+   "youtube": "CrAzN0ymgPU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture4a-sequential-logic-ii-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#suggested_readings_lecture_4"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_4"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture4a-sequential-logic-ii-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "L4b: Introduction to the Labs and FPGAs",
+   "date": "2026-02-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ataberk-ddca-2026-lecture4b-labs-fpgas.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_4b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_4"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ataberk-ddca-2026-lecture4b-labs-fpgas.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "D1: Problem-Solving Session 1",
+   "date": "2026-03-02",
+   "lecturer": null,
+   "youtube": "VBCA0i0lNk4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "L5: Hardware Description Languages and Verilog",
+   "date": "2026-03-05",
+   "lecturer": null,
+   "youtube": "pBqAzwltquY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture5-hdl-verilog-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_5"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_5"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture5-hdl-verilog-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "L6: Timing & Verification",
+   "date": "2026-03-06",
+   "lecturer": null,
+   "youtube": "smY30P4inhk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture6-timing-and-verification-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_6"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_6"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture6-timing-and-verification-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "D2: Problem-Solving Session 2",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": "kwrlfoUC2IM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "L6b: Verification & Testing",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": "7FZ-A4wMXlk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture6b-verification-and-testing.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_6b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_6b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture6b-verification-and-testing.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "L7: Von Neumann Model & Instruction Set Architectures",
+   "date": "2026-03-12",
+   "lecturer": null,
+   "youtube": "fOl5MLoUzco",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture7-vonneumann-isa-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_7"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_7"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture7-vonneumann-isa-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "L8: Instruction Set Architectures II",
+   "date": "2026-03-13",
+   "lecturer": null,
+   "youtube": "n4wUE6H8tCU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture8-isa-ii-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_8"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_8"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture8-isa-ii-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "D3: Problem-Solving Session 3",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": "r9uLvLZzQyc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "L9a: ISA and Microarchitecture",
+   "date": "2026-03-19",
+   "lecturer": null,
+   "youtube": "tp70062TXG8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture9a-isa-microarchitecture-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_9"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_9"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture9a-isa-microarchitecture-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "L9b: Assembly Programming",
+   "date": "2026-03-20",
+   "lecturer": null,
+   "youtube": "Tqc3XRJB9js",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture9b-assembly-programming-beforelecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_9b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_9b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture9b-assembly-programming-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "L10: Microarchitecture Fundamentals and Design",
+   "date": "2026-03-20",
+   "lecturer": null,
+   "youtube": "ZALI3HY3Zrs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture10-microarchitecture-fundamentals-design-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_7"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_10"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture10-microarchitecture-fundamentals-design-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "D4: Problem-Solving Session 4",
+   "date": "2026-03-23",
+   "lecturer": null,
+   "youtube": "05SHU6vh1N4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "L11: Multi-Cycle and Pipelined Processor Design",
+   "date": "2026-03-26",
+   "lecturer": null,
+   "youtube": "x64SoeZ5O4M",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture11-multicycle-pipelined-design-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_11"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_11"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture11-multicycle-pipelined-design-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "L12: Pipelined Processor Design II",
+   "date": "2026-03-27",
+   "lecturer": null,
+   "youtube": "EX05tV1iH9I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture12-pipelined-processor-design-ii-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_12"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_12"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture12-pipelined-processor-design-ii-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "D5: Problem-Solving Session 5",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": "FbUu2oNcBz4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "L13: Precise Exceptions and Interrupts",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": "TH386wzOXvA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture13-precise-exceptions-beforelecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_13"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_13"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture13-precise-exceptions-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "D6: Problem-Solving Session 6",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": "DD1y1w-Ar8Q",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "L14: Out-of-Order Execution",
+   "date": "2026-04-16",
+   "lecturer": null,
+   "youtube": "9M1Jdw16Un0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=rahul-ddca-2026-lecture14-out-of-order-execution-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_14"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_14"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=rahul-ddca-2026-lecture14-out-of-order-execution-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "L15a: Dataflow & Superscalar Execution",
+   "date": "2026-04-17",
+   "lecturer": null,
+   "youtube": "2OQPmdvUmO4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=rahul-ddca-2026-lecture15a-dataflow-superscalar-beforelecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_15"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_15"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=rahul-ddca-2026-lecture15a-dataflow-superscalar-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "L15b: Branch Prediction",
+   "date": "2026-04-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=rahul-ddca-2026-lecture15b-branch-prediction-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_15"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_15"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=rahul-ddca-2026-lecture15b-branch-prediction-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "D7: Problem-Solving Session 7",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": "nx4E34TV8S4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "L16a: Out-of-Order Execution",
+   "date": "2026-04-22",
+   "lecturer": null,
+   "youtube": "cSlzoF4VASs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture16a-out-of-order-execution-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_16a"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_16a"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture16a-out-of-order-execution-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "L16b: Load-Store Handling in Out-of-Order Execution",
+   "date": "2026-04-22",
+   "lecturer": null,
+   "youtube": "AuwdX-5NO9A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture16b-load-store-handling-in-out-of-order-execution.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_16b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_16b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture16b-load-store-handling-in-out-of-order-execution.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "L17: Branch Prediction",
+   "date": "2026-04-23",
+   "lecturer": null,
+   "youtube": "2UgcdfsY7ks",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture17-branch-prediction-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_17"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_17"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture17-branch-prediction-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "L18a: VLIW Architectures",
+   "date": "2026-04-24",
+   "lecturer": null,
+   "youtube": "BsMxHdxgoos",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture18a-vliw-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_18"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_18a"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture18a-vliw-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "L18b: Systolic Array Architectures",
+   "date": "2026-04-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture18b-systolicarrays-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_18"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_18b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture18b-systolicarrays-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "D8: Problem-Solving Session 8",
+   "date": "2026-04-27",
+   "lecturer": null,
+   "youtube": "3tt1Hsnm6-c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "L19: SIMD Architectures",
+   "date": "2026-04-30",
+   "lecturer": null,
+   "youtube": "77DqS3jWOtk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture19-simd-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_19"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_19"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture19-simd-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "L19b: Decoupled Access-Execute",
+   "date": "2026-04-30",
+   "lecturer": null,
+   "youtube": "f3Rq2tGbuUg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture19b-dae-beforelecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_19b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_19b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture19b-dae-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "D9: Problem-Solving Session 9",
+   "date": "2026-05-04",
+   "lecturer": null,
+   "youtube": "CSsp9gZQrUE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "L20: GPU Architectures",
+   "date": "2026-05-07",
+   "lecturer": null,
+   "youtube": "aE0onltJlOo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture20-gpu-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_20"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_20"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture20-gpu-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "L21: Memory Overview, Organization & Technology",
+   "date": "2026-05-08",
+   "lecturer": null,
+   "youtube": "cpff0y2OqrI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture21-memory-organization-hierarchy-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_21"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_21"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture21-memory-organization-hierarchy-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "L20b: GPU Programming",
+   "date": "2026-05-08",
+   "lecturer": null,
+   "youtube": "m3RYYOH_xWU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture20b-gpu-programming-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_20b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_20b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture20b-gpu-programming-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l39": {
+   "num": 39,
+   "title": "D10: Problem-Solving Session 10",
+   "date": "2026-05-11",
+   "lecturer": null,
+   "youtube": "YFJMhObZaGk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l40": {
+   "num": 40,
+   "title": "L22: Memory Hierarchy and Caches",
+   "date": "2026-05-15",
+   "lecturer": null,
+   "youtube": "l2_TNDtrafI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture22-memory-hierarchy-caches-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_22"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_22"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture22-memory-hierarchy-caches-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l41": {
+   "num": 41,
+   "title": "D11: Problem-Solving Session 11",
+   "date": "2026-05-18",
+   "lecturer": null,
+   "youtube": "AxpMENs9VEM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l42": {
+   "num": 42,
+   "title": "L23: Cache Design and Tradeoffs",
+   "date": "2026-05-21",
+   "lecturer": null,
+   "youtube": "_CzOaPRjt4Q",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture23-cache-design-management-and-tradeoffs-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_23"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_23"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture23-cache-design-management-and-tradeoffs-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l43": {
+   "num": 43,
+   "title": "L24a: Advanced Caches",
+   "date": "2026-05-22",
+   "lecturer": null,
+   "youtube": "5dzzhFV4IlY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture24a-advanced-caches-beforelecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_24a"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_24a"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture24a-advanced-caches-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l44": {
+   "num": 44,
+   "title": "L24b: Prefetching",
+   "date": "2026-05-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture24b-prefetching-beforelecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_24b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_24b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture24b-prefetching-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l45": {
+   "num": 45,
+   "title": "D12: Problem-Solving Session 12",
+   "date": "2026-05-26",
+   "lecturer": null,
+   "youtube": "UFs7Av3hANk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l46": {
+   "num": 46,
+   "title": "L25a: Prefetching II & Virtual Memory",
+   "date": "2026-05-28",
+   "lecturer": null,
+   "youtube": "2x4oK-ovrAQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture25-prefetching2-vmbeforelecture.pptx",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_25"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_25"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l47": {
+   "num": 47,
+   "title": "L26a: Virtual Memory II",
+   "date": "2026-05-29",
+   "lecturer": null,
+   "youtube": "pPQjdD6br4I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=kanellok-ddca-2026-lecture-26-virtual-memory-before-lecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_26a"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_26"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=kanellok-ddca-2026-lecture-26-virtual-memory-before-lecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l48": {
+   "num": 48,
+   "title": "L26b: Epilogue",
+   "date": "2026-05-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture26b-epilogue-future-comp-arch-afterlecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Suggested readings",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#reading_assignments_lecture_26b"
+    },
+    {
+     "title": "Mentioned in lecture",
+     "url": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=readings#mentioned_in_lecture_24b"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-lecture26b-epilogue-future-comp-arch-afterlecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l49": {
+   "num": 49,
+   "title": "D13: Problem-Solving Session 13",
+   "date": "2026-06-01",
+   "lecturer": null,
+   "youtube": "7e1af8yUW10",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l50": {
+   "num": 50,
+   "title": "L27: Problem-Solving I",
+   "date": "2026-07-10",
+   "lecturer": null,
+   "youtube": "U1dhvcZ-f_M",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-i-beforelecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-i-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l51": {
+   "num": 51,
+   "title": "L28: Problem-Solving II",
+   "date": "2026-07-16",
+   "lecturer": null,
+   "youtube": "5ybhEMPUFok",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l52": {
+   "num": 52,
+   "title": "L29: Problem-Solving III",
+   "date": "2026-07-17",
+   "lecturer": null,
+   "youtube": "F2rc28K_xY4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-iii-beforelecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-iii-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l53": {
+   "num": 53,
+   "title": "L30: Problem-Solving IV",
+   "date": "2026-07-23",
+   "lecturer": null,
+   "youtube": "5b--mxHnDc0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-iv-beforelecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-iv-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l54": {
+   "num": 54,
+   "title": "L31: Problem-Solving V",
+   "date": "2026-07-24",
+   "lecturer": null,
+   "youtube": "2ste61kbVec",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-v-beforelecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-v-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l55": {
+   "num": 55,
+   "title": "L32: Problem-Solving VI",
+   "date": "2026-07-30",
+   "lecturer": null,
+   "youtube": "3kdrI4ZcP84",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-vi-beforelecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-vi-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l56": {
+   "num": 56,
+   "title": "L33: Problem-Solving VII",
+   "date": "2026-07-31",
+   "lecturer": null,
+   "youtube": "v1XcXXKbxsA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-vii-beforelecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (PPT)",
+     "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=onur-ddca-2026-problem-solving-vii-beforelecture.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1: Drawing a Basic Circuit",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab1_manual.pdf",
+   "assigned": "2026-03-03",
+   "due": "2026-03-20"
+  },
+  {
+   "title": "Lab 2: Mapping Your Circuit to FPGA",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab2_manual.pdf",
+   "assigned": "2026-03-10",
+   "due": "2026-03-27"
+  },
+  {
+   "title": "Lab 3: Verilog for Combinational Circuits",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab3_manual.pdf",
+   "assigned": "2026-03-17",
+   "due": "2026-04-03"
+  },
+  {
+   "title": "Lab 4: Finite State Machines",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab4_manual.pdf",
+   "assigned": "2026-03-24",
+   "due": "2026-04-17"
+  },
+  {
+   "title": "Lab 5: Implementing an ALU",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab5_manual.pdf",
+   "assigned": "2026-04-14",
+   "due": "2026-05-01"
+  },
+  {
+   "title": "Lab 6: Testing the ALU",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab6_manual.pdf",
+   "assigned": "2026-04-21",
+   "due": "2026-05-08"
+  },
+  {
+   "title": "Lab 7: Writing Assembly Code",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab7_manual.pdf",
+   "assigned": "2026-05-05",
+   "due": "2026-05-22"
+  },
+  {
+   "title": "Lab 8.1: Full System Integration (Part I)",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab8-1_manual.pdf",
+   "assigned": "2026-05-12",
+   "due": "2026-05-29"
+  },
+  {
+   "title": "Lab 8.2: Full System Integration (Part II)",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab8-2_manual.pdf",
+   "assigned": "2026-05-19",
+   "due": "2026-06-05"
+  },
+  {
+   "title": "Lab 9: The Performance of MIPS",
+   "url": "https://safari.ethz.ch/ddca/spring2026/lib/exe/fetch.php?media=ddca_ss26_lab9_manual.pdf",
+   "assigned": "2026-05-26",
+   "due": "2026-06-12"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 56,
+  "videos": 51,
+  "olderVideos": 0,
+  "slides": 42,
+  "assignments": 10
+ }
+}

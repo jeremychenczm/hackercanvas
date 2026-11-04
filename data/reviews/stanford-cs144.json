@@ -1,0 +1,204 @@
+{
+ "course": "stanford-cs144",
+ "generated": "2026-11-03",
+ "scanned": 13,
+ "score": 0.6667,
+ "grade": "D",
+ "counts": {
+  "people": 4,
+  "recommend": 3,
+  "mixed": 0,
+  "warn": 1,
+  "strong": 0,
+  "reviews": 4,
+  "mention": 6,
+  "other": 3
+ },
+ "liked": [
+  {
+   "phrase": "excellent course",
+   "count": 1
+  },
+  {
+   "phrase": "excellent intro to networking",
+   "count": 1
+  },
+  {
+   "phrase": "extensive coding assignments",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "flipped video lectures",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2019": 1,
+  "2020": 1,
+  "2022": 2
+ },
+ "reviews": [
+  {
+   "id": "38783776",
+   "author": "nothingeasy",
+   "date": "2023-12-27",
+   "story": "Ask HN: What skill do you want to develop or improve in 2024?",
+   "url": "https://news.ycombinator.com/item?id=38783776",
+   "text": "1) Networking: While I don't plan to do much home networking, knowing fundamentals would be helpful to my day to day. So I'm going to go through Computer Networking: A Top Down Approach (https://gaia.cs.umass.edu/kurose_ross/index.php) and augment it with CS 144 (https://www.scs.stanford.edu/10au-cs144/).\n\n2) SQL: As another user mentioned, while I am primarily a FE, there are times when I need to work on the backend and having a shaky understanding of SQL can be a major stumbling block. I might start a bookclub in my city or at work just to ensure I'm consistent with learning.\n\n3) C++/Rust: Will probably do a basic project and may hire a code mentor to do some code reviews/guidance.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38610490",
+   "author": "tomatoduck",
+   "date": "2023-12-12",
+   "story": "16-year-old Looking For Guidance",
+   "url": "https://news.ycombinator.com/item?id=38610490",
+   "text": "https://cs144.github.io/\nhttps://www.cs.cmu.edu/~213/\nhttps://15445.courses.cs.cmu.edu/fall2023/\nhttps://pdos.csail.mit.edu/6.824/\nhttps://pdos.csail.mit.edu/6.828/2023/\n\nhttps://csdiy.wiki/en/\n\nMany top universities in the US publish their courses online for free. Students from other countries who do not have a good learning experience in their universities can “create their own CS degree” by taking these courses. However, even though you can learn almost everything that you would learn in a university from these courses, what really matters are your networking and your school name on your resume when you are looking for internships.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33077201",
+   "author": "minhmeoke",
+   "date": "2022-10-04",
+   "story": "Ask HN: Good content for learning computer science?",
+   "url": "https://news.ycombinator.com/item?id=33077201",
+   "text": "I recommend following either the MIT or Stanford curriculum. Many of the classes can be found online.\n\n1. Networking: Stanford CS144 (taught by McKeown and Levis) is excellent (I haven't watched newer versions)\n\nhttps://vixbob.github.io/cs144-web-page/\nhttps://www.youtube.com/watch?v=qAFI-2I7wPE&list=PLoCMsyE1cv...\n\n2. Mining Massive Datasets (by Jure Leskovic): very fast-paced but comprehensive  survey of data-mining techniques.\nhttps://www.youtube.com/watch?v=jofiaetm5bY&list=PLoCMsyE1cv...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford CS144 (taught by McKeown and Levis) is excellent"
+  },
+  {
+   "id": "32162207",
+   "author": "bigDinosaur",
+   "date": "2022-07-20",
+   "story": "Introduction to TCP and Sockets (2001)",
+   "url": "https://news.ycombinator.com/item?id=32162207",
+   "text": "IMO CS 144 from Stanford is excellent at introducing this level of networking: https://cs144.github.io/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent intro to networking"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS 144 from Stanford is excellent at introducing this level of networking"
+  },
+  {
+   "id": "24783662",
+   "author": "charlysl",
+   "date": "2020-10-15",
+   "story": "Show HN: Low-Level Academy, an explorable systems programming course",
+   "url": "https://news.ycombinator.com/item?id=24783662",
+   "text": "I am a bit late to the party, but as it happens some top universities have made some of their systems programming courses publicly available, and if you want to get into systems programming, these free options are much deeper, comprehensive, and come with extensive coding assignments that include tests and have been crafted by talented TAs over many years, to help keep you on the straight and narrow:\n\n[1] Operating Systems Engineering:\nMIT 6.828 (in C and a bit of x86 assembly, 2011 has videos for all lectures, bad image but outstanding content)\n\n[2] Distributed Systems Engineering: MIT 6.824 (2020, in golang)\n\n[3, 4, 5] Database Engineering: MIT 6.830 from OCW (2010, Java), complement with Pavlo's youtube videos and Stonebraker TA notes.\n\n[6] Security Engineering: MIT 6.858 (2020, web, python, C, assembly, etc)\n\n[7, 8] Computer Networks: Stanford cs144, get videos from youtube, assignments from their website (in C/ C++)\n\n[9] Compilers: Stanford, the website has all videos and assignments (in Java or C++, RISC target)\n\n[10] Software Performance Engineering: MIT 6.172 (2018 in OCW, in C/C++ and a bit of x86 assembly)\n\n[1] https://pdos.csail.mit.edu/6.828/2011/schedule.html\n\n[2] https://pdos.csail.mit.edu/6.824/schedule.html\n\n[3] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[4] http://marcua.net/notes/6.830/\n\n[5] https://m.youtube.com/playlist?list=PLSE8ODhjZXja3hgmuwhf89q...\n\n[6] https://css.csail.mit.edu/6.858/2020/\n\n[7] https://cs144.github.io/\n\n[8] https",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "extensive coding assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "come with extensive coding assignments that include tests and have been crafted by talented TAs over many years"
+  },
+  {
+   "id": "23724019",
+   "author": "hackart",
+   "date": "2020-07-03",
+   "story": "Ask HN: Did you take any fresh MOOCs as of 2020?",
+   "url": "https://news.ycombinator.com/item?id=23724019",
+   "text": "I agree.\n\nOne of the best courses i had taken on Coursera was the Algorithms series by Robert Sedgewick. Apart from going through the lectures, i had obtained a great satisfaction from solving the assignments.\nBut this year, i have taken up the lab assignments for the following:\nhttps://cs144.github.io/\nhttps://tc.gts3.org/cs3210/2020/spring/info.html\n\nBoth have been recommended earlier on HN.\n\nNext on my list is 6.824",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21794752",
+   "author": "commandersaki",
+   "date": "2019-12-15",
+   "story": "Database Internals",
+   "url": "https://news.ycombinator.com/item?id=21794752",
+   "text": "Is this a full fee paid course for on campus students?\n\nBecause if it is, I would be miffed and feel short changed to be told to watch youtube lectures on my own time. I value face to face time and interactivity with my professor or lecturer. If this is a heavily discounted course due to the crippled way it is taught then I have no issue.\n\nFrom the syllabus:\n\nCS144 is taught using a combination of lectures and videos. In previous years, it was entirely “flipped”; i.e. all the lecture material was taught by videos. This year things are different and we are going to mix things up: Some weeks, including the first week, will be based on recorded videos that you are required to watch in your own time. We will call these Video Weeks. Other weeks, including the second week, are based entirely on in-class lectures, and you don’t need to watch any videos. We will call these Lecture-only Weeks. So why mix things up? We are teaching this way because we have found that some of the material (e.g. the basic principles you learn in week 1) are most efficiently learned by watching videos - the concepts are fairly simple and the material is descriptive; a video is a more efficient use of your time. Other material, such as when you learn about congestion control in week 4, is best learned in person, interactively in a lecture.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "flipped video lectures"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I would be miffed and feel short changed to be told to watch youtube lectures on my own time"
+  },
+  {
+   "id": "13301422",
+   "author": "omegaham",
+   "date": "2017-01-02",
+   "story": "Why HTTPS for Everything?",
+   "url": "https://news.ycombinator.com/item?id=13301422",
+   "text": "You might have to do some custom work to make some of the \"history\" accessible.\n\nFor example, Stanford's CS144 class uses a patched version of the Linux kernel to enable people to create their own TCP/IP clients[1]. I'm sure that if stuff like this becomes really inaccessible for newbies, similar modifications will be done for other applications to allow simpler concepts to be taught and explored.\n\n[1] http://web.stanford.edu/class/cs144/assignments/ctcp/assignm...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6011371",
+   "author": "lifeguard",
+   "date": "2013-07-09",
+   "story": "Ask HN: Projects/resources to learn more about networking?",
+   "url": "https://news.ycombinator.com/item?id=6011371",
+   "text": "An Introduction to Computer Networks\n\nStanford Univ CS144 Fall 2012\n\nhttp://f12.class2go.stanford.edu/networking/Fall2012/\n\nTextbook; Week 1, 2 + 3, and 4:\n\nhttps://docs.google.com/file/d/0Bzej-5E4W_jKa0VJY0h6Z3NaVjQ/...\n\nhttps://docs.google.com/file/d/0Bzej-5E4W_jKalVWR1FJMFVZY3c/...\n\nhttps://docs.google.com/file/d/0Bzej-5E4W_jKV1FRTzVVQnJCdXM/...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5274751",
+   "author": "xtacy",
+   "date": "2013-02-24",
+   "story": "Mininet: Emulating a network on your laptop",
+   "url": "https://news.ycombinator.com/item?id=5274751",
+   "text": "The first two programming assignments can be found here: http://www.scs.stanford.edu/10au-cs144/lab/reliable/reliable....  The 2012 assignments were the same.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "id": "stanford-cs106b",
+ "code": "CS 106B",
+ "name": "Programming Abstractions",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Intro CS",
+ "term": "Autumn 2026",
+ "termStart": "2026-09-23",
+ "firstOffered": "~1990s",
+ "firstOfferedYear": 1990,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Cynthia Bailey"
+ ],
+ "language": "C++",
+ "prerequisites": "CS 106A or equivalent",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs106b/",
+ "sourceUrl": "https://web.stanford.edu/class/cs106b/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Stanford's second programming course, taught in C++. It covers collections (vectors, grids, stacks, queues, sets, maps), Big O analysis, recursion and backtracking, classes, pointers and dynamic memory, and heaps. Weekly assignments are built with Qt Creator and the Stanford C++ library.",
+ "hnAliases": [
+  "CS106B",
+  "CS 106B",
+  "Stanford CS106B",
+  "106B"
+ ],
+ "hnMatch": "\\bcs ?106b\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are on Stanford Canvas (login required); no public YouTube videos found in current or past offerings."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 0: Welcome to CS106B",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/0-namehash/"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Getting your C++ Legs",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/1-cpp/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Fun with Collections",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/2-adt/"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Recursion Etudes",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/3-recursion/"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 1 (Wed Oct 14, 7-8:30pm)"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Backtracking",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/4-backtracking/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 5: Classes",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/5-tonematrix/"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2 (Wed Nov 11, 7-8:30pm)"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 17–18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Welcome to CS106B",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/13w6LdMZLB_Ud4A0ROSbVUUlHY0h9Naws5lZ03CMUtjE/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "From Python to C++",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1I_0cKVf3f1osSUDvpXtdUJubv2sMFw-j1GAe29UjIJs/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/02-cpp/Lecture2Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "More C++ Intro: Parameters, Testing",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1mmQHDgxDoeTkTdifQZbUhCZNaVA55AlPVIjLb0ePdZU/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/03-strings/Lecture3Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Vectors and Grids",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/189kN_r6I9E0_1RRrhClHb2LQq9jgQ1wvRo9FgqXyD0c/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/04-vector-grid/Lecture4Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Stacks and Queues",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Mmz0zfsy2RgYu01lUW2-QDHALuvb43miNS0sQr60vAU/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/05-stack-queue/Lecture5Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Sets and Maps",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/13rL-x-5njPGMf-Pi4QqLW4nMv38cOh6YIQ_z6Sk6yjo/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/06-set-map/Lecture6Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Big O and Asymptotic Analysis",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Bkd0vVfHHH_zg5F1Am-TnQOrG87wLx7VxBUKOk_L4wM/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Introduction to Recursion",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ISNBljMuULEaEbufS8JEgT1NlLcOboYF8rxL4wkx320/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/08-recursion1/Lecture08Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Recursion 2",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1qPp_Dw_qzICCkPAKuwLNrKoR_i0fSiVSggqFWhPWwGE/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/09-fractals/Lecture09Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Recursion Sequences",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/13Seic-5KQZd5xBIwaJpV6MfOC75REXL6Tcyc5hnaNpE/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/10-recursion2/Lecture10Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Backtracking 1",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1JmzGkXJ7J9Al6DDV3vPSWjPaRlKFZDbAdp8bOFiKgnM/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/11-backtracking1/Lecture11Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Backtracking 2",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1YZiCHF1Iky9RsYnbH1ip95h--xO4MevuXI0GH3wY02k/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/12-backtracking2/Lecture12Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "C++ Classes",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1rRQ7AfeXU1KuYFZ7SO4SIwJXN763djSatq-CWtMLyG4/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/13-classes/Lecture13Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "StackInt and C/C++ Arrays",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1N7X_qpt_0gTw_fAQB7rtLv2bEn-hYbuWctfnJ-GR8JU/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/14-memory/Lecture14Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Pointers",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/16_2vHZqGFrghABFBtKO1axPVm7KRTKdw9Dj19PveDEo/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/15-pointers/Lecture15Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Pointers II",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/13zSx9uu-omnvYod8DEBTdji8d-qWQiV6eJh4cG9I5Cg/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/lectures/16-pointers2/Lecture16Code.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Heaps",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ukONEi9STq6ZiRBmJ76H0jHsxclDnMbwA9LGNyzJ2X4/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Ethics of Prioritization",
+   "date": null,
+   "lecturer": "Cynthia Bailey",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Mr927xaoRwHDrkPFuICFne5k_EUlJojux5GGz7bAeK0/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 0: Welcome to CS106B",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/0-namehash/",
+   "assigned": null,
+   "due": "2026-09-28"
+  },
+  {
+   "title": "Assignment 1: Getting your C++ Legs",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/1-cpp/",
+   "assigned": null,
+   "due": "2026-10-05"
+  },
+  {
+   "title": "Assignment 2: Fun with Collections",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/2-adt/",
+   "assigned": null,
+   "due": "2026-10-12"
+  },
+  {
+   "title": "Assignment 3: Recursion Etudes",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/3-recursion/",
+   "assigned": null,
+   "due": "2026-10-21"
+  },
+  {
+   "title": "Assignment 4: Backtracking",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/4-backtracking/",
+   "assigned": null,
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Assignment 5: Classes",
+   "url": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/assignments/5-tonematrix/",
+   "assigned": null,
+   "due": "2026-11-06"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#2874A6",
+ "stats": {
+  "lectures": 18,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 18,
+  "assignments": 6
+ }
+}

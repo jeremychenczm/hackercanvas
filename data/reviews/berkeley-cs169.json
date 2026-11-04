@@ -1,0 +1,493 @@
+{
+ "course": "berkeley-cs169",
+ "generated": "2026-11-03",
+ "scanned": 27,
+ "score": 0.8846,
+ "grade": "B+",
+ "counts": {
+  "people": 11,
+  "recommend": 10,
+  "mixed": 1,
+  "warn": 0,
+  "strong": 3,
+  "reviews": 12,
+  "mention": 13,
+  "other": 2
+ },
+ "liked": [
+  {
+   "phrase": "good Rails intro",
+   "count": 3
+  },
+  {
+   "phrase": "valuable software engineering",
+   "count": 2
+  },
+  {
+   "phrase": "good video lectures",
+   "count": 2
+  },
+  {
+   "phrase": "BDD and TDD",
+   "count": 2
+  },
+  {
+   "phrase": "best ROI",
+   "count": 1
+  },
+  {
+   "phrase": "automated grading",
+   "count": 1
+  },
+  {
+   "phrase": "cool assignments",
+   "count": 1
+  },
+  {
+   "phrase": "explains underlying principles",
+   "count": 1
+  },
+  {
+   "phrase": "modern practices",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "discontinued",
+   "count": 1
+  },
+  {
+   "phrase": "outdated dependencies",
+   "count": 1
+  },
+  {
+   "phrase": "time-consuming",
+   "count": 1
+  },
+  {
+   "phrase": "autograder rewards ugly code",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2012": 1,
+  "2013": 4,
+  "2014": 4,
+  "2017": 1,
+  "2019": 1,
+  "2024": 1
+ },
+ "reviews": [
+  {
+   "id": "42367803",
+   "author": "dotdi",
+   "date": "2024-12-09",
+   "story": "Ask HN: Please recommend university open courses for software design?",
+   "url": "https://news.ycombinator.com/item?id=42367803",
+   "text": "Engineering Software as a Service (pt. 1 and 2)[0] had some of the all-time best ROI regarding time and effort. This is the same course that they taught at Berkeley (recordings from the classroom). It was excellent.\n\nIt was exceptionally well done, and taught me things I still cherish to this day. Assignments were graded by automated tests, which is always nice. They provided a VM for a more hassle-free workspace setup.\n\nUnfortunately, it has been discontinued, and I doubt that it can still be followed due to dependencies going out-of-date.\n\nMaybe somebody can weigh in with a more recent course that offers a similar experience.\n\n[0]: https://learning.edx.org/course/course-v1:BerkeleyX+CS169.1x...",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "best ROI",
+    "automated grading"
+   ],
+   "caveats": [
+    "discontinued",
+    "outdated dependencies"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "had some of the all-time best ROI regarding time and effort"
+  },
+  {
+   "id": "42368185",
+   "author": "gcheong",
+   "date": "2024-12-09",
+   "story": "Ask HN: Please recommend university open courses for software design?",
+   "url": "https://news.ycombinator.com/item?id=42368185",
+   "text": "From the textbook's website, it looks like they're coming out with a v2 soon to match the second edition and the course is available through UC Berkeley's open enrollment.\n\nhttps://saasbook.info",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31476251",
+   "author": "donthellbanme",
+   "date": "2022-05-23",
+   "story": "My experience as a Unit-18 Berkeley Lecturer",
+   "url": "https://news.ycombinator.com/item?id=31476251",
+   "text": "I have no qualms on the salary.  I would love an extra $15 a day for food.\n\nThe size of the classes at Berkeley has always had me scratching my head for decades now.\n\n\"I found it really difficult to balance CS61A (a massive class of 2000) with CS169A (still a fairly large class of 350), since 169A required a fair bit of work in writing quizzes/exams (5 quizzes, 1 exam), grading open-ended homework assignments, and staff management.\"\n\nI knew people who went to Berkeley years ago, and was shocked at the class sizes.\n\nI've worked with Berkeley grads, and besides constantly signaling they went to Berkeley; I wasen't impressed with their abilities. (That goes for all the fancy schools though?  All the ones we are suspose to be wowed by.)\n\nThen again some of the guys I worked with whom really impressed me were college dropouts, or mainly self taught.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18893738",
+   "author": "calinet6",
+   "date": "2019-01-12",
+   "story": "If not SICP, then what? Maybe HTDP?",
+   "url": "https://news.ycombinator.com/item?id=18893738",
+   "text": "As I remember it, the book SICP itself wasn't really the core of CS61A... the lectures and slides were, and they drew off the concepts in SICP. No one read the book, but we learned from the (fairly good) lectures and explanations of the concepts, and especially the projects of course.\n\nThose concepts were and remain a foundation for how I think about programming—at the level of elegant structure and short modular thinking. Software engineering and architecture is something different, and has its own class (CS169) which was far more valuable and important for those skills at that higher level.\n\nI dunno. It was a good foundation. I've looked through SICP and I still recognize the concepts, the lectures matched it fairly well. But you're right—no one read the book.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "valuable software engineering"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley alum",
+   "quote": "CS169) which was far more valuable and important for those skills at that higher level"
+  },
+  {
+   "id": "13869356",
+   "author": "xyle",
+   "date": "2017-03-14",
+   "story": "Ask HN: Which Berkeley Courses Should I Archive?",
+   "url": "https://news.ycombinator.com/item?id=13869356",
+   "text": "That is a great list to have so far! On top of that, I have to highly recommend CS168: Internet Architecture (preferably with Scott Shenker), CS 161: Computer Security (with either Wagner, or Weaver), and CS169: Software Engineering (with Armando Fox, also available on EdX). These are the 3 courses that were most influential on my Undergrad experience (on top of the 61 series and 162)",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "valuable software engineering"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS169: Software Engineering (with Armando Fox, also available on EdX)"
+  },
+  {
+   "id": "10647698",
+   "author": "damian2000",
+   "date": "2015-11-30",
+   "story": "Ask HN: What's your favorite online course?",
+   "url": "https://news.ycombinator.com/item?id=10647698",
+   "text": "Engineering Software as a Service: An Agile Approach Using Cloud Computing\n\nhttp://www.saasbook.info/courses",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10342932",
+   "author": "brudgers",
+   "date": "2015-10-06",
+   "story": "Ask HN: It's 2015 and I still can't program",
+   "url": "https://news.ycombinator.com/item?id=10342932",
+   "text": "Edx and Coursera have a variety of software development courses. Classes that run on a schedule offer the benefits of a cohort of peers versus being on your own with a resource like CodeAcademy. Edx's Engineering Software as a Service is beginning now. Edx's Systematic Programming Design series uses Racket and is a sound introductory course.\n\nAnother approach is via printed books. I am a big fan of O'Rielly's Head First series. In particular, Head First Java not because Java is the wind beneath my wings but because Kathy Sierra is an excellent author and the series is based to some extent on her work.\n\nGood luck.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8771997",
+   "author": "facorreia",
+   "date": "2014-12-19",
+   "story": "Ask HN: Do you prefer to learn by watching videos or by reading books/articles?",
+   "url": "https://news.ycombinator.com/item?id=8771997",
+   "text": "I prefer to learn from short, focused articles, tutorials, book chapters or answers.\n\nNonetheless, I've learned a lot of interesting concepts from video lectures like \"Software as a Service\" by Armando Fox and David Patterson, and \"Functional Programming Principles in Scala\" by Martin Odersky. But when I need to apply those concepts I will look for written matterial, like \"Engineering Software as a Service: An Agile Approach Using Cloud Computing\" by Fox and Patterson (covering the subject matter of their video lectures), or \"The Neophyte's Guide to Scala\" by Daniel Westheide, explaining particular topics about how to write idiomatic code in Scala.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've learned a lot of interesting concepts from video lectures like \"Software as a Service\""
+  },
+  {
+   "id": "8002673",
+   "author": "mck-",
+   "date": "2014-07-08",
+   "story": "Ask HN: How best to learn software design principles?",
+   "url": "https://news.ycombinator.com/item?id=8002673",
+   "text": "Engineering Long Lasting Software [1] is a book written by UC Berkeley profs who were teaching a great SaaS-class on Coursera (using Rails) two years ago\n\n[1] http://www.saasbook.info/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "teaching a great SaaS-class on Coursera"
+  },
+  {
+   "id": "7853041",
+   "author": "incision",
+   "date": "2014-06-05",
+   "story": "Secrets you should have learned before your first programming job",
+   "url": "https://news.ycombinator.com/item?id=7853041",
+   "text": "Interestingly, many if not most of these items are covered in CS169.1x [1] over on edX.\n\nAlso, my recent 100-level courses at a continuing education arm of a public university covered 1, 6, 7, 8 and touched on 2 and 10.\n\nIn my experience, the most consistent omission is #2 'How To Write'. It's so rare that my own limited, but apparently good enough, ability has been a significant bonus throughout my career.\n\n1: https://www.edx.org/course/uc-berkeleyx/uc-berkeleyx-cs169-1...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7459286",
+   "author": "facorreia",
+   "date": "2014-03-24",
+   "story": "Which language should I learn?",
+   "url": "https://news.ycombinator.com/item?id=7459286",
+   "text": "Any of several languages would fit that bill, including PHP, Ruby, Python, Java, JavaScript, C# and others. As important as choosing a language is selecting a web framework and also learning how to build a web application.\n\nFor a novice, I would recommend the free \"Engineering Software as a Service\" course[1], which uses the Ruby language and the Rails framework to teach the fundamentals of web development.\n\n[1] https://www.edx.org/course/uc-berkeleyx/uc-berkeleyx-cs169-1...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good Rails intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would recommend the free \"Engineering Software as a Service\" course"
+  },
+  {
+   "id": "7215260",
+   "author": "NamTaf",
+   "date": "2014-02-11",
+   "story": "GitHub goes to school",
+   "url": "https://news.ycombinator.com/item?id=7215260",
+   "text": "Consider getting involved in some of the edX courses.\n\nCS169.1 and CS169.2 draw from UC Berkeley's CS169 - Software Engineering and present a course in SaaS. They extensively use Github as the code repository and are really cool assignments to boot.\n\nCS188.1x covers the first half of an AI subject and whilst not using github, certianly was really enjoyable from solving machine learning puzzles. It's in fact probably one of my favourite courses I've done.\n\nIt's a great way to stretch your brain by either learning new skills or revisiting old, possibly rusty ones. I try to keep doing 1 or 2 at a time.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "cool assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "are really cool assignments to boot"
+  },
+  {
+   "id": "6992390",
+   "author": "krrishd",
+   "date": "2013-12-31",
+   "story": "Ask HN: What MOOC in 2014 do you recommend?",
+   "url": "https://news.ycombinator.com/item?id=6992390",
+   "text": "I'm going to be taking:\n\nIntroduction to Databases: https://class.stanford.edu/courses/Engineering/db/2014_1/abo...\n\nInternet History, Technology, and History: https://www.coursera.org/course/insidetheinternet\n\nCS169x SaaS - https://www.edx.org/course/uc-berkeleyx/uc-berkeleyx-cs169-1...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6730499",
+   "author": "anishkothari",
+   "date": "2013-11-14",
+   "story": "Searchable catalog of Udacity, edX, Coursera, etc.",
+   "url": "https://news.ycombinator.com/item?id=6730499",
+   "text": "links: https://www.edx.org/course/berkeley/cs169-1x/software-servic...\nhttps://www.edx.org/course/berkeley/cs169-2x/software-servic...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6730487",
+   "author": "thatswrong0",
+   "date": "2013-11-14",
+   "story": "Searchable catalog of Udacity, edX, Coursera, etc.",
+   "url": "https://news.ycombinator.com/item?id=6730487",
+   "text": "Software as a Service (cs169.1x and cs169.2x) from edX is not exactly the same but fills the Ruby void.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6607968",
+   "author": "vdaniuk",
+   "date": "2013-10-24",
+   "story": "Developer Bootcamps are Expensive. Learn Python Online with a Mentor for $99.",
+   "url": "https://news.ycombinator.com/item?id=6607968",
+   "text": "edX MITx has a great course for Ruby on Rails.\n\nhttps://www.edx.org/course/berkeley/cs169-1x/software-servic...\n\nhttps://www.edx.org/course/uc-berkeley/cs-169-2x/software-se...\n\nIt is a good mix of theory, practice and homeworks. I took both of them and while I didnt manage to complete all tasks due to time constraints my Rails knowledge has significantly increased.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good Rails intro"
+   ],
+   "caveats": [
+    "time-consuming"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It is a good mix of theory, practice and homeworks"
+  },
+  {
+   "id": "6591945",
+   "author": "erokar",
+   "date": "2013-10-22",
+   "story": "How to Tango with Django: A Python Django Tutorial",
+   "url": "https://news.ycombinator.com/item?id=6591945",
+   "text": "For Rails I highly recommend this course an the accompanying book https://www.edx.org/course/berkeley/cs169-1x/software-servic...\n\nHartl's Rails tutorial is comprehensive, but does not spend enough time explaining the underlying principles IMO. Writing a test for everything also muddies the water in that tutorial (which does not mean TDD is not good for you).",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "explains underlying principles"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For Rails I highly recommend this course"
+  },
+  {
+   "id": "6522059",
+   "author": "anishkothari",
+   "date": "2013-10-09",
+   "story": "Ask HN: I want to learn Ruby. What do you have for me?",
+   "url": "https://news.ycombinator.com/item?id=6522059",
+   "text": "Software as a Service class (Berkeley CS169.1x)\nhttps://www.edx.org/course/berkeley/cs169-1x/software-servic...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5777530",
+   "author": "kyoung18",
+   "date": "2013-05-28",
+   "story": "Ask HN: Where to start?",
+   "url": "https://news.ycombinator.com/item?id=5777530",
+   "text": "I think you should find a resource that will guide you step-by-step along the way and teach you modern software engineering concepts, not just language syntax. A lot of tutorials out there today simply focus on syntax and eschew the bigger picture, which is critical for fully understanding what your doing.\n\nIf your at least somewhat familiar with object-oriented programming concepts already, I would highly recommend the following course:\nhttps://courses.edx.org/courses/BerkeleyX/CS169.1x/2013_Spri...\n\nIt deals with modern programming practices in the ruby/rails environment. I'm working through it myself and it's already answered a lot of questions that I've had about most of the tools you mention and how they work. It has specific sections on BDD and TDD also, among other relevant topics.\n\nIf you need some more general background first, take an introductory computer science course. I would recommend CS106A Programming Methodology from Stanford, which is a good pre-requisite course for the one listed above.\n\nAll of these courses are free.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "modern practices",
+    "BDD and TDD"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would highly recommend the following course"
+  },
+  {
+   "id": "5290519",
+   "author": "rzendacott",
+   "date": "2013-02-27",
+   "story": "[dead]",
+   "url": "https://news.ycombinator.com/item?id=5290519",
+   "text": "I've just completed BerkeleyX CS169.1x (Software as a Service)[1] that teaches Rails and I haven't found it to be painful at all.  I'm sure that I'm no expert, but I am competent enough to be building a Rails app of my own that utilizes most of the concepts in the OP.  The best way to learn it (IMHO) is to just jump in and do a project, learning as you go.  I can see how learning web development from scratch with Rails could be challenging, but that could be said for any web stack.\n\n[1] https://www.edx.org/courses/BerkeleyX/CS169.1x/2013_Spring/s...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good Rails intro"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "haven't found it to be painful at all"
+  },
+  {
+   "id": "5033175",
+   "author": "crazysaem",
+   "date": "2013-01-09",
+   "story": "Codecademy introduces API lessons with YouTube, SoundCloud, Parse, and more",
+   "url": "https://news.ycombinator.com/item?id=5033175",
+   "text": "It seems like you really enjoy Ruby, that’s great to hear. I just started CS169.1x on edx, which will be using ruby as the language of choice, and have never touched ruby. (Except in the stripe ctf where I did not fully understand the code, just enough to progress to the next levels.) Now I'm even more excited to learn ruby!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4708921",
+   "author": "gu",
+   "date": "2012-10-28",
+   "story": "Automatic Grading of Code Submissions Isn't Perfect Either",
+   "url": "https://news.ycombinator.com/item?id=4708921",
+   "text": "I wasn't talking about insufficient test cases. Your remark about extensive unit tests is therefore quite irrelevant in this context as I don't question at all that the unit tests take border cases into account.\n\nI am mostly concerned with \"soft\" aspects. Just consider the case where a student has to define variables, but picks variable names in a language other than English, or where control flow in a submission is more convoluted than it would have to be. Those are the cases I discuss in the article.\n\nMoments ago, someone left a very fitting comment on my blog:\n\n\"I am taking the edX CS169.1 course and I find that I will consistently have a \"less than elegant\" solution that the auto grader accepts but that I feel is sub-par.  The irony is this class has a large BDD/TDD aspect and is teaching RED-GREEN-REFACTOR, but with an auto grader once its green there is little reason to go back and refactor.\"",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "BDD and TDD"
+   ],
+   "caveats": [
+    "autograder rewards ugly code"
+   ],
+   "hours": null,
+   "background": "edX student (quoted)",
+   "quote": "I will consistently have a \"less than elegant\" solution that the auto grader accepts but that I feel is sub-par"
+  },
+  {
+   "id": "3560773",
+   "author": "polivka",
+   "date": "2012-02-07",
+   "story": "Stanford Online Classes Disappeared ",
+   "url": "https://news.ycombinator.com/item?id=3560773",
+   "text": "You're right. They seem to have disappeared. I recently received 2 very similar emails from two of the Stanford classes. Both emails stated that a tremendous amount of people have signed up for the class (over 50,000) but that the classes would be delayed in launching.\n\nI'm curious if some of the delays in launch are to allow some of the instructors to hastily cobble together the textbooks that they are using for these classes. For example, the Stanford SAAS class starting this February is taking a \"customer development\" approach to the class textbook. The SAAS class is testing the textbook on a Berkeley class and then testing it on the 50,000 people signed up. But they aren't just \"testing\" it, they are selling it at a reduced rate ($9.99 on Kindle) for the early adopters who use the alpha electronic version in the class. They are also launching an iPad and print version.  Such a brilliant way to craft an excellent book with user driven errata reporting and feedback while making a great profit on a first class of over 50,000 people. This free class business model is going to make a pretty penny. Here's a link to the SAAS book: http://beta.saasbook.info/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3370716",
+   "author": "joshAg",
+   "date": "2011-12-19",
+   "story": "List of best free online learning sites",
+   "url": "https://news.ycombinator.com/item?id=3370716",
+   "text": "Course material (lecture notes, projects, some have links to videos of lecture, &c). for every undergrad berkeley cs course is available for free if you know the website!\n\nhttp://inst.eecs.berkeley.edu/classes-eecs.html has links to all course websites and archives.\n\nyou can look at what courses descriptions here:\nhttp://sis.berkeley.edu/catalog/gcc_list_crse_req?p_dept_nam...\n\nthe main courses are:\n\n/cs61[abc]/ # intro cs\n\n/cs70/      # discrete math\n\n/ee122/     # networking with a cs bent in fall and an ee bent in spring\n\n/cs160/     # ui\n\n/cs161/     # security\n\n/cs162/     # systems and os (not recommended right now; the class is going through a restructuring and completely sucks)\n\n/cs164/     # compilers\n\n/cs169/     # software engineering\n\n/cs170/     # algorithms, this class usually doesn't have a website aside from homework assignments; i'd recommend just buying the textbook since its only $30 and the course very closely follows the entire text (save for the quantum chapter at the end)\n\n/cs172/     # Computability and Complexity\n\n/cs174/     # Combinatorics and Discrete Probability\n\n/cs184/     # graphics\n\n/cs186/     # databases\n\n/cs188/     # AI\n\nLower division classes are numbered between 0 and 100, upper division classes are 100 to 199, and grad classes are 200 and up. A tens digit above 4 indicates a cs class, and a tens digit below five indicates an ee class.\n\nTo get to the archive for a class without having to navigate to the first link first, go to inst.eecs.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2100792",
+   "author": "bdon",
+   "date": "2011-01-13",
+   "story": "Ask HN: One thing you wish they teach in your undergraduate CS course?",
+   "url": "https://news.ycombinator.com/item?id=2100792",
+   "text": "Testing! Unlike other necessary skills like using source control and writing documentation, testing can't really be mastered on the fly. I think the myopic scope of class projects doesn't let students grasp the long-term benefits of having well written unit and integration tests.\n\nHere's a shot at such a course that covers testing through RSpec and Cucumber: http://tinyurl.com/ucb-cs169",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

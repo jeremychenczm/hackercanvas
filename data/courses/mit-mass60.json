@@ -1,0 +1,932 @@
+{
+ "id": "mit-mass60",
+ "code": "MAS.S60",
+ "name": "How to AI (Almost) Anything",
+ "school": "MIT",
+ "schoolShort": "MIT",
+ "topic": "Machine Learning",
+ "term": "Spring 2025",
+ "termStart": "2025-02-04",
+ "firstOffered": "Spring 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 2,
+ "instructors": [
+  "Paul Liang"
+ ],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://mit-mi.github.io/how2ai-course/spring2025/",
+ "sourceUrl": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces the basic principles of modern deep learning and foundation models, then shows how to apply AI to real-world data modalities such as language, vision, audio and sensors. Covers multimodal alignment, fusion, large multimodal models, generative models and human-AI interaction, with a significant research project.",
+ "hnAliases": [
+  "How to AI Almost Anything",
+  "MAS.S60",
+  "How2AI",
+  "MIT multimodal AI course"
+ ],
+ "hnMatch": "MAS\\.?S\\.?60|how to ai \\(?almost\\)? anything|how2ai",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": null
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Feb 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 17",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class, shifted President's day"
+    },
+    {
+     "type": "event",
+     "title": "Project proposal presentations"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Mar 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 24",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class, spring break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Project midterm presentations"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Apr 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class, member's week"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 28",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class, CHI week"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · May 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Project final presentations"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · May 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2025-02-04",
+   "lecturer": null,
+   "youtube": "0MYt0u3CW5I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec1 - introduction.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Foundations and Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions",
+     "url": "https://arxiv.org/abs/2209.03430"
+    },
+    {
+     "title": "Multimodal Machine Learning: A Survey and Taxonomy",
+     "url": "https://arxiv.org/abs/1705.09406"
+    },
+    {
+     "title": "Representation Learning: A Review and New Perspectives",
+     "url": "https://arxiv.org/abs/1206.5538"
+    }
+   ],
+   "links": [],
+   "description": "Course syllabus and requirements; Introduction to AI and AI research"
+  },
+  "l02": {
+   "num": 2,
+   "title": "Introduction to AI Research",
+   "date": "2025-02-06",
+   "lecturer": null,
+   "youtube": "104FX8MYKAM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec1.2 - AI research.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Introduction to AI and AI research; Generating ideas, reading and writing papers, AI experimentation"
+  },
+  "l03": {
+   "num": 3,
+   "title": "Foundation 1: Data, structure, information",
+   "date": "2025-02-11",
+   "lecturer": null,
+   "youtube": "fLybbXyfN28",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec2 - data.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Machine learning: Trends, Perspectives, and Prospects",
+     "url": "https://www.science.org/doi/abs/10.1126/science.aaa8415"
+    },
+    {
+     "title": "Representation Learning: A Review and New Perspectives",
+     "url": "https://arxiv.org/abs/1206.5538"
+    },
+    {
+     "title": "Foundations and Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions",
+     "url": "https://arxiv.org/abs/2209.03430"
+    },
+    {
+     "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+     "url": "https://arxiv.org/abs/2104.13478"
+    }
+   ],
+   "links": [],
+   "description": "Common data modalities; Data collection strategies; Training objectives and generalization"
+  },
+  "l04": {
+   "num": 4,
+   "title": "Foundation 2: Practical AI tools",
+   "date": "2025-02-14",
+   "lecturer": null,
+   "youtube": "NOSuy0NOe9k",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/Debugging Tips.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A Recipe for Training Neural Networks",
+     "url": "https://karpathy.github.io/2019/04/25/recipe/"
+    },
+    {
+     "title": "Fine-tuning a Code LLM on Custom Code on a single GPU",
+     "url": "https://colab.research.google.com/drive/1EDsjYRrAiujUew0GRJ_hyVoNMsSDnlnx?usp=sharing"
+    },
+    {
+     "title": "MAS.S60 Pytorch Introduction",
+     "url": "https://colab.research.google.com/drive/1SoTu6gvYcLNDqPwNPTWmsSYF-l-UfHPx?usp=sharing"
+    }
+   ],
+   "links": [],
+   "description": "Getting started with PyTorch; Huggingface packages; Debugging machine learning models"
+  },
+  "l05": {
+   "num": 5,
+   "title": "Foundation 3: Model architectures",
+   "date": "2025-02-25",
+   "lecturer": null,
+   "youtube": "V0gRkmu4mFY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec3 - models.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges",
+     "url": "https://arxiv.org/abs/2104.13478"
+    },
+    {
+     "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+     "url": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+     "url": "https://arxiv.org/abs/1409.0473"
+    },
+    {
+     "title": "Deep Sets",
+     "url": "https://arxiv.org/abs/1703.06114"
+    },
+    {
+     "title": "Graph Attention Networks",
+     "url": "https://arxiv.org/abs/1710.10903"
+    }
+   ],
+   "links": [],
+   "description": "Structure and invariances; Temporal sequence models; Spatial convolution models; Models for sets and graphs"
+  },
+  "l06": {
+   "num": 6,
+   "title": "Discussion 1: Learning and generalization",
+   "date": "2025-02-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Learning the Bitter Lesson",
+     "url": "https://arxiv.org/pdf/2410.09649"
+    },
+    {
+     "title": "Unifying Grokking and Double Descent",
+     "url": "https://arxiv.org/pdf/2303.06173"
+    },
+    {
+     "title": "Generalization in Neural Networks",
+     "url": "https://arxiv.org/pdf/2209.01610"
+    },
+    {
+     "title": "Textbooks are all you Need",
+     "url": "https://arxiv.org/pdf/2306.11644"
+    },
+    {
+     "title": "A Conceptual Pipeline for Machine Learning",
+     "url": "https://arxiv.org/pdf/2207.07528"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Multimodal 1: Connections and alignment",
+   "date": "2025-03-04",
+   "lecturer": null,
+   "youtube": "kixc1mh55yY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec4 - multimodal.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Foundations and Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions",
+     "url": "https://arxiv.org/abs/2209.03430"
+    },
+    {
+     "title": "What Makes for Good Views for Contrastive Learning?",
+     "url": "https://arxiv.org/abs/2005.10243"
+    },
+    {
+     "title": "Characterization and classification of semantic image-text relations",
+     "url": "https://link.springer.com/article/10.1007/s13735-019-00187-6"
+    },
+    {
+     "title": "When and why vision-language models behave like bags-of-words, and what to do about it?",
+     "url": "https://arxiv.org/abs/2210.01936"
+    }
+   ],
+   "links": [],
+   "description": "Heterogeneity, connections, and interactions; Multimodal technical challenges; Alignment and transformers"
+  },
+  "l08": {
+   "num": 8,
+   "title": "Discussion 2: Modern AI architectures",
+   "date": "2025-03-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Scaling Laws for Generative Mixed-Modal Models",
+     "url": "https://arxiv.org/abs/2301.03728"
+    },
+    {
+     "title": "Not All Tokens Are What You Need for Pretraining",
+     "url": "https://arxiv.org/abs/2404.07965"
+    },
+    {
+     "title": "PaLI: A Jointly-Scaled Multilingual Language-Image Model",
+     "url": "https://arxiv.org/abs/2209.06794"
+    },
+    {
+     "title": "The Evolution of Multimodal Model Architectures",
+     "url": "https://arxiv.org/abs/2405.17927"
+    },
+    {
+     "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+     "url": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+     "title": "A ConvNet for the 2020s",
+     "url": "https://arxiv.org/abs/2201.03545"
+    },
+    {
+     "title": "Inductive Representation Learning on Large Graphs",
+     "url": "https://arxiv.org/abs/1706.02216"
+    },
+    {
+     "title": "Janossy Pooling: Learning Deep Permutation-Invariant Functions for Variable-Size Inputs",
+     "url": "https://arxiv.org/abs/1811.01900"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Multimodal 2: Interactions and fusion",
+   "date": "2025-03-11",
+   "lecturer": null,
+   "youtube": "Hsv1mOIZ1Ag",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec5 - fusion.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ten Myths of Multimodal Interaction",
+     "url": "https://dl.acm.org/doi/pdf/10.1145/319382.319398"
+    },
+    {
+     "title": "Multimodal interaction: A review",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0167865513002584"
+    },
+    {
+     "title": "Quantifying & Modeling Multimodal Interactions: An Information Decomposition Framework",
+     "url": "https://arxiv.org/abs/2302.12247"
+    },
+    {
+     "title": "Does my multimodal model learn cross-modal interactions? It’s harder to tell than you might think!",
+     "url": "https://aclanthology.org/2020.emnlp-main.62/"
+    }
+   ],
+   "links": [],
+   "description": "Cross-modal interactions; Multimodal fusion"
+  },
+  "l10": {
+   "num": 10,
+   "title": "Discussion 3: Multimodal alignment",
+   "date": "2025-03-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Platonic Representation Hypothesis",
+     "url": "https://arxiv.org/pdf/2405.07987"
+    },
+    {
+     "title": "What Makes for Good Views for Contrastive Learning?",
+     "url": "https://arxiv.org/abs/2005.10243"
+    },
+    {
+     "title": "Understanding the Emergence of Multimodal Representation Alignment",
+     "url": "https://arxiv.org/pdf/2502.16282"
+    },
+    {
+     "title": "Does equivariance matter at scale?",
+     "url": "https://arxiv.org/abs/2410.23179"
+    },
+    {
+     "title": "Learning Transferable Visual Models From Natural Language Supervision?",
+     "url": "https://arxiv.org/pdf/2103.00020"
+    },
+    {
+     "title": "Emerging Properties in Self-Supervised Vision Transformers",
+     "url": "https://arxiv.org/pdf/2104.14294"
+    },
+    {
+     "title": "Foundations & trends in multimodal machine learning - Principles, challenges, and open questions",
+     "url": "https://arxiv.org/abs/2209.03430"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Multimodal 3: Cross-modal transfer",
+   "date": "2025-03-18",
+   "lecturer": null,
+   "youtube": "k4kywHmr3AA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec6 - crossmodal.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day",
+     "url": "https://arxiv.org/abs/2303.00915v3"
+    },
+    {
+     "title": "DreamLLM: Synergistic Multimodal Comprehension and Creation",
+     "url": "https://arxiv.org/abs/2309.11499"
+    },
+    {
+     "title": "PaLM-E: An Embodied Multimodal Language Model",
+     "url": "https://arxiv.org/abs/2303.03378"
+    }
+   ],
+   "links": [],
+   "description": "Cross-modal learning via fusion; Cross-modal learning via alignment; Cross-modal learning via translation"
+  },
+  "l12": {
+   "num": 12,
+   "title": "Discussion 4: Multimodal interactions",
+   "date": "2025-03-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Multimodal interaction: A review",
+     "url": "https://www.sciencedirect.com/science/article/pii/S0167865513002584"
+    },
+    {
+     "title": "Quantifying & Modeling Multimodal Interactions: An Information Decomposition Framework",
+     "url": "https://arxiv.org/abs/2302.12247"
+    },
+    {
+     "title": "Does my multimodal model learn cross-modal interactions? It’s harder to tell than you might think!",
+     "url": "https://aclanthology.org/2020.emnlp-main.62/"
+    },
+    {
+     "title": "Kosmos-2: Grounding Multimodal Large Language Models to the World",
+     "url": "https://arxiv.org/abs/2306.14824"
+    },
+    {
+     "title": "Chameleon: Mixed-modal early-fusion foundation models",
+     "url": "https://arxiv.org/abs/2405.09818"
+    },
+    {
+     "title": "MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training",
+     "url": "https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18"
+    },
+    {
+     "title": "MoMa: Efficient Early-Fusion Pre-training with Mixture of Modality-Aware Experts",
+     "url": "https://arxiv.org/pdf/2407.21770"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Large models 1: Large foundation models",
+   "date": "2025-04-01",
+   "lecturer": null,
+   "youtube": "ZFLRDEUSX68",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec7 - large models.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training Compute-Optimal Large Language Models",
+     "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+     "title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
+     "url": "https://arxiv.org/abs/2204.07705"
+    },
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "A Visual Guide to Mixture of Experts (MoE)",
+     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts"
+    },
+    {
+     "title": "A Visual Guide to Quantization",
+     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization"
+    },
+    {
+     "title": "Improved Baselines with Visual Instruction Tuning",
+     "url": "https://arxiv.org/abs/2310.03744"
+    }
+   ],
+   "links": [],
+   "description": "Pre-training data; Self-supervised learning; Fine-tuning, instructing, alignment"
+  },
+  "l14": {
+   "num": 14,
+   "title": "Large models 2: Large multimodal models",
+   "date": "2025-04-15",
+   "lecturer": null,
+   "youtube": "p_GGsKgGxSo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec8 - large multimodal models.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Quantifying & Modeling Multimodal Interactions: An Information Decomposition Framework",
+     "url": "https://arxiv.org/abs/2302.12247"
+    },
+    {
+     "title": "Multimodal Transformer for Unaligned Multimodal Language Sequences",
+     "url": "https://arxiv.org/abs/1906.00295"
+    },
+    {
+     "title": "Masked Autoencoders Are Scalable Vision Learners",
+     "url": "https://arxiv.org/abs/2111.06377"
+    },
+    {
+     "title": "Scaling Laws for Native Multimodal Models Scaling Laws for Native Multimodal Models",
+     "url": "https://arxiv.org/abs/2504.07951"
+    },
+    {
+     "title": "Transfer between Modalities with MetaQueries",
+     "url": "https://arxiv.org/abs/2504.06256"
+    }
+   ],
+   "links": [],
+   "description": "Multimodal pre-training; Adapting large language models to multimodal; Multimodal LLMs with generation"
+  },
+  "l15": {
+   "num": 15,
+   "title": "Discussion 5: Large language models",
+   "date": "2025-04-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "Gated Linear Attention Transformers with Hardware-Efficient Training",
+     "url": "https://arxiv.org/abs/2312.06635"
+    },
+    {
+     "title": "Unintended Impacts of LLM Alignment on Global Representation",
+     "url": "https://arxiv.org/abs/2402.15018"
+    },
+    {
+     "title": "A Visual Guide to Quantization",
+     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization"
+    },
+    {
+     "title": "Scaling Instruction-Finetuned Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Large models 3: Modern generative models",
+   "date": "2025-04-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec9 - generative AI.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Scalable Diffusion Models with Transformers",
+     "url": "https://arxiv.org/abs/2212.09748"
+    },
+    {
+     "title": "Flow Matching in Latent Space",
+     "url": "https://arxiv.org/abs/2307.08698"
+    },
+    {
+     "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+     "url": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+     "title": "Movie Gen: A Cast of Media Foundation Models",
+     "url": "https://arxiv.org/abs/2410.13720"
+    }
+   ],
+   "links": [],
+   "description": "Diffusion models; Controllable generation; Flow Matching"
+  },
+  "l17": {
+   "num": 17,
+   "title": "Discussion 6: Large multimodal models",
+   "date": "2025-04-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "LLaMA-Adapter: Efficient Fine-tuning of Language Models with Zero-init Attention",
+     "url": "https://arxiv.org/pdf/2303.16199"
+    },
+    {
+     "title": "Cobra: Extending Mamba to Multi-Modal Large Language Model for Efficient Inference",
+     "url": "https://arxiv.org/pdf/2403.14520"
+    },
+    {
+     "title": "ModaVerse: Efficiently Transforming Modalities with LLMs",
+     "url": "https://arxiv.org/abs/2401.06395"
+    },
+    {
+     "title": "Spider: Any-to-Many Multimodal LLM",
+     "url": "https://arxiv.org/pdf/2411.09439"
+    },
+    {
+     "title": "SPHINX-X: Scaling Data and Parameters for a Family of Multi-modal Large Language Models",
+     "url": "https://arxiv.org/pdf/2402.05935"
+    },
+    {
+     "title": "How Far Are We to GPT-4V? Closing the Gap to Commercial Multimodal Models with Open-Source Suites",
+     "url": "https://arxiv.org/pdf/2404.16821"
+    },
+    {
+     "title": "NExT-GPT: Any-to-Any Multimodal LLM",
+     "url": "https://arxiv.org/pdf/2309.05519"
+    },
+    {
+     "title": "Learning to rebalance multi-modal optimization by adaptively masking subnetworks",
+     "url": "https://arxiv.org/pdf/2404.08347"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Discussion 7: Generative AI",
+   "date": "2025-05-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Large Language Diffusion Models",
+     "url": "https://arxiv.org/pdf/2502.09992"
+    },
+    {
+     "title": "Compositional Generative Modeling: A Single Model is Not All You Need",
+     "url": "https://arxiv.org/pdf/2402.01103"
+    },
+    {
+     "title": "Flow Matching for Generative Modeling",
+     "url": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+     "title": "Flow Matching Guide and Code",
+     "url": "https://arxiv.org/abs/2412.06264"
+    },
+    {
+     "title": "FlowMotion: Target-Predictive Conditional Flow Matching for Jitter-Reduced Text-to-Motion Generation",
+     "url": "https://arxiv.org/abs/2504.01338"
+    },
+    {
+     "title": "MusFlow: Multimodal Music Generation via Conditional Flow Matching",
+     "url": "https://arxiv.org/abs/2504.13535"
+    },
+    {
+     "title": "Unraveling the Connections Between Flow Matching and Diffusion Probabilistic Models",
+     "url": "https://arxiv.org/abs/2311.07625"
+    },
+    {
+     "title": "Exploring Diffusion and Flow Matching Under Generator Matching",
+     "url": "https://arxiv.org/abs/2412.11024"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Interaction 1: Interactive agents and reasoning",
+   "date": "2025-05-06",
+   "lecturer": null,
+   "youtube": "3SOjOG2oL1w",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec10 - interaction.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep reinforcement learning from human preferences",
+     "url": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+     "title": "Deepseek-r1: Incentivizing reasoning capability in LLMs via reinforcement learning",
+     "url": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+     "title": "Faulty reward functions in the wild",
+     "url": "https://openai.com/index/faulty-reward-functions/"
+    },
+    {
+     "title": "Direct preference optimization: Your language model is secretly a reward model",
+     "url": "https://arxiv.org/abs/2305.18290"
+    }
+   ],
+   "links": [],
+   "description": "Reinforcement learning; Multi-step reasoning"
+  },
+  "l20": {
+   "num": 20,
+   "title": "Interaction 2: Human AI interaction",
+   "date": "2025-05-13",
+   "lecturer": null,
+   "youtube": "NrmLjmXU66M",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-mi.github.io/how2ai-course/spring2025/schedule/lec11 - human.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Interactive Sketchpad: A Multimodal Tutoring System for Collaborative, Visual Problem-Solving",
+     "url": "https://arxiv.org/abs/2503.16434"
+    },
+    {
+     "title": "VideoWebArena: Evaluating Multimodal Agents on Video Understanding Web Tasks",
+     "url": "https://arxiv.org/abs/2410.19100"
+    },
+    {
+     "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+     "url": "https://arxiv.org/abs/2406.09246"
+    },
+    {
+     "title": "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs",
+     "url": "https://arxiv.org/abs/2402.11753"
+    },
+    {
+     "title": "Guidelines for Human-AI Interaction",
+     "url": "https://dl.acm.org/doi/abs/10.1145/3290605.3300233"
+    },
+    {
+     "title": "MIT-MI",
+     "url": "https://github.com/MIT-MI"
+    }
+   ],
+   "links": [],
+   "description": "Interaction mediums; Human in the loop learning; Safety and reliability; ## How to AI an AI for (Almost) Anything; MIT Multisensory Intelligence Group; © Copyright 2026 MIT; Powered by [Jekyll](http://jekyllrb.com/) with [al-folio](https://github.com/alshedivat/al-folio) theme."
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 20,
+  "videos": 12,
+  "olderVideos": 0,
+  "slides": 13,
+  "assignments": 0
+ }
+}

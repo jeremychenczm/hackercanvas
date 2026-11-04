@@ -1,0 +1,120 @@
+{
+ "course": "princeton-cos126",
+ "labels": [
+  {
+   "id": "33192190",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30338570",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Princeton alum",
+   "quote": "A lot of people took COS 126 (the introductory class"
+  },
+  {
+   "id": "29197060",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13252329",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12579661",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10279048",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9384248",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7776953",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6621901",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6111539",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4026632",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "nice intro course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Robert Sedgewick has a nice \"Introduction to programming\" course"
+  }
+ ],
+ "notes": "Mostly links to COS 126 lecture/booksite pages to explain topics (mention). Sedgewick introcs course/book treated as the COS 126 material."
+}

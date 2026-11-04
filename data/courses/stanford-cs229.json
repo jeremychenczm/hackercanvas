@@ -1,0 +1,987 @@
+{
+ "id": "stanford-cs229",
+ "code": "CS229",
+ "name": "Machine Learning",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Machine Learning",
+ "firstOffered": "Fall 1999",
+ "firstOfferedYear": 1999,
+ "firstOfferedMonth": 9,
+ "language": "Python",
+ "prerequisites": "Basic programming (Python/NumPy), probability, multivariable calculus and linear algebra",
+ "formerly": null,
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Stanford's broad introduction to machine learning and statistical pattern recognition: supervised learning, neural networks, kernels, unsupervised learning, learning theory and reinforcement learning. The newest offerings only publish login-gated materials, so this page uses the public Fall 2021 schedule, notes and slides.",
+ "hnAliases": [
+  "CS229",
+  "CS 229",
+  "Stanford CS229"
+ ],
+ "hnMatch": "\\bcs ?229\\b",
+ "color": "#6C3483",
+ "term": "Spring 2026",
+ "termStart": null,
+ "instructors": [
+  "Tengyu Ma",
+  "Chris Ré"
+ ],
+ "officialUrl": "https://cs229.stanford.edu/index.html-spr26",
+ "sourceUrl": "https://www.youtube.com/playlist?list=PLaqpC4kq8Gpw",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLaqpC4kq8Gpw",
+  "note": "Spring 2026 lectures come from Stanford Online's YouTube playlist; the course site does not link them. Spring 2026 slides and notes need a Stanford login, so the public Fall 2021 notes are kept in their own module."
+ },
+ "fetched": "2026-11-03",
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 20–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Fall 2021 public notes and problem sets",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Problem Set 0 (Fall 2021)",
+     "url": "https://cs229.stanford.edu/syllabus-fall2021.html"
+    },
+    {
+     "type": "lecture",
+     "id": "f01"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1 (Fall 2021)",
+     "url": "https://cs229.stanford.edu/syllabus-fall2021.html"
+    },
+    {
+     "type": "lecture",
+     "id": "f02"
+    },
+    {
+     "type": "lecture",
+     "id": "f03"
+    },
+    {
+     "type": "lecture",
+     "id": "f04"
+    },
+    {
+     "type": "lecture",
+     "id": "f05"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2 (Fall 2021)",
+     "url": "https://cs229.stanford.edu/syllabus-fall2021.html"
+    },
+    {
+     "type": "lecture",
+     "id": "f06"
+    },
+    {
+     "type": "lecture",
+     "id": "f07"
+    },
+    {
+     "type": "lecture",
+     "id": "f08"
+    },
+    {
+     "type": "lecture",
+     "id": "f09"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3 (Fall 2021)",
+     "url": "https://cs229.stanford.edu/syllabus-fall2021.html"
+    },
+    {
+     "type": "lecture",
+     "id": "f10"
+    },
+    {
+     "type": "lecture",
+     "id": "f11"
+    },
+    {
+     "type": "lecture",
+     "id": "f12"
+    },
+    {
+     "type": "lecture",
+     "id": "f13"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4 (Fall 2021)",
+     "url": "https://cs229.stanford.edu/syllabus-fall2021.html"
+    },
+    {
+     "type": "lecture",
+     "id": "f14"
+    },
+    {
+     "type": "lecture",
+     "id": "f15"
+    },
+    {
+     "type": "lecture",
+     "id": "f16"
+    },
+    {
+     "type": "lecture",
+     "id": "f17"
+    },
+    {
+     "type": "lecture",
+     "id": "f18"
+    },
+    {
+     "type": "lecture",
+     "id": "f19"
+    },
+    {
+     "type": "lecture",
+     "id": "f20"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "DATnpGoGhM8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Supervised Learning Setup",
+   "date": null,
+   "lecturer": null,
+   "youtube": "cmNIMjPYdgM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Weighted Least Squares",
+   "date": null,
+   "lecturer": null,
+   "youtube": "uJF_gL3jhxI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Exponential Family, GLMs Classification",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8gVi4Rk21Eg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Gaussian Discriminant Analysis",
+   "date": null,
+   "lecturer": null,
+   "youtube": "zRdE8A4UZes",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Dataset Split, ML Advice",
+   "date": null,
+   "lecturer": null,
+   "youtube": "llnEgyyuYkQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Neural Networks 1 (Architecture)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "fRM41w9jzQo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Neural Networks 2 (Backprop)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ne2ngVAoMG8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "K-Means and GMM (non-EM)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "bSmIGBCoffA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "GMM (EM), PCA",
+   "date": null,
+   "lecturer": null,
+   "youtube": "sUS-eTa0l6s",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Diffusion Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": "dqUMCzWjZSI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Representation Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "_kREM2UAiJ8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "LLMs, Next-Word Prediction Loss",
+   "date": null,
+   "lecturer": null,
+   "youtube": "lNTajqxxOn4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Transformers, In-Context Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "pwQ0l4hFCVI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Basic Concept in RL, Policy Gradient",
+   "date": null,
+   "lecturer": null,
+   "youtube": "hHC-SF3utxg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Lecture 18 (topic not listed)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "xveNBYVTrqw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "The YouTube title repeats Lecture 10's topic (GMM (EM), PCA); the real topic is not listed publicly."
+  },
+  "l20": {
+   "num": 20,
+   "title": "Lecture 20 (topic not listed)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "J7CossjMvEg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "The YouTube title repeats Lecture 10's topic (GMM (EM), PCA); the real topic is not listed publicly."
+  },
+  "f01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2021-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f02": {
+   "num": 2,
+   "title": "Supervised learning setup. LMS.",
+   "date": "2021-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes1.pdf",
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f03": {
+   "num": 3,
+   "title": "Weighted Least Squares. Logistic regression. Newton's Method.",
+   "date": "2021-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes1.pdf",
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f04": {
+   "num": 4,
+   "title": "Dataset split; Exponential family. Generalized Linear Models.",
+   "date": "2021-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes1.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture4-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f05": {
+   "num": 5,
+   "title": "Gaussian discriminant analysis. Naive Bayes.",
+   "date": "2021-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes2.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture5-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f06": {
+   "num": 6,
+   "title": "Naive Bayes, Laplace Smoothing.",
+   "date": "2021-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes2.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture6-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f07": {
+   "num": 7,
+   "title": "Kernels. SVM.",
+   "date": "2021-10-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes3.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture7-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f08": {
+   "num": 8,
+   "title": "Neural Networks 1.",
+   "date": "2021-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/deep_learning_notes.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture8-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f09": {
+   "num": 9,
+   "title": "Neural Networks 2. Backpropagation.",
+   "date": "2021-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/deep_learning_notes.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture9-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f10": {
+   "num": 10,
+   "title": "Bias - Variance. Regularization. Feature / Model selection.",
+   "date": "2021-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://cs229.stanford.edu/notes2021fall/lecture10-bias-variance.pdf",
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes5.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides: lasso regression",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture10-lasso-regression.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Lecture slides: ridge regression",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture10-ridge-regression.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Some Calculations from Bias Variance (Addendum)",
+     "url": "http://cs229.stanford.edu/notes2021fall/addendum_bias_variance.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Bias-Variance and Error Analysis (Addendum)",
+     "url": "http://cs229.stanford.edu/notes2021fall/error-analysis.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f11": {
+   "num": 11,
+   "title": "Decision Trees. Boosting",
+   "date": "2021-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://cs229.stanford.edu/notes2021fall/lecture11-decision-trees.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Overfitting decision trees slides",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture11-decision-tree-overfitting.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Boosting slides (listed as \"The EM Algorithm slides\")",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture11-boosting.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f12": {
+   "num": 12,
+   "title": "K-Means. GMM (non EM). Expectation Maximization. Factor Analysis.",
+   "date": "2021-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://cs229.stanford.edu/notes2021fall/lecture12-kmeans.pdf",
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes7a.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Mixture of Gaussians",
+     "url": "http://cs229.stanford.edu/notes2021fall/cs229-notes7b.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "The EM Algorithm",
+     "url": "http://cs229.stanford.edu/notes2021fall/cs229-notes8.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Factor Analysis",
+     "url": "http://cs229.stanford.edu/notes2021fall/cs229-notes9.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f13": {
+   "num": 13,
+   "title": "EM. GMM.",
+   "date": "2021-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://cs229.stanford.edu/notes2021fall/lecture13-em.pdf",
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes8.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "GMM Slides",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture13-gmms.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Principal Components Analysis",
+     "url": "http://cs229.stanford.edu/notes2021fall/cs229-notes10.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Independent Component Analysis",
+     "url": "http://cs229.stanford.edu/notes2021fall/cs229-notes11.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f14": {
+   "num": 14,
+   "title": "PCA. Types of learning.",
+   "date": "2021-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://cs229.stanford.edu/notes2021fall/lecture14-pca.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "PCA slides (annotated)",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture14-pca-annotated.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Types of learning slides",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture14-types-of-learning.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Types of learning slides (annotated)",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture14-types-of-learning-annotated.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f15": {
+   "num": 15,
+   "title": "ML Advice",
+   "date": "2021-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f16": {
+   "num": 16,
+   "title": "Unsupervised learning. Reinforcement learning.",
+   "date": "2021-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f17": {
+   "num": 17,
+   "title": "Basic concepts in RL, value iteration, policy iteration.",
+   "date": "2021-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes12.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes",
+     "url": "http://cs229.stanford.edu/notes2021fall/lecture17-live-notes.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f18": {
+   "num": 18,
+   "title": "Model-based RL, value function approximator.",
+   "date": "2021-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "http://cs229.stanford.edu/notes2021fall/cs229-notes12.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Live Lecture Notes (Spring 2021)",
+     "url": "http://cs229.stanford.edu/notes2021spring/notes2021spring/lecture18_live.pdf",
+     "kind": "notes"
+    }
+   ],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f19": {
+   "num": 19,
+   "title": "Fairness, algorithmic bias, explainability, privacy",
+   "date": "2021-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  },
+  "f20": {
+   "num": 20,
+   "title": "Fairness, algorithmic bias, explainability, privacy",
+   "date": "2021-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [],
+   "materialsTerm": "Fall 2021"
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0 (Fall 2021)",
+   "url": "https://cs229.stanford.edu/syllabus-fall2021.html",
+   "assigned": "2021-09-21",
+   "due": null
+  },
+  {
+   "title": "Problem Set 1 (Fall 2021)",
+   "url": "https://cs229.stanford.edu/syllabus-fall2021.html",
+   "assigned": "2021-09-23",
+   "due": "2021-10-07"
+  },
+  {
+   "title": "Problem Set 2 (Fall 2021)",
+   "url": "https://cs229.stanford.edu/syllabus-fall2021.html",
+   "assigned": "2021-10-07",
+   "due": "2021-10-21"
+  },
+  {
+   "title": "Problem Set 3 (Fall 2021)",
+   "url": "https://cs229.stanford.edu/syllabus-fall2021.html",
+   "assigned": "2021-10-21",
+   "due": "2021-11-04"
+  },
+  {
+   "title": "Problem Set 4 (Fall 2021)",
+   "url": "https://cs229.stanford.edu/syllabus-fall2021.html",
+   "assigned": "2021-11-04",
+   "due": "2021-11-20"
+  }
+ ],
+ "stats": {
+  "lectures": 37,
+  "videos": 17,
+  "olderVideos": 0,
+  "slides": 5,
+  "assignments": 5
+ }
+}

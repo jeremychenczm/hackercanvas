@@ -1,0 +1,204 @@
+{
+ "id": "mit-6s184",
+ "code": "6.S184",
+ "name": "Flow Matching and Diffusion Models",
+ "school": "MIT",
+ "schoolShort": "MIT",
+ "topic": "Deep Learning",
+ "term": "Winter 2026",
+ "termStart": "2026-01-20",
+ "firstOffered": "Winter 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Peter Holderrieth",
+  "Ezra Erives",
+  "Ron Shprints"
+ ],
+ "language": "Python",
+ "prerequisites": "Linear algebra, multivariate calculus, basic probability; Python and some PyTorch",
+ "formerly": null,
+ "officialUrl": "https://diffusion.csail.mit.edu/2026/",
+ "sourceUrl": "https://diffusion.csail.mit.edu/2026/",
+ "license": "CC BY-NC-SA. Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A short IAP course on flow matching and diffusion models, the methods behind modern image and video generators. Lectures build the stochastic-calculus toolbox, and three labs lead students to build a latent diffusion model from scratch.",
+ "hnAliases": [
+  "6.S184",
+  "MIT diffusion course",
+  "flow matching course",
+  "MIT flow matching and diffusion"
+ ],
+ "hnMatch": "6\\.?s184|mit.{0,20}(flow matching|diffusion) (course|class|lecture)",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "All lectures are on YouTube."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: Working with ODEs and SDEs",
+     "url": "https://drive.google.com/file/d/1hddGSpAn1rfTQI2zacx2ueOrpAq_Boqd/view?usp=sharing"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Flow Matching and Score Matching",
+     "url": "https://drive.google.com/file/d/1L2ntkxl04jiiz-t40sKscXhEC_XD5FQp/view?usp=sharing"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Diffusion Transformer and VAEs",
+     "url": "https://colab.research.google.com/drive/1wKeiJBN4HS-7dsHQk_zd22Zfoc3ieJn9?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Flow and Diffusion Models",
+   "date": "2026-01-20",
+   "lecturer": "Peter Holderrieth",
+   "youtube": "9eJQQVrUUoI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://diffusion.csail.mit.edu/2026/docs/20260120_Lecture_01.pdf",
+   "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": "Introduction to generative models; ordinary and stochastic differential equations; sampling from flow and diffusion models."
+  },
+  "l02": {
+   "num": 2,
+   "title": "Flow Matching",
+   "date": "2026-01-22",
+   "lecturer": "Peter Holderrieth",
+   "youtube": "PNkMKWW8Khw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://diffusion.csail.mit.edu/2026/docs/20260122_Lecture_02.pdf",
+   "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": "Conditional and marginal probability paths and vector fields; the flow matching training objective."
+  },
+  "l03": {
+   "num": 3,
+   "title": "Score Functions and Score Matching",
+   "date": "2026-01-23",
+   "lecturer": "Peter Holderrieth",
+   "youtube": "ngC3QnYSVNM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://diffusion.csail.mit.edu/2026/docs/20260123_Lecture_03.pdf",
+   "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": "Score functions, denoising score matching and SDE sampling."
+  },
+  "l04": {
+   "num": 4,
+   "title": "Classifier-free Guidance",
+   "date": "2026-01-23",
+   "lecturer": "Peter Holderrieth",
+   "youtube": "8oWZ1bHwyRI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://diffusion.csail.mit.edu/2026/docs/20260123_Lecture_03.pdf",
+   "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": "Guided generation, classifier guidance and classifier-free guidance."
+  },
+  "l05": {
+   "num": 5,
+   "title": "Latent Spaces and Neural Network Architectures",
+   "date": "2026-01-28",
+   "lecturer": "Peter Holderrieth",
+   "youtube": "g0MB1CCBmsI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://diffusion.csail.mit.edu/2026/docs/20260128_Lecture_04_edited.pdf",
+   "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": "Variational autoencoders and latent spaces; Diffusion Transformer and U-Nets; large-scale case studies."
+  },
+  "l06": {
+   "num": 6,
+   "title": "Discrete Diffusion Models",
+   "date": "2026-01-30",
+   "lecturer": "Peter Holderrieth",
+   "youtube": "d0kmyEJN2hI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://diffusion.csail.mit.edu/2026/docs/20260130_Lecture_05.pdf",
+   "notes": "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": "Continuous-time Markov chains: sampling from and training CTMC models."
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1: Working with ODEs and SDEs",
+   "url": "https://drive.google.com/file/d/1hddGSpAn1rfTQI2zacx2ueOrpAq_Boqd/view?usp=sharing",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 2: Flow Matching and Score Matching",
+   "url": "https://drive.google.com/file/d/1L2ntkxl04jiiz-t40sKscXhEC_XD5FQp/view?usp=sharing",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Lab 3: Diffusion Transformer and VAEs",
+   "url": "https://colab.research.google.com/drive/1wKeiJBN4HS-7dsHQk_zd22Zfoc3ieJn9?usp=sharing",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7D3C98",
+ "stats": {
+  "lectures": 6,
+  "videos": 6,
+  "olderVideos": 0,
+  "slides": 6,
+  "assignments": 3
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "course": "stanford-cme295",
+ "generated": "2026-11-03",
+ "scanned": 1,
+ "score": 0.6667,
+ "grade": null,
+ "counts": {
+  "people": 1,
+  "recommend": 1,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 1,
+  "mention": 0,
+  "other": 0
+ },
+ "liked": [
+  {
+   "phrase": "good RL lectures",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "48363342",
+   "author": "sonabinu",
+   "date": "2026-06-01",
+   "story": "CS336: Language Modeling from Scratch",
+   "url": "https://news.ycombinator.com/item?id=48363342",
+   "text": "I’m watching the Frontier Systems videos - https://cs153.stanford.edu/\n\nThe one issue I had with the CS336 course was the delivery of the RL components. I liked Lectures 5 & 6 from CME 295 better\n\nhttps://cme295.stanford.edu/syllabus/\n\nI’ve heard good things about the diffusion models class as well - CME 296. Seems like a good next step.\n\nhttps://cme296.stanford.edu/syllabus/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good RL lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked Lectures 5 & 6 from CME 295 better"
+  }
+ ]
+}

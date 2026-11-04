@@ -1,0 +1,172 @@
+{
+ "course": "berkeley-cs189",
+ "generated": "2026-11-03",
+ "scanned": 10,
+ "score": 0.875,
+ "grade": "B+",
+ "counts": {
+  "people": 6,
+  "recommend": 6,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 6,
+  "mention": 1,
+  "other": 3
+ },
+ "liked": [
+  {
+   "phrase": "good lecture notes",
+   "count": 2
+  },
+  {
+   "phrase": "good ML survey",
+   "count": 1
+  },
+  {
+   "phrase": "useful for data science",
+   "count": 1
+  },
+  {
+   "phrase": "clear presentation",
+   "count": 1
+  },
+  {
+   "phrase": "good notes",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "needs strong probability",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2017": 4,
+  "2018": 1,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "42842640",
+   "author": "grepLeigh",
+   "date": "2025-01-27",
+   "story": "Ask HN: How to learn AI from first principles?",
+   "url": "https://news.ycombinator.com/item?id=42842640",
+   "text": "As a learning exercise, I enjoyed Neural Networks From Scratch: https://nnfs.io/\n\nThere's also a world of statistics and machine learning outside of deep learning. I think the best way to get started on that end is an undergrad survey course like CS189: https://people.eecs.berkeley.edu/~jrs/189/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good ML survey"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think the best way to get started on that end is an undergrad survey course like CS189"
+  },
+  {
+   "id": "37340071",
+   "author": "aripickar",
+   "date": "2023-08-31",
+   "story": "Tell HN: UC Berkeley's CS61A/B/C are the best courses to learn CS and coding",
+   "url": "https://news.ycombinator.com/item?id=37340071",
+   "text": "I don’t think they were the same difficulty at all as some of the upper divs. Classes like CS 170 (Efficient Algorithms), Cs 189 (ML) and CS 182 (Deep Neural Networks) were all significantly more difficult than any 61 series class.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16783666",
+   "author": "gnulinux",
+   "date": "2018-04-07",
+   "story": "Berkeley offers its data science course online for free",
+   "url": "https://news.ycombinator.com/item?id=16783666",
+   "text": "Meh, I disagree. CS 188 is not a very useful course. You can learn 188 material very quickly (i.e. reading Wikipedia for a couple hours) if you do well in CS170 and CS 189.\n\nI think for data science: Stats 134, CS 189, EE 127, EE 126 are most useful (in this order). Of course, in order to do well in CS 189 you need to have a good background in probability which can either be CS 70/Math 55 (if very well understood), or Stats 134, or EE 126.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "useful for data science"
+   ],
+   "caveats": [
+    "needs strong probability"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I think for data science: Stats 134, CS 189, EE 127, EE 126 are most useful (in this order)."
+  },
+  {
+   "id": "14237241",
+   "author": "troelsSteegin",
+   "date": "2017-05-01",
+   "story": "Berkeley CS189 Machine Learning: Complete Lecture Notes [pdf]",
+   "url": "https://news.ycombinator.com/item?id=14237241",
+   "text": "+1, these are a really nice overview. I think CS189 would fit nicely as an advanced class in the UCB Data Science curriculum, http://data.berkeley.edu/courses.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "these are a really nice overview. I think CS189 would fit nicely as an advanced class"
+  },
+  {
+   "id": "14234662",
+   "author": "rosstex",
+   "date": "2017-05-01",
+   "story": "Berkeley CS189 Machine Learning: Complete Lecture Notes [pdf]",
+   "url": "https://news.ycombinator.com/item?id=14234662",
+   "text": "I've been taking CS189 this semester, and I think our lecture notes are an excellent resource on ML techniques that you all would appreciate.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "taking CS189 that semester",
+   "quote": "I think our lecture notes are an excellent resource on ML techniques"
+  },
+  {
+   "id": "13869482",
+   "author": "myth_buster",
+   "date": "2017-03-14",
+   "story": "Ask HN: Which Berkeley Courses Should I Archive?",
+   "url": "https://news.ycombinator.com/item?id=13869482",
+   "text": "CS189 - I've been going through this course and I like the presentation and content. Specially, all the plots that are brought in to explain and also the notes.\n\nhttps://www.youtube.com/playlist?list=PLP941GogrXs32AiRNeQKT...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear presentation",
+    "good notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I like the presentation and content. Specially, all the plots that are brought in to explain and also the notes."
+  },
+  {
+   "id": "13869091",
+   "author": "nsrose7224",
+   "date": "2017-03-14",
+   "story": "Ask HN: Which Berkeley Courses Should I Archive?",
+   "url": "https://news.ycombinator.com/item?id=13869091",
+   "text": "I'm not sure which of the following are actually available on Youtube, but here are the courses I enjoyed the most and I think are the most valuable as a CS major:\n\n- CS161 Security (Wagner preferably)\n\n- CS189 Machine Learning (Shewchuk)\n\n- CS170 Efficient Algorithms and Intractable Problems\n\nNot a comprehensive list, just my favorites.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley CS major",
+   "quote": "CS189 Machine Learning (Shewchuk)"
+  }
+ ]
+}

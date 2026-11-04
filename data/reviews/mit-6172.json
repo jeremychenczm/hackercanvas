@@ -1,0 +1,214 @@
+{
+ "course": "mit-6172",
+ "generated": "2026-11-03",
+ "scanned": 20,
+ "score": 0.8333,
+ "grade": "B-",
+ "counts": {
+  "people": 4,
+  "recommend": 4,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 4,
+  "mention": 6,
+  "other": 10
+ },
+ "liked": [
+  {
+   "phrase": "Solid performance foundation",
+   "count": 1
+  },
+  {
+   "phrase": "Great course",
+   "count": 1
+  },
+  {
+   "phrase": "Videos available",
+   "count": 1
+  },
+  {
+   "phrase": "Worth working through",
+   "count": 1
+  },
+  {
+   "phrase": "Excellent",
+   "count": 1
+  },
+  {
+   "phrase": "Fast code with C and Cilk",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2011": 1,
+  "2015": 1,
+  "2016": 1,
+  "2023": 1
+ },
+ "reviews": [
+  {
+   "id": "39580390",
+   "author": "charlysl",
+   "date": "2024-03-03",
+   "story": "Ask HN: How can I learn about performance optimization?",
+   "url": "https://news.ycombinator.com/item?id=39580390",
+   "text": "MIT's open course 6.172 Performance Engineering of Software Systems:\n\nhttps://ocw.mit.edu/courses/6-172-performance-engineering-of...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39447022",
+   "author": "diimdeep",
+   "date": "2024-02-20",
+   "story": "Let's Build the GPT Tokenizer [video]",
+   "url": "https://news.ycombinator.com/item?id=39447022",
+   "text": "Build an 8-bit computer from scratch https://eater.net/8bit/ https://www.youtube.com/playlist?list=PLowKtXNTBypGqImE405J2...\n\nAndreas Kling. OS hacking: Making the system boot with 256MB RAM https://www.youtube.com/watch?v=rapB5s0W5uk\n\nMIT 6.006 Introduction to Algorithms, Spring 2020 https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3T...\n\nMIT 6.824: Distributed Systems https://www.youtube.com/@6.824\n\nMIT 6.172 Performance Engineering of Software Systems, Fall 2018 https://www.youtube.com/playlist?list=PLUl4u3cNGP63VIBQVWguX...\n\nCalTech cs124 Operating Systems https://duckduckgo.com/?t=ffab&q=caltech+cs124&ia=web\n\ntry searching here at HN for recommendations https://hn.algolia.com",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37894343",
+   "author": "hintymad",
+   "date": "2023-10-15",
+   "story": "Why a Computer Science Degree Isn't Enough",
+   "url": "https://news.ycombinator.com/item?id=37894343",
+   "text": "Sometimes I find such articles not convincing. Of course good universities prepare students for building complex systems. CMU's 15-721 is a fabulous course to show students how to build a database end-to-end. MIT's 6.172 gave students a solid foundation to understand performance engineering - a key skill in building large systems. Then there's compiler courses, OS courses, networking courses, machine learning courses yada yada yada. They are all interesting. They are all essential. They all carry students for years after they graduate. And besides, they also teach theories and maths that are essential for students to pick up new in-depth knowledge of building systems.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Solid performance foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT's 6.172 gave students a solid foundation to understand performance engineering - a key skill in building large systems."
+  },
+  {
+   "id": "32086402",
+   "author": "low_tech_punk",
+   "date": "2022-07-13",
+   "story": "Ask HN: Has anyone here worked on the Windows kernel?",
+   "url": "https://news.ycombinator.com/item?id=32086402",
+   "text": "MIT 6.033 Computer System Engineering, Spring 2005\nhttps://www.youtube.com/playlist?list=PL6535748F59DCA484\n\nMIT 6.172 Performance Engineering of Software Systems, Fall 2018\nhttps://www.youtube.com/playlist?list=PLUl4u3cNGP63VIBQVWguX...\n\nI feel what is underpinning this thread is a job dissatisfaction issues from the ratio between \"using other people's software\" vs. \"writing software for others\". The former is inevitably frustrating as I'd become a consumer of software, rather than a creator. Kernel programming, and low-level system engineering in general is more aligned with the latter where you have more creative freedom and less constraints from other people's abstractions. It's like driving an automatic vs. manual car. The latter is just more fun, despite its inefficiency.\n\nEnjoy the courses!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24783662",
+   "author": "charlysl",
+   "date": "2020-10-15",
+   "story": "Show HN: Low-Level Academy, an explorable systems programming course",
+   "url": "https://news.ycombinator.com/item?id=24783662",
+   "text": "I am a bit late to the party, but as it happens some top universities have made some of their systems programming courses publicly available, and if you want to get into systems programming, these free options are much deeper, comprehensive, and come with extensive coding assignments that include tests and have been crafted by talented TAs over many years, to help keep you on the straight and narrow:\n\n[1] Operating Systems Engineering:\nMIT 6.828 (in C and a bit of x86 assembly, 2011 has videos for all lectures, bad image but outstanding content)\n\n[2] Distributed Systems Engineering: MIT 6.824 (2020, in golang)\n\n[3, 4, 5] Database Engineering: MIT 6.830 from OCW (2010, Java), complement with Pavlo's youtube videos and Stonebraker TA notes.\n\n[6] Security Engineering: MIT 6.858 (2020, web, python, C, assembly, etc)\n\n[7, 8] Computer Networks: Stanford cs144, get videos from youtube, assignments from their website (in C/ C++)\n\n[9] Compilers: Stanford, the website has all videos and assignments (in Java or C++, RISC target)\n\n[10] Software Performance Engineering: MIT 6.172 (2018 in OCW, in C/C++ and a bit of x86 assembly)\n\n[1] https://pdos.csail.mit.edu/6.828/2011/schedule.html\n\n[2] https://pdos.csail.mit.edu/6.824/schedule.html\n\n[3] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[4] http://marcua.net/notes/6.830/\n\n[5] https://m.youtube.com/playlist?list=PLSE8ODhjZXja3hgmuwhf89q...\n\n[6] https://css.csail.mit.edu/6.858/2020/\n\n[7] https://cs144.github.io/\n\n[8] https",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20877731",
+   "author": "jbn",
+   "date": "2019-09-04",
+   "story": "Software Engineering Grads Lack the Skills Startups Need",
+   "url": "https://news.ycombinator.com/item?id=20877731",
+   "text": "YMMV, but 6.172 (https://ocw.mit.edu/courses/electrical-engineering-and-compu...) doesn't seem light on coding to me (full disclosure: I have been one of the MITPOSSE for this class for multiple years).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18207811",
+   "author": "espeed",
+   "date": "2018-10-13",
+   "story": "BetrFS: An in-kernel file system that uses Bε trees to organize on-disk storage",
+   "url": "https://news.ycombinator.com/item?id=18207811",
+   "text": "Here's the talk Bradley Kuszmaul [1] gave to MIT 6.172 in 2010...\n\nHow TokuDB Fractal Tree Indexes Work https://www.youtube.com/watch?v=9Rb85cOXTKU&t=202s\n\n[1] https://people.csail.mit.edu/bradley/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12021871",
+   "author": "gagagababa",
+   "date": "2016-07-02",
+   "story": "MIT Design and Analysis of Algorithms (Spring 2015)",
+   "url": "https://news.ycombinator.com/item?id=12021871",
+   "text": "You can find a lot of other courses if you poke around the net. For example, 6.005 - Elements of Software Construction is \"As taught in 2011\" on OCW [1], but you can find the latest notes here [2]. The content hasn't changed a lot since 2011 though, and the changes are mostly in the order of which the content is presented. As a side note, this is is easily the best course out there for novice/intermediate programmers. No videos though.\n\nAnother great course (started it yesterday) is 6.172 Performance Engineering of Software Systems [3] and it also has videos available.\n\nAll in all, there are a lot of great courses for any level of experience/knowledge. It's best that you check them out and see what you like yourself. This [4] is the list of all the EE/CS subjects that are offered on OCW. Some of them have videos, others don't. Note however, that almost all of them have comprehensive lecture notes and if you get stuck, you can always look for more information elsewhere. Finally, if you want to check what they offer every semester, see here [5] (note: their EE/CS courses start with 6).\n\n[1] http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n[2] http://web.mit.edu/6.005/www/fa15\n[3] http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n[4] http://ocw.mit.edu/courses/#electrical-engineering-and-compu...\n[5] https://stellar.mit.edu/courseguide/#course_6_sp16",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Great course",
+    "Videos available"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Another great course (started it yesterday) is 6.172 Performance Engineering of Software Systems [3] and it also has videos available."
+  },
+  {
+   "id": "9879213",
+   "author": "karamazov",
+   "date": "2015-07-13",
+   "story": "Ask HN: How do you stay sharp?",
+   "url": "https://news.ycombinator.com/item?id=9879213",
+   "text": "I try to work through hard technical material. Personally, I enjoy both technical books and MIT OCW lectures. There were a number of courses in school that I was interested in and didn't have time for, so I've been looking at the online equivalents.\n\n\"Working through\" means doing exercises and projects. Reading or watching material without applying it doesn't help.\n\nI aim to spend an hour a day on this. It doesn't always happen, but it's a reasonable enough goal that I can find time for it most days. Occasionally, I'll take a full day to study on the weekend.\n\nSome specific recommendations:\n\n  books:\n    SICP (https://mitpress.mit.edu/sicp/)\n    K&R\n    The Art of Computer Programming (if you have lots of time)\n    On Lisp (http://www.paulgraham.com/onlisp.html)\n    Learn you a Haskell\n    Types and Programming Languages\n    CLRS\n    The Dragon Book (Compilers, http://www.amazon.com/Compilers-Principles-Techniques-Tools-2nd/dp/0321486811)\n\n  OCW Courses:\n    6.172 (High performance engineering)\n    6.046 (Algorithms)\n\nThis is just what I've been interested in and is by no means comprehensive. Outside of CS, math is great to learn if you haven't studied it formally.\n\nI've found it's best to pick a topic you know enough about to be motivated to study it, but haven't done serious work in.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Worth working through"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.172 (High performance engineering)"
+  },
+  {
+   "id": "2730929",
+   "author": "kelleyk",
+   "date": "2011-07-05",
+   "story": "MIT 6.006: Algorithms in Python",
+   "url": "https://news.ycombinator.com/item?id=2730929",
+   "text": "Yes, it will still be taught using Python.  Almost all of the undergraduate CS courses are moving from Scheme or Java to Python if they haven't already.  (One notable exception is the excellent 6.172, about Making Things Fast(tm), which uses C and Cilk.)\n\nThe videos will be recorded this fall semester; Erik will be lecturing again, along with the equally awesome Srini Devadas.  In the past, when Erik has recorded his own lectures, I recall that they were posted as soon as they were edited.  Every time I've worked with OCW, though, one of their staff members comes in and collects materials at the end of the semester.\n\nI'm not sure exactly what the material differences will be; that's the lecturers' call (way above my pay grade!).  If you want more than 6.006 offers, though, check out 6.046, which is the follow-on undergraduate algorithms course.\n\nSince we're doing as much of our planning now as possible, I'm curious: what sorts of things do you wish we'd include?   Does anyone have suggestions?",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Excellent",
+    "Fast code with C and Cilk"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the excellent 6.172, about Making Things Fast(tm), which uses C and Cilk"
+  }
+ ]
+}

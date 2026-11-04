@@ -1,0 +1,529 @@
+{
+ "id": "stanford-cs143",
+ "code": "CS 143",
+ "name": "Compilers",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "PL & Compilers",
+ "term": "Spring 2026",
+ "termStart": "2026-03-31",
+ "firstOffered": "~1990s",
+ "firstOfferedYear": 1990,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Fredrik Kjolstad"
+ ],
+ "language": "C++",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs143/",
+ "sourceUrl": "https://web.stanford.edu/class/cs143/syllabus.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Stanford's compilers course. It covers lexical analysis, parsing, semantic analysis and type checking, runtime organization, code generation, optimization, register allocation and garbage collection. Students build a compiler for the Cool language in five programming assignments.",
+ "hnAliases": [
+  "CS143",
+  "CS 143",
+  "Stanford CS143",
+  "Stanford compilers course",
+  "COOL compiler"
+ ],
+ "hnMatch": "\\bcs ?143\\b|\\bcool compiler",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are on Stanford Canvas (login required); no public YouTube videos found."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 1",
+     "url": "https://web.stanford.edu/class/cs143/handouts/PA1.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 1",
+     "url": "https://web.stanford.edu/class/cs143/handouts/WA1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 2",
+     "url": "https://web.stanford.edu/class/cs143/handouts/PA2.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 2",
+     "url": "https://web.stanford.edu/class/cs143/handouts/WA2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "In-class Midterm (Apr 30)"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 3",
+     "url": "https://web.stanford.edu/class/cs143/handouts/PA3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 3",
+     "url": "https://web.stanford.edu/class/cs143/handouts/WA3.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 4",
+     "url": "https://web.stanford.edu/class/cs143/handouts/PA4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 4",
+     "url": "https://web.stanford.edu/class/cs143/handouts/WA4.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 5",
+     "url": "https://web.stanford.edu/class/cs143/handouts/PA5.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Jun 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview",
+   "date": "2026-03-31",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture01.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Cool: The Course Project",
+   "date": "2026-04-02",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture02.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Lexical Analysis",
+   "date": "2026-04-07",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture03.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Finite Automata",
+   "date": "2026-04-09",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture04.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Introduction to Parsing",
+   "date": "2026-04-14",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture05.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Syntax-Directed Translation",
+   "date": "2026-04-16",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture06.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Top-Down Parsing & Bottom-Up Parsing I",
+   "date": "2026-04-21",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture07.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Bottom-Up Parsing II",
+   "date": "2026-04-23",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture08.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Semantic Analysis and Type Checking I",
+   "date": "2026-04-28",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture09.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Type Checking II",
+   "date": "2026-05-05",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Runtime Organization",
+   "date": "2026-05-07",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Code Generation",
+   "date": "2026-05-12",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Operational Semantics",
+   "date": "2026-05-14",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture13.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Local Optimization",
+   "date": "2026-05-19",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture14.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Global Optimization",
+   "date": "2026-05-21",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Register Allocation",
+   "date": "2026-05-26",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture16.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Garbage Collection",
+   "date": "2026-05-28",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs143/lectures/lecture17.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "JIT Compilers and Fast Compilation",
+   "date": "2026-06-02",
+   "lecturer": "Fredrik Kjolstad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Programming Assignment 1",
+   "url": "https://web.stanford.edu/class/cs143/handouts/PA1.pdf",
+   "assigned": "2026-04-07",
+   "due": "2026-04-16"
+  },
+  {
+   "title": "Written Assignment 1",
+   "url": "https://web.stanford.edu/class/cs143/handouts/WA1.pdf",
+   "assigned": "2026-04-09",
+   "due": "2026-04-16"
+  },
+  {
+   "title": "Programming Assignment 2",
+   "url": "https://web.stanford.edu/class/cs143/handouts/PA2.pdf",
+   "assigned": "2026-04-16",
+   "due": "2026-04-28"
+  },
+  {
+   "title": "Written Assignment 2",
+   "url": "https://web.stanford.edu/class/cs143/handouts/WA2.pdf",
+   "assigned": "2026-04-16",
+   "due": "2026-04-27"
+  },
+  {
+   "title": "Programming Assignment 3",
+   "url": "https://web.stanford.edu/class/cs143/handouts/PA3.pdf",
+   "assigned": "2026-04-28",
+   "due": "2026-05-14"
+  },
+  {
+   "title": "Written Assignment 3",
+   "url": "https://web.stanford.edu/class/cs143/handouts/WA3.pdf",
+   "assigned": "2026-05-12",
+   "due": "2026-05-19"
+  },
+  {
+   "title": "Programming Assignment 4",
+   "url": "https://web.stanford.edu/class/cs143/handouts/PA4.pdf",
+   "assigned": "2026-05-14",
+   "due": "2026-05-28"
+  },
+  {
+   "title": "Written Assignment 4",
+   "url": "https://web.stanford.edu/class/cs143/handouts/WA4.pdf",
+   "assigned": "2026-05-21",
+   "due": "2026-06-02"
+  },
+  {
+   "title": "Programming Assignment 5",
+   "url": "https://web.stanford.edu/class/cs143/handouts/PA5.pdf",
+   "assigned": null,
+   "due": "2026-06-03"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#922B21",
+ "stats": {
+  "lectures": 18,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 9
+ }
+}

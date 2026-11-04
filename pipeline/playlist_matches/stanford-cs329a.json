@@ -1,0 +1,40 @@
+{
+ "course": "stanford-cs329a",
+ "mode": "replace",
+ "note": "Videos come from the Stanford Online playlist of the Autumn 2025 offering, which covers only part of the lecture list.",
+ "sources": [
+  {
+   "playlist": "PLangBM27OtEA",
+   "term": "Autumn 2025",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l08": [
+     7
+    ],
+    "l17": [
+     8
+    ],
+    "l20": [
+     9
+    ]
+   }
+  }
+ ]
+}

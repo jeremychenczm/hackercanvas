@@ -1,0 +1,647 @@
+{
+ "id": "mit-65940",
+ "code": "6.5940",
+ "name": "TinyML and Efficient Deep Learning Computing",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "ML Systems",
+ "term": "Fall 2026",
+ "termStart": "2026-09-10",
+ "firstOffered": "Fall 2022",
+ "firstOfferedYear": 2022,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Song Han",
+  "Shang Yang"
+ ],
+ "language": "Python",
+ "prerequisites": "6.191 Computation Structures and 6.390 Intro to Machine Learning",
+ "formerly": "6.S965",
+ "officialUrl": "https://hanlab.mit.edu/courses/2026-fall-65940",
+ "sourceUrl": "https://hanlab.mit.edu/courses/2026-fall-65940",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate course on making deep learning cheap to run: pruning, quantization, neural architecture search, distillation, microcontroller inference, efficient LLM and diffusion-model deployment, and distributed training. Students do five labs, including running a compressed LLM on a laptop, plus a group project.",
+ "hnAliases": [
+  "6.5940",
+  "TinyML",
+  "MIT 6.5940",
+  "EfficientML",
+  "6.S965"
+ ],
+ "hnMatch": "\b6\\.?5940\b|\b6\\.s965\b|efficientml|mit.{0,15}tinyml",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are posted on YouTube shortly after class; later lectures are not posted yet."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 0",
+     "url": "https://colab.research.google.com/drive/1PfVYxikSaVpCSD-cnmNLN4l7yx_4odmg"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: GPU Basics",
+     "url": "https://www.dropbox.com/scl/fi/y2zmly5aoekmsg7jq4954/lab1_gpu_basics.zip?rlkey=29v29mlm2muvm0c5teleiusvc&st=2xh5vnk3&dl=1"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Pruning",
+     "url": "https://colab.research.google.com/drive/1-HEcO8qxlbOgccAg6TyuDTOqWt1Jx45W"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Student Holiday: no class"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Neural Architecture Search",
+     "url": "https://colab.research.google.com/drive/1g_o6v2EErRJKZx5pmX3r8dCsInVkVC7h"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Quantization",
+     "url": "https://colab.research.google.com/drive/1r26Togpim59OcHDCD2UInWYQZKz6_wSO"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Final project: project ideas",
+     "url": "https://docs.google.com/document/d/12O5BBEaOZV8oaAoKZKy6RKig9xk2LRTVu2nYd3dWpSo/edit?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": "tY75czj43_4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/yi5oq4f9yzg9sikwcxm3o/Lec01-Introduction.pdf?rlkey=w0zyuyfkm09haqlh7mo2n27ak&st=oe0pir7t&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Basics of Deep Learning",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": "CzGTQseaM38",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/42vwbruge0kz3yiuc5un4/Lec02-Basics-of-Neural-Networks.pdf?rlkey=r7o3vatbn8wv5o1n44n2dxizt&st=72q7v2zc&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Pruning and Sparsity (Part I)",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": "47nNIPj3B98",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/y5k1ipgvg919hykax33nu/Lec03-Pruning-I.pdf?rlkey=yg3v2oa8r8wfd7oez23b8azlg&st=ilwjkc8u&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Pruning and Sparsity (Part II)",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": "y-WU7PVj0cg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/cmqhxgcml6gpks9khm2vm/Lec04-Pruning-II.pdf?rlkey=k7fb0eam3aiy8kl9gosx2qt78&st=d75bnpaw&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Quantization (Part I)",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": "Qg_3N8pdK9s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/1yvbg0dqcysee8hf61hjr/Lec05-Quantization-I.pdf?rlkey=kaxx0x1m67ruecnm07gtm6d78&st=xb9raxr5&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Quantization (Part II)",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": "_sHTMuOQY5A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/4zry0dea0hrykoa2aoqp0/Lec06-Quantization-II.pdf?rlkey=cb7gol6t8jcrb8kyyxpxwjzfb&st=b4zqgq25&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Neural Architecture Search (Part I)",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": "lPKZZyQxQXY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/83nqzhj321vcm89dnyzyl/Lec07-Neural-Architecture-Search-I.pdf?rlkey=xwegts2hywmbhjvsic7ldn8d5&st=3py9v1w3&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Neural Architecture Search (Part II)",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": "IlPSXPrchrM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/160vx9fv5gbe3iwnivjp2/Lec08-Neural-Architecture-Search-II.pdf?rlkey=pf2lkthlwgnp5bwmcrnkgpvof&st=i9e4s8fg&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Knowledge Distillation",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": "JIPaWplqj_A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/5zo1lsfdv9ubhi77u9uzr/Lec09-Knowledge-Distillation.pdf?rlkey=sou2ljtdze8qx9ebojbhrg0nm&st=uuwfokyg&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "MCUNet: TinyML on Microcontrollers",
+   "date": "2026-10-15",
+   "lecturer": null,
+   "youtube": "vyd1bFxPjL8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/g790tbz469qm2ti4kxdpz/Lec10-MCUNet.pdf?rlkey=c1y3fowzr5fp4gcaw88l3pe92&st=qnjegxl2&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "TinyEngine and Parallel Processing",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": "EHsWS2OYk0g",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/0hxkjcbb55e4rjogrhzar/Lec11-TinyEngine.pdf?rlkey=i6lxuj0o2zspfvoppsi32slcy&st=o6wqeemo&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Transformer and LLM",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": "vQ6YFJ2FlM4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/3b709dzevqkz9a8f4qgam/Lec12-Transformers-and-LLM.pdf?rlkey=4f75xszl8h977mfnlipwo8rih&st=dn6gna9b&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "LLM Quantization and Deployment",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": "8TbTEyeQd8I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/8rmem4bf234op7u2dslbr/Lec13-LLM-Deployment.pdf?rlkey=lezqxainquubpf0v603z1q6qs&st=g2brhqg8&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "LLM Post Training",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": "hd2vvVN4EO8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/h3qyph2qu51qhsjnvwoxh/Lec14-LLM-Post-training.pdf?rlkey=654340muk6ss9qyx75lfpes6a&st=bujnnzjb&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Long Context LLM",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/2m80agerzvq7vnl36r48a/Lec15-Long-Context-LLM.pdf?rlkey=iw8ajsaih4i6pjleut2i3j7ip&st=ei9rvfmi&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Vision Transformer",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Diffusion Model (Part I)",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Diffusion Model (Part II)",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Distributed Training (Part I)",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Distributed Training (Part II)",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Guest Lecture: Efficient Inference in Production",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Guest Lecture",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Final Project Presentation",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Final Project Presentation",
+   "date": "2026-12-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Final Project Presentation",
+   "date": "2026-12-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 0",
+   "url": "https://colab.research.google.com/drive/1PfVYxikSaVpCSD-cnmNLN4l7yx_4odmg",
+   "assigned": "2026-09-15",
+   "due": "2026-09-24"
+  },
+  {
+   "title": "Lab 1: GPU Basics",
+   "url": "https://www.dropbox.com/scl/fi/y2zmly5aoekmsg7jq4954/lab1_gpu_basics.zip?rlkey=29v29mlm2muvm0c5teleiusvc&st=2xh5vnk3&dl=1",
+   "assigned": "2026-09-22",
+   "due": "2026-10-01"
+  },
+  {
+   "title": "Lab 2: Pruning",
+   "url": "https://colab.research.google.com/drive/1-HEcO8qxlbOgccAg6TyuDTOqWt1Jx45W",
+   "assigned": "2026-10-01",
+   "due": "2026-10-15"
+  },
+  {
+   "title": "Lab 3: Neural Architecture Search",
+   "url": "https://colab.research.google.com/drive/1g_o6v2EErRJKZx5pmX3r8dCsInVkVC7h",
+   "assigned": "2026-10-15",
+   "due": "2026-10-29"
+  },
+  {
+   "title": "Lab 4: Quantization",
+   "url": "https://colab.research.google.com/drive/1r26Togpim59OcHDCD2UInWYQZKz6_wSO",
+   "assigned": "2026-10-27",
+   "due": "2026-11-05"
+  },
+  {
+   "title": "Final project: project ideas",
+   "url": "https://docs.google.com/document/d/12O5BBEaOZV8oaAoKZKy6RKig9xk2LRTVu2nYd3dWpSo/edit?usp=sharing",
+   "assigned": "2026-10-29",
+   "due": "2026-12-13"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#922B21",
+ "stats": {
+  "lectures": 25,
+  "videos": 14,
+  "olderVideos": 0,
+  "slides": 15,
+  "assignments": 6
+ }
+}

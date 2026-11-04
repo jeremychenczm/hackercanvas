@@ -1,0 +1,189 @@
+{
+ "course": "stanford-cs109",
+ "generated": "2026-11-03",
+ "scanned": 19,
+ "score": 0.6667,
+ "grade": "D",
+ "counts": {
+  "people": 4,
+  "recommend": 3,
+  "mixed": 0,
+  "warn": 1,
+  "strong": 1,
+  "reviews": 4,
+  "mention": 5,
+  "other": 10
+ },
+ "liked": [
+  {
+   "phrase": "free course reader",
+   "count": 1
+  },
+  {
+   "phrase": "theory behind ML",
+   "count": 1
+  },
+  {
+   "phrase": "well taught and administered",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "not deep enough in statistics",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2011": 1,
+  "2016": 1,
+  "2020": 1,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "43589024",
+   "author": "rottc0dd",
+   "date": "2025-04-05",
+   "story": "Understanding Machine Learning: From Theory to Algorithms",
+   "url": "https://news.ycombinator.com/item?id=43589024",
+   "text": "From my other comment elsewhere. These resources helped me understand the topics better.\n\nIf anyone wants to understand fundamentals of machine learning, one of the superb resources I have found is, Stanford's \"Probability for computer scientists\"[1].\n\nIt goes into theoretical underpinnings of probability theory and ML, IMO better than any other course I have seen. But, this is a primarily a probability course that discusses the fundamentals of machine learning. (Yeah, Andrew Ng is legendary, but his course demands some mathematical familiarity with linear algebra topics)\n\nThere is a course reader for CS109 [2]. You can download pdf version of this.\nCaltech's learning from data was really good too, if someone is looking for theoretical understanding of ML topics [3].\n\nThere is also book for excellent caltech course[4].\n\nAlso, neural networks zero to hero is for understanding how neural networks are built from ground up [5].\n\n[1] https://www.youtube.com/watch?v=2MuDZIAzBMY&list=PLoROMvodv4...\n\n[2] https://chrispiech.github.io/probabilityForComputerScientist...\n\n[3] https://work.caltech.edu/telecourse\n\n[4] https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[5] https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxb...",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory behind ML",
+    "free course reader"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "IMO better than any other course I have seen"
+  },
+  {
+   "id": "43395681",
+   "author": "rottc0dd",
+   "date": "2025-03-18",
+   "story": "Deep Learning Is Not So Mysterious or Different",
+   "url": "https://news.ycombinator.com/item?id=43395681",
+   "text": "From, a comment I posted elsewhere for written versions.\n\nThere is a course reader for CS109 [1]. You can download pdf version of this.\n\nThere is also book[2] for excellent caltech course[3].\n\n[1] https://chrispiech.github.io/probabilityForComputerScientist...\n\n[2] https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[3] https://work.caltech.edu/telecourse",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43395172",
+   "author": "rottc0dd",
+   "date": "2025-03-18",
+   "story": "Deep Learning Is Not So Mysterious or Different",
+   "url": "https://news.ycombinator.com/item?id=43395172",
+   "text": "There is a course reader for CS109 [1]. You can download pdf version of this.\n\nThere is also book[2] for excellent caltech course[3].\n\n[1] https://chrispiech.github.io/probabilityForComputerScientist...\n\n[2] https://www.amazon.com/Learning-Data-Yaser-S-Abu-Mostafa/dp/...\n\n[3] https://work.caltech.edu/telecourse",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31040954",
+   "author": "pedrosorio",
+   "date": "2022-04-15",
+   "story": "The Dunning-Kruger Effect Is Autocorrelation",
+   "url": "https://news.ycombinator.com/item?id=31040954",
+   "text": "> If X and Y are two independent random variables, X representing skill and Y representing self-assessment of skill, X and Y will be negatively correlated\n\n“If two variables are independent, then their correlation will be 0”\n\nhttps://web.stanford.edu/class/archive/cs/cs109/cs109.1178/l...\n\n“ If the variables are independent, Pearson's correlation coefficient is 0”\n\nhttps://en.wikipedia.org/wiki/Correlation#Correlation_and_in...\n\nProof:\n\nhttps://www.themathcitadel.com/uncorrelated-and-independent-...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23321852",
+   "author": "jpz",
+   "date": "2020-05-27",
+   "story": "A complete 4-year course plan for an AI undergraduate degree",
+   "url": "https://news.ycombinator.com/item?id=23321852",
+   "text": "I think a lot more maths is needed.  \"CS109 Probability for Computer Scientists\" does not look like a sufficiently deep study in statistics.\n\nSpending time studying operating systems and compilers (both things I've studied) at the cost really submersing yourself in the maths of probability seems to me to be a misallocation of a scarce resource (time).\n\ne.g. a course in Bayesian statistics, and also in traditional statistical inference would be useful (for instance, this gives a good foundation for understanding the EM algorithm.)",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "not deep enough in statistics"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "\"CS109 Probability for Computer Scientists\" does not look like a sufficiently deep study in statistics."
+  },
+  {
+   "id": "18596845",
+   "author": "muhneesh",
+   "date": "2018-12-04",
+   "story": "Amazon’s own ‘Machine Learning University’ now available to all developers",
+   "url": "https://news.ycombinator.com/item?id=18596845",
+   "text": "Hi, sorry I missed this message.  You probably won't see this, but my plan is to do the following (you can Google the course names):\n\n1.  Learn math (I majored in history and sociology)\n\nClasses\n-------------\nLinear Algebra: Foundation to Frontiers (UT Austin)\nLinear Algebra, MIT OpenCourseware\nSingle-Variable Calculus, MIT OpenCourseware\nMulti-Variable Calculus, MIT OpenCourseware\nProbability Theory, Stanford CS109\n\n2.  Learn machine learning \nMachine Learning, Stanford CS229 (taught by Andrew Ng)\nClasses @ deeplearning.ai (also taught by Andrew Ng)\n\n3.  Start my own project",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11283389",
+   "author": "econner",
+   "date": "2016-03-14",
+   "story": "Enrollment Is Surging in Machine Learning Classes",
+   "url": "https://news.ycombinator.com/item?id=11283389",
+   "text": "CS109: Introduction to Probability for Computer Scientists\nhttp://web.stanford.edu/class/cs109/\n\nalso a great resource.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "also a great resource."
+  },
+  {
+   "id": "2443918",
+   "author": "rawatson",
+   "date": "2011-04-13",
+   "story": "Stanford CS enrollment increase \"downright scary\"",
+   "url": "https://news.ycombinator.com/item?id=2443918",
+   "text": "The numbers which really surprise me are the +74% in CS107 enrollment and +78% in CS109.  CS107 is viewed as the \"don't declare CS until you take it\" class, and a 74% increase definitely indicates a larger number of CS majors.\n\nThat said, I do feel that some of the reason they're seeing these numbers is because these classes are all exceptionally well taught and administered.  The introductory classes they offer are designed to cater to those who might be undecided as to their major.  Within a few weeks of learning what \"Java\" is, students are playing around with GUI apps, and do things like write breakout (with sound!).  All the while, the course manages to introduce the key concepts of computer programming.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "well taught and administered"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "these classes are all exceptionally well taught and administered"
+  },
+  {
+   "id": "628193",
+   "author": "voberoi",
+   "date": "2009-05-27",
+   "story": "Programmers Need To Learn Statistics Or I Will Kill Them All (2005)",
+   "url": "https://news.ycombinator.com/item?id=628193",
+   "text": "I didn't, and I'm graduating with a BS in CS from Stanford in a few weeks. We have an introductory stats requirement, but I found that the stats class I took my sophomore year for my (dropped) economics major was far more enlightening than my CS stats requirement.\n\nI think the fundamental issue is that there's very little focus on statistical practice in most of these courses. Social scientists have it good: they're always taught how to deal with and interpret statistics in the same way they'll have to in their line of work. It's totally useless to throw a bunch of theory at students. I think that teaching statistics in the context of real problems is the only way (most) students will actually learn and come to appreciate how useful it is.\n\nThe department revamped the major this year, and they've introduced a mandatory stats class tailored to CS students: cs109.stanford.edu. I haven't looked through it at all, but I think it's a step in the right direction.\n\nFinally, I have to give a shout-out to The Little Handbook of Statistical Practice (http://www.tufts.edu/~gdallal/LHSP.HTM) in this thread. It's an amazing resource for anyone who works with statistics. I've referenced it while doing performance testing, building an A/B testing system, and working on problem sets.  From the website:\n\n\"My aim is to describe, for better or worse, what I do rather than simply present theory and methods as they appear in standard textbooks. This is about statistical practice--what happens whe",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

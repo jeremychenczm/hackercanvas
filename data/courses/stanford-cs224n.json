@@ -1,0 +1,1088 @@
+{
+ "id": "stanford-cs224n",
+ "code": "CS224N",
+ "name": "Natural Language Processing with Deep Learning",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "NLP & LLMs",
+ "term": "Winter 2026",
+ "termStart": "2026-01-06",
+ "firstOffered": "Winter 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Diyi Yang",
+  "Yejin Choi"
+ ],
+ "language": "Python",
+ "prerequisites": "Python, calculus, linear algebra, probability, basic machine learning",
+ "formerly": "CS224d",
+ "officialUrl": "https://web.stanford.edu/class/cs224n/",
+ "sourceUrl": "https://web.stanford.edu/class/cs224n/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduction to deep learning for natural language processing, from word vectors and RNNs to Transformers, pretraining, post-training, reasoning and agents. Students do four assignments and a final project, either a custom project or a GPT-2 implementation.",
+ "hnAliases": [
+  "CS224n",
+  "cs224n",
+  "Stanford CS224N",
+  "CS224d"
+ ],
+ "hnMatch": "\\bcs ?224[nd]\\b",
+ "video": {
+  "status": "older",
+  "term": "Spring 2024",
+  "playlist": "PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",
+  "note": "Winter 2026 has no public videos. Videos come from the Spring 2024 playlist, which also holds some Winter 2023 recordings; each lecture shows which term its video is from."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 5",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Introduction to word vectors",
+     "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "event",
+     "title": "Python Review Session (Jan 9)"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 12",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Neural network foundations, tensor derivatives, dependency parsing",
+     "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "PyTorch Tutorial Session (Jan 16)"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Self-attention and Transformers",
+     "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Large language model benchmarking and evaluation",
+     "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a4.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Hugging Face Transformers Tutorial Session (Feb 6)"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Mar 12)"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Project Poster Session (Mar 16)"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2024 / Winter 2023",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    },
+    {
+     "type": "lecture",
+     "id": "r10"
+    },
+    {
+     "type": "lecture",
+     "id": "r11"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "History of NLP",
+   "date": "2026-01-06",
+   "lecturer": null,
+   "youtube": "DzpHeXVSC5I",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture01-intro.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Human Language Understanding & Reasoning",
+     "url": "https://www.amacad.org/publication/daedalus/human-language-understanding-reasoning"
+    }
+   ],
+   "links": [
+    {
+     "title": "History slides",
+     "url": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture01-history.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Word Vectors",
+   "date": "2026-01-08",
+   "lecturer": null,
+   "youtube": "nBor4jfWetQ",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture02-wordvecs.pdf",
+   "notes": "https://web.stanford.edu/class/cs224n/readings/cs224n_winter2023_lecture1_notes_draft.pdf",
+   "readings": [
+    {
+     "title": "Efficient Estimation of Word Representations in Vector Space",
+     "url": "http://arxiv.org/pdf/1301.3781.pdf"
+    },
+    {
+     "title": "Distributed Representations of Words and Phrases and their Compositionality",
+     "url": "http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf"
+    },
+    {
+     "title": "GloVe: Global Vectors for Word Representation",
+     "url": "http://nlp.stanford.edu/pubs/glove.pdf"
+    },
+    {
+     "title": "Improving Distributional Similarity with Lessons Learned from Word Embeddings",
+     "url": "http://www.aclweb.org/anthology/Q15-1016"
+    },
+    {
+     "title": "Evaluation methods for unsupervised word embeddings",
+     "url": "http://www.aclweb.org/anthology/D15-1036"
+    },
+    {
+     "title": "A Latent Variable Model Approach to PMI-based Word Embeddings",
+     "url": "http://aclweb.org/anthology/Q16-1028"
+    },
+    {
+     "title": "Linear Algebraic Structure of Word Senses, with Applications to Polysemy",
+     "url": "https://transacl.org/ojs/index.php/tacl/article/viewFile/1346/320"
+    },
+    {
+     "title": "On the Dimensionality of Word Embedding",
+     "url": "https://papers.nips.cc/paper/7368-on-the-dimensionality-of-word-embedding.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Backpropagation and Neural Network Basics",
+   "date": "2026-01-13",
+   "lecturer": null,
+   "youtube": "HnliVHU2g9U",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture03-neuralnets.pdf",
+   "notes": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes03-neuralnets.pdf",
+   "readings": [
+    {
+     "title": "matrix calculus notes",
+     "url": "https://web.stanford.edu/class/cs224n/readings/gradient-notes.pdf"
+    },
+    {
+     "title": "Review of differential calculus",
+     "url": "https://web.stanford.edu/class/cs224n/readings/review-differential-calculus.pdf"
+    },
+    {
+     "title": "CS231n notes on network architectures",
+     "url": "http://cs231n.github.io/neural-networks-1/"
+    },
+    {
+     "title": "CS231n notes on backprop",
+     "url": "http://cs231n.github.io/optimization-2/"
+    },
+    {
+     "title": "Derivatives, Backpropagation, and Vectorization",
+     "url": "http://cs231n.stanford.edu/handouts/derivatives.pdf"
+    },
+    {
+     "title": "Learning Representations by Backpropagating Errors",
+     "url": "http://www.iro.umontreal.ca/~vincentp/ift3395/lectures/backprop_old.pdf"
+    },
+    {
+     "title": "Yes you should understand backprop",
+     "url": "https://medium.com/@karpathy/yes-you-should-understand-backprop-e2f06eab496b"
+    },
+    {
+     "title": "Natural Language Processing (Almost) from Scratch",
+     "url": "http://www.jmlr.org/papers/volume12/collobert11a/collobert11a.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "Language Models and RNNs",
+   "date": "2026-01-15",
+   "lecturer": null,
+   "youtube": "fyc0Jzr74y4",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture04-rnnlm.pdf",
+   "notes": "https://web.stanford.edu/class/cs224n/readings/cs224n-2019-notes05-LM_RNN.pdf",
+   "readings": [
+    {
+     "title": "Learning long-term dependencies with gradient descent is difficult",
+     "url": "https://ieeexplore.ieee.org/document/279181"
+    },
+    {
+     "title": "On the difficulty of training Recurrent Neural Networks",
+     "url": "https://arxiv.org/pdf/1211.5063.pdf"
+    },
+    {
+     "title": "Vanishing Gradients Jupyter Notebook",
+     "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1174/lectures/vanishing_grad_example.html"
+    },
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l05": {
+   "num": 5,
+   "title": "Transformers",
+   "date": "2026-01-20",
+   "lecturer": null,
+   "youtube": "LWMzyfvuehA",
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture05-transformers.pdf",
+   "notes": "https://web.stanford.edu/class/cs224n/readings/cs224n-self-attention-transformers-2023_draft.pdf",
+   "readings": [
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762.pdf"
+    },
+    {
+     "title": "The Illustrated Transformer",
+     "url": "https://jalammar.github.io/illustrated-transformer/"
+    },
+    {
+     "title": "Transformer (Google AI blog post)",
+     "url": "https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html"
+    },
+    {
+     "title": "Layer Normalization",
+     "url": "https://arxiv.org/pdf/1607.06450.pdf"
+    },
+    {
+     "title": "Image Transformer",
+     "url": "https://arxiv.org/pdf/1802.05751.pdf"
+    },
+    {
+     "title": "Music Transformer: Generating music with long-term structure",
+     "url": "https://arxiv.org/pdf/1809.04281.pdf"
+    },
+    {
+     "title": "Jurafsky and Martin Chapter 9 (The Transformer)",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/9.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l06": {
+   "num": 6,
+   "title": "Final Projects: Custom and Default; Practical Tips",
+   "date": "2026-01-22",
+   "lecturer": null,
+   "youtube": "J7ruSOIzhrE",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture06-final-project.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Practical Methodology",
+     "url": "https://www.deeplearningbook.org/contents/guidelines.html"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "Pretraining (Scaling, Systems, Data)",
+   "date": "2026-01-27",
+   "lecturer": null,
+   "youtube": "DGfCRXuNA2w",
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture07-pretraining.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "url": "https://arxiv.org/pdf/1810.04805.pdf"
+    },
+    {
+     "title": "Contextual Word Representations: A Contextual Introduction",
+     "url": "https://arxiv.org/abs/1902.06006.pdf"
+    },
+    {
+     "title": "The Illustrated BERT, ELMo, and co.",
+     "url": "http://jalammar.github.io/illustrated-bert/"
+    },
+    {
+     "title": "Jurafsky and Martin Chapter 10 (Masked Language Models)",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/10.pdf"
+    },
+    {
+     "title": "The Llama 3 Herd of Models",
+     "url": "https://arxiv.org/abs/2407.21783"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Post-training (RLHF, SFT, DPO)",
+   "date": "2026-01-29",
+   "lecturer": null,
+   "youtube": "35X6zlhoCy4",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture08-posttraining.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Aligning language models to follow instructions",
+     "url": "https://openai.com/research/instruction-following"
+    },
+    {
+     "title": "Scaling Instruction-Finetuned Language Models",
+     "url": "https://arxiv.org/abs/2210.11416"
+    },
+    {
+     "title": "AlpacaFarm: A Simulation Framework for Methods that Learn from Human Feedback",
+     "url": "https://arxiv.org/abs/2305.14387"
+    },
+    {
+     "title": "How Far Can Camels Go? Exploring the State of Instruction Tuning on Open Resources",
+     "url": "https://arxiv.org/abs/2306.04751"
+    },
+    {
+     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+     "url": "https://arxiv.org/abs/2305.18290"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "Efficient Adaptation (Prompting + PEFT)",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture09-peft.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models are Few-Shot Learners",
+     "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+     "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+     "url": "https://arxiv.org/abs/1803.03635"
+    },
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "Parameter-Efficient Transfer Learning for NLP",
+     "url": "https://arxiv.org/abs/1902.00751"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "Agents, Tool Use, and RAG",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture10-rag-agents.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+     "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+     "title": "Language Agents: Foundations, Prospects, and Risks",
+     "url": "https://language-agent-tutorial.github.io/"
+    },
+    {
+     "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+     "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+     "url": "https://arxiv.org/abs/2302.04761"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Benchmarking and Evaluation",
+   "date": "2026-02-10",
+   "lecturer": null,
+   "youtube": "TO0CqzqiArM",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture11-evaluation.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Challenges and Opportunities in NLP Benchmarking",
+     "url": "https://www.ruder.io/nlp-benchmarking/"
+    },
+    {
+     "title": "Measuring Massive Multitask Language Understanding",
+     "url": "https://arxiv.org/abs/2009.03300"
+    },
+    {
+     "title": "Holistic Evaluation of Language Models",
+     "url": "https://arxiv.org/abs/2211.09110"
+    },
+    {
+     "title": "AlpacaEval",
+     "url": "https://tatsu-lab.github.io/alpaca_eval/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "Reasoning 1",
+   "date": "2026-02-12",
+   "lecturer": null,
+   "youtube": "I0tj4Y7xaOQ",
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture12-reasoning-part1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+     "url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+     "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+     "url": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+     "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+     "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+     "url": "https://arxiv.org/abs/2503.14476"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Reasoning 2",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture13-reasoning-part2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Let's Verify Step by Step",
+     "url": "https://arxiv.org/abs/2305.20050"
+    },
+    {
+     "title": "Fast Inference from Transformers via Speculative Decoding",
+     "url": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+     "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+     "url": "https://arxiv.org/abs/2408.03314"
+    },
+    {
+     "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+     "url": "https://arxiv.org/abs/2104.09864"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Guest Lecture: Tokenization and Multilinguality",
+   "date": "2026-02-19",
+   "lecturer": "Julie Kallini",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture14-guest-julie-tokenization-multilinguality.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Jurafsky & Martin Chapter 2",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/2.pdf"
+    },
+    {
+     "title": "Neural Machine Translation of Rare Words with Subword Units",
+     "url": "https://arxiv.org/pdf/1508.07909"
+    },
+    {
+     "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+     "url": "https://aclanthology.org/2020.acl-main.747.pdf"
+    },
+    {
+     "title": "Do All Languages Cost the Same? Tokenization in the Era of Commercial Language Models",
+     "url": "https://aclanthology.org/2023.emnlp-main.614.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Guest Lecture: Interpretability",
+   "date": "2026-02-24",
+   "lecturer": "Been Kim",
+   "youtube": "cd3pRpEtjLs",
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Because we have LLMs, we Can and Should Pursue Agentic Interpretability",
+     "url": "https://arxiv.org/abs/2506.12152"
+    },
+    {
+     "title": "The Pareto Frontier of Human-Centered AI",
+     "url": "https://medium.com/@beenkim/the-pareto-frontier-of-human-centered-ai-54f90ba5872c"
+    },
+    {
+     "title": "Bridging the human–AI knowledge gap through concept discovery and transfer in AlphaZero",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2406675122"
+    },
+    {
+     "title": "We Can't Understand AI Using our Existing Vocabulary",
+     "url": "https://arxiv.org/abs/2502.07586"
+    },
+    {
+     "title": "Neologism Learning for Controllability and Self-Verbalization",
+     "url": "https://arxiv.org/abs/2510.08506"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Social and Broader Impacts of NLP (Risks)",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture16-impact-on-humanity.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Guest Lecture: Multimodality",
+   "date": "2026-03-03",
+   "lecturer": "Luke Zettlemoyer",
+   "youtube": "5vfIT5LOkR0",
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models",
+     "url": "https://visualsketchpad.github.io/"
+    },
+    {
+     "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
+     "url": "https://arxiv.org/abs/2405.09818"
+    },
+    {
+     "title": "Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model",
+     "url": "https://arxiv.org/abs/2408.11039"
+    },
+    {
+     "title": "Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models",
+     "url": "https://arxiv.org/abs/2411.04996"
+    },
+    {
+     "title": "Scaling Laws for Generative Mixed-Modal Language Models",
+     "url": "https://arxiv.org/abs/2301.03728"
+    },
+    {
+     "title": "Scaling Autoregressive Multi-Modal Models: Pretraining and Instruction Tuning",
+     "url": "https://arxiv.org/abs/2309.02591"
+    },
+    {
+     "title": "Retrieval Augmented Multimodal Language Modeling",
+     "url": "https://arxiv.org/abs/2211.12561"
+    },
+    {
+     "title": "LMFusion: Adapting Pretrained Language Models for Multimodal Generation",
+     "url": "https://arxiv.org/abs/2412.15188"
+    },
+    {
+     "title": "OneFlow: Concurrent Mixed-Modal and Interleaved Generation with Edit Flows",
+     "url": "https://arxiv.org/abs/2510.03506"
+    },
+    {
+     "title": "Multimodal RewardBench: Holistic Evaluation of Reward Models for Vision Language Models",
+     "url": "https://arxiv.org/abs/2502.14191"
+    },
+    {
+     "title": "Reconstruction Alignment Improves Unified Multimodal Models",
+     "url": "https://arxiv.org/abs/2509.07295"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest Lecture: Tinker and LoRA Without Regret",
+   "date": "2026-03-05",
+   "lecturer": "John Schulman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l19": {
+   "num": 19,
+   "title": "Open Questions in NLP 2026",
+   "date": "2026-03-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs224n/slides_w26/cs224n-2026-lecture19-open-questions.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Lecture 4 - Dependency Parsing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "KVKvde-_MYc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Lecture 6 - Sequence to Sequence Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Ba6Fn1-Jsfw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Lecture 11 - Natural Language Generation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "N9L32bFieEY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Lecture 12 - Efficient Training, Shikhar Murty",
+   "date": null,
+   "lecturer": null,
+   "youtube": "UVX7SYGCKkA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Lecture 13 - Brain-Computer Interfaces, Chaofei Fan",
+   "date": null,
+   "lecturer": null,
+   "youtube": "tfVgHsKpRC8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Lecture 15 - After DPO by Nathan Lambert",
+   "date": null,
+   "lecturer": null,
+   "youtube": "dnF463_Ar9I",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Lecture 16 - ConvNets and TreeRNNs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "S8d-7v3f5MQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r08": {
+   "num": 8,
+   "title": "Lecture 18 - NLP, Linguistics, Philosophy",
+   "date": null,
+   "lecturer": null,
+   "youtube": "NxH0Y78xcF4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r09": {
+   "num": 9,
+   "title": "Stanford CS224N NLP with Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8j4wpU98Q74",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r10": {
+   "num": 10,
+   "title": "Stanford CS224N NLP with Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Uv0AIRr3ptg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r11": {
+   "num": 11,
+   "title": "Stanford CS224N NLP with Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "b80by3Xk_A8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Winter 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Introduction to word vectors",
+   "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a1.zip",
+   "assigned": "2026-01-06",
+   "due": "2026-01-13"
+  },
+  {
+   "title": "Assignment 2: Neural network foundations, tensor derivatives, dependency parsing",
+   "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a2.pdf",
+   "assigned": "2026-01-13",
+   "due": "2026-01-22"
+  },
+  {
+   "title": "Assignment 3: Self-attention and Transformers",
+   "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a3.pdf",
+   "assigned": "2026-01-22",
+   "due": "2026-02-05"
+  },
+  {
+   "title": "Assignment 4: Large language model benchmarking and evaluation",
+   "url": "https://web.stanford.edu/class/cs224n/assignments_w26/a4.pdf",
+   "assigned": "2026-02-05",
+   "due": "2026-02-19"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 30,
+  "videos": 23,
+  "olderVideos": 23,
+  "slides": 16,
+  "assignments": 4
+ }
+}

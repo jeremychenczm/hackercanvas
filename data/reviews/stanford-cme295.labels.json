@@ -1,0 +1,18 @@
+{
+ "course": "stanford-cme295",
+ "labels": [
+  {
+   "id": "48363342",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good RL lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked Lectures 5 & 6 from CME 295 better"
+  }
+ ],
+ "notes": ""
+}

@@ -1,0 +1,491 @@
+{
+ "course": "mit-6006",
+ "labels": [
+  {
+   "id": "39447022",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36810871",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great professor and TA",
+    "good first algorithms course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "self-taught programmer",
+   "quote": "MIT's 6.006 is amazing, both professor and TA"
+  },
+  {
+   "id": "34963737",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34592147",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear instructor",
+    "easy to review examples"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "CS grad filling knowledge gaps",
+   "quote": "He's much better than any instructor I had at San Jose state university and I've learned things better."
+  },
+  {
+   "id": "34498007",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "pairs well with LeetCode"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I found it considerably beneficial to do the two in tandem and made some pretty significant progress with my understanding of data structures and algorithms."
+  },
+  {
+   "id": "32882808",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "hard, many complaints"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "You can do a search on twitter and will see multiple 6.006 complaints."
+  },
+  {
+   "id": "31687348",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29424417",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29332964",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29055453",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26789729",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25568197",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24783662",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24088078",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "taught an algorithms course",
+   "quote": "Erik's 6.006 and 6.046 lectures were one of my main sources for lesson plans and other inspiration."
+  },
+  {
+   "id": "23922158",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If I had to recommend online courses, here are the ones I would recommend."
+  },
+  {
+   "id": "23066660",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22287184",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21022510",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "covers DP in depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.006 online is also good."
+  },
+  {
+   "id": "20771160",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20046662",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19751658",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19396458",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16797197",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16588706",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13660526",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13441312",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13346955",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13015868",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "builds intuition for complexity",
+    "helps with interviews"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend MIT's 6.006 for a good intro to data structures and algorithms."
+  },
+  {
+   "id": "12875240",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12874408",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lecturers",
+    "clear explanations",
+    "helps with interviews"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "brushing up before an interview",
+   "quote": "I've learned so much and am really impressed with their depth of knowledge and how they are able to convey complex ideas in a very easy to understand way"
+  },
+  {
+   "id": "12260483",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "helps with interviews"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "OCW 6.006 as listed above would be good too."
+  },
+  {
+   "id": "11882449",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8113432",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5536135",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "helps with interviews"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "Take some version of those classes (maybe OCW, edX, or Coursera) and you will be good to go"
+  },
+  {
+   "id": "3748280",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good basic-intermediate algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you want basic-intermediate algorithms, take 6.006."
+  },
+  {
+   "id": "3516723",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3340763",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2865932",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2730929",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2729550",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1957115",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "builds theory background"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "dig into a couple data structures and algorithms classes (like 6.006) to build up your theoretical background"
+  },
+  {
+   "id": "603203",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603154",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602730",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "great predecessor course"
+   ],
+   "caveats": [
+    "heard mediocre things"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I've heard mediocre things about 6.006."
+  },
+  {
+   "id": "602468",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "taught in Python"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "6.006 (intro to algorithms) in Python"
+  }
+ ],
+ "notes": "Many comments only link or list 6.006 in passing (mention). #29424417 is unsure whether the class was 6.006 or 6.046 so left as mention; 2009 comments treat 6.006 as the renamed/new version of 6.046."
+}

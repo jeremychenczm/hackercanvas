@@ -1,0 +1,779 @@
+{
+ "course": "stanford-cs224n",
+ "labels": [
+  {
+   "id": "48360538",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "public videos and assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I found the 2024 Spring CS224N course sufficient for this pre-requisite"
+  },
+  {
+   "id": "48360469",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48358310",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great intro to deep NLP"
+   ],
+   "caveats": [
+    "dated, pre-transformer"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I have fond memories of cs224d"
+  },
+  {
+   "id": "45321791",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43257639",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40978912",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40320572",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40317417",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39382814",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39382727",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38748959",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34511658",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I thought it was a pretty good exercise"
+  },
+  {
+   "id": "33373614",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent exercises"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford grad courses are excellent."
+  },
+  {
+   "id": "32654771",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "useful course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Highly recommend the Stanford course notes on AI."
+  },
+  {
+   "id": "31532251",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29280108",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "superb lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The TA lecturer is superb."
+  },
+  {
+   "id": "23366945",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good deep learning foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it will give you a good understanding of how deeplearning is used in a certain area of NLP"
+  },
+  {
+   "id": "21926894",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "cutting-edge coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "for cutting edge natural language processing Stanford's CS224n is great"
+  },
+  {
+   "id": "21558296",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20675091",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid exercises"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They both have pretty solid exercises"
+  },
+  {
+   "id": "20611431",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20090107",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19573399",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19573264",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19073145",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18796144",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep neural network coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Stanford course[1,2] goes deep into the neural network side of things"
+  },
+  {
+   "id": "17324800",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17303641",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17186937",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16626684",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15594776",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "covers neural nets basics"
+   ],
+   "caveats": [
+    "Oxford's is more advanced"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "honestly i would just watch both, and start with cs224d"
+  },
+  {
+   "id": "14999947",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Pick a specific problem area and watch a stanford course on it"
+  },
+  {
+   "id": "14485206",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14335235",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "taught a great Stanford course 'CS224d: Deep Learning for Natural Language Processing'"
+  },
+  {
+   "id": "14010778",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13890526",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13782236",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13685369",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "not easy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "cs224n is not easy"
+  },
+  {
+   "id": "13686101",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "videos, notes, assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "no point wasting your time on nltk"
+  },
+  {
+   "id": "13589831",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13430325",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13355091",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free high-quality material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS224d (specialization in DL for NLP) are great"
+  },
+  {
+   "id": "13044444",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12919394",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "theory heavy, lots of math"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "they are very theory focused, lots of math equations"
+  },
+  {
+   "id": "12769392",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This is a great course, about NLP generally"
+  },
+  {
+   "id": "12761041",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also suggest cs224d"
+  },
+  {
+   "id": "12681904",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check out cs224d and cs231n"
+  },
+  {
+   "id": "12680746",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "downloadable videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I really enjoyed the Stanford NLP CS224d videos"
+  },
+  {
+   "id": "12477143",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12192683",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12177113",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "learned a ton"
+   ],
+   "caveats": [
+    "dense, math heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "While dense and not necessarily for the mathematically faint of heart, I've learned a ton about NLP and ANNs"
+  },
+  {
+   "id": "11597059",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11566133",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11507941",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11504700",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For Deep NLP, I would suggest course CS224D at Stanford on YouTube"
+  },
+  {
+   "id": "11452630",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Stanford courses (http://cs231n.stanford.edu/, http://cs224d.stanford.edu/) are likewise great"
+  },
+  {
+   "id": "11433227",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "hard without background"
+   ],
+   "hours": null,
+   "background": "BS in CS",
+   "quote": "I've struggled with this CS224d class."
+  },
+  {
+   "id": "11433030",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher",
+    "free high-quality material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Richard Socher is a great teacher and you can understand almost the entire class with very little background in NLP and Deep learning"
+  },
+  {
+   "id": "11432913",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11361493",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lecture notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "pretty great lecture notes from Socher's NLP class"
+  },
+  {
+   "id": "11287091",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10676455",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10614150",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear word2vec explanation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you really want to understand word2vec watch CS224D second lecture."
+  },
+  {
+   "id": "10573019",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great videos and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I can't recommend watching the videos/reading the notes from this course enough"
+  },
+  {
+   "id": "10468695",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I prefer the Stanford classes."
+  },
+  {
+   "id": "10330147",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10187349",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10149077",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10061598",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10029750",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9586234",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1328505",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Treated CS224d (Socher era) and the 2008-era CS224N lecture link as older editions. Many comments are bare link lists or cite student project reports; those are mention or other. Comment 39 calls CS224n 'Karpathys CNN class', which is CS231n, so it is other. Comment 6 praises the CS388 instructor, not CS224N."
+}

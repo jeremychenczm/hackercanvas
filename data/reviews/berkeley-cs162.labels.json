@@ -1,0 +1,332 @@
+{
+ "course": "berkeley-cs162",
+ "labels": [
+  {
+   "id": "47509321",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'm better off hiring a new grad from UC Berkeley who took CS162 and CS161"
+  },
+  {
+   "id": "45421923",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45413516",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42852281",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "These were tablestake courses that teach you the basics of OS and Systems Development"
+  },
+  {
+   "id": "39312825",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38407678",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38173491",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite and most useful",
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley alum, took CS162",
+   "quote": "were my favorite classes. And they probably were the most useful going into the industry as well, so I highly recommend"
+  },
+  {
+   "id": "37342493",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32746828",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "stellar program"
+   ],
+   "caveats": [
+    "overcrowded office hours",
+    "too few TAs"
+   ],
+   "hours": null,
+   "background": "Berkeley 2021 grad, CS162 TA",
+   "quote": "operating systems (CS162) my last two semesters, and the office hours queue would fill up immediately upon starting"
+  },
+  {
+   "id": "27519061",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22951531",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley alum",
+   "quote": "CS162 has a good set and then Kubi has his which even better."
+  },
+  {
+   "id": "20812603",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great instructor",
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley EECS 162 (John Kubiatowicz is amazing and is behind RISC V)"
+  },
+  {
+   "id": "18894354",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16930585",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16196464",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "concise lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've been watching the Berkeley lecture series on Youtube (CS 162) and its been pretty good at covering the main topics concisely."
+  },
+  {
+   "id": "16135914",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "lecture recordings online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley's CS 162 is great, and recordings are available on internet archive."
+  },
+  {
+   "id": "13857401",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9451373",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9423233",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also recommend watching CS 162 series from Berkeley on Youtube."
+  },
+  {
+   "id": "8613505",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "enjoyable"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I enjoyed Berkeley's CS162 because its from the perspective of an operating system."
+  },
+  {
+   "id": "7278022",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5527966",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "lecture videos online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took a different OS course",
+   "quote": "Berkeley's CS 162 https://itunes.apple.com/us/itunes-u/computer-science-162-00... is a decent program."
+  },
+  {
+   "id": "5155683",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "staff out of sync",
+    "less depth on fundamentals"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Professors and graduate students are out of sync about the material and assignments, which leads to situations where nobody can answer your questions. See cs162, cs61c."
+  },
+  {
+   "id": "3370716",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "going through restructuring"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "(not recommended right now; the class is going through a restructuring and completely sucks)"
+  },
+  {
+   "id": "2409746",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2212310",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1708485",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1707836",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "assignments in Java"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley CS162 course uses Java language to teach OS Design and Internals"
+  },
+  {
+   "id": "297321",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for self-study"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there are some good CS courses from UC Berkeley."
+  }
+ ],
+ "notes": "Many comments only link to cs162 course pages or readings (mention). Two 2011 comments disagree on the then-restructured class. Comments 45421923, 45413516 and 37342493 do not clearly concern Berkeley CS162 (the latter two are cut off before any CS162 text)."
+}

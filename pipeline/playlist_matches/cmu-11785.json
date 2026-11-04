@@ -1,0 +1,70 @@
+{
+ "course": "cmu-11785",
+ "mode": "merge",
+ "note": "Lecture videos come from the course page; the Fall 2026 playlist fills the lectures that still lack one.",
+ "sources": [
+  {
+   "playlist": "PLFdeaiXAitLI",
+   "term": "Fall 2026",
+   "lectures": {
+    "l00": [
+     19
+    ],
+    "l01": [
+     18
+    ],
+    "l02": [
+     17
+    ],
+    "l03": [
+     16
+    ],
+    "l04": [
+     15
+    ],
+    "l05": [
+     14
+    ],
+    "l06": [
+     13
+    ],
+    "l07": [
+     12
+    ],
+    "l08": [
+     11
+    ],
+    "l09": [
+     10
+    ],
+    "l10": [
+     9
+    ],
+    "l11": [
+     8
+    ],
+    "l12": [
+     7
+    ],
+    "l13": [
+     6
+    ],
+    "l14": [
+     5
+    ],
+    "l15": [
+     4
+    ],
+    "l16": [
+     3
+    ],
+    "l17": [
+     2
+    ],
+    "l18": [
+     1
+    ]
+   }
+  }
+ ]
+}

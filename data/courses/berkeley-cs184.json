@@ -1,0 +1,759 @@
+{
+ "id": "berkeley-cs184",
+ "code": "CS 184/284A",
+ "name": "Foundations of Computer Graphics",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UC Berkeley",
+ "topic": "Graphics",
+ "term": "Fall 2026",
+ "termStart": "2026-08-27",
+ "firstOffered": "Fall 2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "James O'Brien"
+ ],
+ "language": "C++",
+ "prerequisites": null,
+ "formerly": "CS 284A",
+ "officialUrl": "https://cs184.eecs.berkeley.edu/fa26/",
+ "sourceUrl": "https://cs184.eecs.berkeley.edu/fa26/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduction to computer graphics and imaging: rasterization, sampling and antialiasing, transforms, texture mapping, curves and meshes, ray tracing, radiometry and global illumination, animation and simulation. Students build a rasterizer, a mesh editor, a path tracer and a cloth simulator, then a final project.",
+ "hnAliases": [
+  "CS184",
+  "CS 184",
+  "Berkeley CS184",
+  "CS284A"
+ ],
+ "hnMatch": "\\bcs ?(184|284a)\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public YouTube lecture recordings were found for any offering; past recordings are on Berkeley Kaltura (not linked)."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw0/"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1 Checkpoint",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw1/"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw1/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2 Checkpoint",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw2/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw2/"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Exam 1 Week"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3 Checkpoint",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw3/"
+    },
+    {
+     "type": "event",
+     "title": "Lecture Canceled"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw3/"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Project Proposal",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/project"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw4/"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Project Milestone",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/project/#3-milestone-deliverables-graded"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Thanksgiving)"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Final Project Report & Video",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/project/#5-final-deliverables"
+    },
+    {
+     "type": "event",
+     "title": "Exam 2 Week"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Final Project Presentations",
+     "url": "https://cs184.eecs.berkeley.edu/fa26/project/#4-final-presentation"
+    },
+    {
+     "type": "event",
+     "title": "RRR Week - No Lecture"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1yvssY037KecyhTiZb8EykcyIzUBYBVyN/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Drawing Triangles",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/02-sampling.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Sampling and Aliasing",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/03-antialiasing.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Transforms",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/04-transforms.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Transforms Continued",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/04-transforms.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Perspective Projection",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/05-texture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Texture Mapping",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/05-texture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Hidden Surface Removal",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/06-pipeline.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Shading",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/06-pipeline.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Bezier Curves and Surfaces",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/07-curves.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Mesh Representations and Geometry Processing",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/08-meshes.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Meshes",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/08-meshes.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "B-Splines",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Ray Tracing and Acceleration Structures",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/09-ray-tracing-acceleration.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Radiometry",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/11-radiometry.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Monte Carlo Integration",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/12-integration.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Global Illumination & Path Tracing",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/13-global-illumination-path-tracing.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Global Illumination & Path Tracing 2",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/13-global-illumination-path-tracing.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Global Illumination & Path Tracing 3",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs184.eecs.berkeley.edu/fa26/assets/lectures/13-global-illumination-path-tracing.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Introduction to Animation",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Motion Capture",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Inverse Kinematics and Optimization",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Introduction to Physical Simulation",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Fluid Simulation",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Virtual Reality",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "TBD",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 0",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw0/",
+   "assigned": "2026-09-08",
+   "due": null
+  },
+  {
+   "title": "Homework 1 Checkpoint",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw1/",
+   "assigned": "2026-09-15",
+   "due": "2026-09-13"
+  },
+  {
+   "title": "Homework 1",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw1/",
+   "assigned": "2026-09-17",
+   "due": "2026-09-25"
+  },
+  {
+   "title": "Homework 2 Checkpoint",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw2/",
+   "assigned": "2026-10-01",
+   "due": "2026-10-03"
+  },
+  {
+   "title": "Homework 2",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw2/",
+   "assigned": "2026-10-06",
+   "due": "2026-10-09"
+  },
+  {
+   "title": "Homework 3 Checkpoint",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw3/",
+   "assigned": "2026-10-13",
+   "due": "2026-10-18"
+  },
+  {
+   "title": "Homework 3",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw3/",
+   "assigned": "2026-10-20",
+   "due": "2026-11-06"
+  },
+  {
+   "title": "Final Project Proposal",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/project",
+   "assigned": "2026-11-10",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Final Project Milestone",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/project/#3-milestone-deliverables-graded",
+   "assigned": "2026-11-19",
+   "due": "2026-11-22"
+  },
+  {
+   "title": "Final Project Report & Video",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/project/#5-final-deliverables",
+   "assigned": "2026-11-30",
+   "due": "2026-12-06"
+  },
+  {
+   "title": "Final Project Presentations",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/project/#4-final-presentation",
+   "assigned": "2026-12-07",
+   "due": null
+  },
+  {
+   "title": "Homework 4",
+   "url": "https://cs184.eecs.berkeley.edu/fa26/hw/hw4/",
+   "assigned": "2026-11-10",
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 26,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 18,
+  "assignments": 12
+ }
+}

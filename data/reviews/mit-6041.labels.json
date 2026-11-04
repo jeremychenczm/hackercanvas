@@ -1,0 +1,100 @@
+{
+ "course": "mit-6041",
+ "labels": [
+  {
+   "id": "32484892",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.041[1] is a very good course I can recommend."
+  },
+  {
+   "id": "25003378",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13900528",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "superb materials",
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Both the course and Tsitsiklis' book are superb learning materials to get into probabilisitc thinking."
+  },
+  {
+   "id": "12706129",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8445279",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "work through John Tsitsiklis's MIT OCW course 6.041"
+  },
+  {
+   "id": "2723507",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took it at MIT",
+   "quote": "I took 6.041, was pretty good."
+  },
+  {
+   "id": "530014",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "529826",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundation",
+    "applied emphasis"
+   ],
+   "caveats": [
+    "light on statistics"
+   ],
+   "hours": null,
+   "background": "took the course",
+   "quote": "It provides a solid foundation in probability with an emphasis on applications (rather than proof)."
+  }
+ ],
+ "notes": "Comments span OCW/edX/in-person versions; 1 and 6 only mention the course number."
+}

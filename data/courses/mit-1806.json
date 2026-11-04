@@ -1,0 +1,1383 @@
+{
+ "id": "mit-1806",
+ "code": "18.06",
+ "name": "Linear Algebra",
+ "school": "MIT",
+ "schoolShort": "MIT",
+ "topic": "Math for CS",
+ "term": "Spring 2010",
+ "termStart": "2010-02-01",
+ "firstOffered": "Fall 1970",
+ "firstOfferedYear": 1970,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Gilbert Strang"
+ ],
+ "language": null,
+ "prerequisites": "18.02",
+ "formerly": null,
+ "officialUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+ "sourceUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/calendar/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Gilbert Strang's linear algebra course covers linear systems, elimination and factorizations, vector spaces and the four fundamental subspaces, orthogonality and least squares, determinants, eigenvalues and diagonalization, symmetric and positive definite matrices, and the singular value decomposition. The problem sets come from Strang's textbook.",
+ "hnAliases": [
+  "18.06",
+  "MIT 18.06",
+  "Gilbert Strang linear algebra",
+  "Strang linear algebra lectures"
+ ],
+ "hnMatch": "\\b18\\.06\\b|strang.{0,30}linear algebra",
+ "video": {
+  "status": "older",
+  "term": "Fall 1999",
+  "playlist": null,
+  "note": "Spring 2010 OpenCourseWare has no video; the lectures were recorded in Fall 1999 and are matched to Spring 2010 sessions by topic."
+ },
+ "modules": [
+  {
+   "title": "Sessions 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 1",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 2",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 3",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 4",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 17–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 5",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 6",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 21–24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 7",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 25–28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 29–32",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 8",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 9",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l32"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 33–36",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l33"
+    },
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem set 10",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/"
+    },
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    }
+   ]
+  },
+  {
+   "title": "Sessions 37–40",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l37"
+    },
+    {
+     "type": "lecture",
+     "id": "l38"
+    },
+    {
+     "type": "lecture",
+     "id": "l39"
+    },
+    {
+     "type": "lecture",
+     "id": "l40"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 1999",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "The geometry of linear equations",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "J7DzL2_Na80",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 1.1-2.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 1: The geometry of linear equations",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-1-the-geometry-of-linear-equations/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Elimination with matrices",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "QVKj3LADCnA",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 2.2-2.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 2: Elimination with matrices",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-2-elimination-with-matrices/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Matrix operations and inverses",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "FX4C-JpTFgY",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 2.4-2.5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 3: Multiplication and inverse matrices",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-3-multiplication-and-inverse-matrices/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "LU and LDU factorization",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "MsIvs_6vC38",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 2.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 4: Factorization into A = LU",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-4-factorization-into-a-lu/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Transposes and permutations",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "JibVXBElKL0",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 2.7",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 5: Transposes, permutations, spaces R^n",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-5-transposes-permutations-spaces-r-n/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Vector spaces and subspaces",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "8o5Cmfpeo6g",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 3.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 6: Column space and nullspace",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-6-column-space-and-nullspace/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "The nullspace: Solving Ax = 0",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "VqP2tREMvt0",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 3.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 7: Solving Ax = 0: pivot variables, special solutions",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-7-solving-ax-0-pivot-variables-special-solutions/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Rectangular PA = LU and Ax = b",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "9Q1q7s1jTzU",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 3.3-3.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 8: Solving Ax = b: row reduced form R",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-8-solving-ax-b-row-reduced-form-r/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Row reduced echelon form",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 3.3-3.4",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Basis and dimension",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "yjBerM5jWsc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 3.5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 9: Independence, basis, and dimension",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-9-independence-basis-and-dimension/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "The four fundamental subspaces",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "nHlE7EgJFds",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 3.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 10: The four fundamental subspaces",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-10-the-four-fundamental-subspaces/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Exam 1: Chapters 1 to 3.4",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Graphs and networks",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "6-wh6yvk6uc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 8.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 12: Graphs, networks, incidence matrices",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-12-graphs-networks-incidence-matrices/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Orthogonality",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "YzZUIYRCE38",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 4.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 14: Orthogonal vectors and subspaces",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-14-orthogonal-vectors-and-subspaces/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Projections and subspaces",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "Y_Ac6KiQ1t0",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 4.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 15: Projections onto subspaces",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-15-projections-onto-subspaces/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Least squares approximations",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "osh80YCg_GM",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 4.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 16: Projection matrices and least squares",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-16-projection-matrices-and-least-squares/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Gram-Schmidt and A = QR",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "0MtwqhIwdrI",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 4.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 17: Orthogonal matrices and Gram-Schmidt",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-17-orthogonal-matrices-and-gram-schmidt/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Properties of determinants",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "srxexLishgY",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 5.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 18: Properties of determinants",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-18-properties-of-determinants/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Formulas for determinants",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "23LLB9mNJvc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 5.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 19: Determinant formulas and cofactors",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-19-determinant-formulas-and-cofactors/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Applications of determinants",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "QNpj-gOXW9M",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 5.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 20: Cramer's rule, inverse matrix, and volume",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-20-cramers-rule-inverse-matrix-and-volume/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Eigenvalues and eigenvectors",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "cdZnhQjJu4I",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 21: Eigenvalues and eigenvectors",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-21-eigenvalues-and-eigenvectors/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Diagonalization",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "13r9QY6cmjc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 22: Diagonalization and powers of A",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-22-diagonalization-and-powers-of-a/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Markov matrices",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "lGGDIGizcQ0",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 8.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 24: Markov matrices; fourier series",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-24-markov-matrices-fourier-series/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Review for exam 2",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "QuZL5IKpO_U",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 24b: Quiz 2 review",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-24b-quiz-2-review/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Exam 2: Chapters 1-5, 6.1-6.2, 8.2",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Differential equations",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "IZqwi0wJovM",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 23: Differential equations and exp(At)",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-23-differential-equations-and-exp-at/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Symmetric matrices",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "UCc9q_cAhho",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 25: Symmetric matrices and positive definiteness",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-25-symmetric-matrices-and-positive-definiteness/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Positive definite matrices",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "vF7eyJ2g3kU",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 27: Positive definite matrices and minima",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-27-positive-definite-matrices-and-minima/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Matrices in engineering",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 8.1",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Similar matrices",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "TSdXJw83kyA",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 28: Similar matrices and Jordan form",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-28-similar-matrices-and-jordan-form/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Singular value decomposition",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "TX_vooSnhm8",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 6.7",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 29: Singular value decomposition",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-29-singular-value-decomposition/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Fourier series, FFT, complex matrices",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "M0Sa8fLOajA",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 8.5, 10.2-10.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 26: Complex matrices; fast fourier transform",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-26-complex-matrices-fast-fourier-transform/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Linear transformations",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "Ts3o2I8_Mxc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 7.1-7.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 30: Linear transformations and their matrices",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-30-linear-transformations-and-their-matrices/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "Choice of basis",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "0h43aV4aH7I",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 7.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 31: Change of basis; image compression",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-31-change-of-basis-image-compression/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "Linear programming",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 8.4",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "Course review",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "RWvi4Vx4CDc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 34: Final course review",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-34-final-course-review/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "Exam 3: Chapters 1-8 (8.1, 2, 3, 5)",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "Numerical linear algebra",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Strang, Introduction to Linear Algebra (4th ed.): Sections 9.1-9.3",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l39": {
+   "num": 39,
+   "title": "Computational science",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l40": {
+   "num": 40,
+   "title": "Final exam",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Matrix spaces; rank 1; small world graphs",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "2IdtqGM6KWU",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 11: Matrix spaces; rank 1; small world graphs",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-11-matrix-spaces-rank-1-small-world-graphs/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Quiz 1 review",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "l88D4r74gtM",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 13: Quiz 1 review",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-13-quiz-1-review/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Quiz 3 review",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "HgC1l_6ySkc",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 32: Quiz 3 review",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-32-quiz-3-review/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Left and right inverses; pseudoinverse",
+   "date": null,
+   "lecturer": "Gilbert Strang",
+   "youtube": "Go2aLo7ZOlU",
+   "playlist": null,
+   "videoTerm": "Fall 1999",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video page (OCW, Fall 1999): Lecture 33: Left and right inverses; pseudoinverse",
+     "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-33-left-and-right-inverses-pseudoinverse/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem set 1",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 2",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 3",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 4",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 5",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 6",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 7",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 8",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 9",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem set 10",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/assignments/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 44,
+  "videos": 35,
+  "olderVideos": 35,
+  "slides": 0,
+  "assignments": 10
+ }
+}

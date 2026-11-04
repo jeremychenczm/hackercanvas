@@ -1,0 +1,971 @@
+{
+ "id": "stanford-cs110",
+ "code": "CS 110",
+ "name": "Principles of Computer Systems",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Systems & OS",
+ "term": "Winter 2022",
+ "termStart": "2022-01-03",
+ "firstOffered": "2010",
+ "firstOfferedYear": 2010,
+ "firstOfferedMonth": 1,
+ "instructors": [],
+ "language": "C++",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs110/",
+ "sourceUrl": "https://web.stanford.edu/class/cs110/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces how computer systems work beneath the programming interface: Unix filesystems and system calls, processes, pipes and signals, virtual memory, multithreading and synchronization, and networking with HTTP servers. Students build programs such as a Unix shell, a multithreaded RSS aggregator and an HTTP proxy with cache.",
+ "hnAliases": [
+  "CS110",
+  "CS 110",
+  "Stanford CS110"
+ ],
+ "hnMatch": "\\bcs ?110\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The Winter 2022 site links lecture recordings only through Panopto and Canvas, which are not public; no YouTube videos are listed."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Six Degrees of Kevin Bacon",
+     "url": "https://cs110.quip.com/58BHAISfQirw/Assignment-1-Six-Degrees-of-Kevin-Bacon"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Reading Unix v6 File Systems",
+     "url": "https://cs110.quip.com/sIF3AyRLhj9t/Assignment-2-Reading-Unix-v6-File-Systems"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "event",
+     "title": "Lab 1: Filesystems and System Calls"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: Filesystems and System Calls handout",
+     "url": "https://cs110.quip.com/cmNaAa7BkcUd/Lab-Handout-1-File-Systems-and-System-Calls"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 17",
+   "items": [
+    {
+     "type": "event",
+     "title": "Observing Martin Luther King, Jr. Day: No lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "event",
+     "title": "Lab 2: Multiprocessing and Unix Tools"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Multiprocessing and Unix Tools handout",
+     "url": "https://cs110.quip.com/cABZAgbdeXkb/Lab-Handout-2-Multiprocessing-and-Unix-Tools"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Jan 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: All Things Multiprocessing",
+     "url": "https://cs110.quip.com/sFJUAsvNWSUh/Assignment-3-All-Things-Multiprocessing"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Lab 3: Parallel Programming"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Parallel Programming handout",
+     "url": "https://cs110.quip.com/4JyAAf1qmx0d/Lab-Handout-3-Parallel-Programming"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Jan 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: stsh (Stanford Shell)",
+     "url": "https://cs110.quip.com/BZueAMXaJumx/Assignment-4-stsh-stanford-shell"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Lab 4: Virtual Memory, Basic Threading"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Virtual Memory, Basic Threading handout",
+     "url": "https://cs110.quip.com/uQaCAlSLOiEY/Lab-Handout-4-Virtual-Memory-and-Threads"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "Lab 5: Threads versus Processes"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: Threads versus Processes handout",
+     "url": "https://cs110.quip.com/BkexAYlPBe4M/Lab-Handout-5-Comparing-Threads-to-Processes"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 5: RSS News Feed Aggregation",
+     "url": "https://cs110.quip.com/BT2zAgskvTrq/Assignment-5-RSS-News-Feed-Aggregation"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Lab 6: Read-Write Locks, Parallel Compilation"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 6: Read-Write Locks, Parallel Compilation handout",
+     "url": "https://cs110.quip.com/YZfQA2LUHAzs/Lab-Handout-6-Read-Write-Locks-Parallel-make"
+    },
+    {
+     "type": "event",
+     "title": "Day of Rest: No Lecture"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Feb 21",
+   "items": [
+    {
+     "type": "event",
+     "title": "Observing Presidents Day: No lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Lab 7: Networking and Multiprocessing"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 7: Networking and Multiprocessing handout",
+     "url": "https://cs110.quip.com/bUhcAO0alSi8/Lab-Handout-7-Concurrency-Wrap-Networking"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Feb 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 6: HTTP Proxy and Cache",
+     "url": "https://cs110.quip.com/3qpTAmEkWcbO/Assignment-6-HTTP-Proxy-and-Cache"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Lab 8: Networking and Servers"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 8: Networking and Servers handout",
+     "url": "https://cs110.quip.com/q3bWAbbYpx5j/Lab-Handout-8-Networking-and-Processes"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "Day of Rest: No Lecture"
+    },
+    {
+     "type": "event",
+     "title": "Day of Rest: No Lab"
+    },
+    {
+     "type": "event",
+     "title": "Day of Rest: No Lecture"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introductions",
+   "date": "2022-01-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-1/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Info",
+     "url": "https://cs110.quip.com/4bTOAuQXeFwk/Winter-2022-CS110-Course-Information",
+     "kind": "link"
+    },
+    {
+     "title": "Syllabus",
+     "url": "https://cs110.quip.com/hQf4A3M6GOLg/Winter-2022-CS110-Syllabus-and-Calendar",
+     "kind": "link"
+    },
+    {
+     "title": "Tutoring policy",
+     "url": "https://web.stanford.edu/class/cs110/handouts/CS110-win21-Tutoring-Policy.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Filesystems, Take I",
+   "date": "2022-01-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-2/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Filesystems, Take II",
+   "date": "2022-01-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-3/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Saltzer & Kaashoek, Section 2.5",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Filesystem System Calls",
+   "date": "2022-01-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-4/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/filesystems/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "File Descriptors and System Calls",
+   "date": "2022-01-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-5/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Multiprocessing Intro",
+   "date": "2022-01-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-6/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Sections 1 - 4 of Chapter 1 (reader) or 8 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "waitpid and execvp",
+   "date": "2022-01-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-7/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Section 5 of Chapter 1 (reader) or 8 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/processes/lect7",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Pipes and Interprocess Communication, Take I",
+   "date": "2022-01-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-8/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/processes/lect8",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Pipes and Interprocess Communication, Take II",
+   "date": "2022-01-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-9/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/processes/lect9",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1034419",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Signals, Take I",
+   "date": "2022-01-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-10/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/processes/lect10",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1044842",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Signals, Take II",
+   "date": "2022-01-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-11/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/processes/lect11",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1055250",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Signals and Virtual Memory",
+   "date": "2022-01-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-12/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Section 3 of Chapter 4 (reader) or 12 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/processes/lect12",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1067244",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Introduction to Multithreading",
+   "date": "2022-02-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-13/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Sections 4 and 5 of Chapter 4 (reader) or 12 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect13",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1077480",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Threads, Race Conditions, and Mutexes",
+   "date": "2022-02-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-14/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Sections 4 and 5 of Chapter 4 (reader) or 12 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect14",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1089653",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Mutexes and Condition Variables",
+   "date": "2022-02-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-15/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Sections 6 and 7 of Chapter 4 (reader) or 12 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect15",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1103463",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Condition Variables and Semaphores",
+   "date": "2022-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-16/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect16",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1114285",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Semaphores and Multithreading Patterns",
+   "date": "2022-02-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-17/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect17",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1129322",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Multithreading Patterns",
+   "date": "2022-02-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-18/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect18",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1141337",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Thread Pools and Ice Cream",
+   "date": "2022-02-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-19/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/threads/lect19",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1153696",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Introduction to Networks, Clients and Servers",
+   "date": "2022-02-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-20/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Sections 1-3 of chapter 3 (reader) or 11 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/networking/lect20",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1188989",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Servers and HTTP",
+   "date": "2022-02-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-21/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Section 5 of chapter 3 (reader) or 11 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/networking/lect21",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1199081",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "HTTP and APIs",
+   "date": "2022-02-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-22/fullscreen",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bryant & O'Hallaron: Sections 4 and 6 of chapter 3 (reader) or 11 (full textbook)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/networking/lect22",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1211673",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "APIs and Networking Functions",
+   "date": "2022-03-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-23/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://web.stanford.edu/class/cs110/examples/networking/lect23",
+     "kind": "code"
+    },
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1222764",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Networking Functions and MapReduce",
+   "date": "2022-03-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-24/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1225208",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "MapReduce and Course Wrap-Up",
+   "date": "2022-03-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://slides.com/troccoli/cs110-win2122-lecture-25/fullscreen",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Ed discussion",
+     "url": "https://edstem.org/us/courses/16701/discussion/1248060",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Six Degrees of Kevin Bacon",
+   "url": "https://cs110.quip.com/58BHAISfQirw/Assignment-1-Six-Degrees-of-Kevin-Bacon",
+   "assigned": "2022-01-04",
+   "due": "2022-01-11"
+  },
+  {
+   "title": "Assignment 2: Reading Unix v6 File Systems",
+   "url": "https://cs110.quip.com/sIF3AyRLhj9t/Assignment-2-Reading-Unix-v6-File-Systems",
+   "assigned": "2022-01-11",
+   "due": "2022-01-20"
+  },
+  {
+   "title": "Assignment 3: All Things Multiprocessing",
+   "url": "https://cs110.quip.com/sFJUAsvNWSUh/Assignment-3-All-Things-Multiprocessing",
+   "assigned": "2022-01-25",
+   "due": "2022-02-01"
+  },
+  {
+   "title": "Assignment 4: stsh (Stanford Shell)",
+   "url": "https://cs110.quip.com/BZueAMXaJumx/Assignment-4-stsh-stanford-shell",
+   "assigned": "2022-02-01",
+   "due": "2022-02-10"
+  },
+  {
+   "title": "Assignment 5: RSS News Feed Aggregation",
+   "url": "https://cs110.quip.com/BT2zAgskvTrq/Assignment-5-RSS-News-Feed-Aggregation",
+   "assigned": "2022-02-15",
+   "due": "2022-02-28"
+  },
+  {
+   "title": "Assignment 6: HTTP Proxy and Cache",
+   "url": "https://cs110.quip.com/3qpTAmEkWcbO/Assignment-6-HTTP-Proxy-and-Cache",
+   "assigned": "2022-03-01",
+   "due": "2022-03-11"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#B9770E",
+ "stats": {
+  "lectures": 25,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 25,
+  "assignments": 6
+ }
+}

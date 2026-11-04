@@ -1,0 +1,2265 @@
+{
+ "course": "stanford-cs231n",
+ "labels": [
+  {
+   "id": "49673665",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48822372",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48822131",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48822006",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46487723",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "legendary course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it was one of the best classes"
+  },
+  {
+   "id": "45791984",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42958176",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Amazing thing is I did not goto Stanford."
+  },
+  {
+   "id": "41736622",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40976313",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40632503",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40430005",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40417971",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is also a great intro to the basic of the math from an engineering forward perspective"
+  },
+  {
+   "id": "40409563",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40398434",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40398149",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39900888",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I personally preferred Andrej Karpathy's CS231n"
+  },
+  {
+   "id": "39368775",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39059443",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38639109",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "stanford cs231n on vision basics"
+  },
+  {
+   "id": "38322711",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "his lectures at standford, on youtube cs231n 2016, were really good"
+  },
+  {
+   "id": "38129310",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36947242",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "certain notes from Stanford cs231n that helped me grok it fully"
+  },
+  {
+   "id": "35958959",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35460305",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "legendary course",
+    "great teacher"
+   ],
+   "caveats": [
+    "somewhat outdated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "which immediately became legendary"
+  },
+  {
+   "id": "35407793",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "videos taken down"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "cs231n is still a really solid course"
+  },
+  {
+   "id": "34719654",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34611778",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "builds from scratch",
+    "hands-on"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "An enjoyable exercise."
+  },
+  {
+   "id": "34425725",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "His cs231n course is how I learnt about neutral networks."
+  },
+  {
+   "id": "34354853",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34346791",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Implementing the fundamental building blocks like backprop was fun and insightful."
+  },
+  {
+   "id": "34343699",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "you have a gift to explain things in such an easy and straightforward way"
+  },
+  {
+   "id": "34194206",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "legendary course",
+    "great teacher"
+   ],
+   "caveats": [
+    "somewhat outdated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the legendary Cs231n is still the course to start your ML journey with"
+  },
+  {
+   "id": "33600362",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher",
+    "clear backprop explanation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I consider it the best"
+  },
+  {
+   "id": "33480495",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33373614",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Just following the exercises will get you very far"
+  },
+  {
+   "id": "32841767",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Stanford CS231n course videos are a good resource"
+  },
+  {
+   "id": "32740046",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS231n was my first foray into AI"
+  },
+  {
+   "id": "32485748",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I second Karpathy's version of cs231n (2016)."
+  },
+  {
+   "id": "32481339",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments",
+    "builds from scratch"
+   ],
+   "caveats": [
+    "needs real effort"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The assignments are excellent and will let you implement a deephish network from practically scratch"
+  },
+  {
+   "id": "32480839",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear backprop explanation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I found Karpathy's CS231n lectures to be a great starting point for this."
+  },
+  {
+   "id": "32053621",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31853237",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would recommend auditing Stanford courses in following order"
+  },
+  {
+   "id": "30817183",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28834271",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I can't recommend cs231n enough."
+  },
+  {
+   "id": "27601158",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrej is an excellent teacher."
+  },
+  {
+   "id": "26955449",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26369199",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26364270",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Karpathy's CS231n was indeed another great course."
+  },
+  {
+   "id": "26363869",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher",
+    "legendary course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "amazing, legendary, awesome CS231n"
+  },
+  {
+   "id": "25899054",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I like the CS231n course notes"
+  },
+  {
+   "id": "25245922",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments",
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The assignments are excellent"
+  },
+  {
+   "id": "24414412",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24240838",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24240795",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22902353",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22789245",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22788945",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Also highly recommended."
+  },
+  {
+   "id": "21926639",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "2. Stanford CS231n course"
+  },
+  {
+   "id": "21925868",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "one of the best hands on ressources out there"
+  },
+  {
+   "id": "21498127",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20678325",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent course notes",
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the lecture notes are amazing"
+  },
+  {
+   "id": "20675161",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which is, IMHO, a masterpiece"
+  },
+  {
+   "id": "20675091",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments",
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They both have pretty solid exercises"
+  },
+  {
+   "id": "20496703",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20397958",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [
+    "notes incomplete"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "unfortunately the cs231n notes are not complete w.r.t the course itself. But what does exist is quite nice indeed"
+  },
+  {
+   "id": "20395802",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think these are the best balance of theory and practice"
+  },
+  {
+   "id": "19570162",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "some of the best pedagogical materials on machine learning/deep learning available"
+  },
+  {
+   "id": "19163023",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18953287",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear backprop explanation",
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly suggest the Stanford course"
+  },
+  {
+   "id": "18841410",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think you'll definitely like the class and the notes."
+  },
+  {
+   "id": "18470563",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18146659",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Its super fun."
+  },
+  {
+   "id": "18028086",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great assignments",
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Proper grad level deep learning course with excellent notes."
+  },
+  {
+   "id": "17618555",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17333194",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17264357",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17071093",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16982656",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend Stanford's 231n course"
+  },
+  {
+   "id": "16783487",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16520434",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16519258",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I second his recommendation of CS231N"
+  },
+  {
+   "id": "16519230",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16269038",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16140999",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Fei-Fei Li and Karpathy's cs231n"
+  },
+  {
+   "id": "16140457",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "watching Karpathy's CS231n lectures"
+  },
+  {
+   "id": "16140387",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16019100",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS231n is definitely a great option"
+  },
+  {
+   "id": "16018526",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15700842",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15693101",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15690434",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've used all of them and they got me off the ground"
+  },
+  {
+   "id": "15689953",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Personally I recommend Stanford CSI 231n"
+  },
+  {
+   "id": "15667095",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15607931",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15598693",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15546463",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15540681",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15506241",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments",
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The assignments are excellent"
+  },
+  {
+   "id": "15313618",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15006656",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15000494",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I might recommend Andrej Karpathy's cs231n as a more up to date source today."
+  },
+  {
+   "id": "14999947",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "watch a stanford course on it (e.g. cs231n for computer vision"
+  },
+  {
+   "id": "14992598",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14948336",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14895221",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Check CS231n [1], the reference course for this."
+  },
+  {
+   "id": "14889408",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS231n (youtube videos & assignments) cover almost everything I want to learn"
+  },
+  {
+   "id": "14888892",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "lacks real-world practice"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "CS231n is great and I'm glad you checked it out."
+  },
+  {
+   "id": "14888681",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14769944",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "builds from scratch",
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They build up many of the neural network primitives using just numpy and basic operations"
+  },
+  {
+   "id": "14730955",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14652647",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Nothing beats CS231n"
+  },
+  {
+   "id": "14485206",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14345269",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14336051",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14324024",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14303535",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "clear backprop explanation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is the most intuitive explanation I've seen"
+  },
+  {
+   "id": "14284679",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14093114",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13982718",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13929635",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13902478",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the course notes are excellent"
+  },
+  {
+   "id": "13823752",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13769635",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13769463",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13741171",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend the cs231n course materials"
+  },
+  {
+   "id": "13740209",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13654970",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is a great site for beginners"
+  },
+  {
+   "id": "13654836",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "strongly advice to take a look into Andrew Ng's coursera courses and Andrew Karpathy's CS231n"
+  },
+  {
+   "id": "13558272",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13543665",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Both valuable and introductory."
+  },
+  {
+   "id": "13502373",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Agreed, cs231n is a great course."
+  },
+  {
+   "id": "13465883",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear backprop explanation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also like Andrej Karpathy's thorough explanation for backprop in his Lecture 4 cs231n video."
+  },
+  {
+   "id": "13448137",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13429301",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13409473",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "builds from scratch"
+   ],
+   "caveats": [
+    "lacks real-world practice"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "CS231N is frustrating in the real-world respect"
+  },
+  {
+   "id": "13407401",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd never tell anyone not to do CS231N!"
+  },
+  {
+   "id": "13407306",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [
+    "lacks real-world practice"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "taking CS231N has put me at an advantage"
+  },
+  {
+   "id": "13381104",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13355637",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "outstanding material by Andrej Karpathy"
+  },
+  {
+   "id": "13355091",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS231n (fairly general but specialization in vision) and CS224d (specialization in DL for NLP) are great."
+  },
+  {
+   "id": "13354494",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13320307",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "just finished watching the Stanford CS231n course, which was very helpful"
+  },
+  {
+   "id": "13306907",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13294921",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on",
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is one of the best general hands-on introductions I've found"
+  },
+  {
+   "id": "13282007",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear backprop explanation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Karpathy's explanation in CS231n is great"
+  },
+  {
+   "id": "13216998",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "their amazing class notes"
+  },
+  {
+   "id": "13216987",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13216283",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13215907",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the CS231 class is excellent, and Andrej is an excellent teacher"
+  },
+  {
+   "id": "12900448",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12819331",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I like the Stanford CS231n lectures"
+  },
+  {
+   "id": "12799580",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Also really enjoy your cs231n lectures on youtube."
+  },
+  {
+   "id": "12761041",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12759782",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I recommend this course: CS231n Winter 2016 Stanford"
+  },
+  {
+   "id": "12713395",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Really great content from Andrej and his coworkers."
+  },
+  {
+   "id": "12681904",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12673497",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "videos taken down"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "After that, I recommend Stanford's CS231n."
+  },
+  {
+   "id": "12644501",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "these two were the most outstanding"
+  },
+  {
+   "id": "12558540",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here are two great resources for convolutional neural networks"
+  },
+  {
+   "id": "12522353",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12522137",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12475546",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12451326",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they brought me into the deep learning world"
+  },
+  {
+   "id": "12414344",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners",
+    "excellent course notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is a great intro"
+  },
+  {
+   "id": "12360955",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this is a good intro to CNN's"
+  },
+  {
+   "id": "12358760",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12139561",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Karpathy's stuff is also great"
+  },
+  {
+   "id": "12049646",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11986718",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11986569",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear backprop explanation",
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think CS231n is a much better starting point."
+  },
+  {
+   "id": "11986496",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11925835",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd like to suggest cs231n over the udacity course"
+  },
+  {
+   "id": "11871035",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11861676",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "builds from scratch",
+    "good for beginners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You will feel very comfortable with deep learning after taking this class."
+  },
+  {
+   "id": "11840994",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "needs real effort"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It's a lot of work for one course"
+  },
+  {
+   "id": "11636325",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11625604",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11625107",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [
+    "videos taken down"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The CS231n video course was one of the best deep learning resources available on the Internet."
+  },
+  {
+   "id": "11602571",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11602437",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11485135",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11452630",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Stanford courses"
+  },
+  {
+   "id": "11433030",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "provides a great practical introduction to  Deep learning"
+  },
+  {
+   "id": "11432913",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11287091",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11284239",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11252491",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10954927",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "builds from scratch"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford has an excellent online course on deep-learning"
+  },
+  {
+   "id": "10884727",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Two courses I've found are very good for Neural Networks & Deep Learning"
+  },
+  {
+   "id": "10818433",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10676455",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10649071",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "hands-on"
+   ],
+   "caveats": [
+    "videos taken down"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "comes with a wonderful set of ipython notebooks"
+  },
+  {
+   "id": "10623631",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10537748",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10330147",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10173209",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check out Karpathy's class (cs231n.github.io) and do the assignments"
+  },
+  {
+   "id": "9694829",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also encourage people to try the materials from our CS231n class"
+  },
+  {
+   "id": "9586234",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "was both the most enjoyable and educational I've taken all year"
+  },
+  {
+   "id": "9585540",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "audit the CS231n course for more"
+  },
+  {
+   "id": "9585413",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I strongly recommend the CS231n assignments / labs"
+  },
+  {
+   "id": "9434461",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9252638",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9250164",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9250142",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you want more rigor, check out the coursed he co-created"
+  },
+  {
+   "id": "9175449",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9020131",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this course has been great so far."
+  },
+  {
+   "id": "9020112",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8554276",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Mostly short recommendations of the CS231n notes and the 2016-2017 Karpathy videos, plus many link lists judged as mention. Some praise is for Karpathy as a teacher rather than the course alone."
+}

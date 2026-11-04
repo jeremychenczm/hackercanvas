@@ -1,0 +1,1831 @@
+{
+ "course": "stanford-cs229",
+ "labels": [
+  {
+   "id": "48360469",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44679485",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43924752",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43516803",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41084834",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40976313",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lectures online",
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "ML engineer at FAANG",
+   "quote": "The course also offers a free set of course notes, which are very well written."
+  },
+  {
+   "id": "38323258",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [
+    "very math-heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "definitely valuable for understanding the underlying statistical methods & theory that ML apply"
+  },
+  {
+   "id": "38073749",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34210301",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33373614",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford grad courses are excellent."
+  },
+  {
+   "id": "32789926",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32654771",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Highly recommend the Stanford course notes on AI."
+  },
+  {
+   "id": "30669317",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS229 is a good beginner class to take"
+  },
+  {
+   "id": "27510484",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth",
+    "clear teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think it's better than the Coursera version because he uses the board"
+  },
+  {
+   "id": "27053049",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26262114",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "you'll appreciate his CS229 Stanford course more, as he goes through the math"
+  },
+  {
+   "id": "25296972",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25044074",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I appreciated the CS229 recorded at Stanford because he dove directly into the maths part."
+  },
+  {
+   "id": "24740862",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the Machine Learning course at Stanford has really good notes."
+  },
+  {
+   "id": "21731822",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21068007",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19570162",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The machine learning Stanford courses are probably the best open education contributions I've encountered."
+  },
+  {
+   "id": "19000988",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lectures online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The online Stanford courses--CS224, CS229, CS231--are an excellent introduction into modern AI."
+  },
+  {
+   "id": "18998234",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [
+    "very difficult"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "This course is much harder and more thorough than the one on coursera."
+  },
+  {
+   "id": "18749064",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18678662",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18596845",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17520750",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS229's linear algebra review is pretty good"
+  },
+  {
+   "id": "17520740",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I used Stanford’s materials for CS229 as a reference in two of the three graduate ML classes I’ve taken. I’ve been quite impressed"
+  },
+  {
+   "id": "17520220",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17484672",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16497498",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16268315",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16156429",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15093368",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15031017",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15030666",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14947459",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14487002",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You could then go advanced with CS229 from Stanford"
+  },
+  {
+   "id": "14432866",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14312012",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14288847",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I can't speak anymore highly of the material in this course; it's by far the best out there, and it's how I learned ML."
+  },
+  {
+   "id": "13928700",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13784971",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear teaching",
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's CS229 course goes beyond the mathematics and explains the magic behind these algorithms."
+  },
+  {
+   "id": "13782935",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "rigorous math depth",
+    "clear teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "PhD in CS, data scientist",
+   "quote": "It contains all the theory and math and YET that course is as beautiful as CS229A."
+  },
+  {
+   "id": "13388403",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13276213",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've already suggested Stanford's CS229 for solid foundations"
+  },
+  {
+   "id": "13275143",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes",
+    "solid foundations"
+   ],
+   "caveats": [
+    "very math-heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the Stanford CS229 lectures combined with Andrew Ng's course notes and assignments are probably the best resource"
+  },
+  {
+   "id": "13275064",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes",
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "you can jump into the CS 229 Stanford lecture notes and homework assignments"
+  },
+  {
+   "id": "13257573",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [
+    "needs strong math background"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "There is no way you can progress beyond lecture 2 (out of 20) without a solid probability background."
+  },
+  {
+   "id": "12924859",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12916790",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For a good introductory course with a mix of mathematical background, see https://see.stanford.edu/Course/CS229"
+  },
+  {
+   "id": "12900448",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's class (http://cs229.stanford.edu)"
+  },
+  {
+   "id": "12721568",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12715145",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12669914",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12611734",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12488451",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12475546",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12475380",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I supplemented it with the CS229 materials to get more of the theory behind everything, which worked great."
+  },
+  {
+   "id": "12474802",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here is the stanford cs229 course, which is a proper deal more in depth"
+  },
+  {
+   "id": "12457642",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12002235",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11987306",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "for someone staring with ML, CS229 is the first thing she should pick up."
+  },
+  {
+   "id": "11986718",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's notes are pretty solid"
+  },
+  {
+   "id": "11919198",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear teaching",
+    "good problem sets"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's videos on Reinforcement Learning from cs229@stanford + inverted pole balancing programming assignment to be great intro's"
+  },
+  {
+   "id": "11793965",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11543318",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [
+    "very math-heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The classic cs229 Machine Learning course is also pretty great, if more mathematically dense"
+  },
+  {
+   "id": "11283905",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11232075",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11232051",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11232029",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11231919",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10779432",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10676455",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10591890",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The combination worked well for me."
+  },
+  {
+   "id": "10468695",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I prefer the Stanford classes.  http://cs229.stanford.edu/  and  http://cs224d.stanford.edu/ are good places to start."
+  },
+  {
+   "id": "10380238",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10331163",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10234302",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10106810",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10069568",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10065770",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10050308",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9868463",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9621589",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's notes (http://cs229.stanford.edu/notes/cs229-notes12.pdf) are an excellent resource."
+  },
+  {
+   "id": "9396223",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I find it much more intellectual stimulating than writing apps"
+  },
+  {
+   "id": "9177450",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8950341",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8771676",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I have found Andrew Ng's math handouts for CS229 Stanford (not Coursera) the best."
+  },
+  {
+   "id": "8230468",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8230195",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7120893",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Coursera version is nothing but a hand-wavy watered down"
+  },
+  {
+   "id": "7120806",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6713885",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6389788",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Linear regression is just brilliantly tackled by Andrew Ng in his ML course"
+  },
+  {
+   "id": "6389638",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For a beginner to machine learning I'd recommend Andrew Ng's course notes and lectures over any textbook I've seen."
+  },
+  {
+   "id": "6164662",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6164659",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5738750",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5433407",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5432819",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5196142",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5134663",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5045331",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4970092",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "has his lecture notes online: http://cs229.stanford.edu/materials.html . I have found these useful in the past."
+  },
+  {
+   "id": "4795041",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4671648",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4606607",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4605834",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4255277",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You should do the one on AcademicEarth (CS 229)."
+  },
+  {
+   "id": "4207636",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4206769",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4204817",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4059885",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3704185",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3673500",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3570115",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3401418",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3401134",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3400978",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3400964",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3400960",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you want a deep mathematical appreciation of the algorithms and their derivation, you should do CS229"
+  },
+  {
+   "id": "3400799",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3400794",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3400776",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lectures online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You should take the recorded CS229 course"
+  },
+  {
+   "id": "3400153",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3354793",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3354785",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3247120",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3209324",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3133015",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous math depth",
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this is a great choice for a more thorough exploration of the (mathematically) finer points"
+  },
+  {
+   "id": "3131822",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3131646",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3121113",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3113054",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3044775",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3037995",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2943329",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2942732",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [
+    "very difficult"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "people come out of 229 with a relatively firm foundation to solve ML problems"
+  },
+  {
+   "id": "2894808",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2889958",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "easily the best overview of a lot of concepts that i've been able to find!"
+  },
+  {
+   "id": "2889952",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "clear teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Stanford student",
+   "quote": "this is easily one of the best classes i've been able to take"
+  },
+  {
+   "id": "2889855",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2889770",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "clear teaching",
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Stanford student",
+   "quote": "it's pretty damn awesome (easily one of the best classes I've been able to take)"
+  },
+  {
+   "id": "2842252",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2824944",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2824937",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2824882",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes",
+    "rigorous math depth",
+    "free lectures online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The lecture notes are also fantastic."
+  },
+  {
+   "id": "2656156",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2646280",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "session notes of CS229 is good enough for understanding SVM and gaussian distributions."
+  },
+  {
+   "id": "2645902",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "needs strong math background"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "CS229 or EE263 (both of which are fantastic courses to be clear"
+  },
+  {
+   "id": "2645868",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2356680",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2176631",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1738383",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1483738",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1404007",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1055447",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "963388",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lectures online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Great stuff so far."
+  },
+  {
+   "id": "892286",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's course notes are 90% of the way to being a textbook, and are an incredible resource"
+  },
+  {
+   "id": "881971",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "free lectures online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Another useful resource might be the 20 part lecture series"
+  },
+  {
+   "id": "812662",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "464363",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "462733",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "good problem sets",
+    "rigorous math depth"
+   ],
+   "caveats": [
+    "heavy on SVMs",
+    "omits graphical models"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I think the course is overall excellent."
+  },
+  {
+   "id": "462263",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Andrew Ng's notes are an excellent (non-theory) introduction to general machine learning."
+  },
+  {
+   "id": "416882",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "344896",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've been working through the CS229 (Machine Learning) notes - just the handouts, for now - and am finding them pretty uesful."
+  },
+  {
+   "id": "79662",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Check out the lecture notes for CS229, Stanford's class on Machine Learning. The class has no textbook, so the notes are fairly comprehensive."
+  }
+ ],
+ "notes": "Many comments concern Ng's CS229A/Coursera course; those are marked mention/other unless they judge CS229 itself. Several long texts were judged mainly on their CS229 passages."
+}

@@ -1,0 +1,875 @@
+{
+ "id": "umn-csci8980",
+ "code": "CSCI 8980",
+ "name": "Special Topics in Large Language Models",
+ "school": "University of Minnesota",
+ "schoolShort": "UMN",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-01-20",
+ "firstOffered": "Spring 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Dongyeop Kang"
+ ],
+ "language": null,
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://dykang.github.io/classes/csci8980/S26/index.html",
+ "sourceUrl": "https://dykang.github.io/classes/csci8980/S26/index.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate seminar on frontiers of large language models: test-time scaling, agents, reasoning, data, evaluation, cognition, societal alignment, human-AI collaboration and post-transformer architectures. Students present papers and run a semester-long research project on novel failure modes of LLMs.",
+ "hnAliases": [
+  "CSCI 8980 LLMs",
+  "UMN LLM special topics",
+  "Dongyeop Kang LLM course",
+  "CSCI 5541 Kang"
+ ],
+ "hnMatch": "csci[ -]?8980|dongyeop kang",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The page says lectures are recorded but links no public videos."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "DK Office Hour with Project Ideas · Feb 10"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring Break · Mar 10"
+    },
+    {
+     "type": "event",
+     "title": "Spring Break · Mar 12"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm Project Presentation · Mar 17"
+    },
+    {
+     "type": "event",
+     "title": "Midterm Project Presentation · Mar 19"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class (conference travel) · Mar 24"
+    },
+    {
+     "type": "event",
+     "title": "No class (conference travel) · Mar 26"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Project Presentation · Apr 28"
+    },
+    {
+     "type": "event",
+     "title": "Final Project Presentation · Apr 30"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Class Overview",
+   "date": "2026-01-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://dykang.github.io/classes/csci8980/S26/lecture/0120_overview.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Turntable Research Discussion",
+   "date": "2026-01-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Test Time Scaling and Self Evolving Agents",
+   "date": "2026-01-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery 2025",
+     "url": "https://arxiv.org/abs/2506.13131"
+    },
+    {
+     "title": "The Era of Agentic Organization: Learning to Organize with Language Models, 2025",
+     "url": "https://arxiv.org/abs/2510.26658"
+    },
+    {
+     "title": "Can 1B LLM Surpass 405B LLM? Rethinking Compute Efficient Test Time Scaling, ICLR 2025",
+     "url": "https://arxiv.org/abs/2502.06703"
+    },
+    {
+     "title": "Beyond Pipelines: A Survey of the Paradigm Shift toward Model native Agentic AI, 2025",
+     "url": "https://arxiv.org/abs/2510.16720"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1028_agents.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0127-TTS-A-Joel Markley-The Era of Agentic Organization: Learning to Organize with Language Models",
+     "url": "https://drive.google.com/open?id=1fiqzafpEMrOYfuCXLw11tvWBg9yWzC9cVY2TNoXFk7A&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0127-TTS-B-Priyasha-Learning to Discover at Test Time",
+     "url": "https://drive.google.com/open?id=1GoqI3HbxQvMnkmLsor6nZpm1af7RyiWOWhdpwIjjsXs&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "inference time emergence with focus on dynamic compute allocation and self improving agent systems"
+  },
+  "l04": {
+   "num": 4,
+   "title": "[0129-TTS-A-Shady-AlphaEvolve](https://drive.google.com/open?id=1--pIJgTFRXUHQoBAyhDRwSBJaWBLjSmADhSFU6TEiVU&usp=drive_copy)",
+   "date": "2026-01-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Expert AI and Workflow Modeling",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The AI Scientist: Towards Fully Automated Open Ended Scientific Discovery 2024",
+     "url": "https://arxiv.org/abs/2408.06292"
+    },
+    {
+     "title": "Early science acceleration experiments with GPT 5, OpenAI 2025",
+     "url": "https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf"
+    },
+    {
+     "title": "Microsoft New Future of Work Report 2025",
+     "url": "https://www.microsoft.com/en-us/research/publication/new-future-of-work-report-2025/"
+    },
+    {
+     "title": "Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the U.S. Workforce",
+     "url": "https://arxiv.org/abs/2506.06576"
+    },
+    {
+     "title": "Terminal Bench: A Benchmark for AI Agents in Terminal Environments 2025",
+     "url": "https://www.tbench.ai/"
+    },
+    {
+     "title": "LawFlow: Collecting and Simulating Lawyers' Thought Processes, COLM 2025",
+     "url": "https://arxiv.org/abs/2504.18942"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0203-Expert-A-Joel Markley-Future of Work with AI Agents",
+     "url": "https://drive.google.com/open?id=17D0-s3TqAOAYG7pZWEzFeARFuWd9qXdI4MXL14O_wlE&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0203-Expert-B-Hejia Liu-The AI Scientist",
+     "url": "https://drive.google.com/open?id=1z-rjSf7WXjNZ5F32SwmmCSW7N_Xu47kRvUw7IUldt1M&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "How language models act in real domains over long time horizons with tools, memory, and complex environments"
+  },
+  "l06": {
+   "num": 6,
+   "title": "[0205-Expert-A-Qiaozhi Huang-Terminal Bench: A Benchmark for AI Agents in Terminal Environments 2025](https://drive.google.com/open?id=1LxAvs7WJm27DZVkfHurVdeVVOUrV1oRh6PQkY67TCFw&usp=drive_copy)",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Project office hours",
+   "date": "2026-02-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Reasoning and Planning",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Position: The Missing Layer of AGI: From Pattern Alchemy to Coordination Physics, 2025",
+     "url": "https://arxiv.org/abs/2512.05765"
+    },
+    {
+     "title": "ReasoningBank: Scaling Agent Self Evolving with Reasoning Memory 2025",
+     "url": "https://arxiv.org/abs/2509.25140"
+    },
+    {
+     "title": "Deep Think with Confidence, ICLR 2026",
+     "url": "https://arxiv.org/abs/2508.15260"
+    },
+    {
+     "title": "The Danger of Overthinking: Examining the Reasoning Action Dilemma in Agentic Tasks 2025",
+     "url": "https://arxiv.org/abs/2502.08235"
+    },
+    {
+     "title": "FlowRL: Matching Reward Distributions for LLM Reasoning 2025",
+     "url": "https://arxiv.org/abs/2509.15207"
+    },
+    {
+     "title": "Planning in Natural Language Improves LLM Search for Code Generation, ICLR 2025",
+     "url": "https://arxiv.org/abs/2409.03733"
+    },
+    {
+     "title": "Reinforcement Pre Training 2025",
+     "url": "https://arxiv.org/abs/2506.08007"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1030_reasoning.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0217-ReasonPlan-A-Shady-FlowRL",
+     "url": "https://drive.google.com/open?id=1IC7RvIeN2-n0X0ItTE_j-fQi7rfa-xnZ-swEG0XiP38&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0217-ReasonPlan-B-Yanting-The danger of overthinking",
+     "url": "https://drive.google.com/open?id=1D_LKGWguzVn6_T8NjhWyFP6WJQGLOMxlTqZSnPmylZ4&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "How can we enhance reasoning capabilities of language models and investigate how fragile they are under search and planning pressure"
+  },
+  "l09": {
+   "num": 9,
+   "title": "[0219-ReasonPlan-A-Yuxiang-Deep Think with Confidence](https://drive.google.com/open?id=1xKqSBIzsgbQrlCxfPf1xT4KmDJ8neiHiRkY99bqOJ0E&usp=drive_copy)",
+   "date": "2026-02-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Data",
+   "date": "2026-02-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models Resist Alignment: Evidence From Data Compression, ACL 2025",
+     "url": "https://arxiv.org/abs/2406.06144"
+    },
+    {
+     "title": "BeyondWeb: Lessons from Scaling Synthetic Data for Trillion scale Pretraining 2025",
+     "url": "https://arxiv.org/abs/2508.10975"
+    },
+    {
+     "title": "AI models collapse when trained on recursively generated data, Nature 2024",
+     "url": "https://www.nature.com/articles/s41586-024-07566-y"
+    },
+    {
+     "title": "ScholaWrite: A Dataset of End to End Scholarly Writing Process 2025",
+     "url": "https://arxiv.org/abs/2502.02904"
+    },
+    {
+     "title": "From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence",
+     "url": "https://arxiv.org/abs/2601.03220"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1118_data_eval.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0224-Data-A-Chunlin-AI models collapse when trained on recursively generated data",
+     "url": "https://drive.google.com/open?id=1pdCZgWlJRD72a7yjUwBxAV53yaunm35dPdQf7_pkiC8&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0224-Data-B-Su Yeon Han-Language Models Resist Alignment",
+     "url": "https://drive.google.com/open?id=1ubwtYLm1_CBV8ZWllHWbVDuljr4iUgoI7lJaakzVb1M&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "How data shapes model behavior long after training, including bias collapse and uncertainty"
+  },
+  "l11": {
+   "num": 11,
+   "title": "[0226-Data-A-{Presenter}-{TITLE}](https://drive.google.com/open?id=1OMlzQHWs8mD5G_r2X6JrS-ZaPsMCPhnPx9aV7w1Cp_g&usp=drive_copy)",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Evaluation",
+   "date": "2026-03-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Measuring AI Ability to Complete Long Tasks, METR 2025",
+     "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+    },
+    {
+     "title": "The Leaderboard Illusion 2025",
+     "url": "https://arxiv.org/abs/2504.20879"
+    },
+    {
+     "title": "Fluid Language Model Benchmarking, COLM 2025",
+     "url": "https://arxiv.org/abs/2509.11106"
+    },
+    {
+     "title": "ALE-Bench: A Benchmark for Long Horizon Objective Driven Algorithm Engineering, NeurIPS 2025",
+     "url": "https://arxiv.org/abs/2506.09050"
+    },
+    {
+     "title": "Human Centered Evaluation of Language Technologies Tutorial, EMNLP 2024",
+     "url": "https://human-centered-eval.github.io/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0303-Evaluation-A-{Presenter}-{TITLE}",
+     "url": "https://drive.google.com/open?id=1afRBJVw8XSDBclil96nsPl3F-dDWqTdS0KluGNVdh78&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0303-Evaluation-B-{Presenter}-{TITLE}",
+     "url": "https://drive.google.com/open?id=1ARWSqjEASaprJNs7pdaSzV2-hYRkewJ-KYlJlFMQ9nU&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "Rethinking evaluation once benchmarks saturate under realistic and dynamic conditions"
+  },
+  "l13": {
+   "num": 13,
+   "title": "[0305-Evaluation-A-Yiyuan-ALE-Bench](https://drive.google.com/open?id=1lUNZixuMKCuwKnJW2iH2iBaQn_rF0SX4ZpI9J3l9k6o&usp=drive_copy)",
+   "date": "2026-03-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Cognition of LLMs",
+   "date": "2026-03-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Position: A Definition of AGI 2025",
+     "url": "https://arxiv.org/abs/2510.18212"
+    },
+    {
+     "title": "A foundation model to predict and capture human cognition, Nature 2025",
+     "url": "https://www.nature.com/articles/s41586-025-09215-4"
+    },
+    {
+     "title": "Advances and Challenges in Foundation Agents: From Brain Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems 2025",
+     "url": "https://arxiv.org/abs/2504.01990"
+    },
+    {
+     "title": "Cognitive Behaviors that Enable Self Improving Reasoners, COLM 2025",
+     "url": "https://arxiv.org/abs/2503.01307"
+    },
+    {
+     "title": "Position: On Benchmarking Human Like Intelligence in Machines 2025",
+     "url": "https://arxiv.org/abs/2502.20502"
+    },
+    {
+     "title": "Dissociating language and thought in large language models",
+     "url": "https://web.mit.edu/bcs/nklab/media/pdfs/Mahowald.TICs2024.pdf"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1104_cognition.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0331-Cognition-A-Qiaozhi Huang-A foundation model to predict and capture human cognition",
+     "url": "https://drive.google.com/open?id=1RX3kA2vHQ2kmw5zpm9MhGssFl76TeInirQtMu8lFSzc&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0331-Cognition-B-Yuxiang (Woody)-A Definition of AGI",
+     "url": "https://drive.google.com/open?id=1pAUmrf5aSRt1vvorne7bM_aCY9FvkbglU4wAtCfKqDA&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "Whether language models exhibit cognition like properties analogous to humans"
+  },
+  "l15": {
+   "num": 15,
+   "title": "[0402-Cognition-A-Faaiq-On Benchmarking Human-Like Intelligence in Machines](https://drive.google.com/open?id=1jjlyZLUl9khv120a2ohpZ_5iLZbSDE4WGiHAbBKezdw&usp=drive_copy)",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "LLMs in the World: Society and Pluralism",
+   "date": "2026-04-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Position: Simulating Society Requires Simulating Thought, NeurIPS 2025",
+     "url": "https://arxiv.org/abs/2506.06958"
+    },
+    {
+     "title": "Sail into the Headwind: Alignment via Robust Rewards and Dynamic Labels against Reward Hacking, ICLR 2025",
+     "url": "https://arxiv.org/abs/2412.09544"
+    },
+    {
+     "title": "Artificial Hivemind: The Open Ended Homogeneity of Language Models, NeurIPS 2025",
+     "url": "https://arxiv.org/abs/2510.22954"
+    },
+    {
+     "title": "The PRISM Alignment Dataset, NeurIPS 2024",
+     "url": "https://arxiv.org/abs/2404.16019"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1106_alignment.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0407-World-A-Chunlin-Sail into the Headwind: Alignment via Robust Rewards and Dynamic Labels against Reward Hacking",
+     "url": "https://drive.google.com/open?id=1kacr8HorNnFWAX2ngYrSa59rkN4_5RdvbvRJcubk2o4&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0407-World-B-Andrei Solodin-Simulating Society Requires Simulating Thought",
+     "url": "https://drive.google.com/open?id=1ayGugwxgnmpzl7TTPYaVZGEecGYqItr26-JZ7D1ccvY&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "Interaction of language models with human values, institutions, cultures, and laws"
+  },
+  "l17": {
+   "num": 17,
+   "title": "[0409-World-A-Minseong Kweon-Artificial Hivemind](https://drive.google.com/open?id=1Z3B4IpiNP_n1vRwtHGkVyxLe73IeOD-WezDKQtEigKk&usp=drive_copy)",
+   "date": "2026-04-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Human AI Collaboration",
+   "date": "2026-04-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "REL-AI: An Interaction Centered Approach to Measuring Human LM Reliance, NAACL 2025",
+     "url": "https://aclanthology.org/2025.naacl-long.556/"
+    },
+    {
+     "title": "How Do AI Agents Do Human Work? Comparing AI and Human Workflows Across Diverse Occupations 2025",
+     "url": "https://arxiv.org/abs/2510.22780"
+    },
+    {
+     "title": "CollabLLM: From Passive Responders to Active Collaborators, ICML 2025",
+     "url": "https://www.microsoft.com/en-us/research/publication/collabllm-from-passive-responders-to-active-collaborators/"
+    },
+    {
+     "title": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task 2025",
+     "url": "https://arxiv.org/abs/2506.08872"
+    },
+    {
+     "title": "HumanCreativity in the Age of LLMs 2025",
+     "url": "https://dl.acm.org/doi/10.1145/3706598.3714198"
+    },
+    {
+     "title": "Generative AI Can Harm Learning 2024",
+     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4895486"
+    },
+    {
+     "title": "Examining Human-AI Collaboration for Co-Writing Constructive Comments Online",
+     "url": "https://arxiv.org/abs/2411.03295"
+    },
+    {
+     "title": "MoMoE: Mixture of Moderation Experts Framework for AI-Assisted Online Governance",
+     "url": "https://arxiv.org/abs/2505.14483"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1120_hai.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0414-HAI-A-Joel Markley-Examining Human-AI Collaboration for Co-Writing Constructive Comments Online",
+     "url": "https://drive.google.com/open?id=1Kb4sii2wy9yOU-Dew_sL8bNnCK9LSG_e6uzaXwpt2QU&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0414-HAI-B-Tyler Chan-How Do AI Agents Do Human Work? Comparing AI and Human Workflows Across Diverse Occupations 2025",
+     "url": "https://drive.google.com/open?id=14jQLVKWYHWQLDJVdLSBQKtbtxxOt74_TfBFDWBc8CWY&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "How language models reshape collaboration, creativity, productivity, and human cognition"
+  },
+  "l19": {
+   "num": 19,
+   "title": "[0416-HAI-A-Tyler Chan-MoMoE: Mixture of Moderation Experts Framework for AI-Assisted Online Governance](https://drive.google.com/open?id=1_5a94lVNRjQzZN5TiyrXMtAPHHKpoESF34RUSRaCgv4&usp=drive_copy)",
+   "date": "2026-04-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Beyond Transformers",
+   "date": "2026-04-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Large Language Diffusion Models, NeurIPS 2025",
+     "url": "https://arxiv.org/abs/2502.09992"
+    },
+    {
+     "title": "Less is More: Recursive Reasoning with Tiny Networks 2025",
+     "url": "https://arxiv.org/abs/2510.04871"
+    },
+    {
+     "title": "Native Sparse Attention: Hardware Aligned and Natively Trainable Sparse Attention, ACL 2025",
+     "url": "https://aclanthology.org/2025.acl-long.1126/"
+    },
+    {
+     "title": "Defeating Nondeterminism in LLM Inference 2025",
+     "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1014_transformers.pdf"
+    },
+    {
+     "title": "Background slides (CSCI 5541)",
+     "url": "https://dykang.github.io/classes/csci5541/F25/slides/1016_pretraining_scaling_law.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student slides: 0421-BeyondTransformer-A-Yiyuan-Large Language Diffusion Model",
+     "url": "https://drive.google.com/open?id=1Oq4QbBgOUzYgP3DJ8Bdg5JGMgIV7z-KGcZZb0j_t7XA&usp=drive_copy",
+     "kind": "slides"
+    },
+    {
+     "title": "Student slides: 0421-BeyondTransformer-B-Faaiq-Less is More",
+     "url": "https://drive.google.com/open?id=1ZOTKI5wbbtxENH2dGwsFx73cvhX6nLXAgK7xF4D8RLs&usp=drive_copy",
+     "kind": "slides"
+    }
+   ],
+   "description": "Whether transformers are a bottleneck and what comes next architecturally"
+  },
+  "l21": {
+   "num": 21,
+   "title": "[0423-BeyondTransformer-A-Minseong Kweon-Native Sparse Attention](https://drive.google.com/open?id=1Ef3orYLw72s8XkeLHgVQXGbEyeEBex-bflfhbbNeee8&usp=drive_copy)",
+   "date": "2026-04-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#B9770E",
+ "stats": {
+  "lectures": 21,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 1,
+  "assignments": 0
+ }
+}

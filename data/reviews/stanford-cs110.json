@@ -1,0 +1,153 @@
+{
+ "course": "stanford-cs110",
+ "generated": "2026-11-03",
+ "scanned": 23,
+ "score": 0.6667,
+ "grade": null,
+ "counts": {
+  "people": 1,
+  "recommend": 1,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 1,
+  "mention": 7,
+  "other": 15
+ },
+ "liked": [
+  {
+   "phrase": "cool, challenging malloc assignment",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2023": 1
+ },
+ "reviews": [
+  {
+   "id": "38420902",
+   "author": "oefrha",
+   "date": "2023-11-26",
+   "story": "Let's Write a Malloc (2014)",
+   "url": "https://news.ycombinator.com/item?id=38420902",
+   "text": "Implementing a malloc was one of the assignments of CS110 when I was an undergrad at Stanford ages ago. Grades were based on correctness, memory efficiency and maybe speed. IIRC mine used a variant of the dlmalloc strategy, and got perfect or near perfect marks. Definitely a cool and challenging assignment.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "cool, challenging malloc assignment"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Stanford undergrad",
+   "quote": "Implementing a malloc was one of the assignments of CS110 when I was an undergrad at Stanford ages ago."
+  },
+  {
+   "id": "27389017",
+   "author": "tzs",
+   "date": "2021-06-04",
+   "story": "Stanford CS Curriculum 2021",
+   "url": "https://news.ycombinator.com/item?id=27389017",
+   "text": "List of classes. Only a subset are required for a degree. A bachelor's degree from the School of Engineering looks like it requires these CS classes [1].\n\n• CS 103 and 109\n\n• CS 106B or 106X\n\n• One of CS 181W, 182W, 191W, 194W, 210B, or 294W\n\n• One of CS 107 or 107 E\n\n• One of CS 110 or 111\n\n• CS 161\n\n• A senior project, which seems to fall under any of several course numbers\n\n• It looks like you have to pick a \"track\" (AI, Biocomputation, Graphics, and a few others) and take 4 or 5 classes from that track.\n\n(That is just CS classes. There are also some required math and physics classes).\n\n(I specifically said from the School of Engineering because I don't happen to know if all Stanford CS bachelor's degrees come from that. Some schools offer a degree from more than one school/college, sometimes with different requirements).\n\n[1] https://exploredegrees.stanford.edu/schoolofengineering/comp...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24715106",
+   "author": "musicale",
+   "date": "2020-10-08",
+   "story": "Designing a New Rust Class at Stanford: Safety in Systems Programming",
+   "url": "https://news.ycombinator.com/item?id=24715106",
+   "text": "These comments struck me as particularly damning:\n\n> As people usually say, Rust has a steep learning curve, and it’s really hard to get productive with it in a short amount of time. This is reflected in the 2019 Rust language survey, and it’s also reflected in the student frustration in the first few weeks of our weekly survey responses\n\n> While I think Rust would be poorly motivated in CS 107, I think it is extra poorly suited for CS 110.\n\nI have essentially no experience with Rust, and I want to like it. But I get the feeling that it isn't very user-friendly and that I would enjoy it much less than other memory safe languages like Swift, Go or Java or even sharper-edged languages like C++ with smart pointers or Objective-C with ARC.\n\nAlso given the large body of legacy C/C++ code still in use and development, I'm disappointed that clang still doesn't seem to support a memory-safe mode/ABI, as it could eliminate a large class of errors.\n\nMaybe Unix made a critical error by adopting and promoting unsafe C; its predecessor Multics, written in PL/I, had essentially zero buffer, heap, or stack overflows over its entire lifetime (though it probably still had race conditions and concurrency errors.) ;-)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24712920",
+   "author": "mjb",
+   "date": "2020-10-07",
+   "story": "Designing a New Rust Class at Stanford: Safety in Systems Programming",
+   "url": "https://news.ycombinator.com/item?id=24712920",
+   "text": "Teaching a class about safety in systems code seems like a great idea, and at first glance the class content here seems useful and interesting. I do a lot of OS-level stuff at work (especially around virtualization and Firecracker), and while safety (and security) are obviously a critical topic for industrial systems, they don't tend to be things that new grads have thought about at all. Great to see that changing (even, as with all curriculum additions, it means covering some other stuff less).\n\n> CS 110 [multiprocessing, multithreading, and networking in C++] is not just about how we do things, but also why – why are things designed the way they are, and if we get certain bugs or performance characteristics, why is that?\n\nThat's an interesting take, because I don't see Rust as being more abstracted in this way than C++ is. Obviously it's more abstracted than C, but by the time you get to \"modern\" C++ you're programming in a much higher-level language than C.\n\n> I also think it’s hard for students to appreciate Rust without having first experienced C and C++.\n\nThis part does make sense. Explaining the \"why can't we just write C really carefully?\" piece to people who haven't experienced trying to do that is going to be harder. As we all know, it is possible to write safe C, but it takes a level of discipline and tooling support that is beyond most undergrads.\n\n> that looks at what is often going wrong in systems and how we can improve practices to build better systems.\n\nI'd l",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8943305",
+   "author": "soviel",
+   "date": "2015-01-25",
+   "story": "Developing iOS 8 Apps with Swift",
+   "url": "https://news.ycombinator.com/item?id=8943305",
+   "text": "I'm just wondering about the prerequisites.\nI see CS106A&B (or X) required & CS107 or CS108 or CS110 also (at a minimum) required. I am especially worried about CS108, Object Oriented Programming. I am a programming hobbyist, not a professional. I have good knowledge of Python and PHP and work with VBA at work. Will I be okay, or should I try to find equivalents of these courses before starting this course?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2746355",
+   "author": "rasmusrygaard",
+   "date": "2011-07-09",
+   "story": "Stanford's CS 101 course uses Javascript",
+   "url": "https://news.ycombinator.com/item?id=2746355",
+   "text": "108 is not actually part of the core. The third required systems class is CS110, Principles of Computer Systems, which is also taught in C.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2556369",
+   "author": "dcposch",
+   "date": "2011-05-17",
+   "story": "Boot a linux kernel right inside your browser. ",
+   "url": "https://news.ycombinator.com/item?id=2556369",
+   "text": "It might be useful for CS education.\n\nI have a bit of experience with this as a course helper in the introductory (CS106 series) CS classes at Stanford.\n\nI think it could be a very cool platform for assignments in CS107 (where students are introduced to Unix and C programming) or CS110/CS140 (the core OS classes).\n\nInstead of ssh-ing into a locked-down cluster computer, students could boot a machine in their browser and get root access. No setup, no configuration. Everyone gets an identical setup, which would be really nice for the people making the assignments. The main thing people would need is a way to save files to a persistent disk. Maybe a filesystem driver could be added that uses HTML5 Local Storage, or talks to a web service running on the class website?\n\nIncidentally, students in CS140 are already using Fabrice Bellard's software. You write most of a very simple Unix kernel, testing and running it in QEMU.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1138151",
+   "author": "jorgeortiz85",
+   "date": "2010-02-19",
+   "story": "Making Undergrad CS More Enticing at Stanford",
+   "url": "https://news.ycombinator.com/item?id=1138151",
+   "text": "Huh? If your track is something like Systems or Graphics you're going to be taking A LOT of programming. But even if your track is something like Human-Computer Interaction (HCI), you still have to take CS106A, CS106B, CS107, CS110 (all programming classes), plus at least one of (CS 108, 124, 140, 142, 221, 229, or 249A) which are all classes that have programming assignments.\n\nIn all likelihood you would also take a programming class for your Track B requirement.\n\nThis is in addition to at least 4 math classes, 4 science classes, and 2 engineering classes, which may not involve programming but are certainly good foundations for any programmer to have.\n\nSource: http://ughb.stanford.edu/OSA/handbook/handbookfiles/ps09.htm...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

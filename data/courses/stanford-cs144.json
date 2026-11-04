@@ -1,0 +1,341 @@
+{
+ "id": "stanford-cs144",
+ "code": "CS 144",
+ "name": "Introduction to Computer Networking",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Networks",
+ "term": "Fall 2026",
+ "termStart": "2026-09-23",
+ "firstOffered": "2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Keith Winstein"
+ ],
+ "language": "C++",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://cs144.github.io/",
+ "sourceUrl": "https://cs144.github.io/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces how computer networks work, from datagrams and reliability to TCP, packet switching, congestion control and routing. In the lab checkpoints students build their own TCP implementation in C++ and measure the real Internet.",
+ "hnAliases": [
+  "CS144",
+  "CS 144",
+  "Stanford CS144",
+  "Stanford networking course",
+  "Minnow TCP"
+ ],
+ "hnMatch": "\\bcs ?144\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Only the congestion control lectures have posted YouTube videos so far."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Checkpoint 0: networking warmup",
+     "url": "https://cs144.github.io/assignments/check0.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Checkpoint 1: stitching substrings into a byte stream",
+     "url": "https://cs144.github.io/assignments/check1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Checkpoint 2: the TCP receiver",
+     "url": "https://cs144.github.io/assignments/check2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Checkpoint 3: the TCP sender",
+     "url": "https://cs144.github.io/assignments/check3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Checkpoint 4: measuring the real world",
+     "url": "https://cs144.github.io/assignments/check4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm: in class, 7:30-9 p.m."
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final: 3:30-5:00 p.m."
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course intro: stuff you should know about CS144",
+   "date": "2026-09-23",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-1-logistics.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Datagrams, encapsulation, and multiplexing",
+   "date": "2026-09-28",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://docs.google.com/document/d/1uODk7ESsFE9Fz_aUaovu0gGX4rsb4WM-UXgoe5RoYfo/edit?usp=sharing",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Reliability from unreliability",
+   "date": "2026-09-30",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-1-reliability.pdf",
+   "notes": "https://docs.google.com/document/d/1VInHwTMV_sY9u3EoKrC_JG4saDE5YM9n-RGETN4e9UE/edit?usp=sharing",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "TCP I",
+   "date": "2026-10-05",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-2-tcp.pdf",
+   "notes": "https://docs.google.com/document/d/1s6_yZ6zCZqw18q4mZbQXgXmTkufTDDgNYUhIgY5Kwu8/view",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "TCP Particulars",
+   "date": "2026-10-12",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1GEFFm6FJ9G_0qlZEm8I8PPschbUfFB7drX9-wDf12Q8/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Packet Switching I",
+   "date": "2026-10-14",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-3-packet-switching-a.pdf",
+   "notes": "https://docs.google.com/document/d/1bgj02U2J6MGObNMg0z7ajPSK2JlmRgSJO5OFwY-b_cc/edit?usp=sharing",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Why Congestion Control?",
+   "date": "2026-10-19",
+   "lecturer": "Keith Winstein",
+   "youtube": "5YzdwZwRvqM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-4-why_congestion_control.pdf",
+   "notes": "https://docs.google.com/document/d/1e7A2xa_gAaFuZqJtQk6hE0gfMXYV_gO8l_AcXycMI1g/edit?usp=sharing",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video II (YouTube)",
+     "url": "https://youtu.be/F0HZDfjIuJ0",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "What Congestion Control?",
+   "date": "2026-10-19",
+   "lecturer": "Keith Winstein",
+   "youtube": "MKppF1xqgg8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-4-what_congestion_control.pdf",
+   "notes": "https://docs.google.com/document/d/1uCFpj9ttiqNYESQ1cNSWwcAdn_JiRj3C8-pmkrxoN6I/edit?usp=sharing",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "How Congestion Control",
+   "date": "2026-10-21",
+   "lecturer": "Keith Winstein",
+   "youtube": "380O6sRswRI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/week-4-how_congestion_control.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Routing",
+   "date": "2026-11-02",
+   "lecturer": "Keith Winstein",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs144.github.io/handouts/routing-intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Checkpoint 0: networking warmup",
+   "url": "https://cs144.github.io/assignments/check0.pdf",
+   "assigned": "2026-09-23",
+   "due": "2026-10-04"
+  },
+  {
+   "title": "Checkpoint 1: stitching substrings into a byte stream",
+   "url": "https://cs144.github.io/assignments/check1.pdf",
+   "assigned": "2026-09-30",
+   "due": "2026-10-11"
+  },
+  {
+   "title": "Checkpoint 2: the TCP receiver",
+   "url": "https://cs144.github.io/assignments/check2.pdf",
+   "assigned": "2026-10-07",
+   "due": "2026-10-18"
+  },
+  {
+   "title": "Checkpoint 3: the TCP sender",
+   "url": "https://cs144.github.io/assignments/check3.pdf",
+   "assigned": "2026-10-14",
+   "due": "2026-11-01"
+  },
+  {
+   "title": "Checkpoint 4: measuring the real world",
+   "url": "https://cs144.github.io/assignments/check4.pdf",
+   "assigned": "2026-10-21",
+   "due": "2026-11-08"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#5B2C6F",
+ "stats": {
+  "lectures": 10,
+  "videos": 3,
+  "olderVideos": 0,
+  "slides": 9,
+  "assignments": 5
+ }
+}

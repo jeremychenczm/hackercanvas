@@ -1,0 +1,911 @@
+{
+ "id": "stanford-cs109",
+ "code": "CS109",
+ "name": "Probability for Computer Scientists",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Math for CS",
+ "term": "Autumn 2026",
+ "termStart": "2026-09-23",
+ "firstOffered": "Fall 2004",
+ "firstOfferedYear": 2004,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Chris Gregg"
+ ],
+ "language": "Python",
+ "prerequisites": "CS106B and calculus (MATH 21 or equivalent)",
+ "formerly": null,
+ "officialUrl": "http://web.stanford.edu/class/cs109/",
+ "sourceUrl": "http://web.stanford.edu/class/cs109/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces probability theory for computer science students, from counting and conditional probability through random variables, probabilistic models, inference and statistics. It closes with machine learning topics such as logistic regression, deep learning and diffusion. Students work through problem sets with Python coding components.",
+ "hnAliases": [
+  "CS109",
+  "Stanford CS109",
+  "CS 109",
+  "Stanford probability course"
+ ],
+ "hnMatch": "\\bcs ?109\\b",
+ "video": {
+  "status": "older",
+  "term": "2022",
+  "playlist": "PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg",
+  "note": "Autumn 2026 has no public videos. Videos come from the 2022 lecture playlist (Chris Piech)."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1. Core Probability",
+     "url": "https://psetapp.stanford.edu/fall26/pset1/splash"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2. Discrete Random Variables",
+     "url": "https://psetapp.stanford.edu/fall26/pset2/splash"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3. Continuous Random Variables",
+     "url": "https://psetapp.stanford.edu/fall26/pset3/splash"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4. Models",
+     "url": "https://psetapp.stanford.edu/fall26/pset4/splash"
+    },
+    {
+     "type": "event",
+     "title": "Midterm, 6:30pm"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5. Uncertainty Theory Part 1",
+     "url": "https://psetapp.stanford.edu/fall26/pset5/splash"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class (Thanksgiving Break)"
+    },
+    {
+     "type": "event",
+     "title": "No class (Thanksgiving Break)"
+    },
+    {
+     "type": "event",
+     "title": "No class (Thanksgiving Break)"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam, 3:30-6:30pm"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · 2022",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "What is Probability?",
+   "date": "2026-09-23",
+   "lecturer": "Chris Gregg",
+   "youtube": "EGgMCE2AgyU",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": "https://docs.google.com/presentation/d/1tK3hXsC5TLI4jekx7iuhWfy2YpSByBDv/edit?usp=sharing&ouid=102532715709440738684&rtpof=true&sd=true",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Definition of Probability",
+     "url": "https://probabilitycoders.stanford.edu/spr26/probability"
+    },
+    {
+     "title": "Equally Likely Outcomes",
+     "url": "https://probabilitycoders.stanford.edu/spr26/equally_likely"
+    },
+    {
+     "title": "Axioms of Probability",
+     "url": "https://probabilitycoders.stanford.edu/spr26/axioms"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Conditional Probability",
+   "date": "2026-09-25",
+   "lecturer": "Chris Gregg",
+   "youtube": "NHRoXvPaZqY",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Bayes Theorem",
+   "date": "2026-09-28",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "Counting and Combinatorics",
+   "date": "2026-09-30",
+   "lecturer": "Chris Gregg",
+   "youtube": "2MuDZIAzBMY",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "ag4Ei15CG0c"
+   ]
+  },
+  "l05": {
+   "num": 5,
+   "title": "Random Variables and Expectation",
+   "date": "2026-10-02",
+   "lecturer": "Chris Gregg",
+   "youtube": "8QCg2ur-3fo",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l06": {
+   "num": 6,
+   "title": "Moments",
+   "date": "2026-10-05",
+   "lecturer": "Chris Gregg",
+   "youtube": "I2UBspTNAG0",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "Poisson",
+   "date": "2026-10-07",
+   "lecturer": "Chris Gregg",
+   "youtube": "QV3IRiG6dVs",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Continuous Random Variables",
+   "date": "2026-10-09",
+   "lecturer": "Chris Gregg",
+   "youtube": "OFgBn4rQkqc",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "Normal Distribution",
+   "date": "2026-10-12",
+   "lecturer": "Chris Gregg",
+   "youtube": "rpB_NNXiWlM",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "Probabilistic Models",
+   "date": "2026-10-14",
+   "lecturer": "Chris Gregg",
+   "youtube": "q9lk8l8P-E4",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Inference",
+   "date": "2026-10-16",
+   "lecturer": "Chris Gregg",
+   "youtube": "fvgQBAsg5Zo",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": [
+    "d0ImA7m4BEg"
+   ]
+  },
+  "l12": {
+   "num": 12,
+   "title": "General Inference",
+   "date": "2026-10-19",
+   "lecturer": "Chris Gregg",
+   "youtube": "c0QGjtu9GZg",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Multinomial",
+   "date": "2026-10-21",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Beta",
+   "date": "2026-10-23",
+   "lecturer": "Chris Gregg",
+   "youtube": "aOhk9mFrHdU",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Central Limit Theorem",
+   "date": "2026-10-26",
+   "lecturer": "Chris Gregg",
+   "youtube": "6Q9wT6JGMMM",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Bootstrapping and P-Values",
+   "date": "2026-10-28",
+   "lecturer": "Chris Gregg",
+   "youtube": "NXJwyPT1vsc",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Algorithm Analysis",
+   "date": "2026-10-30",
+   "lecturer": "Chris Gregg",
+   "youtube": "Ht9yUPtppwY",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "Information Theory",
+   "date": "2026-11-02",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l19": {
+   "num": 19,
+   "title": "MLE",
+   "date": "2026-11-04",
+   "lecturer": "Chris Gregg",
+   "youtube": "utFEufMXHgw",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l20": {
+   "num": 20,
+   "title": "Logistic Regression",
+   "date": "2026-11-06",
+   "lecturer": "Chris Gregg",
+   "youtube": "ILqZWvDWKEc",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l21": {
+   "num": 21,
+   "title": "Comparing Classifiers",
+   "date": "2026-11-09",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l22": {
+   "num": 22,
+   "title": "Deep Learning",
+   "date": "2026-11-11",
+   "lecturer": "Chris Gregg",
+   "youtube": "MSfI6TTgyl4",
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l23": {
+   "num": 23,
+   "title": "Diffusion",
+   "date": "2026-11-13",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l24": {
+   "num": 24,
+   "title": "Beyond Classification",
+   "date": "2026-11-16",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l25": {
+   "num": 25,
+   "title": "Applications",
+   "date": "2026-11-18",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l26": {
+   "num": 26,
+   "title": "Applications",
+   "date": "2026-11-20",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l27": {
+   "num": 27,
+   "title": "Applications",
+   "date": "2026-11-30",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l28": {
+   "num": 28,
+   "title": "Beyond CS109",
+   "date": "2026-12-02",
+   "lecturer": "Chris Gregg",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Independence",
+   "date": null,
+   "lecturer": null,
+   "youtube": "zTJDZ2wmaRU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Joint Distributions",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8Il2M7kbQSc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Adding Random Variables",
+   "date": null,
+   "lecturer": null,
+   "youtube": "UEyHbI9FRtM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "M.A.P.",
+   "date": null,
+   "lecturer": null,
+   "youtube": "sL1zOr-P4xc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Naive Bayes",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yqF3DvDVpvw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Fairness",
+   "date": null,
+   "lecturer": null,
+   "youtube": "cbzwbr5H_LA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Advanced Probability",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BquE8Z9htws",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r08": {
+   "num": 8,
+   "title": "Future of Probability",
+   "date": null,
+   "lecturer": null,
+   "youtube": "SoXygq5LtiM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r09": {
+   "num": 9,
+   "title": "Counting I (second upload)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yyKSsjRt42o",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 1. Core Probability",
+   "url": "https://psetapp.stanford.edu/fall26/pset1/splash",
+   "assigned": "2026-09-25",
+   "due": "2026-10-05"
+  },
+  {
+   "title": "Problem Set 2. Discrete Random Variables",
+   "url": "https://psetapp.stanford.edu/fall26/pset2/splash",
+   "assigned": "2026-10-05",
+   "due": "2026-10-12"
+  },
+  {
+   "title": "Problem Set 3. Continuous Random Variables",
+   "url": "https://psetapp.stanford.edu/fall26/pset3/splash",
+   "assigned": "2026-10-12",
+   "due": "2026-10-19"
+  },
+  {
+   "title": "Problem Set 4. Models",
+   "url": "https://psetapp.stanford.edu/fall26/pset4/splash",
+   "assigned": "2026-10-19",
+   "due": "2026-10-28"
+  },
+  {
+   "title": "Problem Set 5. Uncertainty Theory Part 1",
+   "url": "https://psetapp.stanford.edu/fall26/pset5/splash",
+   "assigned": "2026-10-28",
+   "due": "2026-11-06"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#922B21",
+ "stats": {
+  "lectures": 37,
+  "videos": 27,
+  "olderVideos": 27,
+  "slides": 1,
+  "assignments": 5
+ }
+}

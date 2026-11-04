@@ -1,0 +1,873 @@
+{
+ "id": "mit-6042j",
+ "code": "6.042J",
+ "name": "Mathematics for Computer Science",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Math for CS",
+ "term": "Spring 2015",
+ "termStart": "2015-02-01",
+ "firstOffered": "Fall 2002",
+ "firstOfferedYear": 2002,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Albert R. Meyer",
+  "Adam Chlipala"
+ ],
+ "language": null,
+ "prerequisites": "18.01 Single Variable Calculus",
+ "formerly": "6.042",
+ "officialUrl": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/readings/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A flipped-classroom introduction to discrete mathematics for computer science: proofs and induction, graphs and number theory, counting, and discrete probability. Each session pairs a chapter of the free course textbook with team problem solving. Recordings are the short Spring 2015 topic videos from OCW.",
+ "hnAliases": [
+  "6.042",
+  "6.042J",
+  "MIT 6.042J",
+  "Math for Computer Science",
+  "Mathematics for Computer Science"
+ ],
+ "hnMatch": "6\\.042|\\bmath(ematics)? for computer science\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ",
+  "note": "Videos are the short topic videos of the Spring 2015 OCW offering, grouped by topic. The Fall 2010 full-length lectures are not included."
+ },
+ "modules": [
+  {
+   "title": "Unit 1: Proofs",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Unit 2: Structures",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Unit 3: Counting",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    }
+   ]
+  },
+  {
+   "title": "Unit 4: Probability",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    },
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    },
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "lecture",
+     "id": "l35"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction to Proofs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "wIq4CssPoO0",
+   "videoParts": [
+    "GyFVgJZ0hIs",
+    "wfr4XbR5VP8"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Proof by Contradiction and Cases",
+   "date": null,
+   "lecturer": null,
+   "youtube": "CpW0ZJ7i0oc",
+   "videoParts": [
+    "vzpFQ3uNyPo"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "The Well Ordering Principle",
+   "date": null,
+   "lecturer": null,
+   "youtube": "fV3v6qQ3w4A",
+   "videoParts": [
+    "I1HpgnWQI7I",
+    "hNrtGiCFPGs"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 2.1–2.3",
+     "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_session3/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Propositional Logic and Digital Logic",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0exBzsexUoI",
+   "videoParts": [
+    "eMWG-jTh-GE",
+    "_3WDzxt5p8c"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 3.1–3.5",
+     "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_session4/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Predicate Logic",
+   "date": null,
+   "lecturer": null,
+   "youtube": "UroprmQHTLc",
+   "videoParts": [
+    "T1AtlGrCoU8",
+    "L5uBeAGJV1k"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Sets",
+   "date": null,
+   "lecturer": null,
+   "youtube": "KZ7jjLTQ9r4",
+   "videoParts": [
+    "Mhip1rljvRo"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Relations, Mappings and Finite Cardinality",
+   "date": null,
+   "lecturer": null,
+   "youtube": "FkfsmwAtDdY",
+   "videoParts": [
+    "gFD1Lp6zK3w",
+    "fpy5Hsz5t6E"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Induction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "XnV8GAuAqJM",
+   "videoParts": [
+    "D3E5CKebKuQ",
+    "TUueMeRooBk",
+    "K8ZfzNN1miQ"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 5.1–5.3",
+     "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_session8/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "State Machines and Invariants",
+   "date": null,
+   "lecturer": null,
+   "youtube": "VuG2JNcRXYg",
+   "videoParts": [
+    "a7JUH-EtHtI"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 6",
+     "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_session10/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Recursive Data and Structural Induction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TXNXT3oBROw",
+   "videoParts": [
+    "VWIDwHCGJDQ",
+    "tOsdeaYDCMk"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 7",
+     "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_session11/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Infinite Sets and Cardinality",
+   "date": null,
+   "lecturer": null,
+   "youtube": "QzSCf62kzjE",
+   "videoParts": [
+    "AipSRi3CyLg",
+    "4dj1ogUwTEM",
+    "WQHOImO0pX0",
+    "5hETv64GIuE",
+    "zcvsyL7GtH4"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "GCDs, the Euclidean Algorithm and Primes",
+   "date": null,
+   "lecturer": null,
+   "youtube": "et3FOZdI6pk",
+   "videoParts": [
+    "dW0f62lcCLE",
+    "yzKPotFLfsc",
+    "c3qNBNl1h8g",
+    "QsKtEuUyIdw"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Congruences and Inverses mod n",
+   "date": null,
+   "lecturer": null,
+   "youtube": "KvtLWgCTwn4",
+   "videoParts": [
+    "CAKSh3M0y8k"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Euler's Function and Modular Exponentiation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TeRYL7kkhqs",
+   "videoParts": [
+    "dZgI16nMuqE"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "RSA Public Key Encryption",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ZUZ8VbX1YNQ",
+   "videoParts": [
+    "yWIQCewgfwY"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Directed Graphs: Walks and Paths",
+   "date": null,
+   "lecturer": null,
+   "youtube": "MX-mBxt6huU",
+   "videoParts": [
+    "QORX1OUabio"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "DAGs and Scheduling",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Sdw8_0RDZuw",
+   "videoParts": [
+    "1TpzSCMLg08",
+    "cUYTlKA8jaw"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Partial and Equivalence Relations",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0w9luYcxHrw",
+   "videoParts": [
+    "bHvMYZvZp7Y",
+    "s-E5T3igntw"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Graph Degree and Isomorphism",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TIpnudrzvgg",
+   "videoParts": [
+    "hVerxuP4cFg"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Coloring and Connectivity",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Penh4mv5gAg",
+   "videoParts": [
+    "TIQ3xN38jgM",
+    "5wCZqdCDafc"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Trees and Spanning Trees",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ZEsk64C0fJg",
+   "videoParts": [
+    "g2mOvmC1TKc",
+    "_RqqzyWDVMA"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Stable and Bipartite Matching",
+   "date": null,
+   "lecturer": null,
+   "youtube": "RE5PmdGNgj0",
+   "videoParts": [
+    "6vgHIImFwHo",
+    "n4KKgKpp--0",
+    "HZLKDC9OSaQ",
+    "i5AWE-OoOsY"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Sums and Approximations",
+   "date": null,
+   "lecturer": null,
+   "youtube": "v6axtBS6IF8",
+   "videoParts": [
+    "ZDQk45NQbEo",
+    "CdhuVhWTSMI",
+    "EegG5TPL29c",
+    "lU_QT5GSuxI"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Asymptotic Notation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "CWkh5kb4TGc",
+   "videoParts": [
+    "HeyEK0TWiBw",
+    "Y9Blo_G-Mvg"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Sum and Product Rules, Bijections",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yTrtVwKZkwU",
+   "videoParts": [
+    "n0lce1dMAh8"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Generalized Counting Rules",
+   "date": null,
+   "lecturer": null,
+   "youtube": "iDfyX8WRIyM",
+   "videoParts": [
+    "HswnmlLPGZ4",
+    "jwjDj4GoSV0",
+    "juGgfHsO-xM"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Pigeonhole Principle and Inclusion-Exclusion",
+   "date": null,
+   "lecturer": null,
+   "youtube": "4Dz4vNUxnZM",
+   "videoParts": [
+    "51-b2mgZVNY",
+    "nwpzBE9IwJQ"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Probability Trees and Sample Spaces",
+   "date": null,
+   "lecturer": null,
+   "youtube": "dEsFEK4vnV4",
+   "videoParts": [
+    "L30HPgryd6I",
+    "Amd_bNYzgUw"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Conditional Probability and Bayes' Theorem",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Cu9_LaaWgHo",
+   "videoParts": [
+    "F3y8qupFfUs",
+    "e-yQFC6dACA",
+    "BEAv82FinM0"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Independence",
+   "date": null,
+   "lecturer": null,
+   "youtube": "1vQ2x5O_xqk",
+   "videoParts": [
+    "wJzBU7Do1ls"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "Random Variables",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BH4qlkYCLW0",
+   "videoParts": [
+    "VJzv6WJTtNc",
+    "L2yOSFsMvnc"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Expectation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "YVQdVzSkcmQ",
+   "videoParts": [
+    "D9l-pIg1Ayo",
+    "mqoDXWrSais",
+    "Dqx56lZ_icg",
+    "KFcodn4qfrQ"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Deviation, Markov and Chebyshev Bounds",
+   "date": null,
+   "lecturer": null,
+   "youtube": "ALn1McUXg-c",
+   "videoParts": [
+    "m07lrb7m0D0",
+    "uaa4P-kkLrA",
+    "o57CTwt1-ck"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "Law of Large Numbers and Sampling",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-yo3YxfY47g",
+   "videoParts": [
+    "MMn7q1M7pGI",
+    "TWVntUfXsKs",
+    "Q-6Cw8tYVeY"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "Random Walks and Page Rank",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-j7MoM3P_J8",
+   "videoParts": [
+    "iZX8WEGZTVw",
+    "QKO_2WQkZ0k"
+   ],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 35,
+  "videos": 35,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 0
+ }
+}

@@ -1,0 +1,1462 @@
+{
+ "id": "berkeley-cs61a",
+ "code": "CS 61A",
+ "name": "Structure and Interpretation of Computer Programs",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UCB",
+ "topic": "Intro CS",
+ "term": "Fall 2026",
+ "termStart": "2026-08-26",
+ "firstOffered": "1986",
+ "firstOfferedYear": 1986,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "John DeNero"
+ ],
+ "language": "Python, Gleam, SQL",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://cs61a.org/fa26/",
+ "sourceUrl": "https://cs61a.org/fa26/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Berkeley's introduction to programming, in the SICP tradition. It covers functions, recursion, data abstraction, objects, and efficiency, then a functional language, interpreters and SQL. Projects include the Game of Hog, Ants vs. SomeBees and an Animator.",
+ "hnAliases": [
+  "CS61A",
+  "CS 61A",
+  "Berkeley CS61A",
+  "SICP",
+  "John DeNero"
+ ],
+ "hnMatch": "\\bcs ?-?61a\\b|berkeley.{0,15}sicp",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "YouTube videos are linked from the Fall 2026 schedule; several late-term lectures have none yet."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 0: Getting Started",
+     "url": "https://cs61a.org/fa26/labs/lab00/"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Functions",
+     "url": "https://cs61a.org/fa26/hw/hw01/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: Functions & Control",
+     "url": "https://cs61a.org/fa26/labs/lab01/"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: Higher-Order Functions",
+     "url": "https://cs61a.org/fa26/hw/hw02/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1: The Game of Hog",
+     "url": "https://cs61a.org/fa26/projects/hog/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Holiday"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 1Functions"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Higher-Order Functions",
+     "url": "https://cs61a.org/fa26/labs/lab02/"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Exam"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 1 (8pm-9pm)"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: Recursion",
+     "url": "https://cs61a.org/fa26/hw/hw03/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 2Higher-Order Functions"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Lists",
+     "url": "https://cs61a.org/fa26/labs/lab03/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2: Computer Aided Typing Software",
+     "url": "https://cs61a.org/fa26/projects/cats/"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 3Recursion"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Linked Lists",
+     "url": "https://cs61a.org/fa26/labs/lab04/"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: Recursive Data",
+     "url": "https://cs61a.org/fa26/hw/hw04/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "event",
+     "title": "Exam"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2 (in the CBTF, Mon 10/5 - Fri 10/9)"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 5: Trees",
+     "url": "https://cs61a.org/fa26/labs/lab05/"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5: List Mutation",
+     "url": "https://cs61a.org/fa26/hw/hw05/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 4Recursive Data"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 6: Mutation",
+     "url": "https://cs61a.org/fa26/labs/lab06/"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3: Ants Vs. SomeBees",
+     "url": "https://cs61a.org/fa26/projects/ants/"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 6: Classes",
+     "url": "https://cs61a.org/fa26/hw/hw06/"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 5Mutation"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 7: Iterators and Generators",
+     "url": "https://cs61a.org/fa26/labs/lab07/"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "Exam"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 3 (8pm-10pm)"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 7: Gleam",
+     "url": "https://cs61a.org/fa26/hw/hw07/"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l29"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 8: Gleam Lists",
+     "url": "https://cs61a.org/fa26/labs/lab08/"
+    },
+    {
+     "type": "lecture",
+     "id": "l30"
+    },
+    {
+     "type": "event",
+     "title": "Exam"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2 Retake (in the CBTF, Thu 11/5 and Fri 11/6)"
+    },
+    {
+     "type": "lecture",
+     "id": "l31"
+    },
+    {
+     "type": "event",
+     "title": "Homework 8: Gleam Data (due 2026-11-12)"
+    },
+    {
+     "type": "event",
+     "title": "Project 4: Animator (due 2026-12-02)"
+    },
+    {
+     "type": "event",
+     "title": "Project 4: Animator (TypeScript) (due 2026-12-02)"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l32"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 6Gleam"
+    },
+    {
+     "type": "event",
+     "title": "Lab 9: Coding Agents (due 2026-11-11)"
+    },
+    {
+     "type": "event",
+     "title": "Holiday"
+    },
+    {
+     "type": "lecture",
+     "id": "l33"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l34"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 7Gleam Data"
+    },
+    {
+     "type": "event",
+     "title": "Lab 10: SQL (due 2026-11-18)"
+    },
+    {
+     "type": "lecture",
+     "id": "l35"
+    },
+    {
+     "type": "lecture",
+     "id": "l36"
+    },
+    {
+     "type": "event",
+     "title": "Homework 9: SQL (due 2026-11-29)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l37"
+    },
+    {
+     "type": "event",
+     "title": "Holiday"
+    },
+    {
+     "type": "event",
+     "title": "Holiday"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l38"
+    },
+    {
+     "type": "event",
+     "title": "QUIZ 8SQL"
+    },
+    {
+     "type": "event",
+     "title": "Lab 11: Testing (due 2026-12-02)"
+    },
+    {
+     "type": "lecture",
+     "id": "l39"
+    },
+    {
+     "type": "lecture",
+     "id": "l40"
+    },
+    {
+     "type": "event",
+     "title": "Homework 10: Finale (due 2026-12-13)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Welcome",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/01-Welcome.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/01-welcome/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Functions",
+   "date": "2026-08-28",
+   "lecturer": null,
+   "youtube": "gNv81_4X0uU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/02-Functions.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/02-functions/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/02.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Control",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": "IPec2A7j2bY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/03-Control.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/03-control/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/03.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Higher-Order Functions",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": "pveIuZT0GJE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/04-Higher-Order_Functions.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/04-higher-order-functions/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/04.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Environments",
+   "date": "2026-09-04",
+   "lecturer": null,
+   "youtube": "1P2UgdAWwYg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/05-Environments.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/05-environments/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Abstraction",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": "PKlgS5eofNY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/06-Functional_Abstraction.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/06-abstraction/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/06.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Function Examples",
+   "date": "2026-09-11",
+   "lecturer": null,
+   "youtube": "guc-Q1x2vAY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/07-Midterm_1_Review_Part_1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/07-function-examples/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Midterm 1 Review",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/08-Midterm_1_Review_Part_2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/08-midterm-1-review/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/08.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Recursion",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": "B2_8t2jyvX0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/09-Recursion.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/09-recursion/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/09.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Tree Recursion",
+   "date": "2026-09-18",
+   "lecturer": null,
+   "youtube": "VYYkJ1OLXBw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/10-Tree_Recursion.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/10-tree-recursion/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/10.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Sequences",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": "-Q45UcQ2XJk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/11-Sequences.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/11-sequences/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/11.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Containers",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": "aSqOiUZg7kQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/12-Containers.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/12-containers/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/12.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Objects",
+   "date": "2026-09-25",
+   "lecturer": null,
+   "youtube": "Q-CewobDFZM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/13-Objects.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/13-objects/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/13.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Linked Lists",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": "LbqHl278hcQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/14-Linked_Lists.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/14-linked-lists/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/14.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Trees",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": "pTPDmMH9dbs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/15-Trees.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/15-trees/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/15.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Midterm 2 Review",
+   "date": "2026-10-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/16-Midterm_2_Review.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/16-midterm-1-review/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Problem Solving",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/17-Problem_Solving.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/17-problem-solving/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/17.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Mutation",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": "qwO1AMKpKDY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/18-Mutation.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/18-mutation/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Classes",
+   "date": "2026-10-09",
+   "lecturer": null,
+   "youtube": "XdRZkeCRXs4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/19-Classes.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/19-classes/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/19.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Attributes",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": "mimP7cNrSHA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/20-Attributes.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/20-attributes/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/20.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Inheritance",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": "Bqpe1iyq5vE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/21-Inheritance.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/21-inheritance/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/21.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Iterators",
+   "date": "2026-10-16",
+   "lecturer": null,
+   "youtube": "On-kFyFp8HY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/22-Iterators.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/22-iterators/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/22.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Generators",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": "DyXPnQuaa0w",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/23-Generators.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/23-generators/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/23.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Efficiency",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": "DWhsOSHjY98",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/24-Efficiency.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/24-efficiency/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/24.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Object Examples",
+   "date": "2026-10-23",
+   "lecturer": null,
+   "youtube": "tpfpNR3u4zk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/25-Data_Examples.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/25-object-examples/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/25.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Midterm 3 Review",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/26-Midterm_3_Review.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/26-midterm-3-review/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://cs61a.org/fa26/assets/lec/26.py",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Functional Programming",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": "6kL4Hf4tMOg",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/27-Functional_Programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/27-functional-programming/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://playground.gleam.run/#N4IgbgpgTgzglgewHYgFwEYA0IDGyAuES+aIcAtgA4JT4AEA5gDYQCG5A9HMQDpJ+UArgCM6AMyR1yrbgAoAlHWB86dCDgAWCcaxz5ZAVnkq1m7QBMIMHFDjCIs9ACZjk01qmsA1hAD6rc0soWQBmeVkAFldVdQ88cmFuBydMOhDUiNSJWQAPVIBPRWA6HLoAKjp8ugBfaPdtGEFyXzE4WHxfJEM62O0xXQ78GSZuk17xO0MABldqvj4JHT1ZJCKTHFYYCDpJZTdVKboAWgA+OnQTVV9js8kK/uXJI/O6uaQ3hclLa1t7FdQ6ABJYiKU50ADK+FsSAYShM3HwADp8AhfDAodwGCs6gAeM48EB0OAwOgEkx4ugbLY7OH7OjXOBiGk4uiHMEEpAQBisfBwSBkuls/EgABe0AQAtUqnQN1JIGQEElUqcdAAPmk1XQIrKCTBpEwmEqrjqQExWFAGIqQCY3h8kItpD5/IFoP8gSDZdlgfhQWdvbTVNkvEUaQBqOheGp8O2LeKJTm5AHegpJ4ipEWp/BZAFetPun2y72+/MB8SyMS5ArydOzeb2ySNZqtdqdbGlxstKAIcgrVJYVm1/j1ugdsRdntIVJeVIooZMNZuKnbSO3UuqAAqUEE2zBs9YhrpADF99SwaPx72I3Rw/290xrxHXtG64sHoNhm29oGBr44IRgpOLzPkOr4/n+rqAZQXbmIIegLqoS40l+UpCnQUEIDBeiXPSnpgf+KzHOcqR3Gh0GwT6NrAZ8EzCJ+JitMIv74f2UzEYO1EMUxrpQRAYCpDgghQFAqTohAlAwPBlKbNsoniWurKygJQnYdcYKceBwRKcJpG8Q+WkiYQcnPOgT7vHwIDVEAA",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Algebraic Data Types",
+   "date": "2026-10-30",
+   "lecturer": null,
+   "youtube": "ANuCSNT9Iq0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/28-Algebraic_Data_Types.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/28-algebraic-data-types/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://playground.gleam.run/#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",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l29": {
+   "num": 29,
+   "title": "Immutable Data",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": "8RqnvcHEsW4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs61a.org/fa26/assets/lec/29-Immutable-Data.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://cs61a.org/fa26/lectures/29-immutable-data/",
+     "kind": "link"
+    },
+    {
+     "title": "Examples",
+     "url": "https://playground.gleam.run/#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",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l30": {
+   "num": 30,
+   "title": "Interpreters",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": "eWdsyVIALQ8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l31": {
+   "num": 31,
+   "title": "No Lecture (just videos)",
+   "date": "2026-11-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l32": {
+   "num": 32,
+   "title": "Browsers",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l33": {
+   "num": 33,
+   "title": "Applications",
+   "date": "2026-11-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l34": {
+   "num": 34,
+   "title": "Tables",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": "iVhtiPdOSOU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l35": {
+   "num": 35,
+   "title": "SQL",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": "lombSNkvRR4",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l36": {
+   "num": 36,
+   "title": "Aggregation",
+   "date": "2026-11-20",
+   "lecturer": null,
+   "youtube": "gkAZMbzO5L8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l37": {
+   "num": 37,
+   "title": "Software Testing",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l38": {
+   "num": 38,
+   "title": "Software Tracing",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l39": {
+   "num": 39,
+   "title": "Ethics",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l40": {
+   "num": 40,
+   "title": "Conclusion",
+   "date": "2026-12-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 0: Getting Started",
+   "url": "https://cs61a.org/fa26/labs/lab00/",
+   "assigned": "2026-08-26",
+   "due": "2026-09-02"
+  },
+  {
+   "title": "Homework 1: Functions",
+   "url": "https://cs61a.org/fa26/hw/hw01/",
+   "assigned": "2026-08-28",
+   "due": "2026-09-03"
+  },
+  {
+   "title": "Lab 1: Functions & Control",
+   "url": "https://cs61a.org/fa26/labs/lab01/",
+   "assigned": "2026-08-31",
+   "due": "2026-09-02"
+  },
+  {
+   "title": "Homework 2: Higher-Order Functions",
+   "url": "https://cs61a.org/fa26/hw/hw02/",
+   "assigned": "2026-09-04",
+   "due": "2026-09-10"
+  },
+  {
+   "title": "Project 1: The Game of Hog",
+   "url": "https://cs61a.org/fa26/projects/hog/",
+   "assigned": "2026-09-04",
+   "due": "2026-09-17"
+  },
+  {
+   "title": "Lab 2: Higher-Order Functions",
+   "url": "https://cs61a.org/fa26/labs/lab02/",
+   "assigned": "2026-09-08",
+   "due": "2026-09-09"
+  },
+  {
+   "title": "Homework 3: Recursion",
+   "url": "https://cs61a.org/fa26/hw/hw03/",
+   "assigned": "2026-09-18",
+   "due": "2026-09-24"
+  },
+  {
+   "title": "Lab 3: Lists",
+   "url": "https://cs61a.org/fa26/labs/lab03/",
+   "assigned": "2026-09-21",
+   "due": "2026-09-23"
+  },
+  {
+   "title": "Project 2: Computer Aided Typing Software",
+   "url": "https://cs61a.org/fa26/projects/cats/",
+   "assigned": "2026-09-21",
+   "due": "2026-10-02"
+  },
+  {
+   "title": "Lab 4: Linked Lists",
+   "url": "https://cs61a.org/fa26/labs/lab04/",
+   "assigned": "2026-09-28",
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Homework 4: Recursive Data",
+   "url": "https://cs61a.org/fa26/hw/hw04/",
+   "assigned": "2026-10-02",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "Lab 5: Trees",
+   "url": "https://cs61a.org/fa26/labs/lab05/",
+   "assigned": "2026-10-05",
+   "due": "2026-10-07"
+  },
+  {
+   "title": "Homework 5: List Mutation",
+   "url": "https://cs61a.org/fa26/hw/hw05/",
+   "assigned": "2026-10-09",
+   "due": "2026-10-15"
+  },
+  {
+   "title": "Lab 6: Mutation",
+   "url": "https://cs61a.org/fa26/labs/lab06/",
+   "assigned": "2026-10-12",
+   "due": "2026-10-14"
+  },
+  {
+   "title": "Project 3: Ants Vs. SomeBees",
+   "url": "https://cs61a.org/fa26/projects/ants/",
+   "assigned": "2026-10-12",
+   "due": "2026-10-23"
+  },
+  {
+   "title": "Homework 6: Classes",
+   "url": "https://cs61a.org/fa26/hw/hw06/",
+   "assigned": "2026-10-16",
+   "due": "2026-10-22"
+  },
+  {
+   "title": "Lab 7: Iterators and Generators",
+   "url": "https://cs61a.org/fa26/labs/lab07/",
+   "assigned": "2026-10-19",
+   "due": "2026-10-21"
+  },
+  {
+   "title": "Homework 7: Gleam",
+   "url": "https://cs61a.org/fa26/hw/hw07/",
+   "assigned": "2026-10-30",
+   "due": "2026-11-05"
+  },
+  {
+   "title": "Lab 8: Gleam Lists",
+   "url": "https://cs61a.org/fa26/labs/lab08/",
+   "assigned": "2026-11-02",
+   "due": "2026-11-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 40,
+  "videos": 28,
+  "olderVideos": 0,
+  "slides": 29,
+  "assignments": 19
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "course": "mit-61800",
+ "generated": "2026-11-03",
+ "scanned": 43,
+ "score": 0.8667,
+ "grade": "B",
+ "counts": {
+  "people": 13,
+  "recommend": 12,
+  "mixed": 0,
+  "warn": 1,
+  "strong": 3,
+  "reviews": 16,
+  "mention": 16,
+  "other": 11
+ },
+ "liked": [
+  {
+   "phrase": "systems fundamentals",
+   "count": 8
+  },
+  {
+   "phrase": "seminal papers",
+   "count": 3
+  },
+  {
+   "phrase": "good design trade-offs",
+   "count": 1
+  },
+  {
+   "phrase": "seminar-style discussion",
+   "count": 1
+  },
+  {
+   "phrase": "high throughput",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2013": 1,
+  "2014": 1,
+  "2015": 1,
+  "2018": 1,
+  "2019": 2,
+  "2020": 1,
+  "2021": 3,
+  "2022": 1,
+  "2025": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "48111116",
+   "author": "senderista",
+   "date": "2026-05-12",
+   "story": "Learning Software Architecture",
+   "url": "https://news.ycombinator.com/item?id=48111116",
+   "text": "Just a plug for the POCSD book/course:\n\nhttps://github.com/wangjohn/mit-courses/blob/master/6.033/Pr...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Just a plug for the POCSD book/course"
+  },
+  {
+   "id": "45688139",
+   "author": "cb321",
+   "date": "2025-10-23",
+   "story": "Summary of the Amazon DynamoDB Service Disruption in US-East-1 Region",
+   "url": "https://news.ycombinator.com/item?id=45688139",
+   "text": "That minimalist post mortem for the public is of what sounds like a Rube Goldberg machine and the reality is probably even more hairy.  I completely agree that if one wants to understand \"root causes\", it's more important to understand why such machines are built/trusted/evolved in the first place.\n\nThat piece by Cook is ok, but largely just a list of assertions (true or not, most do feel intuitive, though).  I suppose one should delve into all those references at the end for details?  Anyway, this is an ancient topic, and I doubt we have all the answers on those root whys.  The MIT course on systems, 6.033, used to assign reading a paper raised on HN only a few times in its history: https://news.ycombinator.com/item?id=10082625 and https://news.ycombinator.com/item?id=16392223 It's from 1962, over 60 years ago, but that is also probably more illuminating/thought provoking than the post mortem.  Personally, I suspect it's probably an instance of a https://en.wikipedia.org/wiki/Wicked_problem , but only past a certain scale.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45036999",
+   "author": "wocram",
+   "date": "2025-08-27",
+   "story": "The Therac-25 Incident (2021)",
+   "url": "https://news.ycombinator.com/item?id=45036999",
+   "text": "This was part of our Systems Engineering class, something like this: https://web.mit.edu/6.033/2014/wwwdocs/assignments/therac25....",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44688643",
+   "author": "twoodfin",
+   "date": "2025-07-25",
+   "story": "Why MIT switched from Scheme to Python (2009)",
+   "url": "https://news.ycombinator.com/item?id=44688643",
+   "text": "Wow, no idea highlights existed. Glad you used this opportunity to …uhh… highlight it via this great post.\n\nI was at MIT just before this switch, and treasure having gotten to take these deep dive courses, even if .002 and .003 kicked my ass.\n\n6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum, pre-Python switch",
+   "quote": "6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev."
+  },
+  {
+   "id": "42798246",
+   "author": "doormatt",
+   "date": "2025-01-22",
+   "story": "Hands-on Assignment – Therac-25 (2007)",
+   "url": "https://news.ycombinator.com/item?id=42798246",
+   "text": "http://web.mit.edu/6.033/2007/wwwdocs/assignments/handson-li...\n\n>I fully recognize that there are dangers and risks to which I may be exposed by participating in Reproduction of Therac-25 accidents .  The following is a description and/or examples of significant dangers and risks associated with this activity\nAcute gullibility, Failure to understand April Fool's jokes, Night terrors associated with medical radiation machines .",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38635527",
+   "author": "charlysl",
+   "date": "2023-12-13",
+   "story": "Ask HN: Best resources on abstracting and dealing with complexity",
+   "url": "https://news.ycombinator.com/item?id=38635527",
+   "text": "Principles of Computer System Design\n\nThis textbook, an introduction to the principles and abstractions used in the design of computer systems, is an outgrowth of notes written for 6.033 Computer System Engineering over a period of 40-plus years. Individual chapters are also used in other EECS subjects. There is also a web site for the current 6.033 class with a lecture schedule that includes daily assignments, lecture notes, and lecture slides. The 6.033 class Web site also contains a thirteen-year archive of class assignments, design projects, and quizzes.\n\nhttps://ocw.mit.edu/courses/res-6-004-principles-of-computer...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38500650",
+   "author": "senderista",
+   "date": "2023-12-02",
+   "story": "Ask HN: After Charles Petzold's Code and Nand2Tetris, What Next?",
+   "url": "https://news.ycombinator.com/item?id=38500650",
+   "text": "Principles of Computer System Design: An Introduction\n\nhttps://github.com/wangjohn/mit-courses/blob/master/6.033/Pr...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32086402",
+   "author": "low_tech_punk",
+   "date": "2022-07-13",
+   "story": "Ask HN: Has anyone here worked on the Windows kernel?",
+   "url": "https://news.ycombinator.com/item?id=32086402",
+   "text": "MIT 6.033 Computer System Engineering, Spring 2005\nhttps://www.youtube.com/playlist?list=PL6535748F59DCA484\n\nMIT 6.172 Performance Engineering of Software Systems, Fall 2018\nhttps://www.youtube.com/playlist?list=PLUl4u3cNGP63VIBQVWguX...\n\nI feel what is underpinning this thread is a job dissatisfaction issues from the ratio between \"using other people's software\" vs. \"writing software for others\". The former is inevitably frustrating as I'd become a consumer of software, rather than a creator. Kernel programming, and low-level system engineering in general is more aligned with the latter where you have more creative freedom and less constraints from other people's abstractions. It's like driving an automatic vs. manual car. The latter is just more fun, despite its inefficiency.\n\nEnjoy the courses!",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Enjoy the courses!"
+  },
+  {
+   "id": "26789729",
+   "author": "andi999",
+   "date": "2021-04-13",
+   "story": "Quantum computing’s reproducibility crisis: Majorana fermions",
+   "url": "https://news.ycombinator.com/item?id=26789729",
+   "text": "Na. If one follows the comparison with physics: the subject is about what is taught to undergrads (they do not get taught building particle accelerators) but the essence of physics. So if I use the test what do professors believe is the essence of the field, you get something like: http://catalog.mit.edu/degree-charts/computer-science-engine...\nAnd the computer science part is:\n\nComputation Structures 12\n6.006 Introduction to Algorithms 12\n\n6.009 Fundamentals of Programming 12\n\n6.031 Elements of Software Construction 15\n\n6.033 Computer Systems Engineering (CI-M) 12\n\n6.034 Artificial Intelligence 12\nor 6.036 Introduction to Machine Learning\n\n6.045[J] Computability and Complexity Theory 12\nor 6.046[J] Design and Analysis of Algorithms\n\nI would say all but (maybe) the last two (one) are about computers (maybe the first one in between). I just picked MIT as a random example, just to illustrate my general impression.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26152095",
+   "author": "KMag",
+   "date": "2021-02-16",
+   "story": "The Therac-25 Incident",
+   "url": "https://news.ycombinator.com/item?id=26152095",
+   "text": "I was in Course 2 (Mechanical Engineering), but 6.004 and 6.033 were two of my favorite classes at MIT.  As I remember, we spent 2 lectures covering many mistakes made in the Therac-25.  We also covered the Ariane 5's first launch failure.  We also covered a bunch of systems that made good design trade-offs and discussed their design spaces.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "good design trade-offs"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT Mechanical Engineering student",
+   "quote": "6.004 and 6.033 were two of my favorite classes at MIT."
+  },
+  {
+   "id": "25634515",
+   "author": "itin",
+   "date": "2021-01-04",
+   "story": "MIT 6.172: Performance Engineering of Software Systems",
+   "url": "https://news.ycombinator.com/item?id=25634515",
+   "text": "As pointed out in the comments, 6.033 is a good overarching course to learn about a lot of computer systems fundamentals. If you want to dig deeper into networks, OS, computer architecture, MIT has plenty of specific courses for those:\n\nhttp://web.mit.edu/6.829/www/currentsemester/\nhttps://ocw.mit.edu/courses/electrical-engineering-and-compu...\nhttps://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.033 is a good overarching course to learn about a lot of computer systems fundamentals"
+  },
+  {
+   "id": "25633234",
+   "author": "darken",
+   "date": "2021-01-04",
+   "story": "MIT 6.172: Performance Engineering of Software Systems",
+   "url": "https://news.ycombinator.com/item?id=25633234",
+   "text": "I think MIT's 6.033 should cover a lot of what you're looking for; it goes deep on the \"systems\" that build up modern computing.\n\nOn OCW: https://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it goes deep on the \"systems\" that build up modern computing"
+  },
+  {
+   "id": "24584651",
+   "author": "akulkarni",
+   "date": "2020-09-24",
+   "story": "An update to the Timescale license",
+   "url": "https://news.ycombinator.com/item?id=24584651",
+   "text": "Aw yes, thank you :)\n\nWe do write these posts (and as other folks at Timescale will attest, we are also notoriously picky editors for other peoples' posts)\n\nWe've been writing together for a long-time. One of my favorite memories at MIT was working on a joint 6.033 paper with Mike 20 years ago (some of you will know what I'm talking about).\n\nProbably lost to the early Internet dustbin tho :)\n\nUPDATE: I found it! http://www.scs.stanford.edu/~mfreed/docs/6.033/smartcard.pdf",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23592083",
+   "author": "augustt",
+   "date": "2020-06-21",
+   "story": "Teach Yourself Computer Science",
+   "url": "https://news.ycombinator.com/item?id=23592083",
+   "text": "MIT: A normal class will be 12 hours/week nominally. The average self-reported time is usually a little under this, in the 9-12 hour range. Most students are not taking databases or networking classes (not counting 6.033 which is a dud). Compilers, distributed systems, OSs are fairly popular classes but I'd hesitate to say most CS students take them. There are over 100 EECS classes offered each semester so there's a lot of variety in what people take outside of the requirements.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT student or alum",
+   "quote": "6.033 which is a dud"
+  },
+  {
+   "id": "22808670",
+   "author": "afarrell",
+   "date": "2020-04-07",
+   "story": "Ask HN: What is a must read for a developer without a computer science degree?",
+   "url": "https://news.ycombinator.com/item?id=22808670",
+   "text": "The Therac-25 paper.\n\nhttp://web.mit.edu/6.033/2017/wwwdocs/assignments/rec-therac...\n\nIt presents a case study of the impact of a poorly build interface and the impact it can have on peoples' lives. If you do the work of a software engineer, you bear a responsibility for the systems and interfaces you build and the impact of how humans use them. The paper also introduces you to the important questions to ask about systems and teams in order to bear that responsibility.\n\nIt was the first paper in my university's Systems Engineering class for good reason.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21794760",
+   "author": "charlysl",
+   "date": "2019-12-15",
+   "story": "Stanford CS 144: Introduction to Computer Networking",
+   "url": "https://news.ycombinator.com/item?id=21794760",
+   "text": "OP here. I think the best would be to do the labs in posted link, after watching the great video lectures (which have quizzes but are lacking labs) in the free online Stanford course: \n https://lagunita.stanford.edu/courses/Engineering/Networking...\n\nAFAIK this combination would be the best free computer networking course out there, specially if combined with the MIT 6.033 systems engineering videos, to understand complex systems design concepts in a wider context, and how they were applied, in particular, to the internet and the ethernet.\n\nAlso, regarding ethernet, there is a realy good old presentation by Metcalfe in youtube: https://youtu.be/Fj7r3vYAjGY",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "combined with the MIT 6.033 systems engineering videos, to understand complex systems design concepts in a wider context"
+  },
+  {
+   "id": "20651004",
+   "author": "clintonb",
+   "date": "2019-08-09",
+   "story": "Tech backlash has come to Stanford",
+   "url": "https://news.ycombinator.com/item?id=20651004",
+   "text": "Do you have data to support that claim? I did not have an explicit ethics subject at MIT. The closest we got was discussing Therac in 6.033.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19135968",
+   "author": "charlysl",
+   "date": "2019-02-11",
+   "story": "Ask HN: Resources for engineers new to system design",
+   "url": "https://news.ycombinator.com/item?id=19135968",
+   "text": "I would start with the MIT OCW course 6.033 \"Computer System Engineering\" [1] (old videos [2]):\n\nThis class covers topics on the engineering of computer software and hardware systems. Topics include techniques for controlling complexity; strong modularity using client-server design, operating systems; performance, networks; naming; security and privacy; fault-tolerant systems, atomicity and coordination of concurrent activities, and recovery; impact of computer systems on society.\n\n[1] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[2] https://www.youtube.com/playlist?list=PL6535748F59DCA484",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would start with the MIT OCW course 6.033 \"Computer System Engineering\""
+  },
+  {
+   "id": "18186535",
+   "author": "myth_buster",
+   "date": "2018-10-10",
+   "story": "6.S974 Decentralized Applications, Fall 2018",
+   "url": "https://news.ycombinator.com/item?id=18186535",
+   "text": "> Pre-requisites\n\n>You'll need a 6.033-level understanding of the web, SSL, security, public key cryptography, and _Bitcoin_\n\nInteresting.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18037897",
+   "author": "charlysl",
+   "date": "2018-09-21",
+   "story": "How to create an OS from scratch – tutorial",
+   "url": "https://news.ycombinator.com/item?id=18037897",
+   "text": "You are welcome.\n\nPlease note that the MIT 6.828 is really tough but will turn you into a bad-ass C hacker.\n\nIt relies on MIT 6.004 - Computation Structures [1] (has edx mooc [2,3,4]) and MIT 6.033 - Computer Systems Engineering [5] as pre-requisites given that they teach you the fundamentals of computer architecture (digital abstraction, gates, circuits, processors, assembler, memory, cashes, pipelining, virtual memory, interrupts/io, buses, what have you) and system design (basically, managing complexity); they are not programming courses, but I recommend them if you have the time and interest, they are an awesome and principled way of learning the core concepts that you really need to have down before dabbling with OSs.\n\n[1] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[2] https://courses.edx.org/courses/course-v1:MITx+6.004.1x_3+3T...\n\n[3] https://courses.edx.org/courses/course-v1:MITx+6.004.2x+3T20...\n\n[4] https://courses.edx.org/courses/course-v1:MITx+6.004.3x+2T20...\n\n[5] https://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are an awesome and principled way of learning the core concepts that you really need to have down"
+  },
+  {
+   "id": "13996103",
+   "author": "kough",
+   "date": "2017-03-30",
+   "story": "Voice Calls: Secure, Crystal-Clear, AI-Powered",
+   "url": "https://news.ycombinator.com/item?id=13996103",
+   "text": "For anyone interested, MIT's systems class has students read two different papers on buffer bloat:\n\nhttp://web.mit.edu/6.033/www/papers/gettys.pdf\n\nhttp://web.mit.edu/6.033/www/papers/allman.pdf",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9644811",
+   "author": "borski",
+   "date": "2015-06-02",
+   "story": "Medical Devices: The Therac-25 (1995)",
+   "url": "https://news.ycombinator.com/item?id=9644811",
+   "text": "Agreed. In fact, back at MIT, this was required reading in 6.033, one of the required classes for CS. We spent 1-2 weeks discussing it and its issues at great length. One of my favorite courses by far.\n\nIn fact, that whole course was brilliant. It was almost like a seminar where we read a ton of seminal CS papers (X Windows was one of my other favorites) and discussed them / studied them. Really one of my most memorable courses.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "seminal papers",
+    "seminar-style discussion"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "One of my favorite courses by far."
+  },
+  {
+   "id": "9643260",
+   "author": "bjoveski",
+   "date": "2015-06-02",
+   "story": "Medical Devices: The Therac-25 (1995)",
+   "url": "https://news.ycombinator.com/item?id=9643260",
+   "text": "this might be a good guideline for the folks that don't want to read all of the paper.\n\nhttp://web.mit.edu/6.033/www/assignments/rec-therac25.html\n\nThe Leveson paper is quite long, and not all parts are equally important:\n\n    Skim Sections 1 and 2. You should understand the basics of the Therac-25's design and how it was used. (You may also find this figure a helpful accompaniment to Figure 1 on page 4.)\n    Skim Sections 3.1-3.3, which detail a few of the Therac-25 incidents.\n    Read Sections 3.4 and 3.5. These detail a particular incident, the software bug that led to it, and the response to the bug. Pay close attention to 3.5.3, which describes the bug.\n    Skip Section 3.6. (It describes an additional incident and a different bug—feel free to read if you are interested, though)\n    Read Section 4 closely.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8001114",
+   "author": "shrig94",
+   "date": "2014-07-07",
+   "story": "Ask HN: How best to learn software design principles?",
+   "url": "https://news.ycombinator.com/item?id=8001114",
+   "text": "I think one of the most helpful classes at MIT for learning the basics of software design is 6.033. Class schedule and readings here: http://web.mit.edu/6.033/www/schedule.shtml\n\nIn particular, the papers covered topics of software design from failures (like Therac-25) to examples of successfully designed large scale systems (like Map Reduce). I'd highly recommend reading through the papers, most of which can be found via Google search.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "seminal papers",
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think one of the most helpful classes at MIT for learning the basics of software design is 6.033."
+  },
+  {
+   "id": "6402419",
+   "author": "squeed",
+   "date": "2013-09-17",
+   "story": "Distributed systems for fun and profit",
+   "url": "https://news.ycombinator.com/item?id=6402419",
+   "text": "Years ago I watched MIT's course 6.033. It is a great way to understand the first principles at hand in distributed / non-trivial programs:\nhttp://ocw.mit.edu/courses/electrical-engineering-and-comput...  (also on iTunesU).\n\nIf you're just getting started with this stuff, having a solid understanding of these principles is critical. I can't recommend these videos enough.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It is a great way to understand the first principles at hand in distributed / non-trivial programs"
+  },
+  {
+   "id": "3384254",
+   "author": "twoodfin",
+   "date": "2011-12-23",
+   "story": "Technical Papers Every Programmer Should Read (At Least Twice)",
+   "url": "https://news.ycombinator.com/item?id=3384254",
+   "text": "I was going to just suggest adding \"End to End Arguments in System Design\" (http://mit.edu/6.033/www/papers/endtoend.pdf) but then realized that the entire MIT 6.033 reading list is exceptionally worthwhile.\n\nhttp://mit.edu/6.033/www/papers/",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "seminal papers"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the entire MIT 6.033 reading list is exceptionally worthwhile"
+  },
+  {
+   "id": "1853271",
+   "author": "hga",
+   "date": "2010-10-31",
+   "story": "What are the best programming books around?",
+   "url": "https://news.ycombinator.com/item?id=1853271",
+   "text": "For low level software architecture, at the level of the firmware that drives processors (plus the electronics that are below that), as NonEUCitizen recommended MIT's 6.004 is a good bet (http://ocw.mit.edu/courses/electrical-engineering-and-comput...).\n\nFor the medium level, assembly language and on up a fair bit (at least to C), CMU's got what looks like a great course and book: http://www.cs.cmu.edu/~213/  There's enough meat on the web page for the course that it should give you an idea if you want to get the book.\n\nFor the higher levels, in addition to the MIT Computer System Engineering courses mentioned by Mithrandir (http://news.ycombinator.com/item?id=1850311), especially 6.033, check out this classic from the '70s: Lions' Commentary on UNIX 6th Edition, with Source Code (http://en.wikipedia.org/wiki/Lions%27_Commentary_on_UNIX_6th...).\n\nMe and a lot of other people learned the basics from it, and while it's certainly dated, it has the advantage of being lucid and complete while not being too big or overwhelming, and of course nowadays if you want to go so far as running a Version 6 UNIX there are PDP-11 simulators that you can use for the purpose.  I.e. it's a good foundation, like SICP is for languages and TAOCP is for algorithms (although there are less detailed and difficult books to get you started on algorithms that you might want to try first).\n\nGood luck and enjoy!",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "systems fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "especially 6.033"
+  },
+  {
+   "id": "1850311",
+   "author": "Mithrandir",
+   "date": "2010-10-30",
+   "story": "What are the best programming books around?",
+   "url": "https://news.ycombinator.com/item?id=1850311",
+   "text": "At MIT OpenCourseWare, there are several good courses on computer architecture.\n\n6.033 Computer System Engineering: http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\n6.823 Computer System Architecture: http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\n6.828 Operating System Engineering: http://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "642783",
+   "author": "varenc",
+   "date": "2009-06-05",
+   "story": "A Collection of Interesting Systems Papers with Great Ideas",
+   "url": "https://news.ycombinator.com/item?id=642783",
+   "text": "MIT's intro systems class has a bunch of the same papers, and some other good ones people might like.  The list is http://web.mit.edu/6.033/www/reference.shtml but you can find links to the papers through the schedule at http://web.mit.edu/6.033/www/schedule.shtml",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602730",
+   "author": "silentOpen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=602730",
+   "text": "6.003 (Signals and Systems) and 6.004 (\"Computation Structures\" -- transistors to microprocessors) were great classes. I don't know what they've done to them since I took them. 6.033 (Systems Engineering) and 6.046 (Intro to Algorithms) were also great classes. 6.046 has become 6.006 and 6.046' now. I've heard mediocre things about 6.006.\n\n6.945 (Large-scale Symbolic Systems) is an excellent class. Afaik, it's still taught in Scheme by Sussman.\n\nAll these classes cover quite a bit of material in not-very-much time. They don't get bogged down by whatever language they use (if any) and they straightforwardly teach fundamental concepts in some depth. They have high throughput.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "high throughput"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "6.033 (Systems Engineering) and 6.046 (Intro to Algorithms) were also great classes."
+  },
+  {
+   "id": "276187",
+   "author": "akd",
+   "date": "2008-08-14",
+   "story": "The Surprising Effect of Distance on Download Speed",
+   "url": "https://news.ycombinator.com/item?id=276187",
+   "text": "An interesting fact that we teach in 6.033 is that of the Boston<->San Francisco packet round trip time, half of that time is spent by light propagating through fiber, and half of it is spent in routers.\n\nCisco makes some amazing products.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "131958",
+   "author": "pius",
+   "date": "2008-03-08",
+   "story": "Should a senior in Comp Sci know what a .tar file is?",
+   "url": "https://news.ycombinator.com/item?id=131958",
+   "text": "In my program, we had classes (6.033 http://web.mit.edu/6.033/www/, I'm looking at you) with tasks that practically required you to use *NIX systems, know how to open LaTeX'd Postscript files, install open source libraries from tar files, etc. before you graduated.  It's not that those things were explicitly the point of the assignments; it's that those things were simply part of the requisite yak shaving for successfully completing the real tasks.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

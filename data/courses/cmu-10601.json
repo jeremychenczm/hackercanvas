@@ -1,0 +1,1123 @@
+{
+ "id": "cmu-10601",
+ "code": "10-301/601",
+ "name": "Introduction to Machine Learning",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Machine Learning",
+ "term": "Spring 2026",
+ "termStart": "2026-01-12",
+ "firstOffered": "Fall 2005",
+ "firstOfferedYear": 2005,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Pat Virtue",
+  "Matt Gormley"
+ ],
+ "language": "Python",
+ "prerequisites": "Probability, calculus or linear algebra or discrete math, and programming experience (e.g. 15-122)",
+ "formerly": "10-701",
+ "officialUrl": "https://www.cs.cmu.edu/~mgormley/courses/10601/",
+ "sourceUrl": "https://www.cs.cmu.edu/~mgormley/courses/10601/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A broad introduction to machine learning covering decision trees, linear and logistic models, neural networks and deep learning, learning theory, reinforcement learning and other paradigms. Students implement learning algorithms from scratch in Python homework assignments and in-class coding labs.",
+ "hnAliases": [
+  "10-601",
+  "CMU 10-601",
+  "10-301"
+ ],
+ "hnMatch": "\\b10-[36]01\\b|mlcourse\\.org",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture recordings are hosted on CMU Panopto for enrolled students; no public YouTube videos found for this or older offerings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "HW1: Background Material",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw1.zip"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "event",
+     "title": "Coding Lab: HW1"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "MLK Day - No Class"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "HW2: Decision Trees",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw2.zip"
+    },
+    {
+     "type": "event",
+     "title": "Coding Lab: HW2"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "HW3: KNN, Perceptron, and Linear Regression",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw3.zip"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1 (HW1/HW2) + Recitation: HW3 [[Handout](https://www.cs.cmu.edu/~mgormley/courses/10601/handout/hw3_recitation.pdf)] [[Solutions](https://www.cs.cmu.edu/~mgormley/courses/10601/handout/hw3_recitation_solutions.pdf)]"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Exam 1 Review OH"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Exam 1 (L1-L7, evening exam, details will be announced on Piazza"
+    },
+    {
+     "type": "assignment",
+     "title": "HW4: Logistic Regression",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw4.zip"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Coding Lab: HW4"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "HW5: Neural Networks",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw5.zip"
+    },
+    {
+     "type": "event",
+     "title": "Coding Lab: HW5"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring break - No Class"
+    },
+    {
+     "type": "event",
+     "title": "Spring break - No Class"
+    },
+    {
+     "type": "event",
+     "title": "Spring break - No Class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW6 [[Handout](https://www.cs.cmu.edu/~mgormley/courses/10601/handout/hw6_recitation.pdf)] [[Solutions](https://www.cs.cmu.edu/~mgormley/courses/10601/handout/hw6_recitation_solutions.pdf)]"
+    },
+    {
+     "type": "assignment",
+     "title": "HW6: Learning Theory and Ethics",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw6.zip"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2 (HW4/HW5) + Exam 2 Review OH"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Exam 2 (L8-17), evening exam, details will be announced on Piazza"
+    },
+    {
+     "type": "assignment",
+     "title": "HW7: Deep Learning",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw7.zip"
+    },
+    {
+     "type": "event",
+     "title": "Coding Lab: HW7"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Coding Lab: HW8"
+    },
+    {
+     "type": "assignment",
+     "title": "HW8: Reinforcement Learning",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw8.zip"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Spring Carnival - No Class"
+    },
+    {
+     "type": "event",
+     "title": "Spring Carnival - No Class"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "assignment",
+     "title": "HW9: Learning Paradigms",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw9.zip"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW9 [[Handout](https://www.cs.cmu.edu/~mgormley/courses/10601/handout/hw9_recitation.pdf)] [[Solutions](https://www.cs.cmu.edu/~mgormley/courses/10601/handout/hw9_recitation_solution.pdf)]"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3 (HW7/HW8) + Exam 3 Review OH"
+    },
+    {
+     "type": "event",
+     "title": "No Class"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Apr 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Exam 3 (L17-L25, 5:30-7:30 pm, details will be announced on Piazza"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview",
+   "date": "2026-01-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture1-overview.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture1-overview-ink.pdf",
+   "readings": [
+    {
+     "title": "Command Line and File I/O Tutorial",
+     "url": "https://docs.google.com/document/d/1RSGvlBG8dDfs62_0jJEHnQFN-Au6yFbp8M6QTNs3EIY/edit?usp=sharing"
+    },
+    {
+     "title": "10601 Learning Objectives",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/slides/10601-objectives.pdf"
+    },
+    {
+     "title": "Math Resources",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/slides/10601-math-resources.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Machine Learning as Function Approximation",
+   "date": "2026-01-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture2-ml-approx.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture2-ml-approx-ink.pdf",
+   "readings": [
+    {
+     "title": "10601 Notation Crib Sheet",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/slides/10601-notation.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Decision Trees",
+   "date": "2026-01-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture3-dt.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture3-dt-ink.pdf",
+   "readings": [
+    {
+     "title": "Visual Information Theory",
+     "url": "http://colah.github.io/posts/2015-09-Visual-Information/"
+    },
+    {
+     "title": "Decision Trees",
+     "url": "https://web.archive.org/web/20250108175936/http://ciml.info/dl/v0_99/ciml-v0_99-ch01.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/5VhNvNYjxeFEosqz9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Decision Tree Properties and Hyperparameters",
+   "date": "2026-01-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture4-dt-properties.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture4-dt-properties-ink.pdf",
+   "readings": [
+    {
+     "title": "Geometry and Nearest Neighbors",
+     "url": "https://web.archive.org/web/20250108094132/http://ciml.info/dl/v0_99/ciml-v0_99-ch03.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/HjUdeggCWQZcNhGB7",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "k-Nearest Neighbor and Model Selection",
+   "date": "2026-01-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture5-knn-ms.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture5-knn-ms-ink.pdf",
+   "readings": [
+    {
+     "title": "Limits of Learning",
+     "url": "https://web.archive.org/web/20250108215329/http://ciml.info/dl/v0_99/ciml-v0_99-ch02.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/C9epM4HZkAFn1Bzg7",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Perceptron",
+   "date": "2026-01-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture6-perc.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture6-perc-ink.pdf",
+   "readings": [
+    {
+     "title": "The Perceptron",
+     "url": "https://web.archive.org/web/20241218124747/http://ciml.info/dl/v0_99/ciml-v0_99-ch04.pdf"
+    },
+    {
+     "title": "Perceptron Demo",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/handout/perceptron.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/zxDj1Z4HQr9JS1DT6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Linear Regression",
+   "date": "2026-02-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture7-linreg.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture7-linreg-ink.pdf",
+   "readings": [
+    {
+     "title": "Linear Regression",
+     "url": "https://research.ebsco.com/c/npmlsg/ebook-viewer/pdf/wt2ymye5af/section/lp_219?location=https://research.ebsco.com/c/npmlsg/search/details/wt2ymye5af?db=nlebk&db=nlabk"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/sQxiCbuebphbxNsj9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Optimization for ML",
+   "date": "2026-02-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture8-optimization.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture8-optimization-ink.pdf",
+   "readings": [
+    {
+     "title": "An overview of gradient descent optimization algorithms",
+     "url": "https://arxiv.org/pdf/1609.04747.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/56npDgWARyjUohVQ8",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Stochastic Gradient Descent / Logistic Regression",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture9-logreg.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture9-logreg-ink.pdf",
+   "readings": [
+    {
+     "title": "Estimating Probabilities: MLE and MAP",
+     "url": "http://www.cs.cmu.edu/~tom/mlbook/Joint_MLE_MAP.pdf"
+    },
+    {
+     "title": "Probability and Information Theory",
+     "url": "https://www.deeplearningbook.org/contents/prob.html"
+    },
+    {
+     "title": "Logistic Regression",
+     "url": "https://ebookcentral.proquest.com/lib/cm/reader.action?docID=3339490&ppg=276"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/GTS8vqgqWYREzR9p8",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Feature Engineering / Regularization",
+   "date": "2026-02-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture10-feat-eng-reg.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture10-feat-eng-reg-ink.pdf",
+   "readings": [
+    {
+     "title": "Regularization for Deep Learning",
+     "url": "http://www.deeplearningbook.org/contents/regularization.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/cUKNcN3uHPjv3gwj7",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Neural Networks",
+   "date": "2026-02-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture11-nn.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture11-nn-ink.pdf",
+   "readings": [
+    {
+     "title": "Deep Feedforward Networks",
+     "url": "http://www.deeplearningbook.org/contents/mlp.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/Pbu9LQvLf3r2T7SD9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Backpropagation I",
+   "date": "2026-02-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture12-backprop.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture12-backprop-ink.pdf",
+   "readings": [
+    {
+     "title": "Deep Feedforward Networks",
+     "url": "http://www.deeplearningbook.org/contents/mlp.html"
+    },
+    {
+     "title": "Matrix Calculus for 10-301/601",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/slides/10601-matrix-calculus.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/we82krrDEQzF1wWy9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Backpropagation II",
+   "date": "2026-02-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture13-backprop-ii.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture13-backprop-ii-ink.pdf",
+   "readings": [
+    {
+     "title": "Numpy Notes",
+     "url": "https://drive.google.com/file/d/1hHhV67XMB99TotvXDUAy67mKiUPr3UWy/view?usp=sharing"
+    },
+    {
+     "title": "Logging Tutorial",
+     "url": "https://colab.research.google.com/drive/1yF3dNYNXUFTUc0Cw41a4jPkB7OFnqYc8?usp=sharing"
+    },
+    {
+     "title": "Workflow and Debugging Slides",
+     "url": "https://docs.google.com/presentation/d/1E2EWZeUPA6Oh_It-n1WIDZ077qaLKHRkuBMUe5tdnuo/edit?usp=sharing"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/DHrcc8Qjj7ZcQFUk9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Societal Impacts of ML",
+   "date": "2026-02-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture14-societal.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture14-societal-ink.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/sL7SmzEPiygScfDS6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "PAC learning",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture15-pac.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture15-pac-ink.pdf",
+   "readings": [
+    {
+     "title": "Generalization Abilities: Sample Complexity Results.",
+     "url": "https://www.cs.cmu.edu/~ninamf/courses/601sp15/sc-2015.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/Go3K11MMMGKKTLok9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "PAC Learning / MLE & MAP",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture16-pac-map.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture16-pac-map-ink.pdf",
+   "readings": [
+    {
+     "title": "A Few Useful Things to Know about Machine Learning",
+     "url": "http://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/b3xNZoRGXa8qwqHn6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "MLE & MAP / CNNs and RNNs",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture17-map-cnn-rnn.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture17-map-cnn-rnn-ink.pdf",
+   "readings": [
+    {
+     "title": "Deep learning",
+     "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/UFCm7EcYb9SWVQ3e9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "RNN-LMs and Transformers-LMs",
+   "date": "2026-03-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture18-rnn-transformer.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture18-rnn-transformer-ink.pdf",
+   "readings": [
+    {
+     "title": "Deep learning",
+     "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/oQpKeXj7aqKCVVDx5",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Transformers, AutoDiff, Pre-training, Fine-Tuning",
+   "date": "2026-03-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture19-autodiff-icl.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep learning",
+     "url": "https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/CBK6JT2yvpzccAGL9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "In-context Learning / Reinforcement Learning: MDPs",
+   "date": "2026-03-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture20-icl-mdp.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture20-icl-mdp-ink.pdf",
+   "readings": [
+    {
+     "title": "Reinforcement Learning: A Survey",
+     "url": "https://arxiv.org/pdf/cs/9605103.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/n3P8g9x7rpztgA7G6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Reinforcement Learning: Value/Policy Iteration",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture21-mdp.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture21-mdp-ink.pdf",
+   "readings": [
+    {
+     "title": "Reinforcement Learning: A Survey",
+     "url": "https://arxiv.org/pdf/cs/9605103.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/hyA2uFyJoQddDMMR8",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Reinforcement Learning: Policy Gradient / Deep RL",
+   "date": "2026-04-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture22-policy-gradient-2.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture22-policy-gradient-ink.pdf",
+   "readings": [
+    {
+     "title": "Playing Atari with Deep Reinforcement Learning",
+     "url": "https://arxiv.org/pdf/1312.5602.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/s6rwnnJAjeB186EH7",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Recommender Systems",
+   "date": "2026-04-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture23-recsys.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture23-recsys-ink.pdf",
+   "readings": [
+    {
+     "title": "Matrix Factorization Techniques for Recommender Systems",
+     "url": "http://www.stat.osu.edu/~dmsl/Koren_2009.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/BEMjykrCvaWARs747",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Ensemble Methods: Boosting & Bagging",
+   "date": "2026-04-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture24-ensemble.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture24-ensemble-ink.pdf",
+   "readings": [
+    {
+     "title": "Ensemble Methods",
+     "url": "https://web.archive.org/web/20250108202038/http://ciml.info/dl/v0_99/ciml-v0_99-ch13.pdf"
+    },
+    {
+     "title": "A Brief Introduction to Boosting",
+     "url": "http://rob.schapire.net/papers/Schapire99c.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/swzmhCkoG1Gsh43C6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "K-Means / Dimensionality Reduction: PCA",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture25-kmeans-pca.pdf",
+   "notes": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture25-kmeans-pca-ink.pdf",
+   "readings": [
+    {
+     "title": "k-means++: The Advantages of Careful Seeding",
+     "url": "http://ilpubs.stanford.edu:8090/778/1/2006-13.pdf"
+    },
+    {
+     "title": "A Tutorial on Principal Component Analysis",
+     "url": "https://arxiv.org/pdf/1404.1100.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/roigCGdV3VivSvnd7",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Special Topics: Coding Agents / Significance Testing for ML",
+   "date": "2026-04-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10601//slides/lecture26-code.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/RSv2ALgvXa4wyZZS6",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Special Topics: Generative Models for Vision",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "10601 Learning Objectives",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/slides/10601-objectives.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Poll",
+     "url": "https://forms.gle/5PUpeNucc5Si7y2k9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW1: Background Material",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw1.zip",
+   "assigned": "2026-01-12",
+   "due": "2026-01-21"
+  },
+  {
+   "title": "HW2: Decision Trees",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw2.zip",
+   "assigned": "2026-01-21",
+   "due": "2026-02-02"
+  },
+  {
+   "title": "HW3: KNN, Perceptron, and Linear Regression",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw3.zip",
+   "assigned": "2026-02-02",
+   "due": "2026-02-09"
+  },
+  {
+   "title": "HW4: Logistic Regression",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw4.zip",
+   "assigned": "2026-02-16",
+   "due": "2026-02-25"
+  },
+  {
+   "title": "HW5: Neural Networks",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw5.zip",
+   "assigned": "2026-02-25",
+   "due": "2026-03-15"
+  },
+  {
+   "title": "HW6: Learning Theory and Ethics",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw6.zip",
+   "assigned": "2026-03-15",
+   "due": "2026-03-22"
+  },
+  {
+   "title": "HW7: Deep Learning",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw7.zip",
+   "assigned": "2026-03-26",
+   "due": "2026-04-05"
+  },
+  {
+   "title": "HW8: Reinforcement Learning",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw8.zip",
+   "assigned": "2026-04-05",
+   "due": "2026-04-16"
+  },
+  {
+   "title": "HW9: Learning Paradigms",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10601/homework/hw9.zip",
+   "assigned": "2026-04-16",
+   "due": "2026-04-21"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#2E4053",
+ "stats": {
+  "lectures": 27,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 26,
+  "assignments": 9
+ }
+}

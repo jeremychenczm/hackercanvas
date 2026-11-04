@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15150",
+ "mode": "replace",
+ "note": "Fall 2026 has no public recordings. Videos are the Summer 2023 (M23) lectures posted by that term's instructor, Brandon Wu, matched to Fall 2026 lectures by topic.",
+ "sources": [
+  {"playlist": "PLsydD1kw8jng2t2G8USQNLz0faYZetPnH", "term": "Summer 2023",
+   "lectures": {"l01": [1], "l03": [3], "l04": [4], "l07": [6], "l08": [7], "l09": [8], "l10": [9], "l11": [10],
+                "l13": [12], "l14": [13], "l16": [14], "l17": [15], "l18": [17], "l19": [16], "l20": [18], "l21": [19]},
+   "older": [{"positions": [2]}, {"positions": [5]}, {"positions": [11]}, {"positions": [20]}, {"positions": [21]}, {"positions": [22]}]}
+ ]
+}

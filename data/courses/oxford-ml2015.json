@@ -1,0 +1,470 @@
+{
+ "id": "oxford-ml2015",
+ "code": "ML 2014-15",
+ "name": "Machine Learning",
+ "school": "University of Oxford",
+ "schoolShort": "Oxford",
+ "topic": "Machine Learning",
+ "term": "Hilary 2015",
+ "termStart": "2015-01-01",
+ "firstOffered": "Hilary 2015",
+ "firstOfferedYear": 2015,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Nando de Freitas"
+ ],
+ "language": "Lua (Torch)",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/",
+ "sourceUrl": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Nando de Freitas's Oxford machine learning course, from linear prediction, maximum likelihood and regularization through logistic regression, backpropagation, convolutional and recurrent networks, to reinforcement learning. Practicals use Torch to implement the models, and four problem sets accompany the lectures.",
+ "hnAliases": [
+  "Nando de Freitas machine learning",
+  "Oxford ML",
+  "Oxford machine learning course",
+  "Nando de Freitas lectures",
+  "deep learning Oxford 2015"
+ ],
+ "hnMatch": "nando de freitas|oxford (?:deep learning|machine learning|ml)\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are linked from the course page; the two-part lecture 4 & 5 is split into two lectures."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Practical 1: Learning Lua and the tensor library",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical1.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Practical 2: Online and batch linear regression",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical2.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Class 1: Problem set",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Practical 3: Logistic regression and optimization",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical3.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Class 2: Problem set",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class2.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Practical 4: Feedforward neural networks, and implementing your own layer",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Practical 5: Intro to nngraph for graph-shaped modules",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical5.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Class 3: Problem set",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class3.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Practical 6: Training a LSTM language model",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical6.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "Class 4: Problem set",
+     "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "PlhFWT7vAEw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Linear prediction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "DHspIG64CVM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Maximum likelihood",
+   "date": null,
+   "lecturer": null,
+   "youtube": "kPrHqQzCkg0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture3.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Regularizers, basis functions and cross-validation (part 1)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "VR0W_PNwLGw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture4.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Regularizers, basis functions and cross-validation (part 2)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "qz9bKfOqd0Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture4.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Optimisation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0qUAb94CpOw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture5.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Logistic regression",
+   "date": null,
+   "lecturer": null,
+   "youtube": "FYgsztDxSvE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture6.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Back-propagation and layer-wise design of neural nets",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-YRB0eFxeQA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture7.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Neural networks and deep learning with Torch",
+   "date": null,
+   "lecturer": null,
+   "youtube": "NUKp0c4xb8w",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture8.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Convolutional neural networks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "bEUX_56Lojc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture9.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Max-margin learning and siamese networks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "jCGplSKrl2Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Recurrent neural networks and LSTMs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "56TYLaQN4N8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Hand-writing with recurrent neural networks",
+   "date": null,
+   "lecturer": "Alex Graves from Google Deepmind",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Variational autoencoders and image generation",
+   "date": null,
+   "lecturer": "Karol Gregor from Google Deepmind",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Reinforcement learning with direct policy search",
+   "date": null,
+   "lecturer": null,
+   "youtube": "kUiR0RLmGCo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Reinforcement learning with action-value functions",
+   "date": null,
+   "lecturer": null,
+   "youtube": "dV80NAlEins",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/lecture12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Practical 1: Learning Lua and the tensor library",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical1.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Practical 2: Online and batch linear regression",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical2.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Practical 3: Logistic regression and optimization",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical3.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Practical 4: Feedforward neural networks, and implementing your own layer",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical4.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Practical 5: Intro to nngraph for graph-shaped modules",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical5.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Practical 6: Training a LSTM language model",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/practicals/practical6.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Class 1: Problem set",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class1.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Class 2: Problem set",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class2.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Class 3: Problem set",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class3.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Class 4: Problem set",
+   "url": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/class4.pdf",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#5B2C6F",
+ "stats": {
+  "lectures": 16,
+  "videos": 14,
+  "olderVideos": 0,
+  "slides": 14,
+  "assignments": 10
+ }
+}

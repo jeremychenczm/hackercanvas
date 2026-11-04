@@ -1,0 +1,400 @@
+{
+ "course": "berkeley-cs61b",
+ "labels": [
+  {
+   "id": "48393242",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45719284",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you need to really nail DS/ Algorithms do the courses from Berkley"
+  },
+  {
+   "id": "43085063",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37594593",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37344052",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "learn a lot"
+   ],
+   "caveats": [
+    "avoided for difficulty"
+   ],
+   "hours": null,
+   "background": "took 61B in 1996",
+   "quote": "People tried to avoid his classes, but you learn a lot from Hilfinger."
+  },
+  {
+   "id": "37343706",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "among the best"
+   ],
+   "caveats": [
+    "very hard"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I agree although at the time these classes seemed so unnecessarily hard."
+  },
+  {
+   "id": "37342393",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "very hard exams"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "my grade on the final was 21, out of 100. The average grade was 16, and the highest score was 35"
+  },
+  {
+   "id": "37341998",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "excessively difficult",
+    "weed-out course"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The CS61 series was excessively difficult compared to the upper-level material, and it was absolutely because it was intended to weed people out of the major."
+  },
+  {
+   "id": "35965315",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "thoughtful course design"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "In my mind this is the most interesting aspect of this course website - the meta reflection aspect."
+  },
+  {
+   "id": "35965271",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35964923",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35958645",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32747281",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32672680",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Take UCB CS61A (at https://inst.eecs.berkeley.edu/~cs61a/sp22/) and CS61B (at https://sp21.datastructur.es/). You can now go build whatever you want"
+  },
+  {
+   "id": "32518116",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "best free course",
+    "solid foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C. It's CS50 on steroids, spread across 3 courses. Tried a lot of things before finding those, nothing comes close."
+  },
+  {
+   "id": "32189187",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31477972",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31215095",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29437422",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26788110",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fun projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley student",
+   "quote": "Was super fun!"
+  },
+  {
+   "id": "23591261",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22529145",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22287614",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also would suggest CS61B from berkeley."
+  },
+  {
+   "id": "21920900",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20731227",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "2. CS61B: Data Structures"
+  },
+  {
+   "id": "18927355",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18075865",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15476441",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13895660",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "engaging lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's the only series on the topic I've ever watched all the way through"
+  },
+  {
+   "id": "13871065",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12878609",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For data structures in specific, You can go through following courses"
+  },
+  {
+   "id": "12260483",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley CS 61b by Prof Shewchuk for refreshing basic Data structures like Linked list, tree traversals"
+  },
+  {
+   "id": "9973876",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9843053",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8594636",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6300294",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Includes Hilfinger/Shewchuk-era offerings. Several comments are about CS61A or the 61 series generally; labeled other where 61B was not the subject."
+}

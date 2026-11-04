@@ -1,0 +1,713 @@
+{
+ "id": "stanford-cs155",
+ "code": "CS 155",
+ "name": "Computer and Network Security",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Security",
+ "term": "Spring 2026",
+ "termStart": "2026-03-30",
+ "firstOffered": "2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Emma Dauterman",
+  "Zakir Durumeric"
+ ],
+ "language": "C, JavaScript",
+ "prerequisites": "Operating systems, networking protocols, and basic programming languages",
+ "formerly": null,
+ "officialUrl": "https://cs155.stanford.edu/",
+ "sourceUrl": "https://cs155.stanford.edu/syllabus.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers the principles of building secure systems, with many hands-on examples of how things go wrong. Topics run from control hijacking, isolation and hardware security to web security, cryptography and HTTPS, network security and privacy, and the security of AI systems. Students complete three projects and two homework sets.",
+ "hnAliases": [
+  "CS155",
+  "CS 155",
+  "Stanford CS155",
+  "Stanford security course"
+ ],
+ "hnMatch": "\\bcs ?155\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture recordings are available only through the course Canvas site; no public YouTube videos were found."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #1: Control hijacking",
+     "url": "https://cs155.stanford.edu/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework #1",
+     "url": "https://cs155.stanford.edu/hw_and_proj/hw1.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #2: Web Security",
+     "url": "https://cs155.stanford.edu/hw_and_proj/proj2/proj2_handout.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework #2",
+     "url": "https://cs155.stanford.edu/hw_and_proj/hw2.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "event",
+     "title": "Memorial Day: no lecture"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Project #3: Network Security",
+     "url": "https://cs155.stanford.edu/hw_and_proj/proj3/proj3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Jun 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Jun 8",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final exam (remote, 24-hour window)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview",
+   "date": "2026-03-30",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/01-intro.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Reflections on Trusting Trust",
+     "url": "https://cs155.stanford.edu/papers/thompson.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Control Hijacking Attacks",
+   "date": "2026-04-01",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/02-ctrl-hijacking.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Hacking blind",
+     "url": "http://www.scs.stanford.edu/~sorbo/brop/bittau-brop.pdf"
+    },
+    {
+     "title": "Basic Integer Overflows",
+     "url": "http://phrack.org/issues/60/10.html"
+    },
+    {
+     "title": "Use after free exploit example",
+     "url": "https://www.nccgroup.trust/globalassets/our-research/uk/whitepapers/2015/12/cve-2014-0282.pdf/"
+    },
+    {
+     "title": "Bypassing Browser Memory Protections",
+     "url": "http://www.blackhat.com/presentations/bh-usa-08/Sotirov_Dowd/bh08-sotirov-dowd.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Control Hijacking Defenses",
+   "date": "2026-04-06",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/02a-ctrl-hijacking.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Return oriented programming",
+     "url": "https://cseweb.ucsd.edu/~hovav/dist/geometry.pdf"
+    },
+    {
+     "title": "Control flow integrity",
+     "url": "https://users.soe.ucsc.edu/~abadi/Papers/cfi-tissec-revised.pdf"
+    },
+    {
+     "title": "ARM Memory Tagging Extension and How It Improves C/C++ Memory Safety",
+     "url": "https://www.usenix.org/system/files/login/articles/login_summer19_03_serebryany.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Testing for Vulnerabilities: Brandon Azad (Google)",
+   "date": "2026-04-08",
+   "lecturer": "Brandon Azad",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/brandon.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Rules to hack by",
+     "url": "https://github.com/mdowd79/presentations/raw/67b6395edccb33ffa29e3e50b61c7e90e1de5aef/offensivecon2022_mdowd_final.pdf"
+    },
+    {
+     "title": "An example: Exploiting Broadcom’s Wi-Fi Stack",
+     "url": "https://googleprojectzero.blogspot.com/2017/04/over-air-exploiting-broadcoms-wi-fi_4.html"
+    },
+    {
+     "title": "Real world fuzzing",
+     "url": "https://cs155.stanford.edu/papers/fuzzing.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Security Principles and Operating System Security",
+   "date": "2026-04-13",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/04-principles_os_sec.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "SetUID Demystified",
+     "url": "https://cs155.stanford.edu/papers/setuid-usenix02.pdf"
+    },
+    {
+     "title": "Operating Systems Security",
+     "url": "https://cs155.stanford.edu/papers/ossecurity.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Isolation and Sandboxing",
+   "date": "2026-04-15",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/05-isolation.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Traps and Pitfalls: Practical Problems in System Call Interposition Based Security Tools",
+     "url": "https://cs155.stanford.edu/papers/traps.pdf"
+    },
+    {
+     "title": "Efficient Software-Based Fault Isolation",
+     "url": "https://cs155.stanford.edu/papers/sfi.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Hardware and Microarchitecture Security",
+   "date": "2026-04-20",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/06-processor.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Intel TDX Demystified",
+     "url": "https://arxiv.org/abs/2303.15540"
+    },
+    {
+     "title": "Spectre Attacks: Exploiting Speculative Execution",
+     "url": "https://spectreattack.com/spectre.pdf"
+    },
+    {
+     "title": "Prime+Abort: A Timer-Free High-Precision L3 Cache Attack using Intel TSX",
+     "url": "https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/disselkoen"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Web Security Model",
+   "date": "2026-04-22",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/08-web.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Securing Browser Frame Communication",
+     "url": "http://crypto.stanford.edu/websec/frames/post-message.pdf"
+    },
+    {
+     "title": "Analyzing and Defending Against Web-based Malware",
+     "url": "https://pdfs.semanticscholar.org/fc31/4cf471496836769f8111cc822d3404697ef9.pdf"
+    },
+    {
+     "title": "Exposing private information by timing web applications",
+     "url": "http://crypto.stanford.edu/~dabo/pubs/abstracts/webtiming.html"
+    },
+    {
+     "title": "Web workers",
+     "url": "http://www.html5rocks.com/en/tutorials/workers/basics/"
+    },
+    {
+     "title": "Content Security Policies",
+     "url": "http://www.html5rocks.com/en/tutorials/security/content-security-policy/"
+    },
+    {
+     "title": "Sandboxed iFrames",
+     "url": "http://www.html5rocks.com/en/tutorials/security/sandboxed-iframes/"
+    },
+    {
+     "title": "cors",
+     "url": "http://www.html5rocks.com/en/tutorials/cors/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Web Attacks",
+   "date": "2026-04-27",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/09-web-attacks.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Cross site scripting explained",
+     "url": "https://cs155.stanford.edu/papers/CSS.pdf"
+    },
+    {
+     "title": "SQL Injection attacks",
+     "url": "https://cs155.stanford.edu/papers/sql_injection.pdf"
+    },
+    {
+     "title": "Robust Defenses for Cross-Site Request Forgery",
+     "url": "http://crypto.stanford.edu/websec/csrf/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Web Defenses",
+   "date": "2026-04-29",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/19-web-defenses.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Secure Session Management With Cookies for Web Applications",
+     "url": "https://www.isecpartners.com/media/12009/web-session-management.pdf"
+    },
+    {
+     "title": "Origin Cookies: Session Integrity for Web Applications",
+     "url": "http://abortz.net/papers/session-integrity.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Cryptography Overview",
+   "date": "2026-05-04",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/07-crypto.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The BREACH attack",
+     "url": "http://breachattack.com/resources/BREACH%20-%20SSL,%20gone%20in%2030%20seconds.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "HTTPS: Goals and Pitfalls",
+   "date": "2026-05-06",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/12-https.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ForceHTTPS: protecting high-security web sites from network attacks",
+     "url": "https://crypto.stanford.edu/forcehttps/forcehttps.pdf"
+    },
+    {
+     "title": "The case for short-lived certificates",
+     "url": "http://www.ieee-security.org/TC/W2SP/2012/papers/w2sp12-final9.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Supply Chain Risk: Feross Aboukhadijeh (Founder, Socket)",
+   "date": "2026-05-11",
+   "lecturer": "Feross Aboukhadijeh",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Internet Protocols",
+   "date": "2026-05-13",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/13-internet-protocols.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A look back at Security Problems in the TCP/IP Protocol Suite",
+     "url": "http://www.cs.columbia.edu/~smb/papers/acsac-ipext.pdf"
+    },
+    {
+     "title": "BGP Security in Partial Deployment",
+     "url": "http://arxiv.org/abs/1307.2690"
+    },
+    {
+     "title": "DNS cache poisoning",
+     "url": "http://unixwiz.net/techtips/iguide-kaminsky-dns-vuln.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Internet Security",
+   "date": "2026-05-18",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/14-dos-more-ip.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A Security Evaluation of DNSSEC with NSEC3,",
+     "url": "https://cs155.stanford.edu/papers/dnssec_ndss10.pdf"
+    },
+    {
+     "title": "Distributed Firewalls",
+     "url": "http://www.cs.columbia.edu/~smb/papers/distfw.pdf"
+    },
+    {
+     "title": "Bro: A System for Detecting Network Intruders in Real-Time",
+     "url": "https://cs155.stanford.edu/papers/bro-usenix98-revised.ps"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "DoS Attacks and Network Defenses",
+   "date": "2026-05-20",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/15-dos-defense.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DDoS amplification attack statistics",
+     "url": "https://blog.cloudflare.com/reflections-on-reflections/"
+    },
+    {
+     "title": "The real cause of large DDoS - IP Spoofing",
+     "url": "https://blog.cloudflare.com/the-root-cause-of-large-ddos-ip-spoofing/"
+    },
+    {
+     "title": "Practical network support for IP Traceback",
+     "url": "http://cseweb.ucsd.edu/~savage/papers/Sigcomm00.pdf"
+    },
+    {
+     "title": "A DoS-Limiting Network Architecture",
+     "url": "https://dl.acm.org/doi/pdf/10.1145/1090191.1080120"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Privacy, Anonymity, and Censorship",
+   "date": "2026-05-27",
+   "lecturer": "Zakir Durumeric",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/18-privacy.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Tor: the second-generation onion router",
+     "url": "https://svn.torproject.org/svn/projects/design-paper/tor-design.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Security of AI Systems",
+   "date": "2026-06-01",
+   "lecturer": "Emma Dauterman",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs155.stanford.edu/lectures/20-AI-security.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Defeating Prompt Injections by Design",
+     "url": "https://arxiv.org/abs/2503.18813"
+    },
+    {
+     "title": "Multi-modal prompt injection",
+     "url": "https://arxiv.org/pdf/2307.10490v4"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Final Invited Lecture: Agur Adams",
+   "date": "2026-06-03",
+   "lecturer": "Agur Adams",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Project #1: Control hijacking",
+   "url": "https://cs155.stanford.edu/",
+   "assigned": null,
+   "due": "2026-04-16"
+  },
+  {
+   "title": "Homework #1",
+   "url": "https://cs155.stanford.edu/hw_and_proj/hw1.html",
+   "assigned": null,
+   "due": "2026-04-26"
+  },
+  {
+   "title": "Project #2: Web Security",
+   "url": "https://cs155.stanford.edu/hw_and_proj/proj2/proj2_handout.pdf",
+   "assigned": null,
+   "due": "2026-05-14"
+  },
+  {
+   "title": "Homework #2",
+   "url": "https://cs155.stanford.edu/hw_and_proj/hw2.html",
+   "assigned": null,
+   "due": "2026-05-22"
+  },
+  {
+   "title": "Project #3: Network Security",
+   "url": "https://cs155.stanford.edu/hw_and_proj/proj3/proj3.pdf",
+   "assigned": null,
+   "due": "2026-06-03"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#C0392B",
+ "stats": {
+  "lectures": 19,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 5
+ }
+}

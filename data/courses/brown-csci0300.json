@@ -1,0 +1,803 @@
+{
+ "id": "brown-csci0300",
+ "code": "CSCI 0300",
+ "name": "Fundamentals of Computer Systems",
+ "school": "Brown University",
+ "schoolShort": "Brown",
+ "topic": "Systems & OS",
+ "term": "Fall 2026",
+ "termStart": "2026-09-10",
+ "firstOffered": "Fall 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Nick DeMarinis"
+ ],
+ "language": "C/C++",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://csci0300.github.io/",
+ "sourceUrl": "https://csci0300.github.io/schedule/",
+ "license": "Course materials are licensed CC BY 4.0 by the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Teaches how computer systems work from hardware to the internet: machine organization, C and memory, assembly, caching and I/O, operating systems, virtual memory, processes, concurrency and distributed systems. Students build projects such as a debugging allocator, a caching I/O library, WeensyOS and a concurrent store.",
+ "hnAliases": [
+  "CSCI 0300",
+  "CSCI0300",
+  "Brown CS300",
+  "Brown CS 300"
+ ],
+ "hnMatch": "csci ?0300|brown.{0,40}\\bcs ?300\\b|\\bcs ?300\\b.{0,40}brown",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lecture recordings are on Panopto (linked per lecture); there are no YouTube videos."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "First day of classes"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 0 (Setup)",
+     "url": "https://csci0300.github.io/assign/labs/lab0.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1: Snake",
+     "url": "https://csci0300.github.io/assign/projects/project1.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1 (C Programming & Build Tools)",
+     "url": "https://csci0300.github.io/assign/labs/lab1.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2 (Debugging)",
+     "url": "https://csci0300.github.io/assign/labs/lab2.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2: DMalloc",
+     "url": "https://csci0300.github.io/assign/projects/project2.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Indigenous People's Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3 (Assembly)",
+     "url": "https://csci0300.github.io/assign/labs/lab3.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3: Caching I/O",
+     "url": "https://csci0300.github.io/assign/projects/project3.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4 (Intro to WeensyOS)",
+     "url": "https://csci0300.github.io/assign/labs/lab4.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "SRC: Time Machine",
+     "url": "https://csci0300.github.io/assign/projects/project4-src.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Election Day"
+    },
+    {
+     "type": "event",
+     "title": "Midterm Quiz"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving recess"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "Last day of classes"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Quiz"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview and Machine Organization",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l01",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6318ce48-d0e3-4892-82da-b4b9017c1c46",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Introduction to C",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l02",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=07db5dec-fd49-4806-9dbb-b4b9017c1c7f",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Pointers and Strings",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l03",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=17bcecf0-2b0e-4608-8afd-b4b9017c1c97",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Memory Representation and Memory Allocation",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l04",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d83c584a-62e7-4417-8e0c-b4b9017c1cb4",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Arrays and Structures",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l05",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=175d9555-4f7d-4009-af58-b4b9017c1ccc",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Structures, Signed Integers",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l06",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b097e7a0-8691-48bf-90ef-b4b9017c1ce4",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Signed Integers, Alignment",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l07",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8c52a909-cf6f-41ab-bdeb-b4b9017c1cfd",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Collection Rules, Intro to Storage Hierarchy",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l08",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c77d6d96-5c37-47f6-91a2-b4b9017c1d17",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Caching",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l09",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ed795bac-1acb-4ba2-8f19-b4b9017c1d31",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Assembly Language",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l10",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=445ce357-bf48-4f81-9f41-b4b9017c1d52",
+     "kind": "link"
+    },
+    {
+     "title": "Handout",
+     "url": "https://docs.google.com/document/d/17fBp2L4MRzxoeMhTRAIv4hqvOUe33vViNKQ654ynICs/edit?usp=drive_link",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Assembly Control Flow, Calling Convention",
+   "date": "2026-10-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l11",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1b9d8ab3-e643-42a6-a3bc-b4b9017c1d6f",
+     "kind": "link"
+    },
+    {
+     "title": "Handout",
+     "url": "https://docs.google.com/document/d/1mKGm8Nt72qO2uuGC7OIYN2MklifHcc5HkarccBq9jP8/edit?usp=sharing",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "File I/O, Stack",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l12",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=607d62e1-e4e6-4c72-9952-b4b9017c1d8c",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Stack, Buffer Overflow",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l13",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=359f1b81-cb7b-4736-8b17-b4b9017c1da9",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Buffer overflow, Operating Systems Intro",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l14",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=4426366f-0df0-412d-bff0-b4b9017c1dcb",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Privilege Separation, Memory Protection",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://csci0300.github.io/notes/l15",
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (Panopto)",
+     "url": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8b76d55c-75b6-4413-83d9-b34a002f42a3",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Virtual Memory",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Page Tables, Address Translation",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Address Translation, Process Creation",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Process Creation",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Inter-Process Communication, Pipes",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Pipes, Threads",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Race Conditions, Synchronization, Mutexes",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Synchronization, Atomics, Deadlock",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Bounded Buffer, Condition Variables",
+   "date": "2026-12-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Networking, Replication, Summary, and Outlook",
+   "date": "2026-12-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 0 (Setup)",
+   "url": "https://csci0300.github.io/assign/labs/lab0.html",
+   "assigned": "2026-09-10",
+   "due": "2026-09-15"
+  },
+  {
+   "title": "Project 1: Snake",
+   "url": "https://csci0300.github.io/assign/projects/project1.html",
+   "assigned": "2026-09-10",
+   "due": "2026-10-02"
+  },
+  {
+   "title": "Lab 1 (C Programming & Build Tools)",
+   "url": "https://csci0300.github.io/assign/labs/lab1.html",
+   "assigned": "2026-09-15",
+   "due": "2026-09-22"
+  },
+  {
+   "title": "Lab 2 (Debugging)",
+   "url": "https://csci0300.github.io/assign/labs/lab2.html",
+   "assigned": "2026-09-22",
+   "due": "2026-09-30"
+  },
+  {
+   "title": "Project 2: DMalloc",
+   "url": "https://csci0300.github.io/assign/projects/project2.html",
+   "assigned": "2026-10-02",
+   "due": "2026-10-16"
+  },
+  {
+   "title": "Lab 3 (Assembly)",
+   "url": "https://csci0300.github.io/assign/labs/lab3.html",
+   "assigned": "2026-10-13",
+   "due": "2026-10-28"
+  },
+  {
+   "title": "Project 3: Caching I/O",
+   "url": "https://csci0300.github.io/assign/projects/project3.html",
+   "assigned": "2026-10-16",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Lab 4 (Intro to WeensyOS)",
+   "url": "https://csci0300.github.io/assign/labs/lab4.html",
+   "assigned": "2026-10-27",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "SRC: Time Machine",
+   "url": "https://csci0300.github.io/assign/projects/project4-src.html",
+   "assigned": "2026-10-30",
+   "due": "2026-12-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#922B21",
+ "stats": {
+  "lectures": 25,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 9
+ }
+}

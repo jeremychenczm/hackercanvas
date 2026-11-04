@@ -1,0 +1,1452 @@
+{
+ "id": "mit-61800",
+ "code": "6.1800",
+ "name": "Computer Systems Engineering",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Systems & OS",
+ "term": "Spring 2026",
+ "termStart": "2026-02-02",
+ "firstOffered": "1999",
+ "firstOfferedYear": 1999,
+ "firstOfferedMonth": 9,
+ "instructors": [],
+ "language": null,
+ "prerequisites": "6.1910",
+ "formerly": "6.033",
+ "officialUrl": "https://web.mit.edu/6.1800/www/",
+ "sourceUrl": "https://web.mit.edu/6.1800/www/lectures.shtml",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Principles of computer system design through four units: operating systems, networking, distributed systems, and security. Lectures use real systems and papers, and students do labs plus communication assignments about reasoning on and writing about systems.",
+ "hnAliases": [
+  "6.033",
+  "MIT 6.033",
+  "6.1800",
+  "MIT 6.1800"
+ ],
+ "hnMatch": "\\b6\\.033\\b|\\b6\\.1800\\b",
+ "video": {
+  "status": "older",
+  "term": "Spring 2005",
+  "playlist": "PL6535748F59DCA484",
+  "note": "Spring 2026 has no public videos. The only recordings are the Spring 2005 OCW lectures 4-25 of 6.033, whose playlist titles carry no topic, so none could be matched to a 2026 lecture and all are listed as older recordings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 1: Operating Systems",
+     "url": "https://www.gradescope.com/courses/1241840/assignments/7560023/submissions"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Press Release",
+     "url": "https://web.mit.edu/6.1800/www/comm.shtml"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "event",
+     "title": "President's day: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Lecture 7 canceled due to snow"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Mar 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "System Critique",
+     "url": "https://web.mit.edu/6.1800/www/comm.shtml"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 2: Networking",
+     "url": "https://www.gradescope.com/courses/1241840/assignments/7757377/submissions"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Project Part 1: System Enhancement",
+     "url": "https://web.mit.edu/6.1800/www/comm.shtml"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "Exam 1"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 3: Databases",
+     "url": "https://www.gradescope.com/courses/1241840/assignments/7971602/submissions"
+    },
+    {
+     "type": "assignment",
+     "title": "Project Part 2: Presentation",
+     "url": "https://web.mit.edu/6.1800/www/comm.shtml"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab 4: Security",
+     "url": "https://www.gradescope.com/courses/1241840/assignments/8037732/submissions"
+    },
+    {
+     "type": "event",
+     "title": "Patriots day: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · May 18",
+   "items": [
+    {
+     "type": "event",
+     "title": "Exam 2"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2005",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    },
+    {
+     "type": "lecture",
+     "id": "r10"
+    },
+    {
+     "type": "lecture",
+     "id": "r11"
+    },
+    {
+     "type": "lecture",
+     "id": "r12"
+    },
+    {
+     "type": "lecture",
+     "id": "r13"
+    },
+    {
+     "type": "lecture",
+     "id": "r14"
+    },
+    {
+     "type": "lecture",
+     "id": "r15"
+    },
+    {
+     "type": "lecture",
+     "id": "r16"
+    },
+    {
+     "type": "lecture",
+     "id": "r17"
+    },
+    {
+     "type": "lecture",
+     "id": "r18"
+    },
+    {
+     "type": "lecture",
+     "id": "r19"
+    },
+    {
+     "type": "lecture",
+     "id": "r20"
+    },
+    {
+     "type": "lecture",
+     "id": "r21"
+    },
+    {
+     "type": "lecture",
+     "id": "r22"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Modularity, Abstraction, and the Impact of Systems",
+   "date": "2026-02-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s01.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l01.pdf",
+   "readings": [
+    {
+     "title": "We Did Nothing Wrong",
+     "url": "https://web.mit.edu/6.1800/www/readings/01-wrong.shtml"
+    },
+    {
+     "title": "Textbook §1.1-1.5, §4.1-4.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s01-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 1: Lab setup + DNS",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-01.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Naming",
+   "date": "2026-02-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s02.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l02.pdf",
+   "readings": [
+    {
+     "title": "Textbook §2.2, §3.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s02-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Virtual Memory",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s03.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l03.pdf",
+   "readings": [
+    {
+     "title": "UNIX",
+     "url": "https://web.mit.edu/6.1800/www/readings/02-unix.shtml"
+    },
+    {
+     "title": "Textbook §5.1, §5.3, §5.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s03-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 2: UNIX + OS practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-02.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "Bounded Buffers and Locks",
+   "date": "2026-02-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s04.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l04.pdf",
+   "readings": [
+    {
+     "title": "Textbook §5.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s04-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l05": {
+   "num": 5,
+   "title": "Threads",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s05.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l05.pdf",
+   "readings": [
+    {
+     "title": "The Tail at Scale",
+     "url": "https://web.mit.edu/6.1800/www/readings/03-tail.shtml"
+    },
+    {
+     "title": "Textbook §5.5, §5.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s05-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 3: Threads + Tail at Scale practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-03.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l06": {
+   "num": 6,
+   "title": "OS Structure, Virtual Machines",
+   "date": "2026-02-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s06.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l06.pdf",
+   "readings": [
+    {
+     "title": "Textbook §5.8",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s06-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Intro to networking and layering",
+   "date": "2026-02-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s08.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l08.pdf",
+   "readings": [
+    {
+     "title": "Ethernet",
+     "url": "https://web.mit.edu/6.1800/www/readings/04-ethernet.shtml"
+    },
+    {
+     "title": "Textbook §7.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s08-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 4: Performance, Disks + Ethernet and Encapsulation practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-04.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "Network Layer: Routing",
+   "date": "2026-03-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s09.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l09.pdf",
+   "readings": [
+    {
+     "title": "RON",
+     "url": "https://web.mit.edu/6.1800/www/readings/05-ron.shtml"
+    },
+    {
+     "title": "Chapters 17 and 18 of the 6.02 notes",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s09-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 5: Routing practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-05.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "BGP",
+   "date": "2026-03-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s10.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l10.pdf",
+   "readings": [
+    {
+     "title": "BGP tutorial through Section 3.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s10-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Transport Layer: TCP",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s11.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l11.pdf",
+   "readings": [
+    {
+     "title": "DCTCP",
+     "url": "https://web.mit.edu/6.1800/www/readings/06-dctcp.shtml"
+    },
+    {
+     "title": "Chapter 19 of the 6.02 notes",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s11-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 6: DCTCP, TCP, Queues practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-06.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "In-network resource management",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s12.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l12.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s12-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Application Layer",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s13.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l13.pdf",
+   "readings": [
+    {
+     "title": "End-to-end Arguments",
+     "url": "https://web.mit.edu/6.1800/www/readings/07-e2e.shtml"
+    },
+    {
+     "title": "Improving Performance on the Internet (CACM)",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s13-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 7: Project introduction",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-07.shtml",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Datacenters and Clouds",
+   "date": "2026-03-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s14.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l14.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s14-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Reliability",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s15.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l15.pdf",
+   "readings": [
+    {
+     "title": "GFS",
+     "url": "https://web.mit.edu/6.1800/www/readings/08-gfs.shtml"
+    },
+    {
+     "title": "Textbook §8.1, §8.2, §8.3",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Transactions",
+   "date": "2026-04-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s16.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l16.pdf",
+   "readings": [
+    {
+     "title": "Textbook §9.1, §9.2.1, §9.2.2",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Logging",
+   "date": "2026-04-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s17-all.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l17.pdf",
+   "readings": [
+    {
+     "title": "MapReduce",
+     "url": "https://web.mit.edu/6.1800/www/readings/09-mapreduce.shtml"
+    },
+    {
+     "title": "Textbook §9.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Rec 9: GFS, MapReduce practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-09.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "Isolation",
+   "date": "2026-04-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s18-all.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l18.pdf",
+   "readings": [
+    {
+     "title": "Textbook §9.4 before §9.4.1, §9.5",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l19": {
+   "num": 19,
+   "title": "Distributed Transactions",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s19-all.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l19.pdf",
+   "readings": [
+    {
+     "title": "Paxos",
+     "url": "https://web.mit.edu/6.1800/www/readings/10-paxos.shtml"
+    },
+    {
+     "title": "Textbook §9.6",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l20": {
+   "num": 20,
+   "title": "Replication",
+   "date": "2026-04-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s20-all.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l20.pdf",
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l21": {
+   "num": 21,
+   "title": "Intro to Security + Authentication",
+   "date": "2026-04-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s21.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l21.pdf",
+   "readings": [
+    {
+     "title": "Keys Under Doormats",
+     "url": "https://web.mit.edu/6.1800/www/readings/11-keys.shtml"
+    },
+    {
+     "title": "Textbook §11.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s21-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 11: Paxos practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-11.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l22": {
+   "num": 22,
+   "title": "Low-level attacks",
+   "date": "2026-04-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s22.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l22.pdf",
+   "readings": [
+    {
+     "title": "Meltdown",
+     "url": "https://web.mit.edu/6.1800/www/readings/12-meltdown.shtml"
+    },
+    {
+     "title": "Optional: Smashing the Stack for Fun and Profit; Reflections on Trusting Trust",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s22-all.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Rec 12: Security practice",
+     "url": "https://web.mit.edu/6.1800/www/recitations/rec-12.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l23": {
+   "num": 23,
+   "title": "Secure Channels",
+   "date": "2026-04-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s23.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l23.pdf",
+   "readings": [
+    {
+     "title": "Textbook §11.3-11.5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s23-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l24": {
+   "num": 24,
+   "title": "ToR + Bitcoin Pt. 1",
+   "date": "2026-05-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s24.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l24.pdf",
+   "readings": [
+    {
+     "title": "Bitcoin",
+     "url": "https://web.mit.edu/6.1800/www/readings/13-bitcoin.shtml"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s24-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l25": {
+   "num": 25,
+   "title": "Network Attacks + Bitcoin Pt. 2",
+   "date": "2026-05-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s25.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l25.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s25-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l26": {
+   "num": 26,
+   "title": "Recent Adventures in Security + Wrap-Up",
+   "date": "2026-05-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.mit.edu/6.1800/www/lectures/s26.pdf",
+   "notes": "https://web.mit.edu/6.1800/www/lectures/l26.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (all animations)",
+     "url": "https://web.mit.edu/6.1800/www/lectures/s26-all.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Lecture 4",
+   "date": null,
+   "lecturer": null,
+   "youtube": "zm2VP0kHl1M",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Lecture 5",
+   "date": null,
+   "lecturer": null,
+   "youtube": "RmdAWsvcsZw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Lecture 6",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TPeKtQykujI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Lecture 7",
+   "date": null,
+   "lecturer": null,
+   "youtube": "vMJshx7SO6Y",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Lecture 8",
+   "date": null,
+   "lecturer": null,
+   "youtube": "RR6DHXgT_5E",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Lecture 9",
+   "date": null,
+   "lecturer": null,
+   "youtube": "uKYAcK2JXo0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Lecture 10",
+   "date": null,
+   "lecturer": null,
+   "youtube": "r0o9DJmvYNg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r08": {
+   "num": 8,
+   "title": "Lecture 11",
+   "date": null,
+   "lecturer": null,
+   "youtube": "kIErDkOepts",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r09": {
+   "num": 9,
+   "title": "Lecture 12",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Z2ENBilJWN0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r10": {
+   "num": 10,
+   "title": "Lecture 13",
+   "date": null,
+   "lecturer": null,
+   "youtube": "HxOA8HrVzPg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r11": {
+   "num": 11,
+   "title": "Lecture 14",
+   "date": null,
+   "lecturer": null,
+   "youtube": "PcPSF8kdgAQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r12": {
+   "num": 12,
+   "title": "Lecture 15",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Tpnla9TdOyY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r13": {
+   "num": 13,
+   "title": "Lecture 16",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Oo4iCE48xCc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r14": {
+   "num": 14,
+   "title": "Lecture 17",
+   "date": null,
+   "lecturer": null,
+   "youtube": "s_fjGI6PSI8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r15": {
+   "num": 15,
+   "title": "Lecture 18",
+   "date": null,
+   "lecturer": null,
+   "youtube": "9500J3lgu6U",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r16": {
+   "num": 16,
+   "title": "Lecture 19",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BOR5n_nP1ps",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r17": {
+   "num": 17,
+   "title": "Lecture 20",
+   "date": null,
+   "lecturer": null,
+   "youtube": "o-orfTyTXow",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r18": {
+   "num": 18,
+   "title": "Lecture 21",
+   "date": null,
+   "lecturer": null,
+   "youtube": "SCpzazvhXaU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r19": {
+   "num": 19,
+   "title": "Lecture 22",
+   "date": null,
+   "lecturer": null,
+   "youtube": "xEgcKKE9GmA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r20": {
+   "num": 20,
+   "title": "Lecture 23",
+   "date": null,
+   "lecturer": null,
+   "youtube": "mBd1nntUgHc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r21": {
+   "num": 21,
+   "title": "Lecture 24",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BmjKER_e7-s",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r22": {
+   "num": 22,
+   "title": "Lecture 25",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TXgH4G81iH0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2005",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab 1: Operating Systems",
+   "url": "https://www.gradescope.com/courses/1241840/assignments/7560023/submissions",
+   "assigned": "2026-02-05",
+   "due": "2026-02-19"
+  },
+  {
+   "title": "Press Release",
+   "url": "https://web.mit.edu/6.1800/www/comm.shtml",
+   "assigned": "2026-02-12",
+   "due": "2026-02-27"
+  },
+  {
+   "title": "System Critique",
+   "url": "https://web.mit.edu/6.1800/www/comm.shtml",
+   "assigned": "2026-03-02",
+   "due": "2026-03-20"
+  },
+  {
+   "title": "Lab 2: Networking",
+   "url": "https://www.gradescope.com/courses/1241840/assignments/7757377/submissions",
+   "assigned": "2026-03-06",
+   "due": "2026-03-17"
+  },
+  {
+   "title": "Project Part 1: System Enhancement",
+   "url": "https://web.mit.edu/6.1800/www/comm.shtml",
+   "assigned": "2026-03-18",
+   "due": "2026-04-15"
+  },
+  {
+   "title": "Lab 3: Databases",
+   "url": "https://www.gradescope.com/courses/1241840/assignments/7971602/submissions",
+   "assigned": "2026-04-14",
+   "due": "2026-04-24"
+  },
+  {
+   "title": "Project Part 2: Presentation",
+   "url": "https://web.mit.edu/6.1800/www/comm.shtml",
+   "assigned": "2026-04-15",
+   "due": null
+  },
+  {
+   "title": "Lab 4: Security",
+   "url": "https://www.gradescope.com/courses/1241840/assignments/8037732/submissions",
+   "assigned": "2026-04-24",
+   "due": "2026-05-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1F618D",
+ "stats": {
+  "lectures": 47,
+  "videos": 22,
+  "olderVideos": 22,
+  "slides": 25,
+  "assignments": 8
+ }
+}

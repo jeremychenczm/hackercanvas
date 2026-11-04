@@ -1,0 +1,900 @@
+{
+ "id": "wisconsin-cs537",
+ "code": "CS 537",
+ "name": "Introduction to Operating Systems",
+ "school": "University of Wisconsin-Madison",
+ "schoolShort": "Wisconsin",
+ "topic": "Systems & OS",
+ "term": "Fall 2024",
+ "termStart": "2024-09-05",
+ "firstOffered": "Spring 2001",
+ "firstOfferedYear": 2001,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Louis Oliphant",
+  "Shivaram Venkataraman"
+ ],
+ "language": "C",
+ "prerequisites": "CS 354, CS 367",
+ "formerly": null,
+ "officialUrl": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/",
+ "sourceUrl": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An introduction to operating systems built around the free OSTEP textbook: virtualization of the CPU and memory, concurrency with locks and condition variables, and persistence with file systems and storage. Students write six C programming projects on Linux.",
+ "hnAliases": [
+  "CS 537",
+  "CS537",
+  "OSTEP",
+  "Wisconsin operating systems course"
+ ],
+ "hnMatch": "\\bcs ?537\\b|ostep",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2024 lecture videos are on UW Madison MediaSpace (login required); no public YouTube videos found on any offering page."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1",
+     "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p1"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2",
+     "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p2"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3",
+     "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p3"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Code Review Week (Oct 14-18)"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 1 (5:45-7:15pm)"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 4",
+     "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p4"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 5",
+     "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p5"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2 (5:45-7:15pm)"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 6",
+     "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p6"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving break"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm 3 (10:05am-12:05pm)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2024-09-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/intro/shivaram-cs537-intro.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/intro/shivaram-cs537-intro-notes.pdf",
+   "readings": [
+    {
+     "title": "Preface",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/preface.pdf"
+    },
+    {
+     "title": "Dialog",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-threeeasy.pdf"
+    },
+    {
+     "title": "Introduction",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Processes",
+   "date": "2024-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/process/shivaram-cs537-process.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/process/shivaram-cs537-process-notes.pdf",
+   "readings": [
+    {
+     "title": "Dialog",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-virtualization.pdf"
+    },
+    {
+     "title": "Process",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf"
+    },
+    {
+     "title": "API",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf"
+    },
+    {
+     "title": "Mechanism",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Scheduling",
+   "date": "2024-09-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/scheduling/shivaram-cs537-scheduling.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/scheduling/shivaram-cs537-scheduling-notes.pdf",
+   "readings": [
+    {
+     "title": "Scheduling",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf"
+    },
+    {
+     "title": "Multi-level Feedback Queue",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Scheduling Wrap-up and Address Spaces",
+   "date": "2024-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/sched-wrap-vm-intro/shivaram-cs537-sched-wrap-vm-intro.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/sched-wrap-vm-intro/shivaram-cs537-sched-wrap-vm-intro-notes.pdf",
+   "readings": [
+    {
+     "title": "Multi-level Feedback Queue",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf"
+    },
+    {
+     "title": "CPU Summary",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-dialogue.pdf"
+    },
+    {
+     "title": "Address Spaces",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Address Translation and Segmentation",
+   "date": "2024-09-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-segmentation/shivaram-cs537-vm-segmentation.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-segmentation/shivaram-cs537-vm-segmentation-notes.pdf",
+   "readings": [
+    {
+     "title": "Address Spaces",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf"
+    },
+    {
+     "title": "Address Translation",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-mechanism.pdf"
+    },
+    {
+     "title": "Segmentation",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Paging",
+   "date": "2024-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-paging/shivaram-cs537-vm-paging.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-paging/shivaram-cs537-vm-paging-notes.pdf",
+   "readings": [
+    {
+     "title": "Segmentation",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf"
+    },
+    {
+     "title": "Paging",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "TLBs",
+   "date": "2024-09-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-tlbs/shivaram-cs537-vm-tlbs.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-tlbs/shivaram-cs537-vm-tlbs-notes.pdf",
+   "readings": [
+    {
+     "title": "TLBs",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Paging: Smaller Tables",
+   "date": "2024-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-small-pagetables/shivaram-cs537-vm-small-pagetables.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-small-pagetables/shivaram-cs537-vm-small-pagetables-notes.pdf",
+   "readings": [
+    {
+     "title": "Paging: Smaller Tables",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Beyond Physical Memory",
+   "date": "2024-10-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-swapping/shivaram-cs537-vm-swapping.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vm-swapping/shivaram-cs537-vm-swapping-notes.pdf",
+   "readings": [
+    {
+     "title": "Beyond Physical Memory: Mechanisms",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf"
+    },
+    {
+     "title": "Policies",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf"
+    },
+    {
+     "title": "VM Review",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vm-dialogue.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Review for Midterm 1",
+   "date": "2024-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/midterm1-review/shivaram-cs537-midterm1-review.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/midterm1-review/shivaram-cs537-midterm1-review-notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Concurrency",
+   "date": "2024-10-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/concurrency/shivaram-cs537-concurrency.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/concurrency/shivaram-cs537-concurrency-notes.pdf",
+   "readings": [
+    {
+     "title": "Dialogue",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-concurrency.pdf"
+    },
+    {
+     "title": "Introduction",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Locks",
+   "date": "2024-10-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/locks/shivaram-cs537-locks.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/locks/shivaram-cs537-locks-notes.pdf",
+   "readings": [
+    {
+     "title": "Locks",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Locked Data Structures",
+   "date": "2024-10-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/concurrent-ds/shivaram-cs537-concurrent-ds.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/concurrent-ds/shivaram-cs537-concurrent-ds-notes.pdf",
+   "readings": [
+    {
+     "title": "Locked Data Structures",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks-usage.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Condition Variables",
+   "date": "2024-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/condvar/shivaram-cs537-condvar.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/condvar/shivaram-cs537-condvar-notes.pdf",
+   "readings": [
+    {
+     "title": "Condition Variables",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Semaphores",
+   "date": "2024-10-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/semaphore/shivaram-cs537-semaphore.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/semaphore/shivaram-cs537-semaphore-notes.pdf",
+   "readings": [
+    {
+     "title": "Semaphores",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Deadlock",
+   "date": "2024-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/deadlock/shivaram-cs537-deadlock.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/deadlock/shivaram-cs537-deadlock-notes.pdf",
+   "readings": [
+    {
+     "title": "Deadlock",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Review for Midterm 2",
+   "date": "2024-10-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/midterm2-review/shivaram-cs537-midterm2-review.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/midterm2-review/shivaram-cs537-midterm2-review-notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "I/O Devices and Disks",
+   "date": "2024-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/io-devices/john-cs537-io-devices.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/io-devices/john-cs537-io-devices-notes.pdf",
+   "readings": [
+    {
+     "title": "IO Devices",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf"
+    },
+    {
+     "title": "Disks",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "File System API",
+   "date": "2024-11-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/file-api/fariha-cs537-file-api.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/file-api/fariha-cs537-file-api-annotated.pdf",
+   "readings": [
+    {
+     "title": "Filesystems",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "File System Implementation and FFS",
+   "date": "2024-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/filesystems/shivaram-cs537-filesystems.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/filesystems/shivaram-cs537-filesystems-notes.pdf",
+   "readings": [
+    {
+     "title": "Filesystems Implementation",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf"
+    },
+    {
+     "title": "FFS",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Journaling",
+   "date": "2024-11-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/fsck/shivaram-cs537-fsck.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/fsck/shivaram-cs537-fsck-notes.pdf",
+   "readings": [
+    {
+     "title": "Journalling",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Log-Structured File Systems",
+   "date": "2024-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/lfs/sujay-cs537-lfs.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/lfs/sujay-cs537-lfs-notes.pdf",
+   "readings": [
+    {
+     "title": "Log Structured FS",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-lfs.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Flash-based SSDs",
+   "date": "2024-11-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/ssd/vojtech-cs537-ssd.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/ssd/vojtech-cs537-ssd-notes.pdf",
+   "readings": [
+    {
+     "title": "Flash-based SSDs",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Virtual Machines",
+   "date": "2024-11-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vmm/shivaram-cs537-vmm.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/vmm/shivaram-cs537-vmm-notes.pdf",
+   "readings": [
+    {
+     "title": "Virtual Machines",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/vmm-intro.pdf"
+    },
+    {
+     "title": "Chapter 1, 2 Virtualization book",
+     "url": "https://link.springer.com/book/10.1007/978-3-031-01753-7"
+    },
+    {
+     "title": "Xen",
+     "url": "https://www.cl.cam.ac.uk/research/srg/netos/papers/2003-xensosp.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Multiprocessor Scheduling",
+   "date": "2024-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/cpu-sched-multi/shivaram-cs537-cpu-sched-multi.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/cpu-sched-multi/shivaram-cs537-cpu-sched-multi-notes.pdf",
+   "readings": [
+    {
+     "title": "Multiprocessor Scheduling",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-multi.pdf"
+    },
+    {
+     "title": "Section 2 of CFS vs ULE Schedulers",
+     "url": "https://www.usenix.org/system/files/conference/atc18/atc18-bouron.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Distributed Systems",
+   "date": "2024-12-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/dist-intro/shivaram-cs537-dist-intro.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/dist-intro/shivaram-cs537-dist-intro-notes.pdf",
+   "readings": [
+    {
+     "title": "Distributed Systems",
+     "url": "http://pages.cs.wisc.edu/~remzi/OSTEP/dist-intro.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Review and Summary",
+   "date": "2024-12-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/review-summary/shivaram-cs537-review-summary.pdf",
+   "notes": "http://pages.cs.wisc.edu/~shivaram/cs537-fa24-notes/review-summary/shivaram-cs537-review-summary-notes.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Project 1",
+   "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p1",
+   "assigned": "2024-09-06",
+   "due": "2024-09-13"
+  },
+  {
+   "title": "Project 2",
+   "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p2",
+   "assigned": "2024-09-13",
+   "due": "2024-09-24"
+  },
+  {
+   "title": "Project 3",
+   "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p3",
+   "assigned": "2024-09-24",
+   "due": "2024-10-08"
+  },
+  {
+   "title": "Project 4",
+   "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p4",
+   "assigned": "2024-10-17",
+   "due": "2024-11-05"
+  },
+  {
+   "title": "Project 5",
+   "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p5",
+   "assigned": "2024-11-05",
+   "due": "2024-11-19"
+  },
+  {
+   "title": "Project 6",
+   "url": "https://git.doit.wisc.edu/cdis/cs/courses/cs537/fall24/public/p6",
+   "assigned": "2024-11-19",
+   "due": "2024-12-06"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#196F3D",
+ "stats": {
+  "lectures": 27,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 27,
+  "assignments": 6
+ }
+}

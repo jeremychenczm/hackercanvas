@@ -1,0 +1,515 @@
+{
+ "course": "berkeley-cs162",
+ "generated": "2026-11-03",
+ "scanned": 29,
+ "score": 0.7188,
+ "grade": "C-",
+ "counts": {
+  "people": 14,
+  "recommend": 10,
+  "mixed": 1,
+  "warn": 3,
+  "strong": 1,
+  "reviews": 15,
+  "mention": 10,
+  "other": 4
+ },
+ "liked": [
+  {
+   "phrase": "teaches OS fundamentals",
+   "count": 3
+  },
+  {
+   "phrase": "favorite and most useful",
+   "count": 1
+  },
+  {
+   "phrase": "stellar program",
+   "count": 1
+  },
+  {
+   "phrase": "good lecture slides",
+   "count": 1
+  },
+  {
+   "phrase": "great instructor",
+   "count": 1
+  },
+  {
+   "phrase": "concise lectures",
+   "count": 1
+  },
+  {
+   "phrase": "lecture recordings online",
+   "count": 1
+  },
+  {
+   "phrase": "good lecture videos",
+   "count": 1
+  },
+  {
+   "phrase": "enjoyable",
+   "count": 1
+  },
+  {
+   "phrase": "lecture videos online",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "overcrowded office hours",
+   "count": 1
+  },
+  {
+   "phrase": "too few TAs",
+   "count": 1
+  },
+  {
+   "phrase": "staff out of sync",
+   "count": 1
+  },
+  {
+   "phrase": "less depth on fundamentals",
+   "count": 1
+  },
+  {
+   "phrase": "going through restructuring",
+   "count": 1
+  },
+  {
+   "phrase": "assignments in Java",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2008": 1,
+  "2010": 1,
+  "2011": 1,
+  "2013": 2,
+  "2014": 1,
+  "2015": 1,
+  "2018": 2,
+  "2019": 1,
+  "2020": 1,
+  "2022": 1,
+  "2023": 1,
+  "2025": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "47509321",
+   "author": "alephnerd",
+   "date": "2026-03-24",
+   "story": "Young Graduates Face the Grimmest Job Market in Years",
+   "url": "https://news.ycombinator.com/item?id=47509321",
+   "text": "What is the curriculum though - you don't need to send me the name of the institution but I've been a hiring manager in the space and a PM for some of the larger companies and I haven't been impressed by \"Cybersecurity\" bootcamps or degree holders unless they also had a tangible track record (eg. HackerOne).\n\nI feel a lot of hiring reflects that as well now - if I want a SWE to build a runtime agent I'm better off hiring a new grad from UC Berkeley who took CS162 and CS161 versus someone who took a summary course but doesn't understand how ld_preload works. Similarly, if I was doing AppSec for WebApps/OWASP I'd rather hire someone with an actual bounty track record on HackerOne instead of a bootcamp grad and potentially even a degree holder.\n\nMy best hiring pipeline have either been Vets who were in a Cyber MOS with a couple years of hands-on experience and then did a WGU type program (the WGU program was just a checkbox for HR) or successful bounty hunters with a strong track record on HackerOne or Cobalt.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'm better off hiring a new grad from UC Berkeley who took CS162 and CS161"
+  },
+  {
+   "id": "42852281",
+   "author": "alephnerd",
+   "date": "2025-01-28",
+   "story": "DeepSeek could represent Nvidia CEO Jensen Huang's worst nightmare",
+   "url": "https://news.ycombinator.com/item?id=42852281",
+   "text": "UIUC CS241 - https://pkgamma.github.io/cs241-site-clone-fa19/\n\nUCB's CS162 - https://cs162.org/\n\nMIT 6.1810 - https://kaashoek.github.io/65810-2023/\n\nThese were tablestake courses that teach you the basics of OS and Systems Development (eg. Synchronization, Scheduling, etc).\n\nAfter you understand that, then you'd start digging into HPC classes AND then ideally go into ML.\n\nAt least, this was the workflow and mental model I followed a decade+ ago.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "These were tablestake courses that teach you the basics of OS and Systems Development"
+  },
+  {
+   "id": "39312825",
+   "author": "rwmj",
+   "date": "2024-02-09",
+   "story": "How QUIC is displacing TCP for speed",
+   "url": "https://news.ycombinator.com/item?id=39312825",
+   "text": "TCP is also concerned with fairness (after Van Jacobson's famous paper[1]).  We've long known that you can batter data through the network at speed if you don't care about other users.  How does QUIC preserve fairness?\n\n[1] https://inst.eecs.berkeley.edu/~cs162/fa23/static/readings/j...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38407678",
+   "author": "borlanco",
+   "date": "2023-11-24",
+   "story": "The Failed Commodification of Technical Work",
+   "url": "https://news.ycombinator.com/item?id=38407678",
+   "text": "It's true that engineering principles are not usually applied in the software field, but if quality is the most important requirement, they are indispensable.\n\nExample: https://galois.com/\n\nExample: https://inst.eecs.berkeley.edu/~cs162/sp13/hand-outs/They-Wr...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38173491",
+   "author": "Timoha",
+   "date": "2023-11-07",
+   "story": "Ask HN: What are you passionate about at the moment?",
+   "url": "https://news.ycombinator.com/item?id=38173491",
+   "text": "I’ve taken CS162 (operating systems) a while back at UC Berkeley and that along with networking, CS168, were my favorite classes. And they probably were the most useful going into the industry as well, so I highly recommend that you dig in even if you don’t find folks to study with. Makes me wonder if someone already created a service to match study groups for open content classes from top universities like this",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite and most useful",
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley alum, took CS162",
+   "quote": "were my favorite classes. And they probably were the most useful going into the industry as well, so I highly recommend"
+  },
+  {
+   "id": "32746828",
+   "author": "Svetlitski",
+   "date": "2022-09-07",
+   "story": "Campus College of Letters and Science plans to limit high-demand majors",
+   "url": "https://news.ycombinator.com/item?id=32746828",
+   "text": "This was a long time coming. I graduated in 2021, and while the UC Berkeley computer science program is still absolutely stellar, it was starting to collapse under its  own weight. While it scaled admirably, there are limits. I TA’ed operating systems (CS162) my last two semesters, and the office hours queue would fill up immediately upon starting, and due to an ever-shrinking number of course staff due to budget limitations, we were never able to get to everyone who wanted help. We’re talking several hundred students with less than a dozen TAs. This situation was not uncommon across other courses. The absolute smallest non-graduate-level CS course I took had around 100-150 students.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "stellar program"
+   ],
+   "caveats": [
+    "overcrowded office hours",
+    "too few TAs"
+   ],
+   "hours": null,
+   "background": "Berkeley 2021 grad, CS162 TA",
+   "quote": "operating systems (CS162) my last two semesters, and the office hours queue would fill up immediately upon starting"
+  },
+  {
+   "id": "27519061",
+   "author": "an1sotropy",
+   "date": "2021-06-15",
+   "story": "Exponential Backoff and Jitter (2015)",
+   "url": "https://news.ycombinator.com/item?id=27519061",
+   "text": "This is history that I wish I knew in more detail, but I think TCP learned[1] it from Ethernet, and Ethernet learned[2] it from ALOHAnet[3] (in the 1970s).\n\n[1] https://cs162.org/static/readings/jacobson-congestion.pdf\n[2] https://www.i-programmer.info/babbages-bag/398-ethernet.html... \n[3] https://www.cs.utexas.edu/users/lam/NRL/backoff.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22951531",
+   "author": "CalChris",
+   "date": "2020-04-23",
+   "story": "Why are Soviet math textbooks so hardcore in comparison to US textbooks? (2017)",
+   "url": "https://news.ycombinator.com/item?id=22951531",
+   "text": "(As you know) most of the lower div EECS courses inherit slide decks and the coverage is set by the department. CS70 has a wonderful set of notes which should be a book. I regularly go through the CS61C, CS152 and CS252 decks; those are great Berkeley classes. CS162 has a good set and then Kubi has his which even better. Hilfinger's CS61A notes were quite good. The deck the EE40 prof used was based on a previous semester and it was pretty good. It's just that the class is an insane amount of material and work.\n\nThere was an intent behind the work. All of the lower div classes are hard with a massive amount of content. But you can show up a Berkeley from a substandard high school on the wrong side of the tracks and blow it out of the water; a buddy of mine was like that and went to Columbia for his PhD. It's very simple. You just have to work. Immediately. Day one. I don't think Berkeley EECS rewards creativity. Indeed I think EECS punishes creativity. But EECS teaches its students to work their asses off, regardless of whether they came from Lick Wilmerding or Skyline.\n\nGo Bears.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley alum",
+   "quote": "CS162 has a good set and then Kubi has his which even better."
+  },
+  {
+   "id": "20812603",
+   "author": "filereaper",
+   "date": "2019-08-27",
+   "story": "Ask HN: Recommended resources to learn the Linux kernel and OS theory?",
+   "url": "https://news.ycombinator.com/item?id=20812603",
+   "text": "Many folks here are recommending reading up on production grade operating systems which might be a very steep learning curve.\n\nI'd recommend starting with an academic operating system to nail the fundamentals down, once you have a solid foundation you can then use all the excellent links provided by everyone else and ramp up on production grade kernels.\n\nI have linked to multiple course syllabus'es below from excellent institutes, pick whichever feels most comfortable.\n\nHarvard with MIPS based OS/161 (I learned this personally):\nhttp://www.eecs.harvard.edu/~cs161/syllabus.html\n\nBerkeley EECS 162 (John Kubiatowicz is amazing and is behind RISC V)\nhttps://inst.eecs.berkeley.edu/~cs162/sp19/\n\nMIT OCW:\nhttps://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great instructor",
+    "teaches OS fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley EECS 162 (John Kubiatowicz is amazing and is behind RISC V)"
+  },
+  {
+   "id": "16930585",
+   "author": "jgrahamc",
+   "date": "2018-04-26",
+   "story": "Van Jacobson Denies Averting Internet Meltdown in 1980s (2012)",
+   "url": "https://news.ycombinator.com/item?id=16930585",
+   "text": "Here's Van Jacobson's 1988 paper on slow start and other congestion avoidance algorithms. It's really worth reading to understand what was happening: https://cs162.eecs.berkeley.edu/static/readings/jacobson-con...\n\nIt's personally fascinating to me because in about 1984/5 I was working on a local area network and with a friend 'invented' a connection-oriented protocol that used counters to spot dropped packets (because of Ethernet collisions) and request retransmission. We successfully overloaded the network of about 16 machines using this algorithm as it went crazy retransmitting and upping the collision rate and we began worked on very similar algorithms to fix this (but didn't get that far because had A levels to do).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16196464",
+   "author": "csnewb",
+   "date": "2018-01-21",
+   "story": "Brushing up on operating systems and C programming",
+   "url": "https://news.ycombinator.com/item?id=16196464",
+   "text": "I recently decided to review operating systems, but my old Tanenbaum textbook from college would take forever to read through especially now that I'm working full time. I've been watching the Berkeley lecture series on Youtube (CS 162) and its been pretty good at covering the main topics concisely.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "concise lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I've been watching the Berkeley lecture series on Youtube (CS 162) and its been pretty good at covering the main topics concisely."
+  },
+  {
+   "id": "16135914",
+   "author": "ozanonay",
+   "date": "2018-01-12",
+   "story": "An Experimental Course on Operating Systems",
+   "url": "https://news.ycombinator.com/item?id=16135914",
+   "text": "Berkeley's CS 162 is great, and recordings are available on internet archive. There are some decent undergraduate textbooks these days too: OSTEP is particularly accessible and free online, and the Tom Anderson _Operating Systems: Principles and Practice_ book is solid.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "lecture recordings online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley's CS 162 is great, and recordings are available on internet archive."
+  },
+  {
+   "id": "13857401",
+   "author": "muricula",
+   "date": "2017-03-13",
+   "story": "Facebook’s code quality problem (2015)",
+   "url": "https://news.ycombinator.com/item?id=13857401",
+   "text": "If programmers at NASA make a serious mistake on say the space stations's code, people will die and billions of dollars of equipment will be lost. The same cannot be said for a social website which serves a bunch of content. NASA has way more on the line than Facebook.\n\nHere's a great article on how NASA did development on the space shuttles code and the importance of process and quality:\n http://inst.eecs.berkeley.edu/~cs162/sp13/hand-outs/They-Wri...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9451373",
+   "author": "panic",
+   "date": "2015-04-28",
+   "story": "Project: A Simple Operating System",
+   "url": "https://news.ycombinator.com/item?id=9451373",
+   "text": "It ran user programs on a virtual CPU, also written in Java.  Syscalls and page faults would call out to your code, which ran in the same JVM as the virtual CPU.  You can read more about it here: http://www.cs.berkeley.edu/~kubitron/courses/cs162-F05/Nacho...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9423233",
+   "author": "joshbaptiste",
+   "date": "2015-04-22",
+   "story": "Ask HN: How do I learn how to become a good sysadmin?",
+   "url": "https://news.ycombinator.com/item?id=9423233",
+   "text": "The best sysadmins I have seen understand the Operating system from top to bottom. The easiest way to understand an OS without being a OS developer is using tracing tools to solve problems such as Dtrace under FreeBSD or Solaris (Linux also has many tracing tools). I would also recommend watching CS 162 series from Berkeley on Youtube.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also recommend watching CS 162 series from Berkeley on Youtube."
+  },
+  {
+   "id": "8613505",
+   "author": "cristobal23",
+   "date": "2014-11-16",
+   "story": "Consul.io – Service discovery and configuration made easy",
+   "url": "https://news.ycombinator.com/item?id=8613505",
+   "text": "I enjoyed Berkeley's CS162 because its from the perspective of an operating system. http://bit.ly/11rTdEw",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "enjoyable"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I enjoyed Berkeley's CS162 because its from the perspective of an operating system."
+  },
+  {
+   "id": "7278022",
+   "author": "jychang",
+   "date": "2014-02-21",
+   "story": "Women Outnumber Men For The First Time In Berkeley’s Intro To Computer Science",
+   "url": "https://news.ycombinator.com/item?id=7278022",
+   "text": "This is talking about CS10, not CS61a.\n\nCS10 is a class designed mostly for non majors, who are interested in Computer Science; CS61a is the first required class for the major. I know of a bunch of CS guys with their girlfriends in CS10. A lot of people who are already set on taking CS as their major go directly into CS61a, skipping CS10, and this accounts for a lot of the gender ratio difference in CS10. If you look at a class like CS162, you can see the gender ratio of the people who are actually sticking through the major.\n\nThis doesn't mean as much as graduation rates, etc.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5527966",
+   "author": "efferifick",
+   "date": "2013-04-10",
+   "story": "Ask HN: Good online course on operating systems?",
+   "url": "https://news.ycombinator.com/item?id=5527966",
+   "text": "I am currently taking operating systems (not virtually) and wanted to see the differences between what I was being taught and what is being taught elsewhere. I can say, that Berkeley's CS 162 https://itunes.apple.com/us/itunes-u/computer-science-162-00... is a decent program. Slides are presented as a video. \nFor textbooks, we had Operating Systems Concepts by Silberschatz. I didn't like the book that much. Hope this helps!\n\nEDIT: I did like more the \"recommended\" book Advanced Programming in the UNIX Environment by Richard Stevens and Stephen A. Rago",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "lecture videos online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took a different OS course",
+   "quote": "Berkeley's CS 162 https://itunes.apple.com/us/itunes-u/computer-science-162-00... is a decent program."
+  },
+  {
+   "id": "5155683",
+   "author": "gems",
+   "date": "2013-02-02",
+   "story": "Bill Gates Says There Is Something Perverse In College Ratings",
+   "url": "https://news.ycombinator.com/item?id=5155683",
+   "text": "The undergraduate computer science program is fucking awful.\n\n1. As you say, the introductory classes are enormous. For the math classes this means less feedback on your assignments. What this also means is that you have other undergrads grading your work. If that doesn't terrify you, then it should.\n\n2. Inadequate preparation. Similar classes in other departments have more prerequisites. I'm currently attending a machine learning class where more than half the class is probability-illiterate. Take a look at how the core math curriculum is taught (algebra, analysis)\n\n3. Professors and graduate students are out of sync about the material and assignments, which leads to situations where nobody can answer your questions. See cs162, cs61c. I've heard similar rumors about 161.\n\n4. Only 5-10 upper division undergraduate cs classes. Interested in type theory? Practical encryption? Computer algebra? You're out of luck. Most other universities seem to offer a lot of variety.\n\n5. Less treatment of the fundamentals. Our systems class no longer goes into any depth about malloc. They've replaced it with a section on map reduce. Similar situation with the operating systems class and I believe the security class.\n\n6. The people who rise to the top are the people who were probably going to be successful anyway. That's just my experience/bias though.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "staff out of sync",
+    "less depth on fundamentals"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Professors and graduate students are out of sync about the material and assignments, which leads to situations where nobody can answer your questions. See cs162, cs61c."
+  },
+  {
+   "id": "3370716",
+   "author": "joshAg",
+   "date": "2011-12-19",
+   "story": "List of best free online learning sites",
+   "url": "https://news.ycombinator.com/item?id=3370716",
+   "text": "Course material (lecture notes, projects, some have links to videos of lecture, &c). for every undergrad berkeley cs course is available for free if you know the website!\n\nhttp://inst.eecs.berkeley.edu/classes-eecs.html has links to all course websites and archives.\n\nyou can look at what courses descriptions here:\nhttp://sis.berkeley.edu/catalog/gcc_list_crse_req?p_dept_nam...\n\nthe main courses are:\n\n/cs61[abc]/ # intro cs\n\n/cs70/      # discrete math\n\n/ee122/     # networking with a cs bent in fall and an ee bent in spring\n\n/cs160/     # ui\n\n/cs161/     # security\n\n/cs162/     # systems and os (not recommended right now; the class is going through a restructuring and completely sucks)\n\n/cs164/     # compilers\n\n/cs169/     # software engineering\n\n/cs170/     # algorithms, this class usually doesn't have a website aside from homework assignments; i'd recommend just buying the textbook since its only $30 and the course very closely follows the entire text (save for the quantum chapter at the end)\n\n/cs172/     # Computability and Complexity\n\n/cs174/     # Combinatorics and Discrete Probability\n\n/cs184/     # graphics\n\n/cs186/     # databases\n\n/cs188/     # AI\n\nLower division classes are numbered between 0 and 100, upper division classes are 100 to 199, and grad classes are 200 and up. A tens digit above 4 indicates a cs class, and a tens digit below five indicates an ee class.\n\nTo get to the archive for a class without having to navigate to the first link first, go to inst.eecs.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "going through restructuring"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "(not recommended right now; the class is going through a restructuring and completely sucks)"
+  },
+  {
+   "id": "2409746",
+   "author": "freshfunk",
+   "date": "2011-04-05",
+   "story": "What skills do self-taught programmers commonly lack?",
+   "url": "https://news.ycombinator.com/item?id=2409746",
+   "text": "A few things:\n\n- Renowned CS programs spend less time than you think teaching you how to actually program. Programming is simply a tool to teach things like theory, algorithms, mathematics, logic, artificial intelligence, operating systems, graphics, and so on. I actually took a class on programming C++ and it was one of those independent self-teaching classes. :)\n\n- I think one needs to differentiate between programs that teach programming as a trade and a CS program at a top school. I imagine the experiences are quite different. Much like there would be a difference between someone who learned from Learn C++ in 21 Days vs the hallowed Abelsson and Sussman (Alyssa P Hacker anyone?).\n\n- I think most lower division books can be read by anyone and they would glean the same amount of knowledge. In fact, I would say there isn't much difference if someone went to somewhere like OpenCourseWare and learned it themselves.\n\n- I think you'll find more difficulty at the top end. While it's possible that self-taught programmers would do these exercises, if I ever meet one I'll bow down before him. I'm talking about classes like CS 162 Operating Systems (http://inst.eecs.berkeley.edu/~cs162/sp11/) or CS 170 Efficient Algorithms and Intractable Problems (http://inst.eecs.berkeley.edu/~cs170/sp11/).\n\n- With that said, I personally rarely (if ever) use the things I learned in these classes. Perhaps if I wanted to write my own language, my compilers class would be useful. Or maybe if I got re",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2212310",
+   "author": "Xk",
+   "date": "2011-02-13",
+   "story": "Free university lectures on computer science",
+   "url": "https://news.ycombinator.com/item?id=2212310",
+   "text": "Assuming OS as in operating systems, here's UC Berkeley's CS162:\n\nhttp://webcast.berkeley.edu/course_details_new.php?seriesid=...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1708485",
+   "author": "sid0",
+   "date": "2010-09-20",
+   "story": "JDK 7 Features",
+   "url": "https://news.ycombinator.com/item?id=1708485",
+   "text": "I'm a TA for an OS course that is closely following the Berkeley CS162 course, down to using Java for assignments. We've had much less trouble than with the C++ we used to use.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1707836",
+   "author": "c00p3r",
+   "date": "2010-09-20",
+   "story": "JDK 7 Features",
+   "url": "https://news.ycombinator.com/item?id=1707836",
+   "text": "Java is everywhere. Berkeley CS162 course uses Java language to teach OS Design and Internals - they wrote a pseudo-code examples in Java, a-la SaveRegisters(). It is a madness, Isn't it? ^_^",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "assignments in Java"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley CS162 course uses Java language to teach OS Design and Internals"
+  },
+  {
+   "id": "297321",
+   "author": "michael_dorfman",
+   "date": "2008-09-07",
+   "story": "Ask HN: Recommended path for self-study math and CS?",
+   "url": "https://news.ycombinator.com/item?id=297321",
+   "text": "I'd definitely recommend trying some self-study before grad school-- better to find out on your own if the work really interests you enough for the required investment.\n\nAs to recommendations, I second the recommendation for SICP, but I'd also suggest the video lectures: http://groups.csail.mit.edu/mac/classes/6.001/abelson-sussma...\n\nThen, I'd move on to various online courses (with video)-- besides the MIT OCW resources, there are some good CS courses from UC Berkeley.  Specifically, for someone getting started, I'd recommend MIT 6.046J (Introduction to Algorithms), and the Berkeley CS 61A/B/C and CS162, but your interest may vary.\n\nNaturally, there are a lot of good video course for mathematics as well-- I enjoyed Gilbert Strang's Linear Algebra from course from MIT as a nice brush-up in Linear Algebra, for example (and as a companion to his textbook).\n\nBut the guiding thread has got to be your own interest.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for self-study"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there are some good CS courses from UC Berkeley."
+  }
+ ]
+}

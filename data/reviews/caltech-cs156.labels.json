@@ -1,0 +1,2102 @@
+{
+ "course": "caltech-cs156",
+ "labels": [
+  {
+   "id": "49841387",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "49327701",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "47119329",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45509720",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45508066",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45108088",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44879086",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43589024",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's learning from data was really good too, if someone is looking for theoretical understanding of ML topics"
+  },
+  {
+   "id": "43397307",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "good math and intuition",
+    "excellent professor"
+   ],
+   "caveats": [
+    "somewhat dated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Abu-Mostafa himself is a terrific teacher"
+  },
+  {
+   "id": "43396644",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43395681",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "excellent caltech course"
+  },
+  {
+   "id": "43395172",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "excellent caltech course"
+  },
+  {
+   "id": "43391623",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's learning from data was really good too"
+  },
+  {
+   "id": "42143287",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41990527",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41936650",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "started learning ML",
+   "quote": "I was interested in learning the fundamentals, which helped me a lot when I started coding"
+  },
+  {
+   "id": "41194702",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40941525",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40610636",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40532738",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40473010",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40348595",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40309785",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40309757",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40063038",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39832200",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39630342",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39626284",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39541997",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39322680",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39016761",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A great mooc is also, the \"Learning From Data\" Telecourse from Caltech"
+  },
+  {
+   "id": "38847286",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38069036",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38065550",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37077773",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37031445",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36674991",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36659073",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36589152",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36587555",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36377614",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36373809",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36204838",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36172101",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36171950",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36170574",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35420539",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34325240",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34313672",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34313211",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [
+    "fewer algorithms covered"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The companion course is outstanding and available on EdX."
+  },
+  {
+   "id": "34288658",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33661868",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33651057",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32935123",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32928700",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32480532",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [
+    "needs comfort with proofs"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's Learning From Data course is good"
+  },
+  {
+   "id": "31793386",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31548166",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31438277",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory and math depth",
+    "real Caltech course"
+   ],
+   "caveats": [
+    "less practical"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "\"Learning from Data\" is outstanding"
+  },
+  {
+   "id": "31423982",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30987307",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30985943",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "gentle theory introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A more gentle intro would be Learning From Data"
+  },
+  {
+   "id": "30630865",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30594948",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30496295",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29366063",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28834581",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28505465",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28131161",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27124087",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26984087",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26981618",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26262114",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25603695",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25263525",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25260393",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25059935",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24851256",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24487844",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23973036",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23939507",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23800443",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23642909",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23175644",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22830819",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory and math depth",
+    "real Caltech course"
+   ],
+   "caveats": [
+    "challenging homework"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "This is far and away the best MOOC I've ever taken."
+  },
+  {
+   "id": "22632623",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22585317",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "software engineer",
+   "quote": "In both courses I really felt like I was learning something meaningful."
+  },
+  {
+   "id": "22258776",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21836134",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20675049",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19963842",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19814571",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19004364",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor",
+    "solid foundations"
+   ],
+   "caveats": [
+    "not for tools"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the professor is so good that he manages to make tricky concepts seem almost trivial"
+  },
+  {
+   "id": "18833560",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18685093",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18667389",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18569195",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "real Caltech course",
+    "responsive to questions"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Professor Abu-Mostafa was incredibly responsive to all kinds of questions."
+  },
+  {
+   "id": "18210464",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Excellent lecturer/material"
+  },
+  {
+   "id": "18050306",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18028496",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17714265",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations",
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The professor in the video lectures is excellent"
+  },
+  {
+   "id": "17637450",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17530455",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "gentle theory introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "he gives the gentlest introduction I've seen"
+  },
+  {
+   "id": "17431967",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17427643",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16928528",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "real Caltech course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it is not a watered-down MOOC or a tutorial for some company's toolkit"
+  },
+  {
+   "id": "16922923",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16753337",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16750033",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16748258",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "challenging homework"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check the exercises and you will see the difference in quality with Andrew Ng"
+  },
+  {
+   "id": "16510302",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16509948",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16449630",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16178097",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth the effort"
+   ],
+   "caveats": [
+    "very theory heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Very theoretically heavy but worth the trouble (this is Caltech course)"
+  },
+  {
+   "id": "16140035",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [
+    "somewhat dated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "A bit dated (2012), but solid introduction to the basics"
+  },
+  {
+   "id": "15810464",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15693101",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which focuses much more on theory than the Coursera class but it is still relevant for beginners"
+  },
+  {
+   "id": "15603885",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15211619",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "(also amazing)"
+  },
+  {
+   "id": "15211511",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Prof. Yaser Abu-Mostafa's course (https://work.caltech.edu/telecourse) on Machine Learning"
+  },
+  {
+   "id": "15119598",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15118290",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15073929",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Focuses a lot more on theory, but also doable for beginners"
+  },
+  {
+   "id": "15073738",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth the effort"
+   ],
+   "caveats": [
+    "very theory heavy"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Theory-heavy tough course but in the long run, really worth it."
+  },
+  {
+   "id": "15031377",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deeper than Ng's course",
+    "real Caltech course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "was more more rigorous, in my experience. It's a full-fledged Caltech course"
+  },
+  {
+   "id": "14769559",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "neophyte to ML",
+   "quote": "one course I very much enjoyed auditing"
+  },
+  {
+   "id": "14509940",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor",
+    "active forums"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Caltech's outstanding Learning from Data course"
+  },
+  {
+   "id": "14452658",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14338773",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14336051",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which focuses much more on theory than the Coursera class but it is still relevant for beginners"
+  },
+  {
+   "id": "14072890",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14057607",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13900932",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13720762",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13300561",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13300395",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13240246",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13233915",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12713406",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which focuses much more on theory than the Coursera class but it is still relevant for beginners"
+  },
+  {
+   "id": "12563646",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12425611",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12048702",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12002235",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11994585",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "he is definitely a good source"
+  },
+  {
+   "id": "11841871",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11149152",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11013248",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10981545",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10728266",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10720632",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10649325",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Learning from Data by  Caltech Professor Yaser Abu-Mostafa"
+  },
+  {
+   "id": "10451877",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "real Caltech course",
+    "responsive to questions",
+    "theory and math depth"
+   ],
+   "caveats": [
+    "time-consuming homework"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "which is outstanding"
+  },
+  {
+   "id": "10171923",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9928994",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "this very comprehensive course by Caltech professor Yaser S. Abu-Mostafa"
+  },
+  {
+   "id": "9496475",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9185218",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "big time commitment"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It is one of the best places to start."
+  },
+  {
+   "id": "8771355",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "coherent framework"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it is a great course in presenting the field of machine learning and explaining the mathematical and statistical underpinnings in a systematic way"
+  },
+  {
+   "id": "8511834",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8127468",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8061817",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7799234",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The first few lectures of the course of machine learning by Yaser Abu-Mostafa are a really engaging introduction"
+  },
+  {
+   "id": "7789009",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7786806",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7785874",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7565393",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "top 3 of the best MOOCs with Yaser Abu-Mostafa's Machine Learning"
+  },
+  {
+   "id": "7510962",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7350939",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7120893",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also really like the Caltech's take \"Learning from data\""
+  },
+  {
+   "id": "6827352",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6799253",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "lectures alone insufficient",
+    "hard without math background"
+   ],
+   "hours": null,
+   "background": "decent linear algebra and probability",
+   "quote": "Learning from data (caltech) is a good course."
+  },
+  {
+   "id": "6730651",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6716655",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is probably the best introductory course for really understanding the physics of how machine learning works"
+  },
+  {
+   "id": "6714064",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "deeper than Ng's course",
+    "solid foundations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'm a huge fan of the Caltech Learning from Data course"
+  },
+  {
+   "id": "6713196",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6626116",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6503309",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "check out Professor Yaser Abu-Mostafa's \"Learning From Data\" course from Caltech"
+  },
+  {
+   "id": "6501606",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is a gem of a course"
+  },
+  {
+   "id": "6493769",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The professor has excellent reviews"
+  },
+  {
+   "id": "6389796",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6385602",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "theory and math depth",
+    "excellent professor"
+   ],
+   "caveats": [
+    "fewer algorithms covered"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It is worth watching a few to see how well it is taught."
+  },
+  {
+   "id": "6353736",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "coherent framework"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "accompanied by great video lectures"
+  },
+  {
+   "id": "6216502",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5897805",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5804121",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5802968",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5801095",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5692649",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5109520",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4971578",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "theory and math depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the class at Caltech",
+   "quote": "having taken the class at Caltech and loving it"
+  },
+  {
+   "id": "4775286",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4606324",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deeper than Ng's course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "is more in-depth than Andrew Ng's"
+  },
+  {
+   "id": "4487045",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "active forums",
+    "responsive to questions"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the Caltech learning from data course had some good forum action"
+  },
+  {
+   "id": "4097044",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend the class for anyone interested"
+  },
+  {
+   "id": "3949878",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3706298",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This machine learning class was easily the best class I took at Caltech."
+  },
+  {
+   "id": "3704782",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent professor"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the most effective professor I had at Caltech"
+  },
+  {
+   "id": "2645917",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1754481",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Most input comments are unrelated hits for the phrase 'learning from data' (Strang's book, LLM debates). Comments praising only the book, or naming 'Learning from Data' without saying course or book, were labeled mention."
+}

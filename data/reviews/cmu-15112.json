@@ -1,0 +1,203 @@
+{
+ "course": "cmu-15112",
+ "generated": "2026-11-03",
+ "scanned": 16,
+ "score": 0.6667,
+ "grade": null,
+ "counts": {
+  "people": 1,
+  "recommend": 1,
+  "mixed": 0,
+  "warn": 0,
+  "strong": 0,
+  "reviews": 1,
+  "mention": 10,
+  "other": 5
+ },
+ "liked": [
+  {
+   "phrase": "Gentler pace than 61A",
+   "count": 1
+  },
+  {
+   "phrase": "Good tests and tracing",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2019": 1
+ },
+ "reviews": [
+  {
+   "id": "36470288",
+   "author": "hgsgm",
+   "date": "2023-06-25",
+   "story": "Principles of Imperative Computation",
+   "url": "https://news.ycombinator.com/item?id=36470288",
+   "text": "> You must have gotten a 5 on the AP Computer Science A exam\n\n> or passed 15-112 (Fundamentals of Programming)\n\n> or equivalent.\n\n> You may also get permission from an advisor if you performed very high on the CS Assessment on Canvas.\n\nMaybe they feel that people who have trouble reading a syllabus would have trouble completing the course?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34823723",
+   "author": "dgacmu",
+   "date": "2023-02-16",
+   "story": "CMU CS Academy: a free online computer science curriculum by Carnegie Mellon",
+   "url": "https://news.ycombinator.com/item?id=34823723",
+   "text": "no, of course it's not, it's targeted to high school students, which is very clearly stated in the page: \"WHO IS IT FOR? 8th + 9th grade [...]\".\n\nIt's designed to be a high school curriculum that doesn't suck. Many US high schools do an incredibly poor job of teaching computer science, if they even try at all.\n\nNow, that said, the AP part of it is based upon our intro course, 15-112, and if you take the full year of it through CS academy, you're getting a big chunk of what we teach our students in one (often first-semester) course - and we'll give you CMU course credit for it. But that's a first-year course that's designed to prepare you for the rest of the CS curriculum, not .. what we teach you in the other 7.5 semesters.\n\nhttps://www.cs.cmu.edu/news/2023/cs-academy-credit-by-exam\n\n(In case it's not obvious, I'm a CS professor at CMU. I've taught the course I'm discussing above, 15-112, together with David Kosbie, one of the creators of CS academy.)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34814772",
+   "author": "jbman223",
+   "date": "2023-02-16",
+   "story": "CMU CS Academy: a free online computer science curriculum by Carnegie Mellon",
+   "url": "https://news.ycombinator.com/item?id=34814772",
+   "text": "This is a great project at CMU. Worked on it from the beginning as an undergrad.\n\nIt’s a very unique project: students have the ability to be involved in almost all of the roles of the project - from mentoring high school teachers to writing new course content and working on backend systems. There are 2 professors who oversee the project, and a handful of awesome full time staff to guide and manage the CMU students.\n\nIt’s crazy to see how it’s grown over the years. They just recently added an option to take CMUs 15-112 online with credit-by-exam at the end of the year: https://www.cs.cmu.edu/news/2023/cs-academy-credit-by-exam",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34614687",
+   "author": "mdbirlikci",
+   "date": "2023-02-01",
+   "story": "Ask HN: Who wants to be hired? (February 2023)",
+   "url": "https://news.ycombinator.com/item?id=34614687",
+   "text": "Location: Pittsburgh, PA, USA\n\n    Remote: Yes\n\n    Willing to Relocate: Yes\n\n    Technologies: Python, PyTorch, TensorFlow, Keras, NumPy, Pandas, Sci-kit Learn, C, SML, SQLite\n\n    Resume/CV: https://drive.google.com/file/d/1q03fseOyjR_bCLtuTb260DT8-nOu-lnB/view?usp=sharing\n\n    Email: deniz [at] denizb.io\n\n----\n\nI'm a junior studying Artificial Intelligence at Carnegie Mellon University. I’ve previously built large scale AI models and AutoML pipelines at Mercedes Formula 1 Team. My time is divided between Head TAing 15-112 (largest intro to CS course at CMU), competing in hackathons and venture competitions, and graduate-level coursework.\n\nMy areas of interest include Deep Learning, RL, NLP but I also enjoy building impactful products!\n\nOpen to internships for Summer'2023.\n\nhttps://denizb.io",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21919698",
+   "author": "bobbiechen",
+   "date": "2019-12-31",
+   "story": "Ask HN: How do I choose the right resource to learn CS fundamentals?",
+   "url": "https://news.ycombinator.com/item?id=21919698",
+   "text": "Of the intro-level courses I'm only familiar with CMU's 15-112, which I took as my own intro to programming a few years ago [1], and UC Berkeley's CS 61A (from hearing friends talk about it and looking at their assignments). But given the choice between just those two, I would definitely go with 112.\n\nCompare the second homework assignments, which are supposed to be given after 2 weeks (~6 days) of instruction:\n\n15-112: https://www.cs.cmu.edu/~rdriley/112/assignments/02/\n\nCS 61A: https://cs61a.org/hw/hw02/\n\nThe 61A assignment forces higher order functions way too early, and it's often discouraging to people just starting out - and it's not even common (in my experience) to write code like this anyways. I also like the way that the CMU assignment writes tests as simple functions, without magic docstring tooling.\n\nDon't skip the code tracing sections, where you read code and write the output by hand - it helps you understand and internalize what the code is doing, rather than just running code samples over and over again to see how it works.\n\nAlso, there's some nice notes on debugging https://www.cs.cmu.edu/~rdriley/112/notes/notes-debugging.ht...\n\n[1] I took this version, which is ordered a bit differently  http://www.kosbie.net/cmu/spring-16/15-112/schedule.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Gentler pace than 61A",
+    "Good tests and tracing"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Took 15-112 as intro",
+   "quote": "But given the choice between just those two, I would definitely go with 112."
+  },
+  {
+   "id": "19627604",
+   "author": "PascLeRasc",
+   "date": "2019-04-10",
+   "story": "Income-sharing agreements let students trade future earnings for investment",
+   "url": "https://news.ycombinator.com/item?id=19627604",
+   "text": "That's just not true. Have you ever taken organic chemistry, electromagnetics, or differential equations? They're incredibly hard courses, no matter how you slice it, and I'm just speaking from experience at a low-to-mid-level school. The entry-level computer science course at CMU (15-112) supposedly takes around 40 hours per week to complete homework for. Courses on the pre-med track will have pretty unforgiving curves too.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18737493",
+   "author": "hackermailman",
+   "date": "2018-12-21",
+   "story": "Ask HN: Resources to learn Python/CS from scratch (for data science and ML use)",
+   "url": "https://news.ycombinator.com/item?id=18737493",
+   "text": "http://www.datasciencecourse.org/lectures/ all in Python\n\nIf you don't know Python each lecture title leads to a short video https://www.cs.cmu.edu/~112/schedule.html and the homework is all self checking,  meaning a test suite and linter to enforce requirements. Many of the data science homework in the other course uses libraries that return dicts inside lists and other nested things you'll have to learn to unwrap, if you've done 15-112 you'll have no problems.\n\nIf 15-112 is too fast try this https://www.cs.cmu.edu/~110/schedule.html",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15793669",
+   "author": "dgacmu",
+   "date": "2017-11-28",
+   "story": "Laptops Are Great, But Not During a Lecture or a Meeting",
+   "url": "https://news.ycombinator.com/item?id=15793669",
+   "text": "I don't feel like you're hearing my point:\n\nIt's not about you.  It's about the people around you.  But you're right:  I'm not willing to let you (bleep) up the educational experience for the people around you, because (in my class), everyone around you has also forked over $60,000 per year to be there.\n\nBut it's also about context:  15-112 is not a \"dump facts at you\" class, which the courses you're describing sound much more like.  112 is an intro to programming course, where half of what happens is in-class demonstration of how to solve problems with programming.  Most of the real learning in the class happens in recitation and by students doing a lot of programming with a lot of TA support.\n\nIt's also a first-year student course.  You're welcome to make a prediction about how many of those 17 and 18-year-old students are actually using their bright distracting shiny to take notes vs. having blingy bleepies popping up on facebook.  (Answer:  handwav-ily about half, where a lot of students attempt to \"multitask\" between distractions and note-taking.)  I'm pretty happy with a blanket ban, because it improves the net educational outcomes in my classes.  shrug  (I still allow laptops in my grad classes.  I may revisit it, but I figure in general that with experience comes some greater degree of self-control.  That's a hunch, not a data-driven conclusion.)\n\nThe thread later on about the flipped classroom is the one to really look at for resolving this issue -- it's entirely pos",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15791991",
+   "author": "dgacmu",
+   "date": "2017-11-27",
+   "story": "Laptops Are Great, But Not During a Lecture or a Meeting",
+   "url": "https://news.ycombinator.com/item?id=15791991",
+   "text": "I have a counterexample - CMU's 15-112 bans laptops.  The professor for it for the previous 8 years, David Kosbie, is one of the most highly regarded professors in the university.\n\nHis primary rationale for it is the \"externalized cost\" effect described in the article, which I can attest is quite true in my experience teaching.\n\nWhen you look out at a sea of faces, you can see where the laptops are because of the reactions of people around them -- eyes keep flicking involuntarily to the interesting stuff happening on the screen, and then they peel themselves back to the lecture.  It amounts to a long sequence of micro-distractions that have a pretty pronounced effect on learning.  Humans are very attuned to things like motion, flickering, and changes in their field of view, and those are very present when browsing the web or reading facebook on your laptop in class.  Second, laptop screens are backlit, which means that they may be the brightest object in someone's field of view in the class.\n\nZoning out on a kindle or printed newspaper has much less of an effect on the people around you.  I don't care if someone ignores my class -- that's their choice.  I used to not ban laptops, but I've become convinced that it's worth it for the other students.\n\nAlso, think about the numbers.  It's very possible to have a lecture that's very engaging for about 95% of the class (which is a pretty impressive rate all-told).  But the remaining 5% have about 10 students each in a field behind ",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14445207",
+   "author": "dgacmu",
+   "date": "2017-05-30",
+   "story": "As Computer Coding Classes Swell, So Does Cheating",
+   "url": "https://news.ycombinator.com/item?id=14445207",
+   "text": "As others have noted, this is unlikely to explain it.\n\nI'm a professor at Carnegie Mellon.  In the most recent semester, I taught a large undergraduate intro to programming course (CMU 15-112 is similar in audience to CS50 at Harvard.  Our cheating ratio - about 10% - was similar this year, and was also higher than normal).  The course is taken by almost all first-year students at Carnegie Mellon - it has about a 50/50 gender ratio.  Out of curiosity, I examined the stats for our cheating cases - briefly, so I may have made some errors.  But males accounted for about 2/3rds of the cheating cases.  It's not clear that that is statistically significant, or if it boils down to \"about the same.\"\n\nUnlike your hypothesis, this is based upon the actual cheating statistics from a class of about 450 people. :-)\n\nSome time over drinks, remind me to tell you the story of the guy who asked his g/f to go get him a snack from the vending machine, stuck a USB drive in her computer, and stole her homework to hand in as his own.\n\nCheating happens across genders and nationalities.  We look hard to identify trends, because we try hard to find ways to intervene before the cheating happens.  Most cheating comes from poorly-managed stress.  A smaller, regrettable subset comes from people who actively seek to cheat their way through something -- but most of it is simply a bad decision under time pressure.\n\nThe NYT article's hypothesis that people are putting more hopes on CS classes for their futur",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8002388",
+   "author": "dgacmu",
+   "date": "2014-07-08",
+   "story": "Python is now the most popular introductory language at top U.S. universities",
+   "url": "https://news.ycombinator.com/item?id=8002388",
+   "text": "Speaking as one of the people who helped lead the push for moving to Python in 15-110 and 15-112, the reduction of OOP was extremely deliberate.\n\nAt the end of the day, Python won because it could be used to express programming concepts quite clearly in both an imperative and, to a slightly limited degree, functional manner, in ways that were appropriate for a variety of domains.  And it did it in a way that substantially reduced the \"boilerplate\" syntax burden, which most of us take for granted, but is a large pain for newcomers to programming.\n\nprint \"hello, world\"\n\nis very easy for a beginner.\n\nDepending on what your background is,\n\n[(i*3) for i in [1, 2, 3]]\n\nmay be a very clear way to multiply every element of an array by 3.  Or it may be confusing as heck. :)\n\nOur general hope is that by the time our current first years make it through the program that there will be even less of an emphasis on OOP needed.  C0, for example, introduces an additional component of formal reasoning, and my shift of 15-440 replaced C++ with Go, which has a modestly less \"OOP\"-centric flavor.  The big drawback now is that the transition from 110/112 to the formality of C0 and the functional intro with ml is rather jarring.  That's partly by design, to get people to think about computer science differently than what they might have learned about \"programming\" in high school, but we'll see if we can optimize it.\n\n(I'm posting about this because I'll be teaching 15-112 with David Kosbie next Spri",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

@@ -1,0 +1,812 @@
+{
+ "id": "cmu-11785",
+ "code": "11-785",
+ "name": "Introduction to Deep Learning",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Deep Learning",
+ "term": "Fall 2026",
+ "termStart": "2026-08-24",
+ "firstOffered": "Spring 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Bhiksha Raj"
+ ],
+ "language": "Python",
+ "prerequisites": "Python 3, basic calculus, linear algebra and probability",
+ "formerly": "18-786",
+ "officialUrl": "https://deeplearning.cs.cmu.edu/F26/",
+ "sourceUrl": "https://deeplearning.cs.cmu.edu/F26/pages/tables/lectures_table.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Bhiksha Raj's introduction to deep learning, from neural networks as universal approximators and backpropagation through CNNs, RNNs, attention and Transformers to autoencoders, diffusion, GANs and graph networks. Students complete four multi-part programming homeworks in PyTorch with Kaggle competitions.",
+ "hnAliases": [
+  "11-785",
+  "CMU 11-785",
+  "CMU IDL",
+  "18-786"
+ ],
+ "hnMatch": "\\b(11|18)-?(785|786)\\b|cmu idl",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLFdeaiXAitLI",
+  "note": "Lecture videos come from the course page; the Fall 2026 playlist fills the lectures that still lack one."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l00"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 1",
+     "url": "https://canvas.cmu.edu/courses/53621/assignments/1024404"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 2",
+     "url": "https://hohum.andrew.cmu.edu/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 3",
+     "url": "https://hohum.andrew.cmu.edu/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Class - Fall Break (Oct 12)"
+    },
+    {
+     "type": "event",
+     "title": "No Class - Fall Break (Oct 14)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 4",
+     "url": "https://deeplearning.cs.cmu.edu/F26/pages/tables/assignments_table.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l00": {
+   "num": 0,
+   "title": "Course Logistics",
+   "date": null,
+   "lecturer": null,
+   "youtube": "_GMenT2mLnA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1A0L9bH6cpl7lDfrLmr6zg97ys7dagvPg/edit?slide=id.p39#slide=id.p39",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-08-24",
+   "lecturer": null,
+   "youtube": "40Ql7hdaJfU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec1.intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-%20Neural%20Networks%20/1_bxa916zk/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Neural Nets As Universal Approximators",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": "ZEpUYyNi9RA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec2.universal.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "IIT CS6840: Size and Depth Complexity of Boolean Circuits",
+     "url": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/readings/booleancircuits_shannonproof.pdf"
+    },
+    {
+     "title": "The Synthesis of Two-Terminal Switching Circuits",
+     "url": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/readings/Shannon49.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction+to+Deep+Learning+-+Fall+2026+-+Neural+Networks%2C+What+a+network+can+represent/1_zsm34x4s/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Training Part I",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": "ip7wYCtuA94",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec3.learning.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-%20Learning%20the%20Network%2C%20Part%201/1_xed7qk5u/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Training Part II",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": "i5KQxB03kdQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec4.learning.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-%20Learning%20the%20network%2C%20Backprop/1_r68f6zyd/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Training Part III",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": "RvDbWFv6a5M",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec5.BP.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Learning%20the%20Network%2C%20Part%203/1_h4au6374/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Training Part IV",
+   "date": "2026-09-11",
+   "lecturer": null,
+   "youtube": "tLdjyHeMg3I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec6_convergence.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Optimzation%20Part%201/1_fy66iorq/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Training Part V",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": "NDaQhV9UR2c",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec7.stochastic_gradient.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Training%20Neural%20Networks%2C%20Optimization/1_tg6bf90z/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Training Part VI",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": "mkMkpOupPOo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec8.optimizersandregularizers.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Training%20Neural%20Networks%2C%20Normalization%2C%20Regularization%2C%20etc./1_ilvnra96/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Convolutional Neural Networks (CNNs) I",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": "nPz3jKToMVo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec9.CNN1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-%20Scanning%20Patterns/1_9s3s791b/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "CNNs II",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": "wpakFKcs0Ck",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec10.CNN2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-%20Convultional%20Networks%202/1_1wmd53vm/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "CNNs III",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": "JlVHjhCgD_Q",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec11.CNN3.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Convolutional%20Networks%20III/1_lkrc46ub/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "CNNs IV",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": "8LMeMCZpijQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec12.CNN4.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Convolutional%20Networks%20IIV/1_7xacvlxq/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Recurrent Neural Networks (RNNs) I",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": "HA2absvNeYc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec13.recurrent.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Recurrent%20Networks%201/1_6o53n8ca/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "RNNs II",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": "wh6xH79xO_Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec14.recurrent.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Recurrent%20Networks%202/1_guk5k32c/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Sequence to Sequence Models",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": "pVCBPUBIf5M",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec15.recurrent.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-%20Recurrent%20Networks%20Part%203/1_9d0j7zrf/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Connectionist Temporal Classification",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": "i26atiyaojw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec16.recurrent.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Language Models",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": "74x_yCkOv4o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec17.recurrent.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Modeling%20Language%20Sequence%20to%20Sequence%20Models/1_0v04m6mz/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Attention Models",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": "XHyO8Pz2cBM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec18.attention.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video (MediaServices)",
+     "url": "https://mediaservices.cmu.edu/media/Introduction%20to%20Deep%20Learning%20-%20Fall%202026%20-Modeling%20Language%20Sequence%20to%20Sequence%20Attention%20Models/1_knj28yel/415066862",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Transformers and Newer Architectures",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://deeplearning.cs.cmu.edu/F26/pages/tables/documents/slides/lec19.transformers.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Large Language Models",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Representation and Autoencoders",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Variational Auto Encoders",
+   "date": "2026-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Normalizing Flows and Diffusion",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Generative Adversarial Networks",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Graph Neural Networks",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Hopfield Networks",
+   "date": "2026-11-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Boltzmann Machines",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Homework 1-4 Debrief and Deployment",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW 1",
+   "url": "https://canvas.cmu.edu/courses/53621/assignments/1024404",
+   "assigned": "2026-08-28",
+   "due": "2026-09-18"
+  },
+  {
+   "title": "HW 2",
+   "url": "https://hohum.andrew.cmu.edu/",
+   "assigned": "2026-09-18",
+   "due": "2026-10-09"
+  },
+  {
+   "title": "HW 3",
+   "url": "https://hohum.andrew.cmu.edu/",
+   "assigned": "2026-10-09",
+   "due": "2026-11-06"
+  },
+  {
+   "title": "HW 4",
+   "url": "https://deeplearning.cs.cmu.edu/F26/pages/tables/assignments_table.html",
+   "assigned": "2026-11-06",
+   "due": "2026-12-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7D3C98",
+ "stats": {
+  "lectures": 29,
+  "videos": 19,
+  "olderVideos": 0,
+  "slides": 20,
+  "assignments": 4
+ }
+}

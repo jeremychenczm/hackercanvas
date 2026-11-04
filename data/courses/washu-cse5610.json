@@ -1,0 +1,986 @@
+{
+ "id": "washu-cse5610",
+ "code": "CSE 5610",
+ "name": "Large Language Models",
+ "school": "Washington University in St. Louis",
+ "schoolShort": "WashU",
+ "topic": "NLP & LLMs",
+ "term": "Fall 2025",
+ "termStart": "2025-08-26",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Jiaxin Huang"
+ ],
+ "language": "Python",
+ "prerequisites": "Strong machine learning research background",
+ "formerly": "CSE 561A",
+ "officialUrl": "https://teapot123.github.io/CSE561A_2025fl/",
+ "sourceUrl": "https://teapot123.github.io/CSE561A_2025fl/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An advanced, research-oriented seminar on frontier papers about large language models: architectures, pre-training, post-training and reasoning, efficiency, factuality, applications, evaluation and safety. Students present papers, submit preview questions and complete a group research project.",
+ "hnAliases": [
+  "CSE 5610",
+  "CSE561A",
+  "WashU LLM course",
+  "Jiaxin Huang LLM course"
+ ],
+ "hnMatch": "\\bcse ?-?(5610|561a)\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos found."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 29",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 6",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break"
+    },
+    {
+     "type": "event",
+     "title": "No class"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "No Class"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 1",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Project Presentation I"
+    },
+    {
+     "type": "event",
+     "title": "Final Project Presentation II"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview",
+   "date": "2025-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Distributed Representations of Words and Phrases and their Compositionality (Word2Vec)",
+     "url": "https://arxiv.org/abs/1310.4546"
+    },
+    {
+     "title": "Enriching Word Vectors with Subword Information",
+     "url": "https://arxiv.org/abs/1607.04606"
+    },
+    {
+     "title": "Attention Is All You Need (Transformer)",
+     "url": "https://arxiv.org/abs/1706.03762"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Language Model Pre-training",
+   "date": "2025-08-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models are Unsupervised Multitask Learners (GPT-2)",
+     "url": "https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf"
+    },
+    {
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "url": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+     "title": "ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators",
+     "url": "https://arxiv.org/abs/2003.10555"
+    },
+    {
+     "title": "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+     "url": "https://arxiv.org/abs/1910.13461"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Scaling Laws and Emergent Behaviors",
+   "date": "2025-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_3_scaling_fl25.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models are Few-Shot Learners (GPT-3)",
+     "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+     "title": "Emergent Abilities of Large Language Models",
+     "url": "https://arxiv.org/abs/2206.07682"
+    },
+    {
+     "title": "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?",
+     "url": "https://arxiv.org/abs/2202.12837"
+    },
+    {
+     "title": "Why Can GPT Learn In-Context? Language Models Implicitly Perform Gradient Descent as Meta-Optimizers",
+     "url": "https://arxiv.org/abs/2212.10559"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Post-training (I): Instruction Tuning",
+   "date": "2025-09-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_4_instruction_tuning.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Multitask Prompted Training Enables Zero-Shot Task Generalization",
+     "url": "https://arxiv.org/abs/2110.08207"
+    },
+    {
+     "title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions",
+     "url": "https://arxiv.org/abs/2104.08773"
+    },
+    {
+     "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+     "url": "https://arxiv.org/abs/2212.10560"
+    },
+    {
+     "title": "LIMA: Less Is More for Alignment",
+     "url": "https://arxiv.org/abs/2305.11206"
+    },
+    {
+     "title": "How Far Can Camels Go? Exploring the State of Instruction Tuning on Open Resources",
+     "url": "https://arxiv.org/abs/2306.04751"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Language Model Reasoning (I): Chain of Thoughts + Inference-Time Scaling",
+   "date": "2025-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_5.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+     "url": "https://arxiv.org/pdf/2201.11903.pdf"
+    },
+    {
+     "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+     "url": "https://arxiv.org/pdf/2203.11171.pdf"
+    },
+    {
+     "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+     "url": "https://arxiv.org/abs/2303.17651"
+    },
+    {
+     "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+     "url": "https://arxiv.org/abs/2408.03314"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Language Model Reasoning (II): Thinking in Latent Space",
+   "date": "2025-09-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_6_latent_reasoning.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training Large Language Models to Reason in a Continuous Latent Space",
+     "url": "https://arxiv.org/abs/2412.06769"
+    },
+    {
+     "title": "Compressed Chain of Thought: Efficient Reasoning Through Dense Representations",
+     "url": "https://arxiv.org/abs/2412.13171"
+    },
+    {
+     "title": "Soft Thinking: Unlocking the Reasoning Potential of LLMs in Continuous Concept Space",
+     "url": "https://arxiv.org/abs/2505.15778"
+    },
+    {
+     "title": "LLMs are Single-threaded Reasoners: Demystifying the Working Mechanism of Soft Thinking",
+     "url": "https://www.arxiv.org/abs/2508.03440"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Guest Lecture by Weijia Shi (University of Washington)",
+   "date": "2025-09-16",
+   "lecturer": "Weijia Shi (University of Washington)",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Post-training (II): Reinforcement Learning from Human Feedback",
+   "date": "2025-09-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_7_Alignment.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training language models to follow instructions with human feedback",
+     "url": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+     "url": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+     "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+     "url": "https://arxiv.org/abs/2405.14734"
+    },
+    {
+     "title": "Fine-Grained Human Feedback Gives Better Rewards for Language Model Training",
+     "url": "https://arxiv.org/abs/2306.01693"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Post-training (III): Reinforcement Learning from Verified Rewards",
+   "date": "2025-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_8_RLVR.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+     "url": "https://arxiv.org/pdf/2501.12948"
+    },
+    {
+     "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+     "url": "https://arxiv.org/abs/2503.14476"
+    },
+    {
+     "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+     "url": "https://arxiv.org/abs/2504.13837"
+    },
+    {
+     "title": "SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training",
+     "url": "https://arxiv.org/abs/2501.17161"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Efficient Fine-Tuning",
+   "date": "2025-09-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_9_PEFT.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+     "url": "https://arxiv.org/abs/2104.08691"
+    },
+    {
+     "title": "Parameter-Efficient Transfer Learning for NLP",
+     "url": "https://arxiv.org/abs/1902.00751"
+    },
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "Text-to-LoRA: Instant Transformer Adaption",
+     "url": "https://arxiv.org/abs/2506.06105"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Efficient RLVR (Data & Computation)",
+   "date": "2025-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_10_Efficient_RLVR.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Act Only When It Pays: Efficient Reinforcement Learning for LLM Reasoning via Selective Rollouts",
+     "url": "https://arxiv.org/pdf/2506.02177"
+    },
+    {
+     "title": "Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning",
+     "url": "https://arxiv.org/abs/2506.01939"
+    },
+    {
+     "title": "Spurious Rewards: Rethinking Training Signals in RLVR",
+     "url": "https://arxiv.org/abs/2506.10947"
+    },
+    {
+     "title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+     "url": "https://www.arxiv.org/pdf/2508.05004"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Efficient Inference",
+   "date": "2025-10-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_11_Fast_inference.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Fast Inference from Transformers via Speculative Decoding",
+     "url": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+     "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+     "url": "https://arxiv.org/abs/2401.10774"
+    },
+    {
+     "title": "EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty",
+     "url": "https://arxiv.org/abs/2401.15077"
+    },
+    {
+     "title": "Learning Harmonized Representations for Speculative Sampling",
+     "url": "https://arxiv.org/abs/2408.15766"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Long-Context Language Models",
+   "date": "2025-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_12_Long_Context.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Lost in the Middle: How Language Models Use Long Contexts",
+     "url": "https://arxiv.org/abs/2307.03172"
+    },
+    {
+     "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+     "url": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+     "title": "LongNet: Scaling Transformers to 1B Tokens",
+     "url": "https://arxiv.org/abs/2307.02486"
+    },
+    {
+     "title": "RULER: What's the Real Context Size of Your Long-Context Language Models?",
+     "url": "https://arxiv.org/abs/2404.06654"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "LLM Hallucination and Solutions",
+   "date": "2025-10-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_13_Hallucination.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "How Language Model Hallucinations Can Snowball",
+     "url": "https://arxiv.org/abs/2305.13534"
+    },
+    {
+     "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+     "url": "https://arxiv.org/abs/2305.14325"
+    },
+    {
+     "title": "Trusting Your Evidence: Hallucinate Less with Context-aware Decoding",
+     "url": "https://arxiv.org/abs/2305.14739"
+    },
+    {
+     "title": "Hallucination Detection for Generative Large Language Models by Bayesian Sequential Estimation",
+     "url": "https://aclanthology.org/2023.emnlp-main.949.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Language Model Calibration",
+   "date": "2025-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_14_Calibration.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Just Ask for Calibration",
+     "url": "https://arxiv.org/abs/2305.14975"
+    },
+    {
+     "title": "Teaching Models to Express Their Uncertainty in Words",
+     "url": "https://arxiv.org/abs/2205.14334"
+    },
+    {
+     "title": "Taming Overconfidence in LLMs: Reward Calibration in RLHF",
+     "url": "https://arxiv.org/abs/2410.09724"
+    },
+    {
+     "title": "Navigating the Grey Area: Expressions of Overconfidence and Uncertainty in Language Models",
+     "url": "https://arxiv.org/abs/2302.13439"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Retrieval-Augmented Generation",
+   "date": "2025-10-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_15_RAG.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+     "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+     "title": "Investigating the Factual Knowledge Boundary of Large Language Models with Retrieval Augmentation",
+     "url": "https://arxiv.org/abs/2307.11019"
+    },
+    {
+     "title": "REPLUG: Retrieval-Augmented Black-Box Language Models",
+     "url": "https://arxiv.org/abs/2301.12652"
+    },
+    {
+     "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+     "url": "https://arxiv.org/abs/2310.11511"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Language Models as Agents",
+   "date": "2025-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_16_Agent.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+     "url": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+     "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+     "url": "https://arxiv.org/abs/2307.16789"
+    },
+    {
+     "title": "ART: Automatic multi-step reasoning and tool-use for large language models",
+     "url": "https://arxiv.org/abs/2303.09014"
+    },
+    {
+     "title": "A-MEM: Agentic Memory for LLM Agents",
+     "url": "https://arxiv.org/abs/2502.12110"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Agentic RAG",
+   "date": "2025-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_17_Agentic_RAG.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+     "url": "https://arxiv.org/abs/2403.14403"
+    },
+    {
+     "title": "Auto-RAG: Autonomous Retrieval-Augmented Generation for Large Language Models",
+     "url": "https://arxiv.org/abs/2411.19443"
+    },
+    {
+     "title": "Search-o1: Agentic Search-Enhanced Large Reasoning Models",
+     "url": "https://arxiv.org/abs/2501.05366"
+    },
+    {
+     "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2503.09516"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Multi-modal LLMs",
+   "date": "2025-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_18_MLLM.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Learning Transferable Visual Models From Natural Language Supervision",
+     "url": "https://arxiv.org/pdf/2103.00020"
+    },
+    {
+     "title": "Visual Instruction Tuning",
+     "url": "https://arxiv.org/abs/2304.08485"
+    },
+    {
+     "title": "NExT-GPT: Any-to-Any Multimodal LLM",
+     "url": "https://arxiv.org/abs/2309.05519"
+    },
+    {
+     "title": "Evaluating Object Hallucination in Large Vision-Language Models",
+     "url": "https://arxiv.org/abs/2305.10355"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Evaluation of Language Models",
+   "date": "2025-11-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_19_Evaluation.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Proving Test Set Contamination in Black Box Language Models",
+     "url": "https://arxiv.org/abs/2310.17623"
+    },
+    {
+     "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+     "url": "https://arxiv.org/abs/2305.01210"
+    },
+    {
+     "title": "Large Language Models are not Fair Evaluators",
+     "url": "https://aclanthology.org/2024.acl-long.511/"
+    },
+    {
+     "title": "Holistic Evaluation of Language Models",
+     "url": "https://arxiv.org/abs/2211.09110"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Detection of LLM Generation",
+   "date": "2025-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_20_Detection.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature",
+     "url": "https://arxiv.org/abs/2301.11305"
+    },
+    {
+     "title": "GPT-who: An Information Density-based Machine-Generated Text Detector",
+     "url": "https://arxiv.org/abs/2310.06202"
+    },
+    {
+     "title": "A Watermark for Large Language Models",
+     "url": "https://arxiv.org/abs/2301.10226"
+    },
+    {
+     "title": "GPT-Sentinel: Distinguishing Human and ChatGPT Generated Content",
+     "url": "https://arxiv.org/abs/2305.07969"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Revisiting Other Language Model Architectures",
+   "date": "2025-11-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_21_Architecture.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Mixtral of Experts",
+     "url": "https://arxiv.org/pdf/2401.04088"
+    },
+    {
+     "title": "Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality",
+     "url": "https://arxiv.org/abs/2405.21060"
+    },
+    {
+     "title": "RWKV: Reinventing RNNs for the Transformer Era",
+     "url": "https://arxiv.org/abs/2305.13048"
+    },
+    {
+     "title": "Hierarchical Reasoning Model",
+     "url": "https://arxiv.org/abs/2506.21734"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Language Model Bias",
+   "date": "2025-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_22_Bias.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Men Also Like Shopping: Reducing Gender Bias Amplification using Corpus-level Constraints",
+     "url": "https://arxiv.org/abs/1707.09457"
+    },
+    {
+     "title": "Whose Opinions Do Language Models Reflect?",
+     "url": "https://arxiv.org/abs/2303.17548"
+    },
+    {
+     "title": "“Kelly is a Warm Person, Joseph is a Role Model”: Gender Biases in LLM-Generated Reference Letters",
+     "url": "https://aclanthology.org/2023.findings-emnlp.243/"
+    },
+    {
+     "title": "Red Teaming Language Models with Language Models",
+     "url": "https://teapot123.github.io/CSE561A_2025fl/https.org/abs/2202.03286"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Guest Lecture by Bowen Jin (University of Illinois at Urbana-Champaign)",
+   "date": "2025-11-20",
+   "lecturer": "Bowen Jin (University of Illinois at Urbana-Champaign)",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Language Model Safety",
+   "date": "2025-11-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://teapot123.github.io/files/CSE_5610_Fall25/Lecture_23_Safety.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Multi-step Jailbreaking Privacy Attacks on ChatGPT",
+     "url": "https://arxiv.org/abs/2304.05197"
+    },
+    {
+     "title": "Jailbreaking Black Box Large Language Models in Twenty Queries",
+     "url": "https://arxiv.org/abs/2310.08419"
+    },
+    {
+     "title": "Quantifying Memorization Across Neural Language Models",
+     "url": "https://arxiv.org/abs/2202.07646"
+    },
+    {
+     "title": "Poisoning Language Models During Instruction Tuning",
+     "url": "https://arxiv.org/abs/2305.00944"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#7D3C98",
+ "stats": {
+  "lectures": 25,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 23,
+  "assignments": 0
+ }
+}

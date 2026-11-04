@@ -1,0 +1,1232 @@
+{
+ "course": "mit-6004",
+ "generated": "2026-11-03",
+ "scanned": 89,
+ "score": 0.881,
+ "grade": "B+",
+ "counts": {
+  "people": 19,
+  "recommend": 16,
+  "mixed": 3,
+  "warn": 0,
+  "strong": 6,
+  "reviews": 30,
+  "mention": 40,
+  "other": 19
+ },
+ "liked": [
+  {
+   "phrase": "build a CPU",
+   "count": 8
+  },
+  {
+   "phrase": "deep fundamentals",
+   "count": 7
+  },
+  {
+   "phrase": "favorite class",
+   "count": 7
+  },
+  {
+   "phrase": "clear intro from ground up",
+   "count": 7
+  },
+  {
+   "phrase": "fun",
+   "count": 3
+  },
+  {
+   "phrase": "good learning path",
+   "count": 2
+  },
+  {
+   "phrase": "lectures online",
+   "count": 2
+  },
+  {
+   "phrase": "great instructors",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "slides useless without lecturer",
+   "count": 1
+  },
+  {
+   "phrase": "prefer nand2tetris",
+   "count": 1
+  },
+  {
+   "phrase": "time-consuming optimization",
+   "count": 1
+  },
+  {
+   "phrase": "labs due at 6am",
+   "count": 1
+  },
+  {
+   "phrase": "no recitation or TA access",
+   "count": 1
+  },
+  {
+   "phrase": "only simulated hardware",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2009": 1,
+  "2010": 1,
+  "2011": 1,
+  "2012": 1,
+  "2014": 3,
+  "2016": 3,
+  "2017": 1,
+  "2018": 4,
+  "2019": 1,
+  "2020": 6,
+  "2021": 3,
+  "2022": 4,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "49330277",
+   "author": "michael-lehn",
+   "date": "2026-08-17",
+   "story": "Ask HN: Where to learn software engineering fundamentals?",
+   "url": "https://news.ycombinator.com/item?id=49330277",
+   "text": "One thing I would add to the excellent suggestions above is that it can be surprisingly useful to go one level below what is usually considered “software engineering fundamentals.”\nI teach mathematics students, and over the years I've become increasingly convinced that understanding some of the machine underneath makes many higher-level concepts much easier to understand later: memory and addresses, a simple CPU, assembly, calling conventions, and eventually how a compiler translates a programming language into something the machine can execute.\nThere is a pedagogical principle I like: don't learn the solution before you know the problem.\nFor example, pointers become much less mysterious once memory and addresses are concrete. Many programming-language features also make more sense once you have encountered the problems they are designed to solve.\nThis is one reason I like the Computation Structures recommendation above.\nI've been experimenting with a similar bottom-up approach in an undergraduate course at Ulm University. We eventually go as far as writing a small compiler, and then rewriting a smaller version of it in its own language so that it becomes self-hosting.\nI've started putting the material in English here:\n\nhttps://github.com/michael-lehn/not-abc",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46801213",
+   "author": "eichin",
+   "date": "2026-01-28",
+   "story": "Show HN: I built a small browser engine from scratch in C++",
+   "url": "https://news.ycombinator.com/item?id=46801213",
+   "text": "To combine with the \"but did he build a cpu\" thread, back-in-the-day the term project for MIT 6.004 was \"build a CPU with TTL\", with a very open-ended \"performance race\" extra credit project at the end.  (At least one of the highest scorers went on build a network performance hardware company and sold it to Broadcom :-)\n\n(If the \"build a CPU\" part doesn't impress, it was common to build an entire compiler toolchain to go with it; also it was long enough ago that a web browser really was a weekend project :-)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44688643",
+   "author": "twoodfin",
+   "date": "2025-07-25",
+   "story": "Why MIT switched from Scheme to Python (2009)",
+   "url": "https://news.ycombinator.com/item?id=44688643",
+   "text": "Wow, no idea highlights existed. Glad you used this opportunity to …uhh… highlight it via this great post.\n\nI was at MIT just before this switch, and treasure having gotten to take these deep dive courses, even if .002 and .003 kicked my ass.\n\n6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum, pre-switch",
+   "quote": "6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev"
+  },
+  {
+   "id": "44687148",
+   "author": "keithwinstein",
+   "date": "2025-07-25",
+   "story": "Why MIT switched from Scheme to Python (2009)",
+   "url": "https://news.ycombinator.com/item?id=44687148",
+   "text": "This story has been reposted many times, and I think GJS's remarks (as recorded by Andy Wingo) are super-interesting as always, but this is really not a great account of \"why MIT switched from Scheme to Python.\"\n\nSource: I worked with GJS (I also know Alexey and have met Andy Wingo), and I took 6.001, my current research still has us referring to SICP on a regular basis, and in 2006 Kaijen Hsiao and I were the TAs for what was basically the first offering of the class that quasi-replaced it (6.01) taught by Leslie Kaelbling, Hal Abelson, and Jacob White.\n\nI would defer to lots of people who know the story better than me, but here's my understanding of the history. When the MIT EECS intro curriculum was redesigned in the 1980s, there was a theory that an EECS education should start with four \"deep dives\" into the four \"languages of engineering.\" There were four 15-unit courses, each about one of these \"languages\":\n\n- 6.001: Structure and Interpretation of Computer Programs (the \"procedural\" language, led by Abelson and Sussman)\n\n- 6.002: Circuits and Electronics (\"structural\" language)\n\n- 6.003: Signals and Systems (\"functional\" language)\n\n- 6.004: Computation Structures (\"architectural\" language)\n\nThese were intellectually deep classes, although there was pain in them, and they weren't universally beloved. 6.001 wasn't really about Scheme; I think a lot of the point of using Scheme (as I understood it) is that the language is so minimalist and so beautiful that even this firs",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37549550",
+   "author": "tzs",
+   "date": "2023-09-17",
+   "story": "Pineapple ONE: open-source 32 bit RISC-V CPU that you can make at home",
+   "url": "https://news.ycombinator.com/item?id=37549550",
+   "text": "A few years ago I considered trying to build a simple 32-bit RISC processor out of 74xx series logic chips. I had just taken parts 1 and 3 of the the MITx MOOC 6.004x, \"Computation Structures\".\n\nPart 1 covered CMOS, combinatorial logic, sequential logic, FSMs and stuff like that, and performance considerations, and culminated with designing a 32-bit ALU, which did add, sub, all 16 logic ops, compares, and shifts (logical or arithmetic) of 0 to 31 bits in either direction.\n\nIn part 2 the students design a 32-bit processor and implement it in the simulator. The design is all at the gate level, except we were given two things as black boxes: (1) a register file of 32 32-bit registers, and (2) a ROM with 64 18-bit words.\n\nPart 3 adds caching and other performance.\n\nHere was the parts list I came up with for my design, not counting whatever it would have to do the 32x32 register file and the 64x18 ROM. In the follows the name of a logic element (NOR, MUX, etc) followed by a number means an element with that number of inputs. E.g, NOR2 is a 2 input NOT gate, and MUX4 is a 4 input multiplexor. DREG is something that can store 1 bit, which would probably be a D flip flop.\n\nThe parts list:\n\n  295 AND2\n    8 AND3\n\n   32 DREG\n\n    3 NOR2\n    4 OR2\n   96 OR3\n   20 OR4\n\n  226 XOR2\n\n    6 NOT\n\n  563 MUX2\n  161 MUX4\n\nThat came out to around 350 chips. My biggest breadboard could hold about 32 chips, so I'd need around 11 or 12 of those, plus whatever more would be needed for the register fi",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35136923",
+   "author": "Symmetry",
+   "date": "2023-03-13",
+   "story": "Trimming spaces from strings faster with SVE on an Amazon Graviton 3 processor",
+   "url": "https://news.ycombinator.com/item?id=35136923",
+   "text": "At MIT, at least, everybody in EECS (all one department) has to take 6.004 where you build a simple computer from the transistors up which at least gives you a framework for thinking about this stuff.  The simple processor doesn't have caches, of course, so that's a big whole in terms of things you have to understand for optimization, but it's the basics at least.\n\nEDIT:  Link to course in OpenCourseware if you want to virtually take it:  https://ocw.mit.edu/courses/6-004-computation-structures-spr...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35011445",
+   "author": "KMag",
+   "date": "2023-03-03",
+   "story": "RVVM – The RISC-V Virtual Machine",
+   "url": "https://news.ycombinator.com/item?id=35011445",
+   "text": "A while back, I read a Sun patent on not implementing some instructions and emulating them in the kernel's illegal operation trap handler.  The whole patent seemed obvious to me, but I'm glad that it was patented and now expired, providing obvious prior art in any attempts to patent it today.\n\nFor MIT's 6.004 \"Beta\" processor loosely based on the DEC Alpha AXP, our test cases ran with a minimal kernel that would trap and emulate multiply, divide, etc. instructions using shifts and adds/subtracts, so we could implement more simple ALUs and still test the full instruction set.\n\nIn any case, particularly in the world of hypervisors, it doesn't seem too hard to deprecate an instruction and stop implementing it in hardware, and push that complexity into firmware.  As long as the CPU covers the Popek and Goldberg virtualization requirements, hypervisors could be nested, and the firmware could implement a lowest level hypervisor that handles unimplemented instructions.\n\nMore generally, I wish ARM64, RISC-V, and other modern ISAs had taken DEC Alpha AXP's idea of restricting all of the privileged instructions to the firmware (PALCode in the Alpha's case) and basically implementing a single-tenant hypervisor in the firmware.  The OS kernel always used an upcall instruction to the hypervisor/firmware to perform privileged operations.  In other words, the OS kernel for Alpha was always paravirtualized.  (UNSW's L4/Alpha microkernel was actually implemented in PALCode, so in that case, t",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34113216",
+   "author": "KMag",
+   "date": "2022-12-24",
+   "story": "RISC-V Pushes into the Mainstream",
+   "url": "https://news.ycombinator.com/item?id=34113216",
+   "text": "MIT 6.004 was one of my favorite classes.  I think you can probably find it on OpenCourseWare.  Over the course of a semester, you work your way up from very basic transistor physics to basic logic gates to a DEC Alpha AXP-inspired CPU (but 32-bit instead of 64-bit, the program counter is one of the numbered registers, and the high bit of the program counter determines if it's in kernel or userspace mode) that you've designed at the logic gate level.  There are test suites that run in a simulator (jsim), where the kernel includes emulation for multiply and divide instructions in the illegal operation trap handler... so as long as you've correctly implemented the most basic instructions, you can run some fairly complicated software in emulation.\n\nIn the class, there were competitions for the highest benchmark scores (in emulation) and highest ratio of benchmark score to gate count (again, in emulation).  The high performance implementations end up having 5 stage pipelines with bypass networks to avoid having to wait for intermediate results to hit the register file.  I remember even having the carry logic in my ALU alternate the sense of the carry at every level up the tree in order to save one gate delay at each level.  My year, I don't think anyone implemented register renaming, but I wouldn't put it past some students.\n\nI would love to see 6.004 switch from Beta to RISC-V and also for the Stanford compilers class to switch from MIPS to RISC-V.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.004 was one of my favorite classes."
+  },
+  {
+   "id": "33793787",
+   "author": "srvmshr",
+   "date": "2022-11-29",
+   "story": "How do transistors work, anyway?",
+   "url": "https://news.ycombinator.com/item?id=33793787",
+   "text": "Since you asked again:\n\n1. https://www.build-electronic-circuits.com/how-transistors-wo...\n\n2. https://www.learnabout-electronics.org/Semiconductors/bjt_03...\n\n> The current suggestions include a full MIT course, a pair of 2 hour long lectures, \"the book from the class we all took in college,\" and the Wikipedia page for transistors,\n\nYou have taken my other set of answer out of context: In case you missed the text, I mentioned first couple of lectures of 6.004 (probably 2nd & 3rd ~40 min even if you listen the whole thing). Carver Mead's long lecture is a deepdive into understanding from physics - completely optional & it is pretty obvious from YT page description. You acknowledged the other one was really short & something you appreciate. Milman & Halkias suggestion was for Chapter 1 (~15 pages) only. The \"grandpa introduction to someone who starts at 0\" seems also been quoted out of context for Wikipedia.\n\nMisquoting someone isn't nice & probably not in good faith. I can't say for everyone, but a sizeable crowd here would consider that wasting other person's time rather than seek answers.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I mentioned first couple of lectures of 6.004"
+  },
+  {
+   "id": "33790789",
+   "author": "srvmshr",
+   "date": "2022-11-29",
+   "story": "How do transistors work, anyway?",
+   "url": "https://news.ycombinator.com/item?id=33790789",
+   "text": "For a very quick reference, if you don't know anything (Edit: A grandpa level introduction)\n\nhttps://www.digikey.com/en/articles/transistor-basics\n\nAnd then,\n\nhttps://youtu.be/qhJaq3kl6Dc\nhttps://youtu.be/AnEVas6cl6Y\n\nSomeone even mentioned Ben Eater's videos on SC & PN Diodes & P-N-P/N-P-N transistors. I liked those too when I was learning. Finally the first 10-15 pages in Chapter 1 of Milman & Halkias (PDFs widely circulating) are such a clear read, if something still doesn't click.\n\nFor the deep dive details I mentioned in parent post, follow 6.004 Computation Structures' first few lectures. Nand2Tetris lectures also cover how circuits are built from these basic units to make functional units of computer (Bonus: they used to have a simulation software with the book which was neat).\n\nThis will build a conceptual model of whats going on in these tiny semiconductor bits - unlike other places which throw in a bunch of facts & expect you to build on top of them",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "follow 6.004 Computation Structures' first few lectures."
+  },
+  {
+   "id": "33787027",
+   "author": "srvmshr",
+   "date": "2022-11-29",
+   "story": "How do transistors work, anyway?",
+   "url": "https://news.ycombinator.com/item?id=33787027",
+   "text": "I was disappointed with the article.\n\nThis doesn't explain anything new beyond a standard textbook. Same stuff - differently regurgitated. (If you want a swing on this topic MIT 6.004/nand2tetris does a better job & even talks about trade-offs such as doping, channel contaminations, propagation delays due to FET designs, which electrical engineers routinely deal with in production. There are few videos by Carver Mead as well who intuitively explains why transistor work the way they do.)\n\nAnd for delving into F/R bias, junction effects, leakage current - there are no illustrations showing polarity or flow of charges. Sorry but this is just another low SNR article for today.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.004/nand2tetris does a better job & even talks about trade-offs such as doping, channel contaminations, propagation delays"
+  },
+  {
+   "id": "32702029",
+   "author": "tzs",
+   "date": "2022-09-03",
+   "story": "Tell HN: The 10-bit timers are about to overflow on September 17th",
+   "url": "https://news.ycombinator.com/item?id=32702029",
+   "text": "It can be quite surprising how what might seem like minor differences to the programmer can require major changes to the hardware.\n\nI saw an MITx class on EdX called \"Computation Structures\" a few years ago and took it for fun. In the second part of that students design at the logic gate level a 32-bit RISC processor, except that we could assume black boxes for the register file and memory.\n\nI considered trying to actually build mine using good old classic 74xx series logic. Mine would have needed 140 quad MUX2 chips, 75 quad AND2 chips, 81 dual MUX4 chips, and 55 quad XOR2 chips, 16 dual D flip flop chips, plus a handful of others.\n\nIt was around 370 chips in total.\n\nMy design included a shift unit that can do left or right shifts, arithmetic or logical, of 1 to 31 bits in 1 clock cycle.\n\nIf I replaced that with a shift unit that could only do 1 bit logical right shift, and changed the instruction set to have a new instruction for that, made the old shift instructions trap, and then emulated them in the trap handler, a whopping 88 of those 140 quad MUX2 chips would no longer be needed.\n\nThat would bring it down to around 280 chips. The fancy shifter was almost a quarter of the parts count!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31127653",
+   "author": "psahgal",
+   "date": "2022-04-22",
+   "story": "Ask HN: Best way to learn about computing history?",
+   "url": "https://news.ycombinator.com/item?id=31127653",
+   "text": "I have a bachelor's in Computer Engineering from University of Illinois at Urbana-Champaign and several of my courses covered how computers work in detail!\n\n- ECE 190 and ECE 290 covered basic programming, logic gates, and the basics of software processor architecture.\n\n- ECE 391 (one of the hardest courses in the school) covered x86 assembly and operating system design. The capstone project for the course was to build a simple OS with terminal input.\n\n- ECE 411 covered processor architecture in detail, and how a modern x86 processor is built.\n\nThere should be courses from other universities that cover the same topics. Here's some similar courses I found on MIT's OpenCourseware platform.\n\n- Computation Structures covers logic gates and other standard electronic constructs. https://ocw.mit.edu/courses/6-004-computation-structures-spr...\n\n- Operating Systems Engineering covers fundamentals of operating system design: https://ocw.mit.edu/courses/6-828-operating-system-engineeri...\n\nBest of luck!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29517012",
+   "author": "sokoloff",
+   "date": "2021-12-11",
+   "story": "An 8-bit minicomputer with a fully custom architecture",
+   "url": "https://news.ycombinator.com/item?id=29517012",
+   "text": "Reminds me of the old MIT 6.004 nerd kits. (Roughly a suitcase-sized briefcase with breadboards and TTL components to build a CPU with.)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28823285",
+   "author": "PennRobotics",
+   "date": "2021-10-11",
+   "story": "MIT 18.404J – Theory of Computation [video]",
+   "url": "https://news.ycombinator.com/item?id=28823285",
+   "text": "There are a few classes that are posted on Youtube or other sites (not via the official OCW channel) by instructors or students, like 6.004 and the Underactuated Robotics course.\n\nI would argue 6.046 doesn't necessarily represent the bleeding edge of algorithms. For the most advanced/modern, there's the graduate-level course, 6.854: https://courses.csail.mit.edu/6.854/21/course_materials.html\n\n(The 2021 videos are on Youtube, unlisted.)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28767579",
+   "author": "908B64B197",
+   "date": "2021-10-06",
+   "story": "[dead]",
+   "url": "https://news.ycombinator.com/item?id=28767579",
+   "text": "Peeking at the course required[0], it's hard to avoid microcontrollers.\n\nFurthermore, 6.004[1] looks like it has to involve C at some point.\n\n[0] http://catalog.mit.edu/degree-charts/computer-science-engine...\n\n[1] http://catalog.mit.edu/search/?P=6.004",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28699214",
+   "author": "Symmetry",
+   "date": "2021-09-29",
+   "story": "RISC-V: The New Architecture on the Block",
+   "url": "https://news.ycombinator.com/item?id=28699214",
+   "text": "Depends on your background I guess?  If you've taken a course like Computation Structures sure!\n\nhttps://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27787946",
+   "author": "PennRobotics",
+   "date": "2021-07-09",
+   "story": "MIT OpenCourseWare",
+   "url": "https://news.ycombinator.com/item?id=27787946",
+   "text": "There is a newer SICP (2004) at https://www.youtube.com/playlist?list=PL7BcsI5ueSNFPCEisbaoQ...\n\nThe architecture course is 6.004, although it is a bit different than Abelson/Sussman. Abelson focuses heavily on software concepts while 6.004 has a strong hardware bent.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26789729",
+   "author": "andi999",
+   "date": "2021-04-13",
+   "story": "Quantum computing’s reproducibility crisis: Majorana fermions",
+   "url": "https://news.ycombinator.com/item?id=26789729",
+   "text": "Na. If one follows the comparison with physics: the subject is about what is taught to undergrads (they do not get taught building particle accelerators) but the essence of physics. So if I use the test what do professors believe is the essence of the field, you get something like: http://catalog.mit.edu/degree-charts/computer-science-engine...\nAnd the computer science part is:\n\nComputation Structures 12\n6.006 Introduction to Algorithms 12\n\n6.009 Fundamentals of Programming 12\n\n6.031 Elements of Software Construction 15\n\n6.033 Computer Systems Engineering (CI-M) 12\n\n6.034 Artificial Intelligence 12\nor 6.036 Introduction to Machine Learning\n\n6.045[J] Computability and Complexity Theory 12\nor 6.046[J] Design and Analysis of Algorithms\n\nI would say all but (maybe) the last two (one) are about computers (maybe the first one in between). I just picked MIT as a random example, just to illustrate my general impression.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26190710",
+   "author": "gumby",
+   "date": "2021-02-19",
+   "story": "Designing a RISC-V CPU, Part 1: Learning hardware design as a software engineer",
+   "url": "https://news.ycombinator.com/item?id=26190710",
+   "text": "> And along those lines, here's hoping that MIT updates their free 6.004 edX course to reflect the in-person class' new RISC-V focus soon.\n\nWhile it hasn't been uploaded into Open Courseware yet you can simply get it directly  from the web site.  Though you \"have to be logged in\", materials can be downloaded without logging in if you use a search engine to find what you're looking for, e.g.  https://6004.mit.edu/web/_static/spring21/resources/fa20/L02... which talks about RISC-V",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26190606",
+   "author": "designlikedigi",
+   "date": "2021-02-19",
+   "story": "Designing a RISC-V CPU, Part 1: Learning hardware design as a software engineer",
+   "url": "https://news.ycombinator.com/item?id=26190606",
+   "text": "Does part 2 exist yet? This is basically an explanation of what FPGAs are and a \"hello world\" nMigen example.\n\nThat said, high-level HDLs like nMigen are very promising for education, and I hope more people take the same first steps as the article's author did. It's a fun field.\n\nAnd along those lines, here's hoping that MIT updates their free 6.004 edX course to reflect the in-person class' new RISC-V focus soon.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26152095",
+   "author": "KMag",
+   "date": "2021-02-16",
+   "story": "The Therac-25 Incident",
+   "url": "https://news.ycombinator.com/item?id=26152095",
+   "text": "I was in Course 2 (Mechanical Engineering), but 6.004 and 6.033 were two of my favorite classes at MIT.  As I remember, we spent 2 lectures covering many mistakes made in the Therac-25.  We also covered the Ariane 5's first launch failure.  We also covered a bunch of systems that made good design trade-offs and discussed their design spaces.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite class",
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Mechanical engineering student",
+   "quote": "6.004 and 6.033 were two of my favorite classes at MIT"
+  },
+  {
+   "id": "25787724",
+   "author": "KMag",
+   "date": "2021-01-15",
+   "story": "Apple M1 Assembly Language Hello World",
+   "url": "https://news.ycombinator.com/item?id=25787724",
+   "text": "The direct uses would be either very specialized portions of the kernel or C/C++ runtime (mutexes, etc.) or performance-critical code, where you'd typically look at C/C++ compiler output, tweak it by hand, and then insert your modifications into the C/C++ code as inline assembly.\n\nThough, a small amount of assembly and a small understanding of processor design and implementation (I highly recommend MIT 6.004) go a long way into having a better mental model of what Java/JavaScript/C/C++ are actually doing under the covers and what's going on.\n\nI was working on a project where I looked at the Philox4x32 random number generator specification and implemented it in Java.  A colleague was trying to speed things up by porting it to C++ and so he just used the liberally licensed reference C++ implementation.  He couldn't figure out why my Java implementation was significantly faster than the C++.  I had a look, at the C++ implementation, and they missed an optimization to save one register in the inner loop.  I didn't disassemble the native binary or have the JVM dissassemble JIT'd code, but I guessed that a register spill (32-bit x86 is pretty register starved) in the inner loop was the problem.  Just by applying my optimization, he got the C++ implementation faster than the Java implementation.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "a small understanding of processor design and implementation (I highly recommend MIT 6.004) go a long way"
+  },
+  {
+   "id": "25787516",
+   "author": "KMag",
+   "date": "2021-01-15",
+   "story": "Apple M1 Assembly Language Hello World",
+   "url": "https://news.ycombinator.com/item?id=25787516",
+   "text": "I'm currently auditing the Stanford compilers course online.  I understand the inertia in introductory courses, and the simplicity of MIPS, but hopefully the course is eventually ported to Aarch64 or RISC-V.  Presumably a spim-like simulator for Aarch64 or RISC-V is the biggest missing component.\n\n6.004 was one of my favorite classes at MIT, and the DEC Alpha AXP was a fine architecture to simplify for the pedagogical Beta architecture.  However, I'm glad to hear they've moved to RISC-V.  I presume they'd been avoiding porting the course to Aarch64 (or a simplified version thereof) due to intellectual property issues.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite class"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "6.004 was one of my favorite classes at MIT"
+  },
+  {
+   "id": "24651701",
+   "author": "imakwana",
+   "date": "2020-10-01",
+   "story": "Ask HN: How to get into the chip industry?",
+   "url": "https://news.ycombinator.com/item?id=24651701",
+   "text": "For learning below courses and books are very helpful:\n\n1) Online courses: Computation Structures: Parts 1, 2 and 3 - all course materials available on EdX MIT as well as MIT OCW\n\n2) Books: a) Computer Systems: A Programmers Perspective and b) Computer Organization: Hardware/Software Interface\n\n3) Practice Verilog HDL programming for small/medium complexity building blocks such as FIFOs, RAMs, bridges, etc using free simulators like Xilinx ISIM. Courses such as Coursera's Hardware Description Languages for FPGA Design are a good starting point. Lookup most starred repos on Github in verilog and systemverilog languages.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good learning path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Online courses: Computation Structures: Parts 1, 2 and 3 - all course materials available on EdX MIT as well as MIT OCW"
+  },
+  {
+   "id": "24378777",
+   "author": "imakwana",
+   "date": "2020-09-04",
+   "story": "Ask HN: What book/s do you recommend for learning computer architecture?",
+   "url": "https://news.ycombinator.com/item?id=24378777",
+   "text": "Highly recommend these references:\n\n1) Computer Organization and Design: The Hardware/Software Interface by David Patterson and John Hennessy\n\n2) Computation Structures course and associated course material from MIT OCW, checkout links [1], [2] and [3]\n\n[1] https://computationstructures.org/\n\n[2] OCW MIT 6.004 : https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[3] EdX MIT 6.004 - 3 part course on computation structures: https://www.edx.org/course/computation-structures-part-1-dig...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good learning path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Highly recommend these references:"
+  },
+  {
+   "id": "22801506",
+   "author": "KMag",
+   "date": "2020-04-07",
+   "story": "Write your own Virtual CPU in C++ (2014)",
+   "url": "https://news.ycombinator.com/item?id=22801506",
+   "text": "Implementing the Beta processor (32-bit RISC processor loosely based on the DEC Alpha) for 6.004 [0] was one of the most fun projects I've done.  We wrote everything at the netlist level (or at least I'm told it's roughly equivalent to SPICE's netlists) rather than VHDL or Verilog, with some simple component libraries (mostly 2-,3-,and 4-input MUXes/DEMUXes) and a register file implementation provided by the instructors.\n\nThese days, I would hope they'd use a simplified ISA based on either RISC-V or something as close to 64-bit ARM as they could legally get away with.\n\n[0] https://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fun",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Implementing the Beta processor (32-bit RISC processor loosely based on the DEC Alpha) for 6.004 [0] was one of the most fun projects I've done."
+  },
+  {
+   "id": "22742146",
+   "author": "geofft",
+   "date": "2020-03-31",
+   "story": "“C is how the computer works” is a dangerous mindset for C programmers",
+   "url": "https://news.ycombinator.com/item?id=22742146",
+   "text": "MIT 6.004 has students construct a minimal CPU (basically a simplified Alpha processor) out of logic gates, precisely to teach them \"how the computer works\".",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22287184",
+   "author": "charlysl",
+   "date": "2020-02-10",
+   "story": "Ask HN: How Sound Is the “Teach Yourself CS” Learning Resource?",
+   "url": "https://news.ycombinator.com/item?id=22287184",
+   "text": "It is a great reference, but, IMHO, there are some alternatives that I prefer:\n\nProgramming: I would instead prefer the combo \"How To Program\", don't be fooled by the name, this course is the business (which will give you a rock solid foundation in systematic program design, TDD, clean coding and recursion, but most importantly, you will understand exactly why you should design your data abstractions first, because they will structure your functions), followed by \"Software Construction in Java\", which will give you a rock solid and principled software engineering foundation (writing industrial strength tests, specs, ADTs, mutability, grammars, concurrency, the works). Both are free in edx (also check out the latter's ocw version, 6.005). As a bonus, check out Daniel Jackson's approach to software design in ocw's 6.005 from 2008, and how he explains three approaches to software design (state machines, functional and relational/OO). The best and most systematic explanation that I know of how to properly use the much maligned Design Patterns, and a very useful in practice design technique called JSP (although the course is in Java, all the design techniques are universal, this JSP stands for \"Jackson Structured Programming\").\n\nComputer Architecture: the MIT combo \"Computation Structures\" (on edx) and \"Computer System Engineering\" (on ocw and youtube) will teach you systems design all the way from atoms to the whole internet. Great instructors.\n\nAlgorithms and Data Structures: ag",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up",
+    "great instructors"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Great instructors."
+  },
+  {
+   "id": "22075475",
+   "author": "yomly",
+   "date": "2020-01-17",
+   "story": "MIT 6.004: Computation Structures",
+   "url": "https://news.ycombinator.com/item?id=22075475",
+   "text": "I'm finding nand2tetris much better for covering what I gather is mostly the same.\n\nThe 6.004 for 09 has more of the physics than nand2tetris but I can live without that",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [
+    "prefer nand2tetris"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I'm finding nand2tetris much better for covering what I gather is mostly the same."
+  },
+  {
+   "id": "22073143",
+   "author": "yomly",
+   "date": "2020-01-17",
+   "story": "MIT 6.004: Computation Structures",
+   "url": "https://news.ycombinator.com/item?id=22073143",
+   "text": "Last time I looked at MIT 6.004 the lecture slides seemed like they were useless without the speaker but there were no videos so I moved on.\n\nLooks like there's been an update since so will take another look...",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "lectures online"
+   ],
+   "caveats": [
+    "slides useless without lecturer"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the lecture slides seemed like they were useless without the speaker but there were no videos so I moved on."
+  },
+  {
+   "id": "20967559",
+   "author": "imakwana",
+   "date": "2019-09-13",
+   "story": "Ask HN: Good MOOC/course on computer software/hardware performance engineering?",
+   "url": "https://news.ycombinator.com/item?id=20967559",
+   "text": "Udacity courses on high performance computing are good MOOCs [1][2]. Also MIT's Computation Structures course [3] covers some quantitative performance modeling.\n\n[1] https://www.udacity.com/course/high-performance-computer-arc...\n\n[2] https://www.udacity.com/course/high-performance-computing--u...\n\n[3] https://computationstructures.org",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20805931",
+   "author": "davidivadavid",
+   "date": "2019-08-27",
+   "story": "Processor Design: An Introduction (1998)",
+   "url": "https://news.ycombinator.com/item?id=20805931",
+   "text": "In a similar vein, recently released on the MIT OpenCourseWare Youtube channel, the material from 6.004, Computation Structures:\n\nhttps://www.youtube.com/playlist?list=PLUl4u3cNGP62WVs95MNq3...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20803699",
+   "author": "gaogao",
+   "date": "2019-08-26",
+   "story": "Ask HN: I am looking for a C and Assembly mentor",
+   "url": "https://news.ycombinator.com/item?id=20803699",
+   "text": "I second the recommendation on hiring a tutor to help you through the first few weeks of either self-guided 6.004 or whatever the Stanford equivalent is.\n\nOther great avenues for getting better at assembly are writing simple compilers and my favorite, playing Zachtronics games, such as TIS-100.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20545832",
+   "author": "tzs",
+   "date": "2019-07-28",
+   "story": "Antikythera Mechanism",
+   "url": "https://news.ycombinator.com/item?id=20545832",
+   "text": "A whole lot of people know how to make a CPU. It's not as hard as you probably think it is. What's hard is making them as complex, fast, and small as we do nowadays. But if you can get by with something not as complex or fast, and that takes up most of your desk, thousands of people know how to do it.\n\nGot 120 hours and want to become one of them? Take these two courses from EdX, which are 60 hours each:\n\n\"Computation Structures - Part 1: Digital Circuits\" [1]\n\n\"Computation Structures 2: Computer Architecture\" [2]\n\nThe first teaches \"[...] digital encoding of information, principles of digital signaling; combinational and sequential logic, implementation in CMOS, useful canonical forms, synthesis; latency, throughput and pipelining\". In the homework and labs you design and implement (in a simulator) a 32-bit ALU.\n\nThe second covers \"[...] instruction set architectures and assembly language, stacks and procedures, 32-bit computer architecture, the memory hierarchy, and caches\". In the homework and labs you design and implement (in a simulator) at the gate level a 32-bit RISC CPU, except for memory. Memory for registers and program is given as a black box--by this point you know enough to design that, but it would just add a lot of components and complexity, and slow down the simulation, and the time spent dealing with it would distract from learning the topic of this part of the course. That would fit better with the first part of the course.\n\nI've taken these, and can say the",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Take these two courses from EdX, which are 60 hours each"
+  },
+  {
+   "id": "19989341",
+   "author": "terlisimo",
+   "date": "2019-05-23",
+   "story": "I don't know how CPUs work so I simulated one in code",
+   "url": "https://news.ycombinator.com/item?id=19989341",
+   "text": "https://github.com/MJoergen/nexys4ddr/tree/master/dyoc 6502 system from scratch in FPGA\n\nhttps://www.youtube.com/playlist?list=PLqAMlAbd8sIuiuk_yJeqC... MIT 6.004 Computation Structures",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18782693",
+   "author": "lihaoyi",
+   "date": "2018-12-29",
+   "story": "Why MIT uses Python instead of Scheme for its undergraduate CS program (2009)",
+   "url": "https://news.ycombinator.com/item?id=18782693",
+   "text": "MIT does have a required course 6.004 that starts you off computing doped semiconducter behavior, building circuits using a simple HDL (JSim when I did it, seems to be something else now). You build combinatorial logic, sequential logic, an ALU, your own CPU implementing a RISC machine code spec, making sure your circuit-simulated CPU can run basic machine code programs, optimizing the machine code programs running on your home-grown CPU.\n\nIn the end you're spending all day/week/month optimizing your CPU by stripping out gates, pipelining, all at a circuit/gate/HDL level, with your final project score computed numerically from how fast your optimized machine code program is running on your optimized home-grown CPU.\n\nProbably one of the best classes I took when I was there. Doesn't really matter whether or not it was the first class or not I don't think.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU"
+   ],
+   "caveats": [
+    "time-consuming optimization"
+   ],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "Probably one of the best classes I took when I was there."
+  },
+  {
+   "id": "18701711",
+   "author": "dbcurtis",
+   "date": "2018-12-17",
+   "story": "MIPS Goes Open Source",
+   "url": "https://news.ycombinator.com/item?id=18701711",
+   "text": "> The RISC-V instruction set family does benefit from the decades of research since MIPS was first created.\n\nAgree.\n\nAlso, RISC-V has a business model built around open source, it isn't a desperation move, which is what the MIPS move smells like.\n\nAlso, RISC-V has mind share right now -- implementing RISC-V variations is now homework sets for MIT 6.004. MIPS is day-old bread.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18037897",
+   "author": "charlysl",
+   "date": "2018-09-21",
+   "story": "How to create an OS from scratch – tutorial",
+   "url": "https://news.ycombinator.com/item?id=18037897",
+   "text": "You are welcome.\n\nPlease note that the MIT 6.828 is really tough but will turn you into a bad-ass C hacker.\n\nIt relies on MIT 6.004 - Computation Structures [1] (has edx mooc [2,3,4]) and MIT 6.033 - Computer Systems Engineering [5] as pre-requisites given that they teach you the fundamentals of computer architecture (digital abstraction, gates, circuits, processors, assembler, memory, cashes, pipelining, virtual memory, interrupts/io, buses, what have you) and system design (basically, managing complexity); they are not programming courses, but I recommend them if you have the time and interest, they are an awesome and principled way of learning the core concepts that you really need to have down before dabbling with OSs.\n\n[1] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[2] https://courses.edx.org/courses/course-v1:MITx+6.004.1x_3+3T...\n\n[3] https://courses.edx.org/courses/course-v1:MITx+6.004.2x+3T20...\n\n[4] https://courses.edx.org/courses/course-v1:MITx+6.004.3x+2T20...\n\n[5] https://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals",
+    "good learning path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are an awesome and principled way of learning the core concepts that you really need to have down before dabbling with OSs"
+  },
+  {
+   "id": "17770877",
+   "author": "Dylan16807",
+   "date": "2018-08-16",
+   "story": "Inside the die of Intel's 8087 coprocessor chip, root of modern floating point",
+   "url": "https://news.ycombinator.com/item?id=17770877",
+   "text": "So that's part two of the 6.004 course.  I'd highly recommend part one also, at least lectures 3 onward.\n\nThe course starts with making analog transistors and tweaking them into handling digital data.  Then making gates and combining them into state machines and ALUs and slowly putting together the pieces of a full CPU.\n\nThe last third is adding caches, pipelining, virtual memory, multiprocessing, etc.  It's useful too.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd highly recommend part one also"
+  },
+  {
+   "id": "17602666",
+   "author": "afarrell",
+   "date": "2018-07-24",
+   "story": "The 'Over-Parenting Crisis' in School and at Home (2015)",
+   "url": "https://news.ycombinator.com/item?id=17602666",
+   "text": "I notice that The things you list are things that can learn online from youtube and video games.\n\n- Geography Now: https://youtu.be/DxxZOsfsIUM\n\n- Crash Course Computer Science: https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6...\n\n- 6.004 EdX: https://www.edx.org/course/computation-structures-part-1-dig...\n\n- Hearts of Iron, Europa Universalis, Sid Meyer’s Pirates, Railroad Tycoon, bunches of kids games teach geography or arithmetic\n\nWhereas there isn’t really a good digital experience you can build to teach brain-management skills... or is there?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16752455",
+   "author": "sizeofchar",
+   "date": "2018-04-04",
+   "story": "Ask HN: What are the best MOOCs you've taken?",
+   "url": "https://news.ycombinator.com/item?id=16752455",
+   "text": "Also did Computation Structures from MITx and I think it was the best of the roughly 20 MOOCs I took. Too bad few people seem to have done it as well.\n\nIn the third part of the course, the content moved to the software connecting to the BETA, the processor we built in earlier parts. The last problem set was to build a very simple OS, in assembly, with interrupts, privileged mode, and running up to 3 concurring processes, all in less than 1000 instructions, macros included.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think it was the best of the roughly 20 MOOCs I took."
+  },
+  {
+   "id": "16750033",
+   "author": "tzs",
+   "date": "2018-04-03",
+   "story": "Ask HN: What are the best MOOCs you've taken?",
+   "url": "https://news.ycombinator.com/item?id=16750033",
+   "text": "• MITx \"Introduction to Solid State Chemistry\" [1]. I've never been good at chemistry, but this course managed to make it clear to me.\n\n• MITx \"Circuits and Electronics\" [2][3][4] (three links because they have split it into three courses since I took it). Most electronics courses have not worked well for me. Some fail by using analogies that don't work for me. The analogies are either to things I don't understand, or to things I understand too well compared to the target audience for the course.\n\nThe latter might seem odd--how can understanding the analogous system too well cause a problem? It's because there usually isn't a perfect match between behavior of the analogous system and electronics. The more you know about the analogous system, the more likely you are to know about those places that don't match. If the author expects the students will not know about those parts, they won't mention the limitations from those parts. So you can end up expecting too much of the analogous system to apply.\n\nOther courses have not worked for me by being too deep and detailed. For instance at one time I knew, from a solid state physics intro I took, how a semiconductor diode worked at a quantum mechanical level. I could do the math...but the course gave me no intuition for actually using the diode in a useful circuit.\n\nThe \"Circuits and Electronics\" course struck for me a perfect balance.\n\n• MITx \"Computation Structures\" [5][6][7]. At the end of this three part course (of which I only t",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16404091",
+   "author": "_chris_",
+   "date": "2018-02-18",
+   "story": "Ariane RISC-V CPU",
+   "url": "https://news.ycombinator.com/item?id=16404091",
+   "text": "I learned from MIT's 6.004. They provide infrastructure for you to build a simple core from gates for a RISC ISA in their own test environment. Their materials should be online (or available via OCW).(E.g., https://www.youtube.com/watch?v=CvfifZsmpQ4).\n\nOnce you understand how to build a core, frankly the more daunting part is how to interface with the core. How do you load a program into its memory? How do you see what it is doing? How do you know if it finished running or if it crashed?\n\nYou may find luck following along with FPGA tutorials (maybe take a look at the Pynq board?) that teach you how to implement a design, put it on the board, and talk to it. Once you understand how to use your FPGA and how to interface with your designs, changing the design to a simple RISC-V core will be more tractable.\n\nYou could try and check out picorv32 or riscv-sodor to see two examples of \"simple\" RISC-V cores that you can build, simulate on your computer, and watch them execute programs you wrote. But man the \"magic\" behind the test harnesses can be super opaque.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14133894",
+   "author": "afarrell",
+   "date": "2017-04-17",
+   "story": "Brains Sweep Themselves Clean of Toxins During Sleep (2013)",
+   "url": "https://news.ycombinator.com/item?id=14133894",
+   "text": "How do you feel, in retrospect, about 6.004? On the one hand, amazing class that takes you through multiple layers of abstraction. On the other hand, why oh why did they set the labs to be due at 6am?\n\n(Of course, you could justly ask why oh why my sophomore-year-self didn't exercise discipline and cut myself off trying to improve my beta.)",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "favorite class"
+   ],
+   "caveats": [
+    "labs due at 6am"
+   ],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "amazing class that takes you through multiple layers of abstraction. On the other hand, why oh why did they set the labs to be due at 6am?"
+  },
+  {
+   "id": "13793246",
+   "author": "rspeer",
+   "date": "2017-03-04",
+   "story": "The Vatican’s Latinist",
+   "url": "https://news.ycombinator.com/item?id=13793246",
+   "text": "Your idea for a foundation of practical computing sounds a lot like MIT's 6.004 Computation Structures [1], which is available on OpenCourseWare and edX.\n\nIn 6.004, you start by learning about the digital abstraction and MOSFETs, then go on to logic gates, flip-flops, pipelining, instruction sets, and halfway through the course you use a circuit simulator to build a RISC processor called the Beta. Then you go on to I/O buses, virtual memory, and interrupts, and at the end of the course you can compile C programs for the Beta.\n\nTo get from having a processor to having a self-contained programming environment, you could work through a variation on jonesforth [2]. (You'd have to port it from i386 to the Beta if you wanted to keep the same architecture.)\n\n[1] https://ocw.mit.edu/courses/electrical-engineering-and-compu...\n\n[2] https://github.com/AlexandreAbreu/jonesforth/blob/master/jon...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13221398",
+   "author": "jecel",
+   "date": "2016-12-20",
+   "story": "32-bit homebrew CPU using 74' series logic",
+   "url": "https://news.ycombinator.com/item?id=13221398",
+   "text": "A group of students did build a TTL version of the Beta processor many years ago. Unfortunately, the web being what it is I can't find stuff about previous years of the 6.004 course so I can't give a proper reference.\n\nAnyway, this project won't be the first 32 bit homebrew TTL processor. But it seems it will be able to claim to be the first still on the web :-(",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13210356",
+   "author": "_chris_",
+   "date": "2016-12-19",
+   "story": "32-bit homebrew CPU using 74' series logic",
+   "url": "https://news.ycombinator.com/item?id=13210356",
+   "text": "In that class students design and implement in logic gate level simulator a 32-bit RISC CPU.\n\n6.004 is a ton of fun. If you want to build something, I recommend a CISC-like multi-cycle design that uses micro-code (or a hardware sequencer) to dramatically reduce the HW costs (pdf warning):\n\nhttp://inst.eecs.berkeley.edu/~cs152/sp13/handouts/microcode...\n\nAnd it could still run a RISC ISA like Beta or RISC-V.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fun",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.004 is a ton of fun."
+  },
+  {
+   "id": "13208861",
+   "author": "tzs",
+   "date": "2016-12-19",
+   "story": "32-bit homebrew CPU using 74' series logic",
+   "url": "https://news.ycombinator.com/item?id=13208861",
+   "text": "I took the MITx MOOC version of MIT's 6.004 (Computation Structures) class. In that class students design and implement in logic gate level simulator a 32-bit RISC CPU.\n\nI was going to try to build it out of 74' series logic as a summer project last summer. Then I did a count of the gates I was using. In the following, a number after a gate type means the number of inputs. My gate count:\n\n  295 AND2\n    8 AND3\n    3 NOR2\n    4 OR2\n   96 OR3\n   20 OR4\n  226 XOR2\n    6 NOT\n  563 MUX2\n  161 MUX4\n   32 D FLIP FLOPS\n\nI'm not including memory for the registers. I would probably not have tried to make that out of 74' series logic.\n\nIn terms of chips, it is something like\n\n  140 4xMUX2\n   75 4xAND2\n   81 2xMUX2\n   55 4xXOR2\n\nplus a few more.\n\nThe project pretty much died at that point.\n\nI could cut a lot of those out by moving some functions from hardware to software. My design includes a shifter than can left or right, logical or arithmetic shift 1 to 32 bits in one cycle. 353 of the MUX2s are involved in that.\n\nI could take that out, add a much simpler unit that can only do logical right shift by 1, add a new shift instruction that uses that simpler shifter, and make the current shift instruction into illegal instructions. They would then trap, and the illegal instruction handler could emulate the missing instructions.\n\nStill too many chips after that, though.\n\nI may still build it someday, but rather than making it out of real chips I'll use it as an excuse to learn about FPGAs.\n\n",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12370654",
+   "author": "tzs",
+   "date": "2016-08-27",
+   "story": "How to Build Your Own Discrete 4-Bit ALU",
+   "url": "https://news.ycombinator.com/item?id=12370654",
+   "text": "For software people who find this interesting and would like a great introduction, consider taking the course \"Computation Structures\" from MITx on EdX.\n\nIt's in three parts. The next run of part I, \"Digital Circuits\", starts September 6th. Here's the link: https://www.edx.org/course/computation-structures-part-1-dig...\n\nPart I cpvers basic logic gates, at both a high level (how you use them) and a lower level (how you build them on a chip), their characteristics (propagation delay, contamination delay, and things like that), combinatorial logic, sequential logic, state machines, pipelining, and probably more that I don't remember. The labs are done via a browser-based simulator, and by the end of the course you will have designed and implemented a 32-bit ALU with add, subtract, logical and arithmetic shifts in both directions by up to 31 bits, all the boolean operators, and the usual comparison operators.\n\nPart II builds on that, taking you through designing and implementing a full 32-bit processor. Caching is discussed in the lectures, but not used in the processor.\n\nPart III (which I did not have time to take), I believe, adds caching and pipelining to the processor, and covers parallel processing and device handling, and also operating system stuff.\n\nFor a while I wanted to actually build the processor from Part II using discrete 7400 series logic, but the chip count came in too high for me. My gate counts were: 295 AND2, 8 AND3, 3 NOR2, r OR2, 96 OR3, 20 OR4, 226 XOR2, 6",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "consider taking the course \"Computation Structures\" from MITx on EdX."
+  },
+  {
+   "id": "11693764",
+   "author": "vishvananda",
+   "date": "2016-05-13",
+   "story": "Here's to the systems programmers – Writing Hello World on a home brew CPU",
+   "url": "https://news.ycombinator.com/item?id=11693764",
+   "text": "I read code a couple of times and did Nand2Tetris. I also found the edX 6.004 mit course[1] to be extremely useful to fill in some of the gaps. I'm waiting for part three to start in a couple of weeks.\n\n[1]: https://www.edx.org/course/computation-structures-part-1-dig...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also found the edX 6.004 mit course[1] to be extremely useful to fill in some of the gaps."
+  },
+  {
+   "id": "9256535",
+   "author": "peter_l_downs",
+   "date": "2015-03-24",
+   "story": "Python to Scheme to Assembly (2014)",
+   "url": "https://news.ycombinator.com/item?id=9256535",
+   "text": "Great article. Fun to read about both Scheme and Assembly at the same time since I'm currently taking class on each (6.004, 6.945 @ MIT). It's great to get theory from both ends of the abstraction spectrum.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8413986",
+   "author": "ernestipark",
+   "date": "2014-10-06",
+   "story": "How does a computer chip work?",
+   "url": "https://news.ycombinator.com/item?id=8413986",
+   "text": "The class 6.004 at MIT basically steps through these abstractions one week/lab at a time. This was my favorite class in school. Each lab is a higher level of abstraction and eventually you've built a basic processor. It gives you a very clear picture of how \"1s and 0s\" can turn out to become what you see on your computer screen.\n\nOCW Link: http://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU",
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "This was my favorite class in school."
+  },
+  {
+   "id": "8407025",
+   "author": "afarrell",
+   "date": "2014-10-03",
+   "story": "How I Rewired My Brain to Become Fluent in Math",
+   "url": "https://news.ycombinator.com/item?id=8407025",
+   "text": "What I do is keep a notepad next to me. When I start something, I first write what my goal is. This guides me as to how deep I am willing to go. If my goal is just to learn things, I start out with a tutorial and write notes about what I don't understand as things that I can follow-up on later.\n\nIt helps that I've spent some time explicitly trying to learn things on multiple levels. If you like doing that, look at MIT's class 6.004 and it will give you a deeper understanding of computer architecture.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "look at MIT's class 6.004 and it will give you a deeper understanding of computer architecture"
+  },
+  {
+   "id": "8009858",
+   "author": "hga",
+   "date": "2014-07-09",
+   "story": "Python is now the most popular introductory language at top U.S. universities",
+   "url": "https://news.ycombinator.com/item?id=8009858",
+   "text": "\"Best practices differ from context to context. MIT switched from Scheme to Python because a large segment of students in 6.001 were not necessarily going into computer science...\"\n\nNope, MIT has an introductory computing course that logically goes before 6.001-4 or the new 6.01-2.  For a long while they didn't have one due to resource constraints, they dropped this service course about the time 6.001-4 was developed, but other departments had their own more domain specific introductory courses (see below for more details).\n\n6.001 was canned and Scheme completely purged from the undergraduate curriculum for political reasons, after the Department, and likely School of Engineering and the Institute itself panicked when the dot.com bust more than halved enrollment, after it had been 40% of the undergraduate class for decades.  Oh, yeah, after the Institute had also blown a quarter billion dollars in a not very functional new building for the EECS research labs.\n\n\"... and were there as because of a common core curriculum.\"\n\nThat ignores that MIT's EECS department has for a very long time insisted that EE majors have serious programming experience, and CS majors the same for hardware.  6.001 programming, 6.002-3 hardware, 6.004 both, all majors had to take all 4.  This was  true but less coherent in the '70s before that common core was developed, and it's still true with 6.01-2 which combine both.  MIT's EECS department started as an EE department, this is not an unusual approach",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7003638",
+   "author": "dobbsbob",
+   "date": "2014-01-03",
+   "story": "Ask HN: Getting a CS \"degree\" via MIT OpenCourseWare?",
+   "url": "https://news.ycombinator.com/item?id=7003638",
+   "text": "They are excellent courses if your primary interest is elec engineering. 6.004 is prob the best course I took, all the lectures are online and course material from 2012. Of course you are missing recitation for many courses and TA access though. The assignments for 6.857 and lecture notes are really good for self learning too. As for a job you would have to prove your skills with a portfolio which is a repository of code you've done and develop for some open source project you are interested in. You might find job offers come to you by being helpful on their dev mailing list and somebody notices.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "lectures online"
+   ],
+   "caveats": [
+    "no recitation or TA access"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "6.004 is prob the best course I took, all the lectures are online and course material from 2012."
+  },
+  {
+   "id": "6449027",
+   "author": "wqfeng",
+   "date": "2013-09-26",
+   "story": "EdX will offer a sequence of courses in Computer Science",
+   "url": "https://news.ycombinator.com/item?id=6449027",
+   "text": "Does anyone know the series on CS? Does the CS student in MIT also learn this series? Are there some MIT students on HN to talk about the courses?\n\n     6X.1 Introduction to Computer Science and Programming in Python | Fall 2013\n    6X.2 Introduction to Computational Thinking and Data Science | Spring 2014\n    6X.3 Software Construction in Java 1 | Fall 2014\n    6X.4 Software Construction in Java 2 | Spring 2015\n    6X.5 Computation Structures: Digital Circuits | Fall 2014\n    6X.6 Computation Structures: Programmable Architectures | Spring 2015\n    6X.7 Computation Structures: Computer Systems Organization | Fall 2015",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6345473",
+   "author": "rkabir",
+   "date": "2013-09-07",
+   "story": "Ask HN: How to best acquire theoretical computer science knowledge?",
+   "url": "https://news.ycombinator.com/item?id=6345473",
+   "text": "SICP: http://mitpress.mit.edu/sicp/\n\n6.004: http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\n6.042: http://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\nCLRS: http://mitpress.mit.edu/books/introduction-algorithms",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6265508",
+   "author": "tytso",
+   "date": "2013-08-23",
+   "story": "Linux may have been causing USB disconnects",
+   "url": "https://news.ycombinator.com/item?id=6265508",
+   "text": "It's 6.004, and it looks like they are still teaching it, which I was pleased to discover.   Students are no longer asked to carry around the suitcase-sized breadboard \"nerd kit\" and they aren't using 74XX TTL chips any more.  Now it's all done using simulators.\n\nThe name of the course is \"Computation Structures\", or, as MIT students would know it (since nearly everything at MIT is numbered, including buildings and departments), 6.004:\n\nhttp://6004.mit.edu/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5891408",
+   "author": "pjv",
+   "date": "2013-06-17",
+   "story": "Building a Modern Computer from First Principles",
+   "url": "https://news.ycombinator.com/item?id=5891408",
+   "text": "MIT offers a similar undergraduate class called 6.004 which most undergraduates take. The course materials are available on OCW:\n\nhttp://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3748280",
+   "author": "carb",
+   "date": "2012-03-24",
+   "story": "Free MIT Online Class teaches CS fundamentals using Python",
+   "url": "https://news.ycombinator.com/item?id=3748280",
+   "text": "I haven't taken the class, but have helped many friends through the course if they needed it.\n\nThe class is more of an introduction to programming using Python than a class about learning Python the language. They learned some things like sorting, searching, testing, basic hash tables, etc. However, the primary reasons the course exists are to see let students explore Computer Science or because their major requires that they take either 6.00 (This course) or 1.00 (Same type of course, but in Java.)\n\nIf you want to learn Python and you're an experienced programmer, this class will take you maybe a night or two to breeze through. I would recommend taking other courses on OCW instead though with a more specific focus. If you want basic-intermediate algorithms, take 6.006. If you want low-level, 6.004 is a great introduction. (If you want advanced algorithms, buy CLRS and take 6.046).\n\ntl;dr: 6.00 is more for people that have never programmed anything before, not to learn Python.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you want low-level, 6.004 is a great introduction."
+  },
+  {
+   "id": "3177963",
+   "author": "tagx",
+   "date": "2011-10-31",
+   "story": "The Book That Every Programmer Should Read",
+   "url": "https://news.ycombinator.com/item?id=3177963",
+   "text": "Code seems to cover similar material to MIT's 6.004: http://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2668505",
+   "author": "losvedir",
+   "date": "2011-06-18",
+   "story": "High school grad builds 8-bit computer from scratch",
+   "url": "https://news.ycombinator.com/item?id=2668505",
+   "text": "Do you mean 6.004[1]? I took that a few years ago and we virtually \"built\" a computer from scratch - laying down the wires with a hardware description language, writing a simple OS, etc. Unfortunately, it was all inside a simulator, so connecting the wires wasn't as tangible and satisfying as I would have liked. In the class, we heard that in the past students actually worked with physical components. Was still really fun and rewarding, though.\n\n[1] http://6004.csail.mit.edu/",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "fun",
+    "build a CPU"
+   ],
+   "caveats": [
+    "only simulated hardware"
+   ],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "Unfortunately, it was all inside a simulator, so connecting the wires wasn't as tangible and satisfying as I would have liked."
+  },
+  {
+   "id": "2644354",
+   "author": "ernestipark",
+   "date": "2011-06-11",
+   "story": "Show HN: My summer project - simulated CPU built from NAND gates",
+   "url": "https://news.ycombinator.com/item?id=2644354",
+   "text": "Awesome! The intro computer architecture class at MIT (6.004) actually does this same thing over the course of the term. (http://6004.csail.mit.edu/). Of course it's not just NANDs, but the basic idea is working from the FET level in the first lab, then building up abstractions each subsequent lab until a Beta processor is built by the 6th. You might find some of the resources on that website helpful. Everything is built using a program one of the professors built where you define lists of components and subcircuits. Good luck!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2588304",
+   "author": "_pius",
+   "date": "2011-05-26",
+   "story": "Unified Engineering I, II, III, & IV (MIT OpenCourseWare)",
+   "url": "https://news.ycombinator.com/item?id=2588304",
+   "text": "In other words, full time job type time consumption (from one of your probably four or five classes) doesn't qualify for call-by-name status. Yowza.\n\nGreat post, though I wonder if the call-by-name phenomenon is more about notoriety than actual difficulty. For instance, the only other call-by-name class I can think of is \"Orgo\" (5.12, Organic Chemistry), which people thought was hard but not comparable to Unified, Junior Lab, or ICE.\n\nThere's also the secondary tier of fame, classes whose numbers you can say to nearly anyone without mentioning the course. Notable examples include:\n\n* The \"Double-oh's\" (6.001, 6.002, 6.003, and 6.004, the four intro Course 6 classes plus 2.007, the Course 2 intro to Design and Manufacturing)\n\n* 170 (6.170 - Software Engineering Lab)\n\n* 100B (18.100B - Analysis, the \"more demanding\" version \"for students with more mathematical maturity\")",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1853271",
+   "author": "hga",
+   "date": "2010-10-31",
+   "story": "What are the best programming books around?",
+   "url": "https://news.ycombinator.com/item?id=1853271",
+   "text": "For low level software architecture, at the level of the firmware that drives processors (plus the electronics that are below that), as NonEUCitizen recommended MIT's 6.004 is a good bet (http://ocw.mit.edu/courses/electrical-engineering-and-comput...).\n\nFor the medium level, assembly language and on up a fair bit (at least to C), CMU's got what looks like a great course and book: http://www.cs.cmu.edu/~213/  There's enough meat on the web page for the course that it should give you an idea if you want to get the book.\n\nFor the higher levels, in addition to the MIT Computer System Engineering courses mentioned by Mithrandir (http://news.ycombinator.com/item?id=1850311), especially 6.033, check out this classic from the '70s: Lions' Commentary on UNIX 6th Edition, with Source Code (http://en.wikipedia.org/wiki/Lions%27_Commentary_on_UNIX_6th...).\n\nMe and a lot of other people learned the basics from it, and while it's certainly dated, it has the advantage of being lucid and complete while not being too big or overwhelming, and of course nowadays if you want to go so far as running a Version 6 UNIX there are PDP-11 simulators that you can use for the purpose.  I.e. it's a good foundation, like SICP is for languages and TAOCP is for algorithms (although there are less detailed and difficult books to get you started on algorithms that you might want to try first).\n\nGood luck and enjoy!",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT's 6.004 is a good bet"
+  },
+  {
+   "id": "1392467",
+   "author": "hga",
+   "date": "2010-05-31",
+   "story": "Go To University, Not For CS",
+   "url": "https://news.ycombinator.com/item?id=1392467",
+   "text": "Agreed with the first point, 6.01 and 6.02 are as you point out a lot more than that.\n\nIt sounds like from what you're saying that the software component of them are as Sussman has commented, mostly \"exercises in 'pasting libraries together'\" with little deeper understanding of what's going on.  And if you don't take 6.004 (\"Computation Structures\", from CMOS circuits to designing your own RISC processor)---it's not required for everyone anymore, right?---then one might graduate with an EECS degree without ever gaining that deep understanding of what's going on that starts with 6.001.\n\nThe real shame, or at least what I've guessed, is that when you take the new 6.005 which is supposed to teach most of the rest of what 6.001 taught which isn't covered in 6.01/2, you'll be doing it in Java, a language which for this purpose isn't even wrong.\n\nI'd be very interested in your comments on 6.005.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1321157",
+   "author": "Symmetry",
+   "date": "2010-05-05",
+   "story": "Wooden Half Adder",
+   "url": "https://news.ycombinator.com/item?id=1321157",
+   "text": "You should be able to find the MIT opencourseware lectures for 6.004 (the introductory computer course) online somewhere.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1273986",
+   "author": "hga",
+   "date": "2010-04-17",
+   "story": "Ask HN:  What is the advantage of a formal CS degree for an entrepreneur?",
+   "url": "https://news.ycombinator.com/item?id=1273986",
+   "text": "A good CS degree will force you to do some things \"for your own good\" that will be valuable later.  Working on the problems with others makes a difference, especially since you'll generally be working with others in real life projects.  Just totally immersing yourself in the subject for a solid 3 years is significant, as is being around people who are doing serious research in the field (and ideally joining in).  Having someone with a clue on tap to help you through difficult stuff makes a big difference.  You need people to tell you what you don't even realize you're not getting.\n\nOn the other hand, the CS degrees at many, probably most schools aren't worth much.  E.g. look at Joel S.'s essay on Javaschools, he makes the point that if you aren't taught both pointers and recursion you're wasting your time.  But of course you have to learn a lot more.\n\nTo address the one school I'm familiar with:\n\nMIT's old (and much better, in my personal opinion) curriculum is all on line at OpenCourseWare.  At the very least you should do 6.001/SICP and then go from there (and you should do as much of the book as you can, the single semester course can't cover it all, especially after they had to add trendy OO to it).  UCB is still teaching SICP and as I recall the lectures by Brian Harvey are on-line (and up to date, unlike the ones by Ableson and Sussman (for a class at HP), although learning 6.001 from Sussman is ... very good).\n\nOn the other hand, MIT teaches CS combined with EE; if you",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602730",
+   "author": "silentOpen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=602730",
+   "text": "6.003 (Signals and Systems) and 6.004 (\"Computation Structures\" -- transistors to microprocessors) were great classes. I don't know what they've done to them since I took them. 6.033 (Systems Engineering) and 6.046 (Intro to Algorithms) were also great classes. 6.046 has become 6.006 and 6.046' now. I've heard mediocre things about 6.006.\n\n6.945 (Large-scale Symbolic Systems) is an excellent class. Afaik, it's still taught in Scheme by Sussman.\n\nAll these classes cover quite a bit of material in not-very-much time. They don't get bogged down by whatever language they use (if any) and they straightforwardly teach fundamental concepts in some depth. They have high throughput.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite class",
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "6.003 (Signals and Systems) and 6.004 (\"Computation Structures\" -- transistors to microprocessors) were great classes."
+  }
+ ]
+}

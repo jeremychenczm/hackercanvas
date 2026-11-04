@@ -1,0 +1,945 @@
+{
+ "id": "princeton-cos126",
+ "code": "COS 126",
+ "name": "Computer Science: An Interdisciplinary Approach",
+ "school": "Princeton University",
+ "schoolShort": "Princeton",
+ "topic": "Intro CS",
+ "term": "Fall 2026",
+ "termStart": "2026-09-02",
+ "firstOffered": "1995",
+ "firstOfferedYear": 1995,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Adam Finkelstein",
+  "Maryam Hedayati"
+ ],
+ "language": "Java",
+ "prerequisites": "None",
+ "formerly": null,
+ "officialUrl": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/",
+ "sourceUrl": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/schedule",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An introduction to programming and computer science for all majors: Java basics, functions and recursion, data types and objects, algorithms and data structures, theory of computing, and a first look at machine learning. It then moves down to computer architecture with the TOY machine and digital circuits.",
+ "hnAliases": [
+  "COS 126",
+  "COS126",
+  "introcs",
+  "Princeton COS 126",
+  "Sedgewick Wayne"
+ ],
+ "hnMatch": "\\bcos ?126\\b|introcs",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos found; older offerings are behind Princeton login."
+ },
+ "modules": [
+  {
+   "title": "Week 0 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 1 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Hello",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/hello/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Conditionals and Loops",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/loops/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Arrays and IO",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/arrays/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Functions",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/functions/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Recursive Graphics",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/recursion/"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm exam"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: OOP",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/oop/"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Guitar Hero",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/guitar/"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Chat126",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/chat126/"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Image Classifier",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/classifier/"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment: Hamming",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/hamming/"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 14",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Project: Atomic",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/project/"
+    },
+    {
+     "type": "event",
+     "title": "Final exam"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction to COS 126",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/00IntroCOS126.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Hello, World",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/11HelloWorld.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 1.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Hello World",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p00-hello-world/p00-hello-world.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Data Types",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/12DataTypes.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 1.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Data Types",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p01-data-types/p01-data-types.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Conditionals",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/13Conditionals.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 1.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Conditionals",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p02-conditionals/p02-conditionals.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Loops",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/13Loops.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 1.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Loops",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p03-loops/p03-loops.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Arrays",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/14Arrays.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 1.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Shuffle",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/14DemoShuffle",
+     "kind": "demo"
+    },
+    {
+     "title": "Precept: Arrays",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p04-arrays/p04-arrays.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Input and Output",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/15InputOutput.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 1.5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Input and Output",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p05-io/p05-io.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Functions",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/21Functions.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 2.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Function Call",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/21DemoFunctionCall",
+     "kind": "demo"
+    },
+    {
+     "title": "Precept: Functions",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p06-functions/p06-functions.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Libraries and Clients",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/22Libraries.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 2.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Libraries and Clients",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p07-libraries/p07-libraries.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Recursion",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/23Recursion.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 2.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Factorial",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/23DemoFactorial",
+     "kind": "demo"
+    },
+    {
+     "title": "Precept: Recursion",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p08-recursion/p08-recursion.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Performance",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/41Performance.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 4.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Performance",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p09-performance/p09-performance.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Using Data Types",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/31UsingDataTypes.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 3.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Using Data Types",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p12-using-data-types/p12-using-data-types.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Creating Data Types",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/32CreatingDataTypes.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 3.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Creating Data Types",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p13-creating-data-types/p13-creating-data-types.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Designing Data Types",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/33DesigningDataTypes.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 3.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Designing Data Types",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p14-designing-data-types/p14-designing-data-types.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Algorithms",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/42Algorithms.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 4.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Binary Search",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/42DemoBinarySearch",
+     "kind": "demo"
+    },
+    {
+     "title": "Demo: Insertion Sort",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/42DemoInsertionSort",
+     "kind": "demo"
+    },
+    {
+     "title": "Demo: Mergesort",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/42DemoMerge",
+     "kind": "demo"
+    },
+    {
+     "title": "Precept: Algorithms",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p15-algorithms/p15-algorithms.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Data Structures",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/43DataStructures.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 4.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Dijkstra Two Stack",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/43DemoDijkstraTwoStack",
+     "kind": "demo"
+    },
+    {
+     "title": "Precept: Data Structures",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p16-data-structures/p16-data-structures.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Theory of Computing",
+   "date": "2026-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/50TheoryOfComputing.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 5.3-5.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Theory of Computing",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p17-theory/p17-theory.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Intro to Machine Learning",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/IntroML.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Reading: Machine Learning Paradigms",
+     "url": "https://www.wolfram.com/language/introduction-machine-learning/machine-learning-paradigms"
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Intro to Machine Learning",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p18-aiml/p18-aiml.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Intro to Deep Learning",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/IntroDL.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Precept: ML-2",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/ML-2/ML-2.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Intro to Networks",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/Networks.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Precept: Computer Networks",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p20-net/p20-net.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Toy I",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/60ToyI.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 6.1-6.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: TOY Machine",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/demos/60DemoToyMachine",
+     "kind": "demo"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Toy II",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/60ToyII.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 6.3-6.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Precept: Toy II",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/precepts/p21-toy2/p21-toy2.zip",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Circuits",
+   "date": "2026-12-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/static/lectures/70Circuits.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Textbook: 7.1, 7.3",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Hello",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/hello/",
+   "assigned": null,
+   "due": "2026-09-13"
+  },
+  {
+   "title": "Conditionals and Loops",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/loops/",
+   "assigned": null,
+   "due": "2026-09-20"
+  },
+  {
+   "title": "Arrays and IO",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/arrays/",
+   "assigned": null,
+   "due": "2026-09-27"
+  },
+  {
+   "title": "Functions",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/functions/",
+   "assigned": null,
+   "due": "2026-10-04"
+  },
+  {
+   "title": "Recursive Graphics",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/recursion/",
+   "assigned": null,
+   "due": "2026-10-11"
+  },
+  {
+   "title": "OOP",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/oop/",
+   "assigned": null,
+   "due": "2026-11-01"
+  },
+  {
+   "title": "Guitar Hero",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/guitar/",
+   "assigned": null,
+   "due": "2026-11-08"
+  },
+  {
+   "title": "Chat126",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/chat126/",
+   "assigned": null,
+   "due": "2026-11-15"
+  },
+  {
+   "title": "Image Classifier",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/classifier/",
+   "assigned": null,
+   "due": "2026-11-22"
+  },
+  {
+   "title": "Hamming",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/assignments/hamming/",
+   "assigned": null,
+   "due": "2026-12-06"
+  },
+  {
+   "title": "Project: Atomic",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/project/",
+   "assigned": null,
+   "due": "2026-12-15"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 23,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 23,
+  "assignments": 11
+ }
+}

@@ -1,0 +1,1153 @@
+{
+ "id": "berkeley-cs189",
+ "code": "CS 189/289A",
+ "name": "Introduction to Machine Learning",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "Machine Learning",
+ "term": "Fall 2026",
+ "termStart": "2026-08-27",
+ "firstOffered": "Spring 2002",
+ "firstOfferedYear": 2002,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Narges Norouzi",
+  "Joseph Gonzalez"
+ ],
+ "language": "Python",
+ "prerequisites": "MATH 53, MATH 54, COMPSCI 70",
+ "formerly": null,
+ "officialUrl": "https://eecs189.org/fa26/",
+ "sourceUrl": "https://eecs189.org/fa26/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces the theory, algorithms and applications of machine learning, from nearest neighbors, clustering and linear and logistic regression to neural networks, transformers and large language models. The course also covers reinforcement learning and diffusion models. Students implement algorithms in Python through written and coding homeworks, with a graduate project for CS 289A.",
+ "hnAliases": [
+  "CS189",
+  "CS 189",
+  "Berkeley CS189",
+  "CS289A",
+  "EECS 189"
+ ],
+ "hnMatch": "\\b(e?cs|eecs) ?(189|289a)\\b",
+ "video": {
+  "status": "older",
+  "term": "Spring 2026",
+  "playlist": null,
+  "note": "Fall 2026 lecture recordings are behind a login (Askademia); public YouTube videos are from Spring 2026."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "Homework 1 released, due Sep 25"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Labor Day - Holiday"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Homework 2 released, due Oct 09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Homework 3 released, due Oct 30"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "Midterm Review"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm (5:00–6:30 PM)"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Homework 4 released, due Nov 20"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Veterans Day - Holiday"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Homework 5 released, due Dec 11"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving - Holiday"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Review"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final (11:30 AM - 2:30 PM, cumulative)"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2026",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    },
+    {
+     "type": "lecture",
+     "id": "r10"
+    },
+    {
+     "type": "lecture",
+     "id": "r11"
+    },
+    {
+     "type": "lecture",
+     "id": "r12"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction + ML Problem Framing",
+   "date": "2026-08-27",
+   "lecturer": "Narges Norouzi and Joseph E. Gonzalez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1qcVT4YM-Vyq2rXXIaIzEnaAwvByT29Q2/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 1 (Section 1.1) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec01/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "KNN, ML Vocabulary, and K-Means",
+   "date": "2026-09-01",
+   "lecturer": "Narges Norouzi",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1wiTpGAOOVAl8g7Z0MJRxj0_PLqda8_y5/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 1 of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    },
+    {
+     "title": "Chapter 15, Section 15.1 (K-means Clustering) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec02/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Dimensionality Reduction",
+   "date": "2026-09-03",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/101K2DNkm9-EfgEB_y_lYN4ilIhof6Qoa/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 16.1, Appendix (A.1, A.3, A.4, C) (Chapter 16 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec03/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Probability and Density Estimation",
+   "date": "2026-09-08",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1CS3tDF0fD-6IfD18IafKfNYzpvV4jZaI/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 2.1, 2.2, 2.3 (Chapter 2 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec04/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Density Estimation and GMM",
+   "date": "2026-09-10",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "JzlMrqaa_-A",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/16e9wq1bEHbj0XuBmsbcF1UE4dYxFHTSq/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 2.[1-2], 2.3.[1-3] (Chapter 2 PDF, Web Reader); Chapter 3.1, 3.2.1 (Chapter 3 PDF, Web Reader); Chapter 15.1, 15.2 (Chapter 15 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec05/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Linear Regression",
+   "date": "2026-09-15",
+   "lecturer": "Narges Norouzi",
+   "youtube": "202aSB1p8do",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1eZp-lazLHzc28ihHhPMezkiY5KvfPDoP/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 1.2 (Chapter 1 PDF, Web Reader); Chapter 4.1.4-4.1.6 (Chapter 4 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec06/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Bias-Variance Trade-off + Regularization",
+   "date": "2026-09-17",
+   "lecturer": "Narges Norouzi",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1aLVbhl1-4Ek5DHrFLo3bBvYrxpmxnf2Y/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 4.1 - 4.3 (Chapter 4 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec07/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Logistic Regression (1)",
+   "date": "2026-09-22",
+   "lecturer": "Narges Norouzi",
+   "youtube": "xBCpwQt8A5w",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1dLdkHaxWSMIbgGYS_4H84kBwan2fzZzC/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 4.3 (Chapter 4 PDF, Web Reader); Chapter 5.1, 5.2 (through 5.2.5), 5.4 (through 5.4.4) (Chapter 5 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec08/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Logistic Regression (2)",
+   "date": "2026-09-24",
+   "lecturer": "Narges Norouzi",
+   "youtube": "ArSadC8hY-Q",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1I3eH41EVydRLv14Z-5BctIXk-pdhoh6g/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 5, Sections 5.1.2, 5.1.3, and 5.2 (Chapter 5 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec09/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Gradient Descent (1)",
+   "date": "2026-09-29",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "6zV_GGgUa0Y",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/176AKhcp5ZsiFQQFoSQR1lZXSsuCfIfLp/view?usp=share_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 7 (Chapter 7 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec10/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Gradient Descent (2)",
+   "date": "2026-10-01",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "1EAoNdjsOZw",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1KfD1yt6Y-2cSwI-_BOXIOArrvPM7NVqg/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 7 (Chapter 7 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec11/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Neural Networks (1): Non-linearity, Architecture, Activation Functions, Output Layers, and Loss",
+   "date": "2026-10-06",
+   "lecturer": "Narges Norouzi",
+   "youtube": "bMJ9igfvn1M",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/182G74p5qtqh3sr__Gx2xf9seAt0n9Pe4/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 6, Sections 6.1, 6.2.1–6.2.3, 6.3.1, and 6.4 (Chapter 6 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec12/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Neural Networks (2): Backpropagation",
+   "date": "2026-10-08",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "XlaV_z2knjA",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1Vt2D7iHkYHI4Ss4678eXUCgsYK1wKloO/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 8 (Chapter 8 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec13/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Neural Networks (3): PyTorch, Initialization, and Normalization",
+   "date": "2026-10-13",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1vkD2L8Ew8P5cHxLDOIT8gY3Qo79PLBH0/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 6, Section 6.2.4 (Chapter 6 PDF, Web Reader) and Chapter 7, Sections 7.2.5 and 7.4 (Chapter 7 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec14/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Neural Networks (4): Normalization and Regularization",
+   "date": "2026-10-15",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/17OmygPzTkwdhg5VZuuFtFO9RZLiZy60y/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 7, Section 7.4 (Chapter 7 PDF, Web Reader) and Chapter 9 (Chapter 9 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec15/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Neural Networks (5) + Architectures: CNN",
+   "date": "2026-10-22",
+   "lecturer": "Narges Norouzi",
+   "youtube": "4LrCyN7URuY",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/11y66V-TZVC7l_TN5XnDYkoRI-si5l2ZH/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 10 (Chapter 10 PDF) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec16/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Transformers",
+   "date": "2026-10-27",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "mqaFEvi5rWE",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1ZvuWmeMOK2Vo-g5lOKYlhKJaNllvq2Z_/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 12 (Chapter 12 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec17/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Transformers and LLMs",
+   "date": "2026-10-29",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "syp1pSf_DYY",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/1-onvLzOjyLAmKCFGxssiUUrJC9z09ZJT/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 12 (Chapter 12 PDF, Web Reader) of Deep Learning Foundations and Concepts",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec18/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Pre-Training and Post-Training",
+   "date": "2026-11-03",
+   "lecturer": "Joseph E. Gonzalez",
+   "youtube": "m13yELgj02c",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://drive.google.com/file/d/18iSfVXduir7U-Bndyd2XkKHxzXL-zkfX/view?usp=drive_link",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Chapter 12 (Chapter 12 PDF, Web Reader) of Deep Learning Foundations and Concepts: Sections 12.3.1, 12.3.3, and 12.3.5",
+     "url": "https://www.bishopbook.com"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec19/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "LLM",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec20/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Attention Methods",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec21/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "MDP, RL",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec22/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "RL",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec23/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Guest Lecture: TBD",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec24/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Post-training: Fine-tuning, LoRA, PEFT, and Distillation",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec25/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Diffusion",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec26/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Closing",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://eecs189.org/fa26/lecture/lec27/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Machine Learning Mechanics - Terminology and Techniques",
+   "date": null,
+   "lecturer": null,
+   "youtube": "oVo_RajZ3aE",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Clustering, Probability Review",
+   "date": null,
+   "lecturer": null,
+   "youtube": "STdR9OyulZE",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Intro to Maximum Likelihood Estimation, Multivariate Gaussians, Mixture of Gaussians",
+   "date": null,
+   "lecturer": null,
+   "youtube": "kU7a1K3PX10",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Mixture of Gaussians & Linear Regression",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0YLmbbERr0g",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Linear Regression & Regularization",
+   "date": null,
+   "lecturer": null,
+   "youtube": "lrU8Vn0G44w",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Finish Linear Regression & Regularization",
+   "date": null,
+   "lecturer": null,
+   "youtube": "SlkUTrXY60E",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r07": {
+   "num": 7,
+   "title": "Classification",
+   "date": null,
+   "lecturer": null,
+   "youtube": "oid6SvXy8Kw",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r08": {
+   "num": 8,
+   "title": "MLE, MAP and Bias-Variance Trade-off",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Z1KuNG9HyiQ",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r09": {
+   "num": 9,
+   "title": "Neural Networks, Backpropagation (ctnd.) & Convolutional Neural Networks",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-4PpBUsB_S4",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r10": {
+   "num": 10,
+   "title": "Self-Supervised Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "iGcer6b6mp8",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r11": {
+   "num": 11,
+   "title": "AI for Protein Engineering",
+   "date": null,
+   "lecturer": null,
+   "youtube": "V-SJk4AJ-xc",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r12": {
+   "num": 12,
+   "title": "LLMs, Agents, Environments",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yRgSQCXr8M0",
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 39,
+  "videos": 24,
+  "olderVideos": 24,
+  "slides": 19,
+  "assignments": 0
+ }
+}

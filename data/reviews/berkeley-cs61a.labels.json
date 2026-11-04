@@ -1,0 +1,2361 @@
+{
+ "course": "berkeley-cs61a",
+ "labels": [
+  {
+   "id": "50278162",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "Python replaced Scheme"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the normal CS61A curriculum was based on scheme, but instead we had a guest lecturer from Google who did it on Python"
+  },
+  {
+   "id": "50270991",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "caring instructors",
+    "great lectures and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It was very fun and rewarding; the course notes and assignments were great."
+  },
+  {
+   "id": "50233856",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48393310",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48393242",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48396860",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48393737",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "47051626",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "also true of Scheme based 6.001 and CS61A and HtDP"
+  },
+  {
+   "id": "47042340",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "caring instructors"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You could tell he really cared about his students and loved teaching computer science"
+  },
+  {
+   "id": "46583959",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45719284",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you need to really nail DS/ Algorithms do the courses from Berkley"
+  },
+  {
+   "id": "44687743",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "Scheme rarely used later"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "my complaint about Scheme in 61a was that after the class, the department never used it again"
+  },
+  {
+   "id": "42165248",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Same book, same level of mind=blown"
+  },
+  {
+   "id": "42159874",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "former TA, now quant developer",
+   "quote": "I still think it's the basis of me as a developer."
+  },
+  {
+   "id": "41627143",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Scheme interpreter project",
+    "good projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "was a great small project to show case recursion, trees"
+  },
+  {
+   "id": "41421546",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40704624",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [
+    "hard for beginners"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it took me two weeks to be able to write even the simplest recursive function"
+  },
+  {
+   "id": "40702045",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "concepts over syntax"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I loved the course and I actually spent very little time learning the syntax and most of the time learning the concepts."
+  },
+  {
+   "id": "40700691",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "Scheme confusing"
+   ],
+   "hours": null,
+   "background": "former CS 61A TA",
+   "quote": "You do not spend the rest of the semester on ideas, you spend the rest of the semester on the students being very confused."
+  },
+  {
+   "id": "40445152",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Scheme interpreter project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Learning what a y-combinator was with Structure and Interpretation of Computer Programs, and building my own scheme compiler with scheme."
+  },
+  {
+   "id": "37600745",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37594593",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37344219",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "no prior programming experience",
+   "quote": "my relationship with my brain changed entirely"
+  },
+  {
+   "id": "37343209",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37342493",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "broad coverage"
+   ],
+   "caveats": [
+    "hard for beginners",
+    "huge class size"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "61A is a tasting menu of computer science"
+  },
+  {
+   "id": "37340874",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37340639",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [
+    "hard for beginners"
+   ],
+   "hours": null,
+   "background": "industry experience several years",
+   "quote": "Definitely made me a better programmer."
+  },
+  {
+   "id": "37339479",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "approachable from basics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "little programming background",
+   "quote": "Truly enjoyed CS61A and how simply it worked up from primitives"
+  },
+  {
+   "id": "37337557",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [
+    "hard for beginners"
+   ],
+   "hours": null,
+   "background": "former CS61A lecturer",
+   "quote": "I thought that we covered very valuable content, but also did not think that it was appropriate for new programmers."
+  },
+  {
+   "id": "37336873",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [
+    "hard for beginners"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "CS 61 abc absolutely transformed by foundational understanding of computer science"
+  },
+  {
+   "id": "37336797",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS61A was great when they taught via LISP (Scheme)."
+  },
+  {
+   "id": "37336033",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "hard for beginners"
+   ],
+   "hours": null,
+   "background": "knew C++ and Python already",
+   "quote": "CS61A was awful for me and made me hate computer science."
+  },
+  {
+   "id": "37334212",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS61A in particular is important for understanding the nuts and bolts of how programming works."
+  },
+  {
+   "id": "37334111",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37340032",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "experienced programmer before college",
+   "quote": "CS 61A completely changed my perspective on how to think about code"
+  },
+  {
+   "id": "37340014",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [
+    "weeder reputation"
+   ],
+   "hours": null,
+   "background": "experienced programmer before college",
+   "quote": "I personally had a blast and absolutely incredible time in both CS 61A and 61B."
+  },
+  {
+   "id": "36803475",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36612339",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36482525",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36481746",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36478279",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36469922",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36322035",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [
+    "higher-order functions too early"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I might hesitate a little bit at teaching higher-order functions to first-time programmers in the second week"
+  },
+  {
+   "id": "36321579",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36148230",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I consider myself very fortunate not to have been previously indoctrinated into imperative / stateful programming."
+  },
+  {
+   "id": "35966589",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35965327",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "one of the most enjoyable and enlightening experiences of my college academic career"
+  },
+  {
+   "id": "35965271",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35964923",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "Scheme confusing"
+   ],
+   "hours": null,
+   "background": "1997/98 student",
+   "quote": "I still have nightmares from CS61A which was taught in Scheme back then."
+  },
+  {
+   "id": "35962170",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35817860",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35101038",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34766722",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's an embarrassment compared to Berkeley's CS61A."
+  },
+  {
+   "id": "34474859",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34346786",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33743138",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32786373",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32747183",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32747281",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32672680",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You can now go build whatever you want"
+  },
+  {
+   "id": "32518116",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C."
+  },
+  {
+   "id": "32189187",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32050856",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32046136",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "hard for beginners"
+   ],
+   "hours": null,
+   "background": "most recent instructor of 61A",
+   "quote": "I don't recommend 61A for folks new to programming, it's better as a second course."
+  },
+  {
+   "id": "32050352",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32044852",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "broad coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "recommend CS 61a/b/c from UC Berkeley."
+  },
+  {
+   "id": "31972725",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "former CS61A TA",
+   "quote": "Frankly, I do not recommend it."
+  },
+  {
+   "id": "31476595",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31476251",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31475956",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "weeder reputation",
+    "fast pace"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "CS61A is a monster of a weeder course lol."
+  },
+  {
+   "id": "31215095",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "30042663",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [
+    "heavy workload"
+   ],
+   "hours": null,
+   "background": "early Brian Harvey student",
+   "quote": "It's still my favorite class, and although it was challenging"
+  },
+  {
+   "id": "28060875",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27392978",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26637010",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26420298",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You could check out Berkeley's CS 61A for example"
+  },
+  {
+   "id": "26319998",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25042899",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24786388",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Learning Scheme and SiCP from him in CS61A was my best experience in college."
+  },
+  {
+   "id": "24288469",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The first programming language I learned was Scheme, as taught in CS61A at UC Berkeley. It opened my eyes to the beauty of programming."
+  },
+  {
+   "id": "23999108",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23686080",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23601320",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lectures and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "He does a good job teaching you the book as well as the content in the book"
+  },
+  {
+   "id": "23152684",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23152594",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23010406",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "non-programming background",
+   "quote": "CS61A was a really enjoyable course overall and was part of the reason I decided to switch majors to Computer Science."
+  },
+  {
+   "id": "23008313",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the Python-era course",
+   "quote": "this new CS61A does a really good job of covering the same material as the original SICP"
+  },
+  {
+   "id": "23005151",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "Scheme interpreter project"
+   ],
+   "caveats": [
+    "Python replaced Scheme"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It was truly mind blowing when they had us implement a Scheme interpreter in Scheme"
+  },
+  {
+   "id": "23004406",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22951531",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22943950",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22845175",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great teaching infrastructure"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "TA for the intro course",
+   "quote": "Full time staff allocated to building teaching infrastructure"
+  },
+  {
+   "id": "22806110",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22287614",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "you can check out CS61A from Berkeley"
+  },
+  {
+   "id": "22088928",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21945675",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For anyone who has some programming experience (whatever language), I think CS61A is a better course."
+  },
+  {
+   "id": "21925060",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lectures and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Highly recommended and then read The Little Schemer"
+  },
+  {
+   "id": "21919698",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "higher-order functions too early"
+   ],
+   "hours": null,
+   "background": "took CMU 15-112",
+   "quote": "The 61A assignment forces higher order functions way too early, and it's often discouraging to people just starting out"
+  },
+  {
+   "id": "21603873",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts",
+    "Scheme interpreter project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it will teach you to write an interpreter, more importantly, through it you will learn the most powerful idea of software engineering :abstraction."
+  },
+  {
+   "id": "20731227",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For CS theory, I would rather suggest you to focus on classic CS courses, here's my list"
+  },
+  {
+   "id": "20590554",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18902512",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18901930",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good projects",
+    "Scheme interpreter project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There are some neat projects (students build a Scheme interpreter and implement game logic as part of the projects)"
+  },
+  {
+   "id": "18893738",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts",
+    "great lectures and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Those concepts were and remain a foundation for how I think about programming"
+  },
+  {
+   "id": "18892293",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "elegant Scheme"
+   ],
+   "caveats": [
+    "Scheme rarely used later"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The curriculum is too artificial and disjoint from the rest of their CS degree."
+  },
+  {
+   "id": "18782263",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18310308",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18270222",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18257231",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS61A and the original SICP course by the Wizards are good and still relevant examples."
+  },
+  {
+   "id": "18075865",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17653415",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17415823",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17177562",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16770586",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16769999",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16598402",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Years later and I am now thinking how wrong I was!"
+  },
+  {
+   "id": "16426759",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It was a good book. One of the few CS textbooks I actually read."
+  },
+  {
+   "id": "16098032",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15145538",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14847104",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "influenced how I approach abstraction"
+  },
+  {
+   "id": "14711269",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14682917",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14629911",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14629211",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14609572",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14282147",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14171478",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14170505",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14170482",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14169603",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14168625",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "elegant Scheme"
+   ],
+   "caveats": [
+    "Scheme rarely used later"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I like Scheme; it was elegant."
+  },
+  {
+   "id": "14106086",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13874753",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13862811",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "no prior programming",
+   "quote": "phenomenal learning experience that made me fall in love with CS"
+  },
+  {
+   "id": "13514835",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "really good courses and extraordinary teachers, like old-school scheme-based Berkeley CS61A"
+  },
+  {
+   "id": "12781421",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12416975",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12034313",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Brian Harvey's CS61A is a gold standard."
+  },
+  {
+   "id": "11958756",
+   "label": "mixed",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "hard for beginners",
+    "abstract, impractical feel"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it aint easy, and these were bright light 18 year olds"
+  },
+  {
+   "id": "11633606",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11630656",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11467765",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11467482",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "mutation and linked lists"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "would drive me away from both functional programming and Python"
+  },
+  {
+   "id": "11467376",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11466433",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11465536",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good projects",
+    "Scheme interpreter project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "current CS61A TA",
+   "quote": "There are some neat projects (students are working on building a Scheme interpreter now)"
+  },
+  {
+   "id": "11465439",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the classic CS61a by Prof. Brian Harvey is a gold standard. It teaches the most important big ideas"
+  },
+  {
+   "id": "11467698",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11399042",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11194569",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11183874",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10931729",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10572940",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9995084",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9979290",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9973876",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "improves later learning"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "after passing the classic CS61A in Scheme"
+  },
+  {
+   "id": "9973313",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9844181",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [
+    "Python replaced Scheme"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "But The old 61A, which used Scheme, did just that."
+  },
+  {
+   "id": "9843820",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9843311",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9843053",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "elegant Scheme"
+   ],
+   "caveats": [
+    "Python replaced Scheme",
+    "mutation and linked lists"
+   ],
+   "hours": null,
+   "background": "61A TA, co-built Python version",
+   "quote": "CS61A in scheme was truly beautiful."
+  },
+  {
+   "id": "9844149",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "broad coverage",
+    "caring instructors"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "community college student",
+   "quote": "I can confidently say that it is the best class I have taken in my academic career."
+  },
+  {
+   "id": "9842858",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9841661",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I do think the class is top-notch."
+  },
+  {
+   "id": "9840872",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "improves later learning"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "helped me much more for my career/future"
+  },
+  {
+   "id": "9840694",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9842709",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great lectures and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the SICP lectures from Brian Harvey are highly recommended"
+  },
+  {
+   "id": "9733005",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9735726",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9666589",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9642645",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here are the materials from his excellent SICP course"
+  },
+  {
+   "id": "8904455",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8872987",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8865197",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8810352",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8711782",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8686259",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8645332",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8644266",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8644228",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8643320",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8642650",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This brings back fond memories of my 1 year at UC Berkeley back in 2005-2006"
+  },
+  {
+   "id": "8594636",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8376094",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "my favorite CS61A by Brian Harvey"
+  },
+  {
+   "id": "8182115",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8011722",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8008163",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8004736",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Show me a sane person who succeeded to grasp these few big ideas behind SICP after Berkeley CS61A"
+  },
+  {
+   "id": "8000567",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'm going through it now, on my own, and it's an awesome course."
+  },
+  {
+   "id": "7612953",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "all the great ideas behind Scheme - SICP, Brian Harvey's course"
+  },
+  {
+   "id": "7278842",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7278586",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7278022",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7165538",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Scheme shall be the language for serious introductory courses, like classic Berkeley CS61a was"
+  },
+  {
+   "id": "7056990",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I suggest to take CS61A by prof. Brian Harvey"
+  },
+  {
+   "id": "6853062",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "SICP based course CS 61A by Brian Harvey (Youtube)"
+  },
+  {
+   "id": "6597805",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There is CS61A for that, not even a specialized course of algorithms and data-structures."
+  },
+  {
+   "id": "6300294",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6193424",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "changes how you think"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The old CS61A course, of which I am huge fan"
+  },
+  {
+   "id": "6190983",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6190666",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6145685",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6116690",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6097805",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "great lectures and notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS61A is one of the best courses I took in college and Brian Harvey was one of the best lecturers I had."
+  },
+  {
+   "id": "6095145",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6094195",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6095060",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5636379",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5635546",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5635069",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5632540",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5370724",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I did the cs61A course online and it was much more illuminating"
+  },
+  {
+   "id": "5265370",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS61A probably the best introductory course."
+  },
+  {
+   "id": "5020499",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "To understand programming you need CS61A (because it teach you whys)"
+  },
+  {
+   "id": "5020455",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "So, Berkeley's CS61A by Brian Harvey is where to start."
+  },
+  {
+   "id": "5011862",
+   "label": "recommend",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A good alternative (apparently - I'm yet to go through it) to 6.001 is CS61A from UC Berkeley."
+  },
+  {
+   "id": "4860530",
+   "label": "recommend",
+   "strong": true,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think his CS61A is the best intro course available"
+  },
+  {
+   "id": "4787137",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [
+    "abstract, impractical feel"
+   ],
+   "hours": null,
+   "background": "former CS61A TA and lecturer",
+   "quote": "I hated CS61A when I was in it, and I thought nothing was practical"
+  },
+  {
+   "id": "4786406",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4786101",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "foundational concepts"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Brian Harvey student",
+   "quote": "in retrospect CS61A one of my favorite and most important courses"
+  }
+ ],
+ "notes": "Many comments concern the Scheme-era Brian Harvey version and are counted here. Comments about CMU CS61A (computer architecture) and the bomb lab are not this course."
+}

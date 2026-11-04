@@ -1,0 +1,146 @@
+{
+ "course": "mit-61800",
+ "mode": "replace",
+ "note": "Spring 2026 has no public videos. The only recordings are the Spring 2005 OCW lectures 4-25 of 6.033, whose playlist titles carry no topic, so none could be matched to a 2026 lecture and all are listed as older recordings.",
+ "sources": [
+  {
+   "playlist": "PL6535748F59DCA484",
+   "term": "Spring 2005",
+   "lectures": {},
+   "older": [
+    {
+     "positions": [
+      1
+     ],
+     "title": "Lecture 4"
+    },
+    {
+     "positions": [
+      2
+     ],
+     "title": "Lecture 5"
+    },
+    {
+     "positions": [
+      3
+     ],
+     "title": "Lecture 6"
+    },
+    {
+     "positions": [
+      4
+     ],
+     "title": "Lecture 7"
+    },
+    {
+     "positions": [
+      5
+     ],
+     "title": "Lecture 8"
+    },
+    {
+     "positions": [
+      6
+     ],
+     "title": "Lecture 9"
+    },
+    {
+     "positions": [
+      7
+     ],
+     "title": "Lecture 10"
+    },
+    {
+     "positions": [
+      8
+     ],
+     "title": "Lecture 11"
+    },
+    {
+     "positions": [
+      9
+     ],
+     "title": "Lecture 12"
+    },
+    {
+     "positions": [
+      10
+     ],
+     "title": "Lecture 13"
+    },
+    {
+     "positions": [
+      11
+     ],
+     "title": "Lecture 14"
+    },
+    {
+     "positions": [
+      12
+     ],
+     "title": "Lecture 15"
+    },
+    {
+     "positions": [
+      13
+     ],
+     "title": "Lecture 16"
+    },
+    {
+     "positions": [
+      14
+     ],
+     "title": "Lecture 17"
+    },
+    {
+     "positions": [
+      15
+     ],
+     "title": "Lecture 18"
+    },
+    {
+     "positions": [
+      16
+     ],
+     "title": "Lecture 19"
+    },
+    {
+     "positions": [
+      17
+     ],
+     "title": "Lecture 20"
+    },
+    {
+     "positions": [
+      18
+     ],
+     "title": "Lecture 21"
+    },
+    {
+     "positions": [
+      19
+     ],
+     "title": "Lecture 22"
+    },
+    {
+     "positions": [
+      20
+     ],
+     "title": "Lecture 23"
+    },
+    {
+     "positions": [
+      21
+     ],
+     "title": "Lecture 24"
+    },
+    {
+     "positions": [
+      22
+     ],
+     "title": "Lecture 25"
+    }
+   ]
+  }
+ ]
+}

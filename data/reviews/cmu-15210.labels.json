@@ -1,0 +1,122 @@
+{
+ "course": "cmu-15210",
+ "labels": [
+  {
+   "id": "45540961",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Parallel algorithms taught well"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I recommend taking a look at the CMU approach to teaching algorithms [1]."
+  },
+  {
+   "id": "43470150",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43310942",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40392067",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "Sold on parallelism"
+   ],
+   "caveats": [
+    "Class language not parallel"
+   ],
+   "hours": null,
+   "background": "Took it ten years ago",
+   "quote": "Even the language we used for class (SML) wasn't parallel"
+  },
+  {
+   "id": "25846536",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18731798",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "Took course last semester",
+   "quote": null
+  },
+  {
+   "id": "17045361",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17042732",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9666367",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7002359",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3484425",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "43470150, 43310942 and 25846536 only match the number 15210 (a game ID, a URL, an AnandTech URL). Others are mostly mentions of the course as a requirement or SML/parallelism example."
+}

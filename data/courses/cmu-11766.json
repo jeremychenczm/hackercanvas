@@ -1,0 +1,729 @@
+{
+ "id": "cmu-11766",
+ "code": "11-766",
+ "name": "Large Language Model Applications",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-01-13",
+ "firstOffered": "Fall 2023",
+ "firstOfferedYear": 2023,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Fernando Diaz",
+  "Daphne Ippolito"
+ ],
+ "language": "Python",
+ "prerequisites": null,
+ "formerly": "11-667",
+ "officialUrl": "https://cmu-llms.org/",
+ "sourceUrl": "https://cmu-llms.org/schedule/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate course on applying core LLM technology to practical, academic and exploratory applications. Lectures cover prompting, finetuning, retrieval, agents, evaluation, safety, and applications beyond text; students complete three assignments and a final project.",
+ "hnAliases": [
+  "11-766",
+  "11-667",
+  "CMU LLM Applications",
+  "cmu-llms"
+ ],
+ "hnMatch": "\b11-?(766|667)\b|cmu-llms",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public videos."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #1: Prompting, Finetuning, Retrieval, and Embeddings",
+     "url": "https://cmu-llms.org/assignments/01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "Initial Pitch due"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #2: Chatbots, Agents, and Assistants",
+     "url": "https://cmu-llms.org/assignments/02"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Assignment #1 due"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Proposal due"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Project",
+     "url": "https://cmu-llms.org/assignments/04"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class: Spring Break"
+    },
+    {
+     "type": "event",
+     "title": "No class: Spring Break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "Assignment #2 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Midpoint check-in due"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment #3: Language Models beyond Natural Language",
+     "url": "https://cmu-llms.org/assignments/03"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "No class: Carnival"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "Assignment #3 due"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "Final Presentation due"
+    },
+    {
+     "type": "lecture",
+     "id": "l27"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Apr 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Report due"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Origins of LLMs",
+   "date": "2026-01-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-01-13-llm-history.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bengio et al. 2003. “A Neural Probabilistic Language Model”",
+     "url": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf"
+    },
+    {
+     "title": "Jurafsky and Martin textbook chapter on noisy channel models",
+     "url": "https://web.stanford.edu/~jurafsky/slp3/D.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Natural language understanding vs generation",
+   "date": "2026-01-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-01-15-nlu-nlg.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "The science of prompting",
+   "date": "2026-01-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-01-20-prompting.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Quantifying Language Models’ Sensitivity to Spurious Features in Prompt Design",
+     "url": "https://arxiv.org/abs/2310.11324"
+    },
+    {
+     "title": "Prompt Engineering Guide",
+     "url": "https://www.promptingguide.ai/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Deciding when to finetune and finetuning efficiently",
+   "date": "2026-01-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-01-22-finetuning.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "To fine-tune or not to fine-tune",
+     "url": "https://ai.meta.com/blog/when-to-fine-tune-llms-vs-other-techniques/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Learning representations and embeddings",
+   "date": "2026-01-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-01-27-embeddings.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Retrieval 1: Storing and retrieving knowledge",
+   "date": "2026-01-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-01-29-retrieval.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Retrieval 2: Retrieval augmented generation, deep research",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-03-retrieval+rag.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Retrieval 3: Retrieval augmented generation (2) and deep research",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-05-rag+deepresearch.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Deep research",
+   "date": "2026-02-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-10-deep-research.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Task-Oriented Dialogue",
+   "date": "2026-02-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-12-task.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Tool-use, chitchat, personas, and companionship",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-17-chatbots.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Writing and ideation assistants and AI creative writing",
+   "date": "2026-02-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-19-creativity-v2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "LLMs for evaluation: Synthetic data generation, simulation, automatic evaluation, AI-as-judge",
+   "date": "2026-02-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-24-evaluation.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Multi-agent systems",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-02-26-multi-agent-systems.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Harms caused by LLM applications",
+   "date": "2026-03-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-10-risks.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Attacking LLMs and LLM applications",
+   "date": "2026-03-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-12-misuse.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Code-writing assistants (guest lecture from Zora Wang)",
+   "date": "2026-03-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-17-coding-agents.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "[tentative] Image generation and conversing about images",
+   "date": "2026-03-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-19-vision.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "LLMs for Non-English Languages and non-American Cultures (guest lecture from Shaily Bhatt)",
+   "date": "2026-03-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-24-non-english.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "World models (guest lecture from Mingkai Deng)",
+   "date": "2026-03-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-26-world-models.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "LLMs for biological understanding (guest lecture by Prof Lei Li)",
+   "date": "2026-03-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-31-drug-design.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Music generation (guest lecture by Prof Chris Donahue)",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-04-02-music.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Numbers",
+   "date": "2026-04-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-7-detection-and-numbers.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Robots and embodied AI (guest lecture from Leena Mathur)",
+   "date": "2026-04-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-04-14-robotics.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Deployment",
+   "date": "2026-04-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://storage.googleapis.com/cmu-llms/2026/2026-03-16-deployment.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Project presentations",
+   "date": "2026-04-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Project presentations",
+   "date": "2026-04-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment #1: Prompting, Finetuning, Retrieval, and Embeddings",
+   "url": "https://cmu-llms.org/assignments/01",
+   "assigned": "2026-01-17",
+   "due": "2026-02-12"
+  },
+  {
+   "title": "Assignment #2: Chatbots, Agents, and Assistants",
+   "url": "https://cmu-llms.org/assignments/02",
+   "assigned": "2026-02-05",
+   "due": "2026-03-10"
+  },
+  {
+   "title": "Assignment #3: Language Models beyond Natural Language",
+   "url": "https://cmu-llms.org/assignments/03",
+   "assigned": "2026-03-30",
+   "due": "2026-04-16"
+  },
+  {
+   "title": "Final Project",
+   "url": "https://cmu-llms.org/assignments/04",
+   "assigned": "2026-02-26",
+   "due": "2026-04-30"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#B9770E",
+ "stats": {
+  "lectures": 27,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 25,
+  "assignments": 4
+ }
+}

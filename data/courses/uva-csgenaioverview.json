@@ -1,0 +1,605 @@
+{
+ "id": "uva-csgenaioverview",
+ "code": "CS GenAI-Overview",
+ "name": "GenAI Agents Overview",
+ "school": "University of Virginia",
+ "schoolShort": "UVA",
+ "topic": "AI Agents",
+ "term": "Spring 2026",
+ "termStart": "2026-01-13",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Yanjun Qi"
+ ],
+ "language": null,
+ "prerequisites": "Machine Learning; Deep Learning; optional RL",
+ "formerly": "GenAI-Risk-Benefits (2024), GenAI-overview (2025)",
+ "officialUrl": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course/",
+ "sourceUrl": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate seminar on generative AI foundations and LLM agents, moving from LLM basics and preference alignment through agent brain, memory, tools, planning, world models, multi-agent systems, safety and serving. Student teams present topics and complete two projects.",
+ "hnAliases": [
+  "UVA GenAI Agents",
+  "Yanjun Qi GenAI course",
+  "GenAI Risk and Benefits UVA"
+ ],
+ "hnMatch": "yanjun qi.{0,40}(genai|agents)|uva.{0,20}genai",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos are linked."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Course Projects A and B (see Project Guide)",
+     "url": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//16spProjects/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-01-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W1.1-IntroLLM.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W01.1.basics/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "LLM basics - Preference Alignment",
+   "date": "2026-01-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W1.2-basic-llm-alignment.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W01.2.alignment/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "More - LLM Alignments",
+   "date": "2026-01-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W2.1-advanced-llm-alignment.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W02.1.morealign/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Intro - LLM Agents",
+   "date": "2026-01-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W2.2-basic-agent.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W02.2.agentb/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "More - LLM Alignments",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W2.1-advanced-llm-alignment.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W02.3.tool/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Research Agents",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W3.1-HCLS-agent.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W03.1.tool/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Agents in Healthcare",
+   "date": "2026-02-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W3.2-Team05-Agent-Healthcare.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W03.2.app/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Agents in Life Science",
+   "date": "2026-02-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W3.3-Team06-BioinfomaticsAgents.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W03.3.LSagents/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Agents HCLS Data",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W3.6-HealthCare-FMs.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W03.4.HCLS/",
+   "readings": [],
+   "links": [
+    {
+     "title": "2026-SP-W3.4-Team0506-HCLS-agentData",
+     "url": "https://github.com/qiyanjun/2026sp-GenAI-Agents-Overview-Course/blob/master/Lectures/2026-SP-W3.4-Team0506-HCLS-agentData.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Agent in Genome Science",
+   "date": "2026-02-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W3.5-LifeScience-ProteinLLM.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W03.5.HCLS/",
+   "readings": [],
+   "links": [
+    {
+     "title": "2026-SP-W3.7-LifeScience-genomeLLM",
+     "url": "https://github.com/qiyanjun/2026sp-GenAI-Agents-Overview-Course/blob/master/Lectures/2026-SP-W3.7-LifeScience-genomeLLM.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Agent Brain - Reasoning + GRPO",
+   "date": "2026-02-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W2.2-llm-reasoning-GRPO-landscape.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W06.1.brain/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Agents Optimization - Data synthesis",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W4.1-data-syn.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W06.2.dataSynth/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Lectures/2026-SP-W4.3-data-syn-agent2usecases",
+     "url": "https://github.com/qiyanjun/2026sp-GenAI-Agents-Overview-Course/blob/master/Lectures/2026-SP-W4.3-data-syn-agent2usecases.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Agent - Memory",
+   "date": "2026-03-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W5-agent-memory3papers.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W07.1.memory/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Diffusion models to Generate",
+   "date": "2026-03-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W4.4-zhe-MaskedDiffusionLM.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W07.2.diffusionData/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Model Serving for Agents",
+   "date": "2026-03-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W6-survey-model-serve.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W08.1.serve/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Agents Optimization",
+   "date": "2026-03-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W08.2.agentOptm/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Lectures/2026-SP-W4.2-virtual-cell-modeling",
+     "url": "https://github.com/qiyanjun/2026sp-GenAI-Agents-Overview-Course/blob/master/Lectures/2026-SP-W4.2-virtual-cell-modeling.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Agents Auditing",
+   "date": "2026-03-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W7.1-AttackDefenseLandscapeAgenticAI.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W09.0.risk/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Agent Safety",
+   "date": "2026-03-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W7.2-Jailbreak4DataSynth.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W09.1.safeb/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Agent Evaluation",
+   "date": "2026-03-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W7.3-AgentEvaluationMa.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W09.2.bench/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Test time scaling",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W8.1-Test-Time-Scaling.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W11.1.TTS/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Agent - Planning",
+   "date": "2026-04-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W8.2-AgenticPlanReason.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W11.2.planning/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Agent - World model",
+   "date": "2026-04-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-W9-worldModel.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W12.1.worldmodel/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Agent - latent space model",
+   "date": "2026-04-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-S9.2-latent_space.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W12.2.world.output/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Agent - Multiagent collaboration",
+   "date": "2026-04-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//Lectures/2026-SP-S10-Multi-AgentCollaborationSurvey.pdf",
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W14.1.mas/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Project",
+   "date": "2026-04-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//sessions/W15.0/",
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Course Projects A and B (see Project Guide)",
+   "url": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course//16spProjects/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 25,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 23,
+  "assignments": 1
+ }
+}

@@ -1,0 +1,455 @@
+{
+ "id": "mit-60001",
+ "code": "6.0001",
+ "name": "Introduction to Computer Science and Programming in Python",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Intro CS",
+ "term": "Fall 2016",
+ "termStart": "2016-09-01",
+ "firstOffered": "Fall 2006",
+ "firstOfferedYear": 2006,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Ana Bell",
+  "Eric Grimson",
+  "John Guttag"
+ ],
+ "language": "Python",
+ "prerequisites": null,
+ "formerly": "6.00",
+ "officialUrl": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/",
+ "license": "MIT OpenCourseWare, CC BY-NC-SA 4.0. HackerCanvas links to the materials; it does not copy files.",
+ "summary": "MIT's first programming course, aimed at students with little or no experience. Covers computational thinking, Python control flow, functions, lists and dictionaries, recursion, testing and debugging, object-oriented programming, algorithmic complexity and basic searching and sorting, with five problem sets.",
+ "hnAliases": [
+  "6.0001",
+  "MIT 6.0001",
+  "6.00",
+  "MIT 6.00",
+  "6.100L"
+ ],
+ "hnMatch": "\\b6\\.0001\\b|\\b6\\.00\\b|6\\.100[al]",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "All 12 lectures are on MIT OpenCourseWare's YouTube channel."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 0",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps0/"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_ps1/"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "Problem Set 0 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps2/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "event",
+     "title": "Problem Set 1 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps3/"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "event",
+     "title": "Problem Set 2 due"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps4/"
+    },
+    {
+     "type": "event",
+     "title": "Problem Set 3 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps5/"
+    },
+    {
+     "type": "event",
+     "title": "Problem Set 4 due"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Problem Set 5 due"
+    },
+    {
+     "type": "event",
+     "title": "Final Quiz"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "What is Computation?",
+   "date": null,
+   "lecturer": null,
+   "youtube": "nykOeWgQcHM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec1/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec1/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Branching and Iteration",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0jljZRnHwOI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec2/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec2_branch_loops/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "String Manipulation, Guess and Check, Approximations, Bisection",
+   "date": null,
+   "lecturer": null,
+   "youtube": "SE4P7IVCunE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec3/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec3_strings_algos/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Decomposition, Abstraction, and Functions",
+   "date": null,
+   "lecturer": null,
+   "youtube": "MjbuarJ7SE0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec4/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec4_functions/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Tuples, Lists, Aliasing, Mutability, and Cloning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "RvRKT-jXvko",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec5/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec5_tuples_lists/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Recursion and Dictionaries",
+   "date": null,
+   "lecturer": null,
+   "youtube": "WPSeyjX1-4s",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec6/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec6_recursion_dictionaries/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Testing, Debugging, Exceptions, and Assertions",
+   "date": null,
+   "lecturer": null,
+   "youtube": "9H6muyZjms0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec7/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec7_debug_except/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Object Oriented Programming",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-DP1i2ZU9gk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec8/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec8_classes/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Python Classes and Inheritance",
+   "date": null,
+   "lecturer": null,
+   "youtube": "FlGjISF3l78",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec9/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec9_inheritance/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Understanding Program Efficiency, Part 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": "o9nW0uBqvEo",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec10/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec10_complexity_part1/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Understanding Program Efficiency, Part 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": "7lQXYl_L28w",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec11/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec11_complexity_part2/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Searching and Sorting",
+   "date": null,
+   "lecturer": null,
+   "youtube": "6LOwPhPDwVc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_lec12/",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/lec12_sorting/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0",
+   "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps0/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 1",
+   "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/mit6_0001f16_ps1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 2",
+   "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 3",
+   "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps3/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 4",
+   "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 5",
+   "url": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/resources/ps5/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#196F3D",
+ "stats": {
+  "lectures": 12,
+  "videos": 12,
+  "olderVideos": 0,
+  "slides": 12,
+  "assignments": 6
+ }
+}

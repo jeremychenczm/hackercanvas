@@ -1,0 +1,1123 @@
+{
+ "id": "cmu-15213",
+ "code": "15-213/15-513/14-513",
+ "name": "Introduction to Computer Systems",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Systems & OS",
+ "term": "Fall 2026",
+ "termStart": "2026-08-25",
+ "firstOffered": "1998",
+ "firstOfferedYear": 1998,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Phillip Gibbons",
+  "Seth Goldstein",
+  "Taha Khan"
+ ],
+ "language": "C",
+ "prerequisites": "15-122",
+ "formerly": "18-213",
+ "officialUrl": "https://www.cs.cmu.edu/~213/",
+ "sourceUrl": "https://www.cs.cmu.edu/~213/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A programmer's view of how computer systems execute programs, store data and communicate: machine-level code, memory hierarchy, virtual memory, linking, processes and signals, network programming, and concurrency. Students complete nine labs in C such as the bomb, attack, cache, malloc, shell and proxy labs.",
+ "hnAliases": [
+  "15-213",
+  "CMU 15-213",
+  "CS:APP",
+  "CSAPP",
+  "15213"
+ ],
+ "hnMatch": "\\b15-?213\\b|cs:?app",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lectures are not published as individual public videos; older course pages link only login-gated or folder-level recordings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "L0: C Programming Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs/cprogramminglab.pdf"
+    },
+    {
+     "type": "assignment",
+     "title": "L1: Data Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "L2: Bomb Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "L3: Attack Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "L4: Cache Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "L5a: Malloc (checkpoint) Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    },
+    {
+     "type": "assignment",
+     "title": "L5b: Malloc (final) Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class: fall break"
+    },
+    {
+     "type": "event",
+     "title": "No class: fall break"
+    },
+    {
+     "type": "event",
+     "title": "No recitation: fall break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "In-class Midterm"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class: Democracy Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "L6: Shell Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "L7: Proxy Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "assignment",
+     "title": "L8: SFS Lab",
+     "url": "https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "No class: Thanksgiving"
+    },
+    {
+     "type": "event",
+     "title": "No recitation: Thanksgiving"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "In-Person Final Exam"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Overview",
+   "date": "2026-08-25",
+   "lecturer": "pg/sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/01-overview.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/01-overview.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Lab 0 writeup",
+     "url": "https://www.cs.cmu.edu/~213/labs/cprogramminglab.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Lab 0 handout (tar)",
+     "url": "https://www.cs.cmu.edu/~213/labs/cprogramminglab-handout.tar",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Bits, Bytes, & Integers",
+   "date": "2026-08-27",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/02-bits-bytes-ints.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §2.1-2.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/02-bits-bytes-ints.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 1: Introduction, Datalab (pdf)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec01_handout.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 1: Introduction, Datalab (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec01_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Bootcamp 1: Linux, Command Line, Git and Bootcamp 2: Debugging & GDB (slides1)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/lab1_slides.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Bootcamp 1: Linux, Command Line, Git and Bootcamp 2: Debugging & GDB (handout1)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/lab1_handout.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Bootcamp 1: Linux, Command Line, Git and Bootcamp 2: Debugging & GDB (slides2)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/lab2_slides.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Bootcamp 1: Linux, Command Line, Git and Bootcamp 2: Debugging & GDB (handout2)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/lab2_handout.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Machine Programming (Part I)",
+   "date": "2026-09-01",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/03-machine.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §3.1-3.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/03-machine.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Machine Programming (Part II)",
+   "date": "2026-09-03",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/04-machine-beta.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §3.6-3.7",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/04-machine-beta.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Class activity",
+     "url": "https://www.cs.cmu.edu/~213/activities/machine-control.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Activity solution",
+     "url": "https://www.cs.cmu.edu/~213/activities/machine-control-soln.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Recitation 2: Bomb Lab (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec02_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 2: Bomb Lab (pdf)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec02_handout.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Machine Programming (Part III)",
+   "date": "2026-09-08",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/05-machine-gamma.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §3.7-3.9",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/05-machine-gamma.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Class activity",
+     "url": "https://www.cs.cmu.edu/~213/activities/machine-procedures.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Activity solution",
+     "url": "https://www.cs.cmu.edu/~213/activities/machine-procedures-soln.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Machine Programming (Part IV)",
+   "date": "2026-09-10",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/06-machine-delta.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §3.10-3.11",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/06-machine-delta.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Class activity",
+     "url": "https://www.cs.cmu.edu/~213/activities/machine-advanced.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Activity solution",
+     "url": "https://www.cs.cmu.edu/~213/activities/machine-advanced-soln.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Recitation 3: Bomb Lab part 2 (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec03_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 3: Bomb Lab part 2 (handout)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec03_handout.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Linking",
+   "date": "2026-09-15",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/07-linking.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §7",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/07-linking.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Design and Debugging",
+   "date": "2026-09-17",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/08-design-debugging.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §9.10-9.12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/08-design-debugging.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 4: Attack Lab and Stacks (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec04_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 4: Attack Lab and Stacks (handout)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec04_handout.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Bootcamp 3: GCC & Build Automation (slides)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/lab3_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Bootcamp 3: GCC & Build Automation (handout)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/lab3_handout.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "The Memory Hierarchy",
+   "date": "2026-09-22",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/09-memory-hierarchy.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §6.1-6.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/09-memory-hierarchy.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Cache Memories",
+   "date": "2026-09-24",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/10-cache-memories.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §6.4-6.7",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/10-cache-memories.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 5: Caches and C Review (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec05_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Bootcamp 4: C Programming (slides)",
+     "url": "https://www.cs.cmu.edu/~213/bootcamps/cprogramming-bootcamp-s23.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Virtual Memory: Concepts",
+   "date": "2026-09-29",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/11-vm-concepts.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §9.1-9.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/11-vm-concepts.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides (annotated pdf)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/11-vm-concepts-seth.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Virtual Memory: Details",
+   "date": "2026-10-01",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/12-vm-details.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §9.7-9.8",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/12-vm-details.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides (annotated pdf)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/12-vm-details-seth.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 6: Caches & Blocking (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec06_slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Dynamic Memory Allocation: Basic",
+   "date": "2026-10-06",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/13-malloc-basic.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §9.9",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/13-malloc-basic.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Dynamic Memory Allocation: Advanced",
+   "date": "2026-10-08",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/14-malloc-advanced.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §9.10-9.12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/14-malloc-advanced.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Bootcamp 5: Midterm Review (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/Midterm_Review_Slides.pptx",
+     "kind": "link"
+    },
+    {
+     "title": "Bootcamp 5: Midterm Review (recording)",
+     "url": "https://drive.google.com/file/d/14heaC7u66Phs9TNiK2we_VDWCtP2iHyR/view",
+     "kind": "link"
+    },
+    {
+     "title": "Recitation 7: Malloclab (Part I) (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec07_slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 7: Malloclab (Part I) (handout)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec07_handout.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Code Optimization",
+   "date": "2026-10-22",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/15-optimization.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/15-optimization.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 8: Malloclab (Part II) (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec08_slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Processes and Multitasking",
+   "date": "2026-10-27",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/16-processes.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §8.1-8.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/16-processes.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides (annotated pdf)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/16-processes-seth.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Exceptional Control Flow",
+   "date": "2026-10-29",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~213/lectures/17-ecf.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §8.5-8.8",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (pptx)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/17-ecf.pptx",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides (annotated pdf)",
+     "url": "https://www.cs.cmu.edu/~213/lectures/17-ecf-seth.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Recitation 9: Processes and Shells (slides)",
+     "url": "https://www.cs.cmu.edu/~213/recitations/rec09_slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "System Level I/O and File Systems",
+   "date": "2026-11-05",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §10",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "File Systems / Network Programming (Part I)",
+   "date": "2026-11-10",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §11.1-11.4",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Network Programming (Part II)",
+   "date": "2026-11-12",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §11.4-11.6",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Concurrent Programming",
+   "date": "2026-11-17",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §12.1-12.3",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Synchronization: Basic",
+   "date": "2026-11-19",
+   "lecturer": "sg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §12.4, 12.5.1-3",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Synchronization: Advanced",
+   "date": "2026-11-24",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §12.5.4-5, 12.7-8",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Thread-Level Parallelism",
+   "date": "2026-12-01",
+   "lecturer": "pg, tk",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CS:APP §12.6",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Frontiers of Computing",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "L0: C Programming Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs/cprogramminglab.pdf",
+   "assigned": "2026-08-25",
+   "due": "2026-09-01"
+  },
+  {
+   "title": "L1: Data Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-08-27",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "L2: Bomb Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-09-03",
+   "due": "2026-09-15"
+  },
+  {
+   "title": "L3: Attack Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-09-15",
+   "due": "2026-09-24"
+  },
+  {
+   "title": "L4: Cache Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-09-24",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "L5a: Malloc (checkpoint) Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-10-08",
+   "due": "2026-10-27"
+  },
+  {
+   "title": "L5b: Malloc (final) Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-10-08",
+   "due": "2026-11-03"
+  },
+  {
+   "title": "L6: Shell Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-11-03",
+   "due": "2026-11-12"
+  },
+  {
+   "title": "L7: Proxy Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-11-12",
+   "due": "2026-11-24"
+  },
+  {
+   "title": "L8: SFS Lab",
+   "url": "https://www.cs.cmu.edu/~213/labs.html",
+   "assigned": "2026-11-19",
+   "due": "2026-12-03"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#21618C",
+ "stats": {
+  "lectures": 25,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 10
+ }
+}

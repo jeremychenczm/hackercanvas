@@ -1,0 +1,982 @@
+{
+ "course": "mit-6004",
+ "labels": [
+  {
+   "id": "49330277",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48366209",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48363258",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "46801213",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44690208",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44688643",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum, pre-switch",
+   "quote": "6.004 (followed up by 6.033) is probably the course that really drove my career into systems dev"
+  },
+  {
+   "id": "44687148",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44689202",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41648713",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37549550",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35136923",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35011445",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34113216",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.004 was one of my favorite classes."
+  },
+  {
+   "id": "33793787",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I mentioned first couple of lectures of 6.004"
+  },
+  {
+   "id": "33790789",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "follow 6.004 Computation Structures' first few lectures."
+  },
+  {
+   "id": "33787027",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.004/nand2tetris does a better job & even talks about trade-offs such as doping, channel contaminations, propagation delays"
+  },
+  {
+   "id": "32702029",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31127653",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29517012",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28823285",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28767579",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28699214",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27787946",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26789729",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26190710",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26190606",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26152095",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite class",
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Mechanical engineering student",
+   "quote": "6.004 and 6.033 were two of my favorite classes at MIT"
+  },
+  {
+   "id": "26080541",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "25787724",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "a small understanding of processor design and implementation (I highly recommend MIT 6.004) go a long way"
+  },
+  {
+   "id": "25787516",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite class"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "6.004 was one of my favorite classes at MIT"
+  },
+  {
+   "id": "24783662",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24651701",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good learning path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Online courses: Computation Structures: Parts 1, 2 and 3 - all course materials available on EdX MIT as well as MIT OCW"
+  },
+  {
+   "id": "24378777",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good learning path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Highly recommend these references:"
+  },
+  {
+   "id": "23998520",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23609403",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22801506",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "fun",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Implementing the Beta processor (32-bit RISC processor loosely based on the DEC Alpha) for 6.004 [0] was one of the most fun projects I've done."
+  },
+  {
+   "id": "22742146",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22287184",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up",
+    "great instructors"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Great instructors."
+  },
+  {
+   "id": "22075475",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [
+    "prefer nand2tetris"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I'm finding nand2tetris much better for covering what I gather is mostly the same."
+  },
+  {
+   "id": "22073143",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "lectures online"
+   ],
+   "caveats": [
+    "slides useless without lecturer"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the lecture slides seemed like they were useless without the speaker but there were no videos so I moved on."
+  },
+  {
+   "id": "21993973",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20967559",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20805931",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20803699",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20545832",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Take these two courses from EdX, which are 60 hours each"
+  },
+  {
+   "id": "20236033",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19989341",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18782693",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU"
+   ],
+   "caveats": [
+    "time-consuming optimization"
+   ],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "Probably one of the best classes I took when I was there."
+  },
+  {
+   "id": "18701711",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18037897",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals",
+    "good learning path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they are an awesome and principled way of learning the core concepts that you really need to have down before dabbling with OSs"
+  },
+  {
+   "id": "17770877",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd highly recommend part one also"
+  },
+  {
+   "id": "17602666",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16752455",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think it was the best of the roughly 20 MOOCs I took."
+  },
+  {
+   "id": "16750033",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16404091",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16040658",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14133894",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "favorite class"
+   ],
+   "caveats": [
+    "labs due at 6am"
+   ],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "amazing class that takes you through multiple layers of abstraction. On the other hand, why oh why did they set the labs to be due at 6am?"
+  },
+  {
+   "id": "13793246",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13237699",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13221398",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13210356",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fun",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.004 is a ton of fun."
+  },
+  {
+   "id": "13208861",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12553902",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12553804",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12370654",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up",
+    "build a CPU"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "consider taking the course \"Computation Structures\" from MITx on EdX."
+  },
+  {
+   "id": "11693764",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also found the edX 6.004 mit course[1] to be extremely useful to fill in some of the gaps."
+  },
+  {
+   "id": "9256535",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8413986",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "build a CPU",
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "This was my favorite class in school."
+  },
+  {
+   "id": "8407025",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "deep fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "look at MIT's class 6.004 and it will give you a deeper understanding of computer architecture"
+  },
+  {
+   "id": "8009858",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7003638",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "favorite class",
+    "lectures online"
+   ],
+   "caveats": [
+    "no recitation or TA access"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "6.004 is prob the best course I took, all the lectures are online and course material from 2012."
+  },
+  {
+   "id": "6449027",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6345473",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6265508",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5891408",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4705901",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3748280",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you want low-level, 6.004 is a great introduction."
+  },
+  {
+   "id": "3177963",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2746806",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2668505",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "fun",
+    "build a CPU"
+   ],
+   "caveats": [
+    "only simulated hardware"
+   ],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "Unfortunately, it was all inside a simulator, so connecting the wires wasn't as tangible and satisfying as I would have liked."
+  },
+  {
+   "id": "2644354",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2588304",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2278202",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2275899",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1853271",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT's 6.004 is a good bet"
+  },
+  {
+   "id": "1392467",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1321157",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1273986",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602730",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "favorite class",
+    "clear intro from ground up"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "MIT alum",
+   "quote": "6.003 (Signals and Systems) and 6.004 (\"Computation Structures\" -- transistors to microprocessors) were great classes."
+  }
+ ],
+ "notes": "Comments about the Ward and Halstead Computation Structures textbook, SICP or curriculum history were labeled other; OCW, edX/MITx versions and Beta-processor comments count as 6.004. Some long comments are truncated to 1500 characters in the input."
+}

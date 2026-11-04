@@ -1,0 +1,16 @@
+{
+ "course": "berkeley-cs294",
+ "labels": [
+  {
+   "id": "41918749",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Hackathon announcement for the Berkeley RDI LLM Agents MOOC (Fall 2024 edition); no judgment."
+}

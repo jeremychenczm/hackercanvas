@@ -1,0 +1,446 @@
+{
+ "id": "stanford-cs228",
+ "code": "CS 228",
+ "name": "Probabilistic Graphical Models",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Machine Learning",
+ "term": "Winter 2023-24",
+ "termStart": "2024-01-09",
+ "firstOffered": "Winter 2010",
+ "firstOfferedYear": 2010,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Stefano Ermon"
+ ],
+ "language": "Python",
+ "prerequisites": "Probability, statistics, programming, algorithm analysis",
+ "formerly": null,
+ "officialUrl": "https://ermongroup.github.io/cs228/",
+ "sourceUrl": "https://ermongroup.github.io/cs228/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers probabilistic graphical models as a framework for representing complex domains: Bayesian networks, undirected models, exact and approximate inference, sampling, and learning of parameters and structure. Five homeworks combine written and programming parts, and the widely read course notes accompany the lectures.",
+ "hnAliases": [
+  "CS228",
+  "CS 228",
+  "Stanford CS228",
+  "Ermon PGM notes",
+  "cs228 notes"
+ ],
+ "hnMatch": "\\bcs ?228\\b|ermon.{0,20}(notes|pgm|graphical)",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are on Stanford Canvas, which needs a login; no public YouTube videos are linked."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w01"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 1",
+     "url": "https://ermongroup.github.io/cs228/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w02"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 2",
+     "url": "https://ermongroup.github.io/cs228/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Jan 29",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w04"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 3",
+     "url": "https://ermongroup.github.io/cs228/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w05"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w06"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 4",
+     "url": "https://ermongroup.github.io/cs228/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w07"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Feb 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w08"
+    },
+    {
+     "type": "assignment",
+     "title": "HW 5",
+     "url": "https://ermongroup.github.io/cs228/"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w09"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w10"
+    },
+    {
+     "type": "event",
+     "title": "Final exam: Mar 21, 3:30-6:30pm"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "w01": {
+   "num": 1,
+   "title": "Introduction, Probability Theory, Bayesian Networks",
+   "date": "2024-01-09",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 1-3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w02": {
+   "num": 2,
+   "title": "Undirected models",
+   "date": "2024-01-16",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w03": {
+   "num": 3,
+   "title": "Learning Bayes Nets",
+   "date": "2024-01-23",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 16-17",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w04": {
+   "num": 4,
+   "title": "Exact Inference; Message Passing",
+   "date": "2024-01-30",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 9-10",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w05": {
+   "num": 5,
+   "title": "Sampling",
+   "date": "2024-02-06",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w06": {
+   "num": 6,
+   "title": "MAP Inference; Structured prediction",
+   "date": "2024-02-13",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 13",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w07": {
+   "num": 7,
+   "title": "Parameter Learning",
+   "date": "2024-02-20",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 19-20",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w08": {
+   "num": 8,
+   "title": "Bayesian Learning; Structure Learning",
+   "date": "2024-02-27",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 17-18",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w09": {
+   "num": 9,
+   "title": "Exponential families; variational inference",
+   "date": "2024-03-05",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PGM Ch. 8 & 11; GEV Section 3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "w10": {
+   "num": 10,
+   "title": "Advanced topics and conclusions",
+   "date": "2024-03-12",
+   "lecturer": "Stefano Ermon",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Course notes",
+     "url": "https://ermongroup.github.io/cs228-notes/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "HW 1",
+   "url": "https://ermongroup.github.io/cs228/",
+   "assigned": "2024-01-09",
+   "due": "2024-01-23"
+  },
+  {
+   "title": "HW 2",
+   "url": "https://ermongroup.github.io/cs228/",
+   "assigned": "2024-01-24",
+   "due": "2024-02-02"
+  },
+  {
+   "title": "HW 3",
+   "url": "https://ermongroup.github.io/cs228/",
+   "assigned": "2024-02-01",
+   "due": "2024-02-13"
+  },
+  {
+   "title": "HW 4",
+   "url": "https://ermongroup.github.io/cs228/",
+   "assigned": "2024-02-13",
+   "due": "2024-02-27"
+  },
+  {
+   "title": "HW 5",
+   "url": "https://ermongroup.github.io/cs228/",
+   "assigned": "2024-02-27",
+   "due": "2024-03-12"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#A93226",
+ "stats": {
+  "lectures": 10,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 5
+ }
+}

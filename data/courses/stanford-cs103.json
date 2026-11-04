@@ -1,0 +1,583 @@
+{
+ "id": "stanford-cs103",
+ "code": "CS 103",
+ "name": "Mathematical Foundations of Computing",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Math for CS",
+ "term": "Fall 2026",
+ "termStart": "2026-09-01",
+ "firstOffered": "2005",
+ "firstOfferedYear": 2005,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Sean Szumlanski"
+ ],
+ "language": "C++",
+ "prerequisites": "CS106B or equivalent programming experience",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs103/",
+ "sourceUrl": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "An introduction to discrete mathematics (logic, proofs, sets, functions, graphs, induction), then finite automata, regular expressions, computability and complexity including P versus NP. Students write proofs in problem sets and a few small C++ programs.",
+ "hnAliases": [
+  "CS103",
+  "CS 103",
+  "Stanford CS103",
+  "Mathematical Foundations of Computing"
+ ],
+ "hnMatch": "\\bcs ?103\\b|mathematical foundations of computing",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture recordings are on Canvas/Panopto behind a Stanford login; no public YouTube videos."
+ },
+ "modules": [
+  {
+   "title": "Lectures 0–3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 0",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps0/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps1/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 4–7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps2/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps3/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 8–11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps4/"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps5/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 12–15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 6",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps6/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 16–17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 0,
+   "title": "Introduction, Set Theory",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/00/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/00/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Syllabus",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus"
+    },
+    {
+     "title": "Honor Code",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/honor_code"
+    },
+    {
+     "title": "Mathematical Prerequisites",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/prereqs"
+    },
+    {
+     "title": "Guide to Elements and Subsets",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/elements_and_subsets"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 1,
+   "title": "Mathematical Proofs",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/01/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/01/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Guide to Proofs",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_proofs"
+    },
+    {
+     "title": "Guide to Partners",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/partners"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 2,
+   "title": "Indirect Proofs",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/02/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/02/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Proofwriting Checklist",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/proofwriting_checklist"
+    },
+    {
+     "title": "Guide to Office Hours",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/office_hours"
+    },
+    {
+     "title": "Guide to $\\LaTeX$",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_latex"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 3,
+   "title": "Propositional Logic",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/03/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/03/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 4,
+   "title": "First-Order Logic, Part I",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/04/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/04/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 5,
+   "title": "First-Order Logic, Part II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/05/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/05/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Guide to Negation",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_negation"
+    },
+    {
+     "title": "Guide to Logic Translation",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_translation"
+    },
+    {
+     "title": "Translation Checklist",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/fol_checklist"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 6,
+   "title": "Functions, Part I",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/06/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/06/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 7,
+   "title": "Functions, Part II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/07/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/07/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Guide to Proofs on Discrete Structures",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_proofs_on_discrete_structures"
+    }
+   ],
+   "links": [
+    {
+     "title": "assume-prove-table",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/07/assume-prove-table.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "embed",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/07/assume-prove-table.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 8,
+   "title": "Set Theory Revisited",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/08/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/08/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Discrete Structures Proofwriting Checklist",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/discrete_structures_checklist"
+    },
+    {
+     "title": "Guide to Proofs on Sets",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_proofs_on_sets"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 9,
+   "title": "Graphs, Part I",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/09/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/09/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "CS198 Lightning Pitch",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/09/CS198 Lightning Pitch.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 10,
+   "title": "Graphs, Part II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/10/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/10/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 11,
+   "title": "Graphs, Part III (and the Pigeonhole Principle!)",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/11/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/11/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 12,
+   "title": "Mathematical Induction, Part I",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/12/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/12/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 13,
+   "title": "Mathematical Induction, Part II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/13/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/13/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Guide to Induction",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_induction"
+    },
+    {
+     "title": "Induction Proofwriting Checklist",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/induction_checklist"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 14,
+   "title": "Finite Automata, Part I",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/14/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/14/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 15,
+   "title": "Finite Automata, Part II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/15/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/15/Condensed Lecture Slides.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 16,
+   "title": "Finite Automata, Part III",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/16/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/16/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Guide to the Subset Construction",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_the_subset_construction"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 17,
+   "title": "Regular Expressions",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/17/Lecture Slides.pdf",
+   "notes": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/17/Condensed Lecture Slides.pdf",
+   "readings": [
+    {
+     "title": "Guide to Regular Expressions",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_regexes"
+    },
+    {
+     "title": "Guide to State Elimination",
+     "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_state_elimination"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps0/",
+   "assigned": null,
+   "due": "2026-09-25"
+  },
+  {
+   "title": "Problem Set 1",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps1/",
+   "assigned": null,
+   "due": "2026-10-02"
+  },
+  {
+   "title": "Problem Set 2",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps2/",
+   "assigned": null,
+   "due": "2026-10-09"
+  },
+  {
+   "title": "Problem Set 3",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps3/",
+   "assigned": null,
+   "due": "2026-10-16"
+  },
+  {
+   "title": "Problem Set 4",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps4/",
+   "assigned": null,
+   "due": "2026-10-23"
+  },
+  {
+   "title": "Problem Set 5",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps5/",
+   "assigned": null,
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Problem Set 6",
+   "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/psets/ps6/",
+   "assigned": null,
+   "due": "2026-11-06"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#AF601A",
+ "stats": {
+  "lectures": 18,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 18,
+  "assignments": 7
+ }
+}

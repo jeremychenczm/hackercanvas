@@ -1,0 +1,1093 @@
+{
+ "id": "berkeley-data100",
+ "code": "Data 100",
+ "name": "Principles and Techniques of Data Science",
+ "school": "UC Berkeley",
+ "schoolShort": "Berkeley",
+ "topic": "Data Science",
+ "term": "Fall 2026",
+ "termStart": "2026-08-27",
+ "firstOffered": "Spring 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Jeremy Sanchez",
+  "Ramesh Sridharan"
+ ],
+ "language": "Python",
+ "prerequisites": "Data 8, CS 61A or CS 88, linear algebra (Math 54/56/110)",
+ "formerly": null,
+ "officialUrl": "https://ds100.org/fa26/",
+ "sourceUrl": "https://ds100.org/fa26",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers the data science lifecycle: question formulation, data cleaning with pandas, exploratory analysis and visualization, regression and gradient descent, feature engineering, probability, inference, classification and PCA. Students work through weekly homeworks and larger case-study projects in Jupyter notebooks.",
+ "hnAliases": [
+  "Data 100",
+  "Data100",
+  "DS100",
+  "Berkeley Data 100"
+ ],
+ "hnMatch": "\\bdata ?100\\b(?! ?(%|percent|years|times|x\\b|mb|gb))|\\bds ?100\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lecture recordings on YouTube, linked from each lecture page."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0: Prerequisite Math",
+     "url": "https://drive.google.com/file/d/1K-voW-utQJDzA2TPixJiHK5N33pBpQyx/view?usp=sharing"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0: Prerequisite Coding",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw00%2Fhw00.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Food Safety I",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw01%2Fhw01.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: Food Safety II",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw02%2Fhw02.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: NYT Articles",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw03%2Fhw03.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: Visualization",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw04%2Fhw04.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 5: Sampling, Modeling",
+     "url": "https://drive.google.com/file/d/1W6ecDCIjI_1K5xw2xsi1cPr20NvhGiin/view?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 6: Gradient Descent",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw06%2Fhw06.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Project A1: Housing I",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fproj%2FprojA1%2FprojA1.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Project A2: Housing II",
+     "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fproj%2FprojA2%2FprojA2.ipynb"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview, Data Science Lifecycle",
+   "date": "2026-08-27",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "VCj1dPzaiyU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1dsMoN1vR5d0N0Esno6t20Nw_2DJMP5Nl0Ync7hgKVKk/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1787859403",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/01/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "EDA Part I",
+   "date": "2026-09-01",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "4PpoJSnDVW8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1wCd7lg6sOJsbUeUyllk7eTlKcHPLJGehWuU3bLRPogo/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "EDA I Notes",
+     "url": "https://ds100.org/course-notes/new-eda-1/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/02/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "EDA Part II",
+   "date": "2026-09-03",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "kKLNZvU3koI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1g5m_VS2r-GkjYEpMnm5BOKn3Pp-lkQqfd2w-JklsL7M/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "EDA II Notes",
+     "url": "https://ds100.org/course-notes/new-eda-2/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1788464143?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/03/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "EDA Part III",
+   "date": "2026-09-08",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1olTKgM38X49QEH7cSZr28ZxjiwBFazXNNzxDUyvMqIE/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "EDA III Notes",
+     "url": "https://ds100.org/course-notes/new-eda-3/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/04/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "EDA Part IV",
+   "date": "2026-09-10",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "F0Ij5hSe1VQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1TIN2l6DQR1AAdLbcjiCdDjIp1X5qwKIV1F11ADcU3f4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "EDA IV Notes",
+     "url": "https://ds100.org/course-notes/new-eda-4/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1789068961?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/05/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "EDA Part V",
+   "date": "2026-09-15",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "L6POroA9chU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1BVLX-Hc45T7aIE-XDUuJHS0gDfPoC1dxgXg32goijbY/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "EDA V Notes",
+     "url": "https://ds100.org/course-notes/new-eda-5/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1789500872?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/06/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Regex",
+   "date": "2026-09-17",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "o-c_QHTojb8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1t5cPcM8_Fi0A_yEcOv3vSagHe-VXWZf7Rue_OF_yCJo/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Regex Notes",
+     "url": "https://ds100.org/course-notes/regex/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1789673867?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/07/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Visualization",
+   "date": "2026-09-22",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "xbQZf9lV76I",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1DEg-ic19ml8Lhot8f2sfDFt5o1dbDce19_7l5JZC4gE/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Visualization I Notes",
+     "url": "https://ds100.org/course-notes/visualization-1/"
+    },
+    {
+     "title": "Visualization II Notes",
+     "url": "https://ds100.org/course-notes/visualization-2/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1790106117?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/08/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Sampling",
+   "date": "2026-09-24",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "7N3VVLLqqVY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/154LIFCxlHpbogROys_cFoMBUTV2tUaym0aBdIHRJXzM/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Sampling Notes",
+     "url": "https://ds100.org/course-notes/sampling/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-upload-1790319176?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/09/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Modeling Part I",
+   "date": "2026-09-29",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "AxdtfeTYqMM",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1S__tOL-IpZUdHDqX024GL1rjz-vVNKHcceMmrXzRJis/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Modeling & SLR Notes",
+     "url": "https://ds100.org/course-notes/modeling-slr/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1790710700?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/10/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Modeling Part II",
+   "date": "2026-10-01",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "bd_Al9Mb3Zs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1FI_zm7SudcNHmYashjf1GHMIqoTgPhiQGwFZ3DOW_6w/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Loss Transformations Notes",
+     "url": "https://ds100.org/course-notes/loss-transformations/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1790883641?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/11/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Ordinary Least Squares Part I",
+   "date": "2026-10-06",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "IW1DjUDsrXw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1RdQ6GfThXsz4Pt6x05_eVIadIHld__5ArsSDLZn7E7A/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "OLS Notes",
+     "url": "https://ds100.org/course-notes/ols/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1791315514",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/12/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Ordinary Least Squares Part II",
+   "date": "2026-10-08",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "BSoiB1JJ7Ks",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1HqskKYUefZRQgDv4xDQWssOvjQrha8FG8MlWeNxm1wk/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "OLS Notes",
+     "url": "https://ds100.org/course-notes/ols/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1791488361?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/13/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Gradient Descent Part I",
+   "date": "2026-10-13",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "HlHI_LgJJNs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1JgWsDTyAeweCJ5Ag-CtrKZ-dWqazHbpGCXqPKPWeTV4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Gradient Descent Notes",
+     "url": "https://ds100.org/course-notes/gradient-descent/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1791920497?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/14/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Gradient Descent Part II",
+   "date": "2026-10-15",
+   "lecturer": "Ramesh Sridharan",
+   "youtube": "-s35z5PaLHs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1wO1qPnkiSUDgp_I97xPKpT19ZMIxJHgdL0GvThYx_p4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Gradient Descent Notes",
+     "url": "https://ds100.org/course-notes/gradient-descent/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1792093181?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/15/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Case Study HCE: CCAO",
+   "date": "2026-10-20",
+   "lecturer": "Ari Edmundson",
+   "youtube": "57TTyZcXZHQ",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1q7rHORPNGfgs8j_kHXWY50kIXotWFXhD-wjbcVdnFis/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Case Study HCE Notes",
+     "url": "https://ds100.org/course-notes/case-study-hce/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1792525096?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/16/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Feature Engineering",
+   "date": "2026-10-22",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "BFAHe1Fg8ds",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1L-_HyAUnImfRAwZCZyPbSn9RXRWYFLkKDVm0PDAFlRI/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Feature Engineering Notes",
+     "url": "https://ds100.org/course-notes/feature-engineering/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1792697693?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/17/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Cross-Validation / Regularization",
+   "date": "2026-10-27",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "2P2xzSSmkIc",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/13YmBgqqT-7W6esjZ6BFwdF_JETp0dB9CUqRn1SxLVSY/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Cross Validation and Regularization Notes",
+     "url": "https://ds100.org/course-notes/cv-reg/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1793129835?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/18/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Random Variables",
+   "date": "2026-10-29",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": "OlbP5Eo8_JY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Qh032n_ijjeJoX6xsdwB_pVcN96luQnIfXjBaUk5VIc/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Random Variables Notes",
+     "url": "https://ds100.org/course-notes/probability-1/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1793302654?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/19/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Estimators, Bias, & Variance",
+   "date": "2026-11-03",
+   "lecturer": "Jeremy Sanchez",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1ppNSFUsiFBU-1Endubf-d92WXfioQMkXPC0pXv8v_iM/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Askademia recording",
+     "url": "https://www.askademia.org/compscic100/fa26/compscic100-fa26-1793738241?source=all",
+     "kind": "link"
+    },
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/20/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Parameter Inference & Bootstrap",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/21/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Logistic Regression Part I",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/22/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Logistic Regression Part II",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/23/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "PCA / Clustering Part I",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/24/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "PCA / Clustering Part II",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/25/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "TBD",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/26/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Guest Lecture",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/27/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Conclusion",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture page",
+     "url": "https://ds100.org/fa26/lectures/28/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 0: Prerequisite Math",
+   "url": "https://drive.google.com/file/d/1K-voW-utQJDzA2TPixJiHK5N33pBpQyx/view?usp=sharing",
+   "assigned": "2026-08-28",
+   "due": "2026-09-04"
+  },
+  {
+   "title": "Homework 0: Prerequisite Coding",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw00%2Fhw00.ipynb",
+   "assigned": "2026-08-28",
+   "due": "2026-09-04"
+  },
+  {
+   "title": "Homework 1: Food Safety I",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw01%2Fhw01.ipynb",
+   "assigned": "2026-09-04",
+   "due": "2026-09-11"
+  },
+  {
+   "title": "Homework 2: Food Safety II",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw02%2Fhw02.ipynb",
+   "assigned": "2026-09-11",
+   "due": "2026-09-18"
+  },
+  {
+   "title": "Homework 3: NYT Articles",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw03%2Fhw03.ipynb",
+   "assigned": "2026-09-18",
+   "due": "2026-09-25"
+  },
+  {
+   "title": "Homework 4: Visualization",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw04%2Fhw04.ipynb",
+   "assigned": "2026-09-25",
+   "due": "2026-10-02"
+  },
+  {
+   "title": "Homework 5: Sampling, Modeling",
+   "url": "https://drive.google.com/file/d/1W6ecDCIjI_1K5xw2xsi1cPr20NvhGiin/view?usp=sharing",
+   "assigned": "2026-10-02",
+   "due": "2026-10-16"
+  },
+  {
+   "title": "Homework 6: Gradient Descent",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fhw%2Fhw06%2Fhw06.ipynb",
+   "assigned": "2026-10-16",
+   "due": "2026-10-23"
+  },
+  {
+   "title": "Project A1: Housing I",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fproj%2FprojA1%2FprojA1.ipynb",
+   "assigned": "2026-10-23",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "Project A2: Housing II",
+   "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fproj%2FprojA2%2FprojA2.ipynb",
+   "assigned": "2026-10-30",
+   "due": "2026-11-13"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#148F77",
+ "stats": {
+  "lectures": 28,
+  "videos": 18,
+  "olderVideos": 0,
+  "slides": 20,
+  "assignments": 10
+ }
+}

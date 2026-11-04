@@ -1,0 +1,806 @@
+{
+ "id": "cmu-15210",
+ "code": "15-210",
+ "name": "Parallel and Sequential Data Structures and Algorithms",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Algorithms & Theory",
+ "term": "Fall 2026",
+ "termStart": "2026-08-24",
+ "firstOffered": "2010",
+ "firstOfferedYear": 2010,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Daniel Anderson",
+  "Guy Blelloch"
+ ],
+ "language": "SML, C++",
+ "prerequisites": "15-122, 15-150",
+ "formerly": null,
+ "officialUrl": "https://www.cs.cmu.edu/~15210/",
+ "sourceUrl": "https://www.cs.cmu.edu/~15210/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Teaches how to design, analyze and program sequential and parallel algorithms and data structures, with an emphasis on thinking in terms of work and span. Topics include divide and conquer, contraction, dynamic programming, randomized algorithms, hashing, balanced trees, graph algorithms and priority queues. Students complete weekly programming labs.",
+ "hnAliases": [
+  "15-210",
+  "CMU 15-210",
+  "15210",
+  "15-210 parallel algorithms"
+ ],
+ "hnMatch": "\\b15-?210\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public YouTube lecture videos are linked from the course pages; recordings are on Panopto for enrolled students."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: RefreshLab"
+    },
+    {
+     "type": "assignment",
+     "title": "MCSSLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "event",
+     "title": "SML / C++ Review Session (Optional)"
+    },
+    {
+     "type": "assignment",
+     "title": "RefreshLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Parenthesis Matching"
+    },
+    {
+     "type": "assignment",
+     "title": "ParenLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "More C++ and Parallel Library Tutorial (optional)"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Lecture (Labor Day)"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Scan"
+    },
+    {
+     "type": "assignment",
+     "title": "SkylineLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Sequence Algorithms and Dynamic Programming I"
+    },
+    {
+     "type": "assignment",
+     "title": "WaffleLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Dynamic Programming II"
+    },
+    {
+     "type": "assignment",
+     "title": "DPLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1 Solution Session (Optional)"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Randomization I"
+    },
+    {
+     "type": "event",
+     "title": "Midterm I Review"
+    },
+    {
+     "type": "event",
+     "title": "Midterm I"
+    },
+    {
+     "type": "assignment",
+     "title": "RandomLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Randomization II & Hashing"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Midterm I Solution Session (Optional)"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Treaps"
+    },
+    {
+     "type": "assignment",
+     "title": "FingerLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Augmented BSTs"
+    },
+    {
+     "type": "assignment",
+     "title": "RangeLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "event",
+     "title": "Democracy Day"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Graph Search"
+    },
+    {
+     "type": "event",
+     "title": "Midterm II Review"
+    },
+    {
+     "type": "event",
+     "title": "Midterm II"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Shortest Paths"
+    },
+    {
+     "type": "assignment",
+     "title": "ShortLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Graph Contraction"
+    },
+    {
+     "type": "assignment",
+     "title": "PowerLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: MSTs"
+    },
+    {
+     "type": "assignment",
+     "title": "SandwichLab",
+     "url": "https://www.cs.cmu.edu/~15210/schedule.html"
+    },
+    {
+     "type": "event",
+     "title": "No Lecture (Thanksgiving Break)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Priority Queues"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Final Review Session"
+    },
+    {
+     "type": "event",
+     "title": "Final Exam (date TBD)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Overview and Introduction",
+   "date": "2026-08-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/01-introduction.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/01-introduction.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Asymptotics and Recurrences",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/02-analysis.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/asymptotics.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Algorithm Design: Divide and Conquer and Reduce",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/03-divide-and-conquer.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/03-divideandconquer.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Algorithm Design: Contraction and Scan",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/04-scan.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/04-scan.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Algorithm Design: Algorithms for Sequences",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/05-sequences.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/05-sequences.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Algorithm Design: Dynamic Programming I",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/06-dp1.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/06-dp1.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Algorithm Design: Dynamic Programming II",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/07-dp2.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/07-dp2.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Probability and Tail Bounds",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/08-probability.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/08-probability.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Randomized Algorithms I (Quickselect)",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/09-random1.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/quickselect.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Randomized Algorithms II (Quicksort)",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/10-random2.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/10-quicksort.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Hashing and Hashtables",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/11-hashing.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/11-hashing.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Binary Search Trees I",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/12-bsts.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/12-bsts.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Binary Search Trees II (Treaps)",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/13-treaps.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/13-treaps.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Augmented Trees/Dictionaries",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/14-augmented.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Graphs: Overview and Depth-First Search (DFS)",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/15-dfs.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/15-dfs.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Graphs: DFS Continued and Breadth-First Search (BFS)",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/16-bfs.pdf",
+   "notes": "https://www.cs.cmu.edu/~15210/notes/16-bfs.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Graphs: Shortest Paths (Dijkstra's)",
+   "date": "2026-11-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15210/slides/17-dijkstra.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Graphs: Shortest Paths (Bellman-Ford and Floyd-Warshall)",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Graph Contraction I",
+   "date": "2026-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Graph Contraction II",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "MSTs (Boruvka's Algorithm)",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Priority Queues",
+   "date": "2026-11-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Parallel Scheduling",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Concurrency",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "RefreshLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": null,
+   "due": "2026-08-27"
+  },
+  {
+   "title": "MCSSLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-08-25",
+   "due": "2026-08-31"
+  },
+  {
+   "title": "ParenLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-09-01",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "SkylineLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-09-08",
+   "due": "2026-09-14"
+  },
+  {
+   "title": "WaffleLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-09-15",
+   "due": "2026-09-21"
+  },
+  {
+   "title": "DPLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-09-22",
+   "due": "2026-09-28"
+  },
+  {
+   "title": "RandomLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-10-02",
+   "due": "2026-10-21"
+  },
+  {
+   "title": "FingerLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-10-20",
+   "due": "2026-10-26"
+  },
+  {
+   "title": "RangeLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-10-27",
+   "due": "2026-11-02"
+  },
+  {
+   "title": "ShortLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-11-10",
+   "due": "2026-11-16"
+  },
+  {
+   "title": "PowerLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-11-17",
+   "due": "2026-11-23"
+  },
+  {
+   "title": "SandwichLab",
+   "url": "https://www.cs.cmu.edu/~15210/schedule.html",
+   "assigned": "2026-11-24",
+   "due": "2026-12-02"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#21618C",
+ "stats": {
+  "lectures": 24,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 12
+ }
+}

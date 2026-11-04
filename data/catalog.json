@@ -1,0 +1,3391 @@
+[
+ {
+  "id": "leiden-allm",
+  "code": "TBD",
+  "name": "Agentic Large Language Models",
+  "school": "Leiden University",
+  "schoolShort": "Leiden",
+  "term": "Fall 2026",
+  "topic": "AI Agents",
+  "color": "#7B241C",
+  "instructors": [
+   "Max van Duijn",
+   "Michiel van der Meer",
+   "Aske Plaat",
+   "Niki van Stein"
+  ],
+  "officialUrl": "https://agenticllms.liacs.nl/",
+  "firstOffered": "Fall 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 14,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 4
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "stanford-cs329z",
+  "code": "CS329Z",
+  "name": "Engineering AI Agents",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "AI Agents",
+  "color": "#7B241C",
+  "instructors": [],
+  "officialUrl": "https://web.stanford.edu/class/cs329z/",
+  "firstOffered": "Fall 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 11,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 11,
+   "assignments": 2
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public videos."
+  }
+ },
+ {
+  "id": "berkeley-cs294265",
+  "code": "CS294-265",
+  "name": "Building Real-World Systems with AI from Scratch",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Spring 2026",
+  "topic": "AI Agents",
+  "color": "#196F3D",
+  "instructors": [
+   "Ion Stoica"
+  ],
+  "officialUrl": "https://ucbsky.github.io/ucbsky-cs294-265-spring2026/course-website.html",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 12,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 0
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos are linked."
+  }
+ },
+ {
+  "id": "berkeley-info290",
+  "code": "INFO 290",
+  "name": "Fundamentals of Generative AI",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#21618C",
+  "instructors": [
+   "Cornelia Paulik"
+  ],
+  "officialUrl": "https://corneliailin.github.io/website-info290-genai-spring2026/",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 14,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 14,
+   "assignments": 2
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos are linked."
+  }
+ },
+ {
+  "id": "cmu-10202",
+  "code": "10-202",
+  "name": "Introduction to Modern AI",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#943126",
+  "instructors": [
+   "Zico Kolter"
+  ],
+  "officialUrl": "https://modernaicourse.org/",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 24,
+   "videos": 19,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 8
+  },
+  "cover": "37mSOtgYIjM",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are public on YouTube; later lectures are posted as the term progresses."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.625,
+   "people": 2
+  }
+ },
+ {
+  "id": "cmu-15442",
+  "code": "15-442/642",
+  "name": "Machine Learning Systems",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "ML Systems",
+  "color": "#2E4053",
+  "instructors": [
+   "Tianqi Chen",
+   "Zhihao Jia"
+  ],
+  "officialUrl": "https://mlsyscourse.org/",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 21,
+   "assignments": 3
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos are linked."
+  }
+ },
+ {
+  "id": "cuboulder-csci700005",
+  "code": "CSCI 7000-05",
+  "name": "Building AI Agents",
+  "school": "University of Colorado Boulder",
+  "schoolShort": "CU Boulder",
+  "term": "Spring 2026",
+  "topic": "AI Agents",
+  "color": "#0E6655",
+  "instructors": [
+   "Danny Dig"
+  ],
+  "officialUrl": "https://danny.cs.colorado.edu/courses/csci7000-005_Sp26/index.html",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 4,
+   "assignments": 6
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos; the only YouTube link on the page is an unrelated MLK speech."
+  }
+ },
+ {
+  "id": "umn-csci8980",
+  "code": "CSCI 8980",
+  "name": "Special Topics in Large Language Models",
+  "school": "University of Minnesota",
+  "schoolShort": "UMN",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#B9770E",
+  "instructors": [
+   "Dongyeop Kang"
+  ],
+  "officialUrl": "https://dykang.github.io/classes/csci8980/S26/index.html",
+  "firstOffered": "Spring 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 21,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 1,
+   "assignments": 0
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The page says lectures are recorded but links no public videos."
+  }
+ },
+ {
+  "id": "berkeley-cs294264",
+  "code": "CS294-264",
+  "name": "Disrupting Systems Research with AI",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Fall 2025",
+  "topic": "ML Systems",
+  "color": "#B9770E",
+  "instructors": [
+   "Ion Stoica",
+   "Koushik Sen"
+  ],
+  "officialUrl": "https://ucbsky.github.io/ucbsky-cs294-264-fall2025/course-website.html",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 13,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 1
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The course site lists no public lecture videos or slides."
+  }
+ },
+ {
+  "id": "hkust-comp4901b",
+  "code": "COMP 4901B",
+  "name": "Large Language Models",
+  "school": "Hong Kong University of Science and Technology",
+  "schoolShort": "HKUST",
+  "term": "Fall 2025",
+  "topic": "NLP & LLMs",
+  "color": "#1E8449",
+  "instructors": [
+   "Junxian He"
+  ],
+  "officialUrl": "https://jxhe.github.io/teaching/comp4901bf25",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 0
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos found."
+  }
+ },
+ {
+  "id": "stanford-cs329a",
+  "code": "CS329A",
+  "name": "Self-Improving AI Agents",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2025",
+  "topic": "AI Agents",
+  "color": "#1F618D",
+  "instructors": [
+   "Aakanksha Chowdhery",
+   "Azalia Mirhoseini"
+  ],
+  "officialUrl": "https://cs329a.stanford.edu/",
+  "firstOffered": "Autumn 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 20,
+   "videos": 9,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 3
+  },
+  "cover": "6YnLB0XbTnI",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLangBM27OtEA",
+   "note": "Videos come from the Stanford Online playlist of the Autumn 2025 offering, which covers only part of the lecture list."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "utaustin-cs395t",
+  "code": "CS395T",
+  "name": "Foundations of Machine Learning for Systems Researchers",
+  "school": "University of Texas at Austin",
+  "schoolShort": "UT Austin",
+  "term": "Fall 2025",
+  "topic": "ML Systems",
+  "color": "#6C3483",
+  "instructors": [
+   "Keshav Pingali"
+  ],
+  "officialUrl": "https://www.cs.utexas.edu/~pingali/CS395TFall25/",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 28,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 14,
+   "assignments": 4
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos; one MDP lecture recording is linked as an mp4 on the course site."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "cmu-17316",
+  "code": "17-316/616",
+  "name": "AI Tools for Software Development",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2025",
+  "topic": "Programming & SWE",
+  "color": "#7D3C98",
+  "instructors": [
+   "Austin Henley",
+   "Andrew Begel"
+  ],
+  "officialUrl": "https://ai-developer-tools.github.io/",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 8,
+  "formerly": null,
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 13
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The course site lists no public lecture videos; slides are public."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "mit-mass60",
+  "code": "MAS.S60",
+  "name": "How to AI (Almost) Anything",
+  "school": "MIT",
+  "schoolShort": "MIT",
+  "term": "Spring 2025",
+  "topic": "Machine Learning",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Paul Liang"
+  ],
+  "officialUrl": "https://mit-mi.github.io/how2ai-course/spring2025/",
+  "firstOffered": "Spring 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 2,
+  "formerly": null,
+  "stats": {
+   "lectures": 20,
+   "videos": 12,
+   "olderVideos": 0,
+   "slides": 13,
+   "assignments": 0
+  },
+  "cover": "0MYt0u3CW5I",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": null
+  }
+ },
+ {
+  "id": "berkeley-cs294194280",
+  "code": "CS294/194-280",
+  "name": "Advanced Large Language Model Agents",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Spring 2025",
+  "topic": "AI Agents",
+  "color": "#2E4053",
+  "instructors": [
+   "Dawn Song",
+   "Xinyun Chen",
+   "Kaiyu Yang"
+  ],
+  "officialUrl": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+  "firstOffered": "Spring 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 12,
+   "videos": 12,
+   "olderVideos": 0,
+   "slides": 12,
+   "assignments": 0
+  },
+  "cover": "g0Dwtf3BH-0",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": null
+  }
+ },
+ {
+  "id": "cmu-17356",
+  "code": "17-356",
+  "name": "Software Engineering for Startups",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "Programming & SWE",
+  "color": "#148F77",
+  "instructors": [
+   "Austin Henley",
+   "Andrew Begel"
+  ],
+  "officialUrl": "https://cmu-17-356.github.io/",
+  "firstOffered": "Spring 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 21,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos."
+  }
+ },
+ {
+  "id": "mit-6s184",
+  "code": "6.S184",
+  "name": "Flow Matching and Diffusion Models",
+  "school": "MIT",
+  "schoolShort": "MIT",
+  "term": "Winter 2026",
+  "topic": "Deep Learning",
+  "color": "#7D3C98",
+  "instructors": [
+   "Peter Holderrieth",
+   "Ezra Erives",
+   "Ron Shprints"
+  ],
+  "officialUrl": "https://diffusion.csail.mit.edu/2026/",
+  "firstOffered": "Winter 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 6,
+   "videos": 6,
+   "olderVideos": 0,
+   "slides": 6,
+   "assignments": 3
+  },
+  "cover": "9eJQQVrUUoI",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "All lectures are on YouTube."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "northwestern-cs396",
+  "code": "COMP_SCI 396",
+  "name": "Reasoning and Planning in the Foundation Model Era",
+  "school": "Northwestern University",
+  "schoolShort": "Northwestern",
+  "term": "Winter 2025",
+  "topic": "AI Agents",
+  "color": "#1E8449",
+  "instructors": [
+   "Manling Li"
+  ],
+  "officialUrl": "https://limanling.github.io/teaching/cs396-reasoning-planning/",
+  "firstOffered": "Winter 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 18,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 0
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos or slides are linked from the course page."
+  }
+ },
+ {
+  "id": "stanford-cme295",
+  "code": "CME 295",
+  "name": "Transformers & Large Language Models",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2026",
+  "topic": "NLP & LLMs",
+  "color": "#6C3483",
+  "instructors": [
+   "Afshine Amidi",
+   "Shervine Amidi"
+  ],
+  "officialUrl": "https://cme295.stanford.edu/",
+  "firstOffered": "Spring 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 11,
+   "videos": 9,
+   "olderVideos": 5,
+   "slides": 5,
+   "assignments": 0
+  },
+  "cover": "114i2Kz-LZA",
+  "video": {
+   "status": "mixed",
+   "term": "Autumn 2025",
+   "playlist": "PLakGfbKCei80",
+   "note": "Autumn 2026 lectures 1-4 come from the course page and the 2026 playlist; later lectures fall back to the Autumn 2025 recordings where one matches."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "berkeley-cs294",
+  "code": "CS294/194-196",
+  "name": "Agentic AI",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Fall 2025",
+  "topic": "AI Agents",
+  "color": "#922B21",
+  "instructors": [
+   "Dawn Song"
+  ],
+  "officialUrl": "https://rdi.berkeley.edu/agentic-ai/f25",
+  "firstOffered": "Fall 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 9,
+  "formerly": "Large Language Model Agents (Fall 2024)",
+  "stats": {
+   "lectures": 13,
+   "videos": 12,
+   "olderVideos": 0,
+   "slides": 9,
+   "assignments": 0
+  },
+  "cover": "r1qZpYAmqmg",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2025 recordings are linked from the course page; the Dec 8 session is a livestream."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "berkeley-cs294277",
+  "code": "CS 294-277",
+  "name": "Robots That Learn",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Spring 2026",
+  "topic": "Robotics & RL",
+  "color": "#21618C",
+  "instructors": [
+   "Jitendra Malik"
+  ],
+  "officialUrl": "https://robots-that-learn.github.io/",
+  "firstOffered": "Fall 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 13,
+   "videos": 11,
+   "olderVideos": 11,
+   "slides": 12,
+   "assignments": 1
+  },
+  "cover": "_pBgzfzOT_8",
+  "video": {
+   "status": "older",
+   "term": "Fall 2024",
+   "playlist": "PLPaC96j0xdLcYLTSoSk9PO1Yg-1udJd-S",
+   "note": "Spring 2026 has no public videos. Videos come from the Fall 2024 playlist; the Fall 2024 introduction and the Spring 2026 guest lectures were not posted."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "cmu-11868",
+  "code": "11-868",
+  "name": "Large Language Model Systems",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "ML Systems",
+  "color": "#1F618D",
+  "instructors": [
+   "Lei Li"
+  ],
+  "officialUrl": "https://llmsystem.github.io/llmsystem2026fall/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 34,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 26,
+   "assignments": 10
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture recordings were found. Mon/Wed lectures are listed; Friday recitations are omitted."
+  }
+ },
+ {
+  "id": "stanford-cs336",
+  "code": "CS336",
+  "name": "Language Modeling from Scratch",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#1F618D",
+  "instructors": [
+   "Tatsunori Hashimoto",
+   "Percy Liang"
+  ],
+  "officialUrl": "https://cs336.stanford.edu/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 19,
+   "videos": 19,
+   "olderVideos": 0,
+   "slides": 8,
+   "assignments": 5
+  },
+  "cover": null,
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLoROMvodv4rMqXOcazWaTUHhq-yembLCV",
+   "note": "All lectures are in one YouTube playlist, listed in schedule order."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.75,
+   "people": 2
+  }
+ },
+ {
+  "id": "ucsd-dsc291",
+  "code": "CSE 234",
+  "name": "Data Systems for Machine Learning",
+  "school": "University of California San Diego",
+  "schoolShort": "UCSD",
+  "term": "Winter 2025",
+  "topic": "ML Systems",
+  "color": "#117A65",
+  "instructors": [
+   "Hao Zhang"
+  ],
+  "officialUrl": "https://haoailab.com/cse234-w25/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": "DSC 291 (Machine Learning Systems)",
+  "stats": {
+   "lectures": 20,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 20,
+   "assignments": 3
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "This site is the newest public offering. Recordings are on UCSD Podcast and Google Drive, not YouTube; they are linked per lecture."
+  }
+ },
+ {
+  "id": "uva-csgenaioverview",
+  "code": "CS GenAI-Overview",
+  "name": "GenAI Agents Overview",
+  "school": "University of Virginia",
+  "schoolShort": "UVA",
+  "term": "Spring 2026",
+  "topic": "AI Agents",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Yanjun Qi"
+  ],
+  "officialUrl": "https://qiyanjun.github.io/2026sp-GenAI-Agents-Overview-Course/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": "GenAI-Risk-Benefits (2024), GenAI-overview (2025)",
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 1
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos are linked."
+  }
+ },
+ {
+  "id": "washu-cse5610",
+  "code": "CSE 5610",
+  "name": "Large Language Models",
+  "school": "Washington University in St. Louis",
+  "schoolShort": "WashU",
+  "term": "Fall 2025",
+  "topic": "NLP & LLMs",
+  "color": "#7D3C98",
+  "instructors": [
+   "Jiaxin Huang"
+  ],
+  "officialUrl": "https://teapot123.github.io/CSE561A_2025fl/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": "CSE 561A",
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 0
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos found."
+  }
+ },
+ {
+  "id": "cmu-11766",
+  "code": "11-766",
+  "name": "Large Language Model Applications",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#B9770E",
+  "instructors": [
+   "Fernando Diaz",
+   "Daphne Ippolito"
+  ],
+  "officialUrl": "https://cmu-llms.org/",
+  "firstOffered": "Fall 2023",
+  "firstOfferedYear": 2023,
+  "firstOfferedMonth": 9,
+  "formerly": "11-667",
+  "stats": {
+   "lectures": 27,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 25,
+   "assignments": 4
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public videos."
+  }
+ },
+ {
+  "id": "mit-65940",
+  "code": "6.5940",
+  "name": "TinyML and Efficient Deep Learning Computing",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2026",
+  "topic": "ML Systems",
+  "color": "#922B21",
+  "instructors": [
+   "Song Han",
+   "Shang Yang"
+  ],
+  "officialUrl": "https://hanlab.mit.edu/courses/2026-fall-65940",
+  "firstOffered": "Fall 2022",
+  "firstOfferedYear": 2022,
+  "firstOfferedMonth": 9,
+  "formerly": "6.S965",
+  "stats": {
+   "lectures": 25,
+   "videos": 14,
+   "olderVideos": 0,
+   "slides": 15,
+   "assignments": 6
+  },
+  "cover": "tY75czj43_4",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are posted on YouTube shortly after class; later lectures are not posted yet."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "mit-missing",
+  "code": "Missing Semester",
+  "name": "The Missing Semester of Your CS Education",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "IAP 2026",
+  "topic": "Tools",
+  "color": "#117A65",
+  "instructors": [
+   "Anish Athalye",
+   "Jon Gjengset",
+   "Jose Javier Gonzalez Ortiz"
+  ],
+  "officialUrl": "https://missing.csail.mit.edu/",
+  "firstOffered": "IAP 2020",
+  "firstOfferedYear": 2020,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 9,
+   "videos": 9,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 0
+  },
+  "cover": "MSgoeuMqUmU",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "All IAP 2026 lectures are recorded and embedded on each lecture page."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8241,
+   "people": 52
+  }
+ },
+ {
+  "id": "princeton-cos484",
+  "code": "COS 484",
+  "name": "Natural Language Processing",
+  "school": "Princeton University",
+  "schoolShort": "Princeton",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Tri Dao",
+   "Karthik Narasimhan"
+  ],
+  "officialUrl": "https://princeton-nlp.github.io/cos484/",
+  "firstOffered": "Spring 2019",
+  "firstOfferedYear": 2019,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 21,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 18,
+   "assignments": 4
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public YouTube lecture videos; slides are public. One lecture links a Google Drive recording."
+  }
+ },
+ {
+  "id": "mit-18065",
+  "code": "18.065",
+  "name": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+  "school": "MIT",
+  "schoolShort": "MIT",
+  "term": "Spring 2018",
+  "topic": "Math for CS",
+  "color": "#AF601A",
+  "instructors": [
+   "Gilbert Strang"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+  "firstOffered": "Spring 2018",
+  "firstOfferedYear": 2018,
+  "firstOfferedMonth": 2,
+  "formerly": null,
+  "stats": {
+   "lectures": 36,
+   "videos": 34,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 33
+  },
+  "cover": "YiqIkSHSmyc",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "OCW Spring 2018 lectures; lectures 28-29 were in-class labs and were not recorded."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8,
+   "people": 8
+  }
+ },
+ {
+  "id": "stanford-cs140e",
+  "code": "CS 140E",
+  "name": "Embedded Operating Systems",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Winter 2026",
+  "topic": "Systems & OS",
+  "color": "#6C3483",
+  "instructors": [
+   "Dawson Engler"
+  ],
+  "officialUrl": "https://cs140e.stanford.edu/",
+  "firstOffered": "2018",
+  "firstOfferedYear": 2018,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 14,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 0
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The course has no lectures and no public recordings; the schedule is a sequence of labs (Winter 2026 repository)."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8571,
+   "people": 5
+  }
+ },
+ {
+  "id": "stanford-cs224w",
+  "code": "CS224W",
+  "name": "Machine Learning with Graphs",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "Machine Learning",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Jure Leskovec",
+   "Charilaos Kanatsoulis"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs224w/",
+  "firstOffered": "Winter 2018",
+  "firstOfferedYear": 2018,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 28,
+   "videos": 21,
+   "olderVideos": 21,
+   "slides": 12,
+   "assignments": 7
+  },
+  "cover": "JAB_plj2rbA",
+  "video": {
+   "status": "older",
+   "term": "2021",
+   "playlist": "PLoROMvodv4rOP-ImU-O1rYRg2RFxomvFp",
+   "note": "Fall 2026 has no public videos. Videos come from Jure Leskovec's Stanford Online playlist, mostly the 2021 offering split into short topic videos (grouped here as parts) plus a few 2023 lectures; each lecture shows its term."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "berkeley-cs285",
+  "code": "CS 185/285",
+  "name": "Deep Reinforcement Learning",
+  "school": "University of California, Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Spring 2026",
+  "topic": "Robotics & RL",
+  "color": "#7D3C98",
+  "instructors": [
+   "Sergey Levine"
+  ],
+  "officialUrl": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+  "firstOffered": "Fall 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 9,
+  "formerly": "CS294-112",
+  "stats": {
+   "lectures": 31,
+   "videos": 26,
+   "olderVideos": 26,
+   "slides": 25,
+   "assignments": 5
+  },
+  "cover": "SupFHGbytvA",
+  "video": {
+   "status": "older",
+   "term": "Fall 2023",
+   "playlist": "PL_iWQOsE6TfVYGEGiAOMaOzzv41Jfm_Ps",
+   "note": "Spring 2026 has no public videos. Videos come from the lecture playlist linked by the Fall 2023 site; most lectures are recorded in several parts."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.75,
+   "people": 2
+  }
+ },
+ {
+  "id": "brown-csci0300",
+  "code": "CSCI 0300",
+  "name": "Fundamentals of Computer Systems",
+  "school": "Brown University",
+  "schoolShort": "Brown",
+  "term": "Fall 2026",
+  "topic": "Systems & OS",
+  "color": "#922B21",
+  "instructors": [
+   "Nick DeMarinis"
+  ],
+  "officialUrl": "https://csci0300.github.io/",
+  "firstOffered": "Fall 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lecture recordings are on Panopto (linked per lecture); there are no YouTube videos."
+  }
+ },
+ {
+  "id": "stanford-cs230",
+  "code": "CS230",
+  "name": "Deep Learning",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2025",
+  "topic": "Deep Learning",
+  "color": "#7D3C98",
+  "instructors": [
+   "Andrew Ng",
+   "Kian Katanforoosh"
+  ],
+  "officialUrl": "https://cs230.stanford.edu/",
+  "firstOffered": "Fall 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 9,
+   "videos": 9,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 3
+  },
+  "cover": "_NLHFoVNlbg",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLoROMvodv4rNRRGdS0rBbXOUGA0wjdh1X",
+   "note": "The Fall 2026 lectures are not public; videos come from the Autumn 2025 lecture playlist, which the lecture list is built from."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "berkeley-data100",
+  "code": "Data 100",
+  "name": "Principles and Techniques of Data Science",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Fall 2026",
+  "topic": "Data Science",
+  "color": "#148F77",
+  "instructors": [
+   "Jeremy Sanchez",
+   "Ramesh Sridharan"
+  ],
+  "officialUrl": "https://ds100.org/fa26/",
+  "firstOffered": "Spring 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 28,
+   "videos": 18,
+   "olderVideos": 0,
+   "slides": 20,
+   "assignments": 10
+  },
+  "cover": "VCj1dPzaiyU",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lecture recordings on YouTube, linked from each lecture page."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "cmu-11785",
+  "code": "11-785",
+  "name": "Introduction to Deep Learning",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Deep Learning",
+  "color": "#7D3C98",
+  "instructors": [
+   "Bhiksha Raj"
+  ],
+  "officialUrl": "https://deeplearning.cs.cmu.edu/F26/",
+  "firstOffered": "Spring 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 1,
+  "formerly": "18-786",
+  "stats": {
+   "lectures": 29,
+   "videos": 19,
+   "olderVideos": 0,
+   "slides": 20,
+   "assignments": 4
+  },
+  "cover": "_GMenT2mLnA",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLFdeaiXAitLI",
+   "note": "Lecture videos come from the course page; the Fall 2026 playlist fills the lectures that still lack one."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "stanford-cs224n",
+  "code": "CS224N",
+  "name": "Natural Language Processing with Deep Learning",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Winter 2026",
+  "topic": "NLP & LLMs",
+  "color": "#7B241C",
+  "instructors": [
+   "Diyi Yang",
+   "Yejin Choi"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs224n/",
+  "firstOffered": "Winter 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 1,
+  "formerly": "CS224d",
+  "stats": {
+   "lectures": 30,
+   "videos": 23,
+   "olderVideos": 23,
+   "slides": 16,
+   "assignments": 4
+  },
+  "cover": "DzpHeXVSC5I",
+  "video": {
+   "status": "older",
+   "term": "Spring 2024",
+   "playlist": "PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",
+   "note": "Winter 2026 has no public videos. Videos come from the Spring 2024 playlist, which also holds some Winter 2023 recordings; each lecture shows which term its video is from."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9074,
+   "people": 25
+  }
+ },
+ {
+  "id": "berkeley-data8",
+  "code": "Data 8",
+  "name": "The Foundations of Data Science",
+  "school": "University of California, Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Fall 2026",
+  "topic": "Data Science",
+  "color": "#943126",
+  "instructors": [
+   "Lisa Yan",
+   "Ani Adhikari",
+   "John DeNero"
+  ],
+  "officialUrl": "https://data8.org/fa26/",
+  "firstOffered": "Fall 2015",
+  "firstOfferedYear": 2015,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 45,
+   "videos": 41,
+   "olderVideos": 41,
+   "slides": 28,
+   "assignments": 25
+  },
+  "cover": "kkC8qQEiaE0",
+  "video": {
+   "status": "older",
+   "term": "Spring 2023",
+   "playlist": null,
+   "note": "Fall 2026 lectures are not posted on YouTube; videos are from Spring 2023, with Case Study: Health from Summer 2024."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.625,
+   "people": 2
+  }
+ },
+ {
+  "id": "eth-digitaldesign",
+  "code": "227-0003-10V",
+  "name": "Digital Design and Computer Architecture",
+  "school": "ETH Zurich",
+  "schoolShort": "ETH",
+  "term": "Spring 2026",
+  "topic": "Architecture",
+  "color": "#6C3483",
+  "instructors": [
+   "Onur Mutlu",
+   "Mohammad Sadrosadati"
+  ],
+  "officialUrl": "https://safari.ethz.ch/ddca/spring2026/doku.php?id=start",
+  "firstOffered": "2015",
+  "firstOfferedYear": 2015,
+  "firstOfferedMonth": 1,
+  "formerly": "227-0003-10L",
+  "stats": {
+   "lectures": 56,
+   "videos": 51,
+   "olderVideos": 0,
+   "slides": 42,
+   "assignments": 10
+  },
+  "cover": "M2rdcGH53k4",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Spring 2026 lectures are livestreamed or premiered on YouTube; one video per lecture."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "oxford-ml2015",
+  "code": "ML 2014-15",
+  "name": "Machine Learning",
+  "school": "University of Oxford",
+  "schoolShort": "Oxford",
+  "term": "Hilary 2015",
+  "topic": "Machine Learning",
+  "color": "#5B2C6F",
+  "instructors": [
+   "Nando de Freitas"
+  ],
+  "officialUrl": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/",
+  "firstOffered": "Hilary 2015",
+  "firstOfferedYear": 2015,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 16,
+   "videos": 14,
+   "olderVideos": 0,
+   "slides": 14,
+   "assignments": 10
+  },
+  "cover": "PlhFWT7vAEw",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are linked from the course page; the two-part lecture 4 & 5 is split into two lectures."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "stanford-cs231n",
+  "code": "CS231n",
+  "name": "Deep Learning for Computer Vision",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "Computer Vision",
+  "color": "#1F618D",
+  "instructors": [
+   "Fei-Fei Li",
+   "Ehsan Adeli",
+   "Justin Johnson"
+  ],
+  "officialUrl": "https://cs231n.stanford.edu/",
+  "firstOffered": "Winter 2015",
+  "firstOfferedYear": 2015,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 19,
+   "videos": 18,
+   "olderVideos": 18,
+   "slides": 16,
+   "assignments": 3
+  },
+  "cover": "2fq9wYslV0A",
+  "video": {
+   "status": "older",
+   "term": "Spring 2025",
+   "playlist": "PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16",
+   "note": "Spring 2026 has no public videos. Videos come from the Stanford Online Spring 2025 playlist, replacing the 2017 recordings."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9684,
+   "people": 77
+  }
+ },
+ {
+  "id": "stanford-cs251",
+  "code": "CS 251",
+  "name": "Blockchain Technologies",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "Security",
+  "color": "#148F77",
+  "instructors": [
+   "Dan Boneh"
+  ],
+  "officialUrl": "https://cs251.stanford.edu/",
+  "firstOffered": "2015",
+  "firstOfferedYear": 2015,
+  "firstOfferedMonth": 1,
+  "formerly": "Cryptocurrencies and Blockchain Technologies",
+  "stats": {
+   "lectures": 19,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 8
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture recordings are only available to enrolled students through Canvas; no public videos were found for any term."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8,
+   "people": 3
+  }
+ },
+ {
+  "id": "caltech-cs156",
+  "code": "CS 156",
+  "name": "Learning From Data",
+  "school": "Caltech",
+  "schoolShort": "Caltech",
+  "term": "Spring 2012 (telecourse)",
+  "topic": "Machine Learning",
+  "color": "#196F3D",
+  "instructors": [
+   "Yaser Abu-Mostafa"
+  ],
+  "officialUrl": "https://work.caltech.edu/telecourse",
+  "firstOffered": "Spring 2012",
+  "firstOfferedYear": 2012,
+  "firstOfferedMonth": 4,
+  "formerly": null,
+  "stats": {
+   "lectures": 18,
+   "videos": 18,
+   "olderVideos": 0,
+   "slides": 18,
+   "assignments": 9
+  },
+  "cover": "mbyG85GZ0PI",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLD63A284B7615313A",
+   "note": "Lectures were recorded live in April and May 2012; all 18 are on YouTube."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9643,
+   "people": 40
+  }
+ },
+ {
+  "id": "cmu-15150",
+  "code": "15-150",
+  "name": "Principles of Functional Programming",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "PL & Compilers",
+  "color": "#1E8449",
+  "instructors": [],
+  "officialUrl": "https://www.cs.cmu.edu/~15150/",
+  "firstOffered": "2011",
+  "firstOfferedYear": 2011,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 30,
+   "videos": 22,
+   "olderVideos": 22,
+   "slides": 17,
+   "assignments": 23
+  },
+  "cover": "jjX68oHAw-Y",
+  "video": {
+   "status": "older",
+   "term": "Summer 2023",
+   "playlist": "PLsydD1kw8jng2t2G8USQNLz0faYZetPnH",
+   "note": "Fall 2026 has no public recordings. Videos are the Summer 2023 (M23) lectures posted by that term's instructor, Brandon Wu, matched to Fall 2026 lectures by topic."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8571,
+   "people": 5
+  }
+ },
+ {
+  "id": "stanford-cs221",
+  "code": "CS221",
+  "name": "Artificial Intelligence: Principles and Techniques",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2026",
+  "topic": "Machine Learning",
+  "color": "#7B241C",
+  "instructors": [
+   "Percy Liang"
+  ],
+  "officialUrl": "https://cs221.stanford.edu/",
+  "firstOffered": "Autumn 2010",
+  "firstOfferedYear": 2010,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 21,
+   "videos": 20,
+   "olderVideos": 20,
+   "slides": 0,
+   "assignments": 7
+  },
+  "cover": "yaLEGZuIIgE",
+  "video": {
+   "status": "older",
+   "term": "Autumn 2025",
+   "playlist": "PLoROMvodv4rMeDqwS1yFl3j3sR_-MQNEN",
+   "note": "Autumn 2026 has no public videos. Videos come from the Autumn 2025 lecture playlist."
+  },
+  "hn": {
+   "grade": "C+",
+   "score": 0.7917,
+   "people": 10
+  }
+ },
+ {
+  "id": "cmu-15210",
+  "code": "15-210",
+  "name": "Parallel and Sequential Data Structures and Algorithms",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Algorithms & Theory",
+  "color": "#21618C",
+  "instructors": [
+   "Daniel Anderson",
+   "Guy Blelloch"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~15210/",
+  "firstOffered": "2010",
+  "firstOfferedYear": 2010,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 24,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 12
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public YouTube lecture videos are linked from the course pages; recordings are on Panopto for enrolled students."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.625,
+   "people": 2
+  }
+ },
+ {
+  "id": "stanford-cs110",
+  "code": "CS 110",
+  "name": "Principles of Computer Systems",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Winter 2022",
+  "topic": "Systems & OS",
+  "color": "#B9770E",
+  "instructors": [],
+  "officialUrl": "https://web.stanford.edu/class/cs110/",
+  "firstOffered": "2010",
+  "firstOfferedYear": 2010,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 25,
+   "assignments": 6
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The Winter 2022 site links lecture recordings only through Panopto and Canvas, which are not public; no YouTube videos are listed."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "stanford-cs228",
+  "code": "CS 228",
+  "name": "Probabilistic Graphical Models",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Winter 2023-24",
+  "topic": "Machine Learning",
+  "color": "#A93226",
+  "instructors": [
+   "Stefano Ermon"
+  ],
+  "officialUrl": "https://ermongroup.github.io/cs228/",
+  "firstOffered": "Winter 2010",
+  "firstOfferedYear": 2010,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 10,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 5
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are on Stanford Canvas, which needs a login; no public YouTube videos are linked."
+  },
+  "hn": {
+   "grade": "F",
+   "score": 0.5833,
+   "people": 4
+  }
+ },
+ {
+  "id": "stanford-cs246",
+  "code": "CS246",
+  "name": "Mining Massive Data Sets",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Winter 2026",
+  "topic": "Data Science",
+  "color": "#1E8449",
+  "instructors": [
+   "Jure Leskovec",
+   "Charilaos Kanatsoulis"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs246/",
+  "firstOffered": "Winter 2010",
+  "firstOfferedYear": 2010,
+  "firstOfferedMonth": 1,
+  "formerly": "CS345A: Data Mining",
+  "stats": {
+   "lectures": 20,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 20,
+   "assignments": 14
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Winter 2026 lecture videos are on Canvas (login required). The course pages only link the Coursera MOOC YouTube channel, not individual lecture videos."
+  },
+  "hn": {
+   "grade": "C-",
+   "score": 0.7083,
+   "people": 10
+  }
+ },
+ {
+  "id": "mit-6172",
+  "code": "6.172",
+  "name": "Performance Engineering of Software Systems",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2018",
+  "topic": "Systems & OS",
+  "color": "#7B241C",
+  "instructors": [
+   "Charles Leiserson",
+   "Julian Shun"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+  "firstOffered": "2009",
+  "firstOfferedYear": 2009,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 23,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 10
+  },
+  "cover": "o7h_sYMk_oc",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "All 23 lectures from Fall 2018 are on OCW with YouTube embeds."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8333,
+   "people": 4
+  }
+ },
+ {
+  "id": "cmu-15112",
+  "code": "15-112",
+  "name": "Fundamentals of Programming and Computer Science",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Intro CS",
+  "color": "#B9770E",
+  "instructors": [
+   "David Kosbie",
+   "Mike Taylor"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~112/",
+  "firstOffered": "Fall 2006",
+  "firstOfferedYear": 2006,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 14,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 15
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Public pages link no YouTube lecture videos; one Fall 2025 lecture is on Panopto only."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "mit-60001",
+  "code": "6.0001",
+  "name": "Introduction to Computer Science and Programming in Python",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2016",
+  "topic": "Intro CS",
+  "color": "#196F3D",
+  "instructors": [
+   "Ana Bell",
+   "Eric Grimson",
+   "John Guttag"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/",
+  "firstOffered": "Fall 2006",
+  "firstOfferedYear": 2006,
+  "firstOfferedMonth": 9,
+  "formerly": "6.00",
+  "stats": {
+   "lectures": 12,
+   "videos": 12,
+   "olderVideos": 0,
+   "slides": 12,
+   "assignments": 6
+  },
+  "cover": "nykOeWgQcHM",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "All 12 lectures are on MIT OpenCourseWare's YouTube channel."
+  },
+  "hn": {
+   "grade": "C-",
+   "score": 0.7353,
+   "people": 15
+  }
+ },
+ {
+  "id": "cmu-10601",
+  "code": "10-301/601",
+  "name": "Introduction to Machine Learning",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "Machine Learning",
+  "color": "#2E4053",
+  "instructors": [
+   "Pat Virtue",
+   "Matt Gormley"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~mgormley/courses/10601/",
+  "firstOffered": "Fall 2005",
+  "firstOfferedYear": 2005,
+  "firstOfferedMonth": 9,
+  "formerly": "10-701",
+  "stats": {
+   "lectures": 27,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 26,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture recordings are hosted on CMU Panopto for enrolled students; no public YouTube videos found for this or older offerings."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.5,
+   "people": 2
+  }
+ },
+ {
+  "id": "mit-6006",
+  "code": "6.006",
+  "name": "Introduction to Algorithms",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2020",
+  "topic": "Algorithms & Theory",
+  "color": "#7B241C",
+  "instructors": [
+   "Erik Demaine",
+   "Jason Ku"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+  "firstOffered": "Fall 2005",
+  "firstOfferedYear": 2005,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 21,
+   "videos": 21,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 9
+  },
+  "cover": "ZA-tUyM_y7s",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "All 21 lecture videos of Spring 2020 are on MIT OpenCourseWare's YouTube channel."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8438,
+   "people": 14
+  }
+ },
+ {
+  "id": "mit-6046j",
+  "code": "6.046J",
+  "name": "Design and Analysis of Algorithms",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2015",
+  "topic": "Algorithms & Theory",
+  "color": "#943126",
+  "instructors": [
+   "Srinivas Devadas",
+   "Erik Demaine",
+   "Nancy Lynch"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+  "firstOffered": "Fall 2005",
+  "firstOfferedYear": 2005,
+  "firstOfferedMonth": 9,
+  "formerly": "6.046",
+  "stats": {
+   "lectures": 24,
+   "videos": 24,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 10
+  },
+  "cover": "2P-yW7LQr08",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "All 24 lectures of Spring 2015 are on MIT OpenCourseWare's YouTube channel."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8333,
+   "people": 10
+  }
+ },
+ {
+  "id": "stanford-cs103",
+  "code": "CS 103",
+  "name": "Mathematical Foundations of Computing",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "Math for CS",
+  "color": "#AF601A",
+  "instructors": [
+   "Sean Szumlanski"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs103/",
+  "firstOffered": "2005",
+  "firstOfferedYear": 2005,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 18,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 18,
+   "assignments": 7
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture recordings are on Canvas/Panopto behind a Stanford login; no public YouTube videos."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8333,
+   "people": 4
+  }
+ },
+ {
+  "id": "mit-65660",
+  "code": "6.5660",
+  "name": "Computer Systems Security",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2026",
+  "topic": "Security",
+  "color": "#1F618D",
+  "instructors": [],
+  "officialUrl": "https://css.csail.mit.edu/6.5660/2026/",
+  "firstOffered": "2004",
+  "firstOfferedYear": 2004,
+  "firstOfferedMonth": 9,
+  "formerly": "6.858",
+  "stats": {
+   "lectures": 31,
+   "videos": 22,
+   "olderVideos": 22,
+   "slides": 2,
+   "assignments": 5
+  },
+  "cover": "GqmQg-cszw4",
+  "video": {
+   "status": "older",
+   "term": "Fall 2014",
+   "playlist": null,
+   "note": "The Spring 2026 course page links each lecture recording on MIT Panopto (listed as links). YouTube videos are from 6.858 Fall 2014 on MIT OpenCourseWare, matched by topic."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8571,
+   "people": 5
+  }
+ },
+ {
+  "id": "stanford-cs109",
+  "code": "CS109",
+  "name": "Probability for Computer Scientists",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2026",
+  "topic": "Math for CS",
+  "color": "#922B21",
+  "instructors": [
+   "Chris Gregg"
+  ],
+  "officialUrl": "http://web.stanford.edu/class/cs109/",
+  "firstOffered": "Fall 2004",
+  "firstOfferedYear": 2004,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 37,
+   "videos": 27,
+   "olderVideos": 27,
+   "slides": 1,
+   "assignments": 5
+  },
+  "cover": "EGgMCE2AgyU",
+  "video": {
+   "status": "older",
+   "term": "2022",
+   "playlist": "PLoROMvodv4rOpr_A7B9SriE_iZmkanvUg",
+   "note": "Autumn 2026 has no public videos. Videos come from the 2022 lecture playlist (Chris Piech)."
+  },
+  "hn": {
+   "grade": "D",
+   "score": 0.6667,
+   "people": 4
+  }
+ },
+ {
+  "id": "mit-6042j",
+  "code": "6.042J",
+  "name": "Mathematics for Computer Science",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2015",
+  "topic": "Math for CS",
+  "color": "#7B241C",
+  "instructors": [
+   "Albert R. Meyer",
+   "Adam Chlipala"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+  "firstOffered": "Fall 2002",
+  "firstOfferedYear": 2002,
+  "firstOfferedMonth": 9,
+  "formerly": "6.042",
+  "stats": {
+   "lectures": 35,
+   "videos": 35,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 0
+  },
+  "cover": "wIq4CssPoO0",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ",
+   "note": "Videos are the short topic videos of the Spring 2015 OCW offering, grouped by topic. The Fall 2010 full-length lectures are not included."
+  },
+  "hn": {
+   "grade": "B+",
+   "score": 0.8913,
+   "people": 21
+  }
+ },
+ {
+  "id": "mit-61810",
+  "code": "6.1810",
+  "name": "Operating System Engineering",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2026",
+  "topic": "Systems & OS",
+  "color": "#922B21",
+  "instructors": [
+   "Robert Morris",
+   "Frans Kaashoek",
+   "Nickolai Zeldovich"
+  ],
+  "officialUrl": "https://pdos.csail.mit.edu/6.1810/2026/",
+  "firstOffered": "Fall 2002",
+  "firstOfferedYear": 2002,
+  "firstOfferedMonth": 9,
+  "formerly": "6.S081, 6.828",
+  "stats": {
+   "lectures": 30,
+   "videos": 23,
+   "olderVideos": 23,
+   "slides": 0,
+   "assignments": 31
+  },
+  "cover": "L6YqHxYHa7A",
+  "video": {
+   "status": "older",
+   "term": "Fall 2020",
+   "playlist": null,
+   "note": "Fall 2026 lectures are not posted with videos; recordings are from the Fall 2020 6.S081 offering."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9286,
+   "people": 19
+  }
+ },
+ {
+  "id": "berkeley-cs189",
+  "code": "CS 189/289A",
+  "name": "Introduction to Machine Learning",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Fall 2026",
+  "topic": "Machine Learning",
+  "color": "#7B241C",
+  "instructors": [
+   "Narges Norouzi",
+   "Joseph Gonzalez"
+  ],
+  "officialUrl": "https://eecs189.org/fa26/",
+  "firstOffered": "Spring 2002",
+  "firstOfferedYear": 2002,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 39,
+   "videos": 24,
+   "olderVideos": 24,
+   "slides": 19,
+   "assignments": 0
+  },
+  "cover": "JzlMrqaa_-A",
+  "video": {
+   "status": "older",
+   "term": "Spring 2026",
+   "playlist": null,
+   "note": "Fall 2026 lecture recordings are behind a login (Askademia); public YouTube videos are from Spring 2026."
+  },
+  "hn": {
+   "grade": "B+",
+   "score": 0.875,
+   "people": 6
+  }
+ },
+ {
+  "id": "wisconsin-cs537",
+  "code": "CS 537",
+  "name": "Introduction to Operating Systems",
+  "school": "University of Wisconsin-Madison",
+  "schoolShort": "Wisconsin",
+  "term": "Fall 2024",
+  "topic": "Systems & OS",
+  "color": "#196F3D",
+  "instructors": [
+   "Louis Oliphant",
+   "Shivaram Venkataraman"
+  ],
+  "officialUrl": "https://pages.cs.wisc.edu/~shivaram/cs537-fa24/",
+  "firstOffered": "Spring 2001",
+  "firstOfferedYear": 2001,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 27,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 27,
+   "assignments": 6
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2024 lecture videos are on UW Madison MediaSpace (login required); no public YouTube videos found on any offering page."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "people": 1
+  }
+ },
+ {
+  "id": "berkeley-cs161",
+  "code": "CS 161",
+  "name": "Computer Security",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UC Berkeley",
+  "term": "Fall 2026",
+  "topic": "Security",
+  "color": "#943126",
+  "instructors": [
+   "David Wagner",
+   "Peyrin Kao"
+  ],
+  "officialUrl": "https://fa26.cs161.org/",
+  "firstOffered": "2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 40,
+   "videos": 27,
+   "olderVideos": 0,
+   "slides": 29,
+   "assignments": 14
+  },
+  "cover": "9gzmFcPmpbY",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture recordings are posted for Fall 2026."
+  },
+  "hn": {
+   "grade": "C-",
+   "score": 0.7222,
+   "people": 7
+  }
+ },
+ {
+  "id": "berkeley-cs184",
+  "code": "CS 184/284A",
+  "name": "Foundations of Computer Graphics",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UC Berkeley",
+  "term": "Fall 2026",
+  "topic": "Graphics",
+  "color": "#CA6F1E",
+  "instructors": [
+   "James O'Brien"
+  ],
+  "officialUrl": "https://cs184.eecs.berkeley.edu/fa26/",
+  "firstOffered": "Fall 2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 9,
+  "formerly": "CS 284A",
+  "stats": {
+   "lectures": 26,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 18,
+   "assignments": 12
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public YouTube lecture recordings were found for any offering; past recordings are on Berkeley Kaltura (not linked)."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "people": 0
+  }
+ },
+ {
+  "id": "cmu-15251",
+  "code": "15-251",
+  "name": "Great Ideas in Theoretical Computer Science",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "Algorithms & Theory",
+  "color": "#0E6655",
+  "instructors": [
+   "Klaus Sutner",
+   "David Woodruff"
+  ],
+  "officialUrl": "https://www.cs251.com/",
+  "firstOffered": "2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 11,
+   "videos": 11,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 0
+  },
+  "cover": "BKyWvce2yAY",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are embedded on the course website cs251.com, which the Spring 2026 catalog entry links to. Modules 6-11 are not yet posted."
+  },
+  "hn": {
+   "grade": "C-",
+   "score": 0.7083,
+   "people": 10
+  }
+ },
+ {
+  "id": "cmu-15440",
+  "code": "15-440/640",
+  "name": "Distributed Systems",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Distributed Systems",
+  "color": "#0E6655",
+  "instructors": [
+   "Charlie Garrod",
+   "Yuvraj Agarwal",
+   "Ben Titzer"
+  ],
+  "officialUrl": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/",
+  "firstOffered": "2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lectures are not recorded and no public videos were found for any offering."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8333,
+   "people": 4
+  }
+ },
+ {
+  "id": "berkeley-cs169",
+  "code": "CS 169A",
+  "name": "Introduction to Software Engineering",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UCB",
+  "term": "Fall 2026",
+  "topic": "Programming & SWE",
+  "color": "#148F77",
+  "instructors": [
+   "Michael Ball"
+  ],
+  "officialUrl": "https://cs169.org/fa26/",
+  "firstOffered": "2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 15,
+   "assignments": 12
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lecture and module videos are on Berkeley Kaltura (campus login). The textbook site lists YouTube playlists by topic, not by lecture, so none are attached."
+  },
+  "hn": {
+   "grade": "B+",
+   "score": 0.8846,
+   "people": 11
+  }
+ },
+ {
+  "id": "stanford-cs144",
+  "code": "CS 144",
+  "name": "Introduction to Computer Networking",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "Networks",
+  "color": "#5B2C6F",
+  "instructors": [
+   "Keith Winstein"
+  ],
+  "officialUrl": "https://cs144.github.io/",
+  "firstOffered": "2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 10,
+   "videos": 3,
+   "olderVideos": 0,
+   "slides": 9,
+   "assignments": 5
+  },
+  "cover": "5YzdwZwRvqM",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Only the congestion control lectures have posted YouTube videos so far."
+  },
+  "hn": {
+   "grade": "D",
+   "score": 0.6667,
+   "people": 4
+  }
+ },
+ {
+  "id": "stanford-cs155",
+  "code": "CS 155",
+  "name": "Computer and Network Security",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "Security",
+  "color": "#C0392B",
+  "instructors": [
+   "Emma Dauterman",
+   "Zakir Durumeric"
+  ],
+  "officialUrl": "https://cs155.stanford.edu/",
+  "firstOffered": "2000",
+  "firstOfferedYear": 2000,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 19,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 5
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture recordings are available only through the course Canvas site; no public YouTube videos were found."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8,
+   "people": 3
+  }
+ },
+ {
+  "id": "mit-61800",
+  "code": "6.1800",
+  "name": "Computer Systems Engineering",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2026",
+  "topic": "Systems & OS",
+  "color": "#1F618D",
+  "instructors": [],
+  "officialUrl": "https://web.mit.edu/6.1800/www/",
+  "firstOffered": "1999",
+  "firstOfferedYear": 1999,
+  "firstOfferedMonth": 9,
+  "formerly": "6.033",
+  "stats": {
+   "lectures": 47,
+   "videos": 22,
+   "olderVideos": 22,
+   "slides": 25,
+   "assignments": 8
+  },
+  "cover": "zm2VP0kHl1M",
+  "video": {
+   "status": "older",
+   "term": "Spring 2005",
+   "playlist": "PL6535748F59DCA484",
+   "note": "Spring 2026 has no public videos. The only recordings are the Spring 2005 OCW lectures 4-25 of 6.033, whose playlist titles carry no topic, so none could be matched to a 2026 lecture and all are listed as older recordings."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8667,
+   "people": 13
+  }
+ },
+ {
+  "id": "mit-65840",
+  "code": "6.5840",
+  "name": "Distributed Systems",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2026",
+  "topic": "Distributed Systems",
+  "color": "#AF601A",
+  "instructors": [
+   "Robert Morris",
+   "Frans Kaashoek"
+  ],
+  "officialUrl": "https://pdos.csail.mit.edu/6.824/",
+  "firstOffered": "1999",
+  "firstOfferedYear": 1999,
+  "firstOfferedMonth": 9,
+  "formerly": "6.824",
+  "stats": {
+   "lectures": 23,
+   "videos": 14,
+   "olderVideos": 14,
+   "slides": 3,
+   "assignments": 6
+  },
+  "cover": "WtZ7pcRSkOA",
+  "video": {
+   "status": "older",
+   "term": "Spring 2025",
+   "playlist": null,
+   "note": "Spring 2026 lectures are not posted with video; videos are from Spring 2025."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9265,
+   "people": 32
+  }
+ },
+ {
+  "id": "stanford-cs229",
+  "code": "CS229",
+  "name": "Machine Learning",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "Machine Learning",
+  "color": "#6C3483",
+  "instructors": [
+   "Tengyu Ma",
+   "Chris Ré"
+  ],
+  "officialUrl": "https://cs229.stanford.edu/index.html-spr26",
+  "firstOffered": "Fall 1999",
+  "firstOfferedYear": 1999,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 37,
+   "videos": 17,
+   "olderVideos": 0,
+   "slides": 5,
+   "assignments": 5
+  },
+  "cover": "DATnpGoGhM8",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLaqpC4kq8Gpw",
+   "note": "Spring 2026 lectures come from Stanford Online's YouTube playlist; the course site does not link them. Spring 2026 slides and notes need a Stanford login, so the public Fall 2021 notes are kept in their own module."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9556,
+   "people": 43
+  }
+ },
+ {
+  "id": "cmu-15213",
+  "code": "15-213/15-513/14-513",
+  "name": "Introduction to Computer Systems",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Systems & OS",
+  "color": "#21618C",
+  "instructors": [
+   "Phillip Gibbons",
+   "Seth Goldstein",
+   "Taha Khan"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~213/",
+  "firstOffered": "1998",
+  "firstOfferedYear": 1998,
+  "firstOfferedMonth": 9,
+  "formerly": "18-213",
+  "stats": {
+   "lectures": 25,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 10
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lectures are not published as individual public videos; older course pages link only login-gated or folder-level recordings."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9516,
+   "people": 29
+  }
+ },
+ {
+  "id": "berkeley-cs188",
+  "code": "CS188",
+  "name": "Introduction to Artificial Intelligence",
+  "school": "UC Berkeley",
+  "schoolShort": "Berkeley",
+  "term": "Fall 2026",
+  "topic": "Machine Learning",
+  "color": "#2874A6",
+  "instructors": [
+   "Emma Pierson",
+   "Peyrin Kao"
+  ],
+  "officialUrl": "https://inst.eecs.berkeley.edu/~cs188/fa26/",
+  "firstOffered": "Fall 1995",
+  "firstOfferedYear": 1995,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 26,
+   "videos": 22,
+   "olderVideos": 0,
+   "slides": 19,
+   "assignments": 17
+  },
+  "cover": "16Dir4QqCUg",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are linked on the Fall 2026 calendar; a live recording is also linked for many lectures."
+  },
+  "hn": {
+   "grade": "B+",
+   "score": 0.875,
+   "people": 14
+  }
+ },
+ {
+  "id": "cmu-15445",
+  "code": "15-445/645",
+  "name": "Database Systems",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Databases",
+  "color": "#C0392B",
+  "instructors": [
+   "Jignesh Patel"
+  ],
+  "officialUrl": "https://15445.courses.cs.cmu.edu/fall2026/",
+  "firstOffered": "1995",
+  "firstOfferedYear": 1995,
+  "firstOfferedMonth": 9,
+  "formerly": "15-415",
+  "stats": {
+   "lectures": 27,
+   "videos": 25,
+   "olderVideos": 25,
+   "slides": 16,
+   "assignments": 8
+  },
+  "cover": "7NPIENPr-zk",
+  "video": {
+   "status": "older",
+   "term": "Fall 2025",
+   "playlist": null,
+   "note": "Fall 2026 lectures are not on YouTube; videos are from Fall 2025 (Fall 2026 Panopto recordings are linked where posted)."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9375,
+   "people": 14
+  }
+ },
+ {
+  "id": "princeton-cos126",
+  "code": "COS 126",
+  "name": "Computer Science: An Interdisciplinary Approach",
+  "school": "Princeton University",
+  "schoolShort": "Princeton",
+  "term": "Fall 2026",
+  "topic": "Intro CS",
+  "color": "#7B241C",
+  "instructors": [
+   "Adam Finkelstein",
+   "Maryam Hedayati"
+  ],
+  "officialUrl": "https://www.cs.princeton.edu/courses/archive/fall26/cos126/",
+  "firstOffered": "1995",
+  "firstOfferedYear": 1995,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 11
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public lecture videos found; older offerings are behind Princeton login."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.75,
+   "people": 2
+  }
+ },
+ {
+  "id": "berkeley-cs61c",
+  "code": "CS 61C",
+  "name": "Great Ideas in Computer Architecture (Machine Structures)",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UCB",
+  "term": "Fall 2026",
+  "topic": "Architecture",
+  "color": "#21618C",
+  "instructors": [
+   "Dan Garcia"
+  ],
+  "officialUrl": "https://cs61c.org/fa26/",
+  "firstOffered": "1993",
+  "firstOfferedYear": 1993,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 40,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 30,
+   "assignments": 18
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lecture recordings are in bCourses (login). The course page links only discussion-section videos (SP24), not lectures."
+  },
+  "hn": {
+   "grade": "C+",
+   "score": 0.7778,
+   "people": 7
+  }
+ },
+ {
+  "id": "stanford-cs107",
+  "code": "CS 107",
+  "name": "Computer Organization and Systems",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2026",
+  "topic": "Systems & OS",
+  "color": "#117A65",
+  "instructors": [
+   "Jerry Cain"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs107/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1992,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 18,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 18,
+   "assignments": 11
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lectures are recorded for CGOE students on Canvas (login required); no public YouTube videos found on any course offering."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8571,
+   "people": 12
+  }
+ },
+ {
+  "id": "berkeley-cs162",
+  "code": "CS 162",
+  "name": "Operating Systems and System Programming",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UCB",
+  "term": "Fall 2026",
+  "topic": "Systems & OS",
+  "color": "#A93226",
+  "instructors": [
+   "John Kubiatowicz"
+  ],
+  "officialUrl": "https://cs162.org/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 28,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 20,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lecture videos are hosted on bCourses (login required) and older course archives require CalNet login; no public YouTube videos found."
+  },
+  "hn": {
+   "grade": "C-",
+   "score": 0.7188,
+   "people": 14
+  }
+ },
+ {
+  "id": "berkeley-cs70",
+  "code": "CS 70",
+  "name": "Discrete Mathematics and Probability Theory",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UC Berkeley",
+  "term": "Fall 2026",
+  "topic": "Math for CS",
+  "color": "#117A65",
+  "instructors": [
+   "Josh Hug",
+   "Manuel Sabin"
+  ],
+  "officialUrl": "https://www.eecs70.org/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 27,
+   "videos": 3,
+   "olderVideos": 3,
+   "slides": 7,
+   "assignments": 10
+  },
+  "cover": "RQ9gKzOpy_4",
+  "video": {
+   "status": "older",
+   "term": "Fall 2025",
+   "playlist": null,
+   "note": "Fall 2026 lectures are on bCourses (login). Only a few individual YouTube videos are public, from the Fall 2025 site."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.75,
+   "people": 2
+  }
+ },
+ {
+  "id": "mit-6004",
+  "code": "6.004",
+  "name": "Computation Structures",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2017",
+  "topic": "Architecture",
+  "color": "#1F618D",
+  "instructors": [
+   "Chris Terman"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 21,
+   "videos": 21,
+   "olderVideos": 0,
+   "slides": 21,
+   "assignments": 0
+  },
+  "cover": "R0tFDXBZvKI",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Each unit has several short topic videos; the lecture video shown is the first, the rest are linked."
+  },
+  "hn": {
+   "grade": "B+",
+   "score": 0.881,
+   "people": 19
+  }
+ },
+ {
+  "id": "mit-6041",
+  "code": "6.041",
+  "name": "Probabilistic Systems Analysis and Applied Probability",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2013 (OCW)",
+  "topic": "Math for CS",
+  "color": "#117A65",
+  "instructors": [
+   "John Tsitsiklis"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/",
+  "firstOffered": "Fall 1990",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 9,
+  "formerly": "6.431",
+  "stats": {
+   "lectures": 25,
+   "videos": 25,
+   "olderVideos": 0,
+   "slides": 25,
+   "assignments": 11
+  },
+  "cover": "j9WZyLZCBzs",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Videos are the OCW 6.041SC (Fall 2013) lectures, the newest public offering."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8571,
+   "people": 5
+  }
+ },
+ {
+  "id": "berkeley-cs152",
+  "code": "CS 152/252A",
+  "name": "Computer Architecture and Engineering",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UCB",
+  "term": "Fall 2026",
+  "topic": "Architecture",
+  "color": "#0E6655",
+  "instructors": [
+   "Chris Fletcher"
+  ],
+  "officialUrl": "https://cs152.org/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 24,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 16,
+   "assignments": 11
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture recordings are Google Drive links on the course site; only discussion sections are on YouTube, linked per lecture."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8,
+   "people": 3
+  }
+ },
+ {
+  "id": "stanford-cs106b",
+  "code": "CS 106B",
+  "name": "Programming Abstractions",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2026",
+  "topic": "Intro CS",
+  "color": "#2874A6",
+  "instructors": [
+   "Cynthia Bailey"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs106b/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 18,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 18,
+   "assignments": 6
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are on Stanford Canvas (login required); no public YouTube videos found in current or past offerings."
+  },
+  "hn": {
+   "grade": "B+",
+   "score": 0.875,
+   "people": 6
+  }
+ },
+ {
+  "id": "stanford-cs143",
+  "code": "CS 143",
+  "name": "Compilers",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "PL & Compilers",
+  "color": "#922B21",
+  "instructors": [
+   "Fredrik Kjolstad"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs143/",
+  "firstOffered": "~1990s",
+  "firstOfferedYear": 1990,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "stats": {
+   "lectures": 18,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are on Stanford Canvas (login required); no public YouTube videos found."
+  },
+  "hn": {
+   "grade": "D",
+   "score": 0.6429,
+   "people": 5
+  }
+ },
+ {
+  "id": "harvard-cs50x",
+  "code": "CS50x",
+  "name": "CS50's Introduction to Computer Science",
+  "school": "Harvard University",
+  "schoolShort": "Harvard",
+  "term": "Fall 2025",
+  "topic": "Intro CS",
+  "color": "#CA6F1E",
+  "instructors": [
+   "David J. Malan"
+  ],
+  "officialUrl": "https://cs50.harvard.edu/x/",
+  "firstOffered": "1989",
+  "firstOfferedYear": 1989,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 11,
+   "videos": 11,
+   "olderVideos": 0,
+   "slides": 11,
+   "assignments": 11
+  },
+  "cover": "UuIEbpQms8o",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Full lecture videos for every week are on the course site and YouTube."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9012,
+   "people": 84
+  }
+ },
+ {
+  "id": "berkeley-cs61a",
+  "code": "CS 61A",
+  "name": "Structure and Interpretation of Computer Programs",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UCB",
+  "term": "Fall 2026",
+  "topic": "Intro CS",
+  "color": "#7B241C",
+  "instructors": [
+   "John DeNero"
+  ],
+  "officialUrl": "https://cs61a.org/fa26/",
+  "firstOffered": "1986",
+  "firstOfferedYear": 1986,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 40,
+   "videos": 28,
+   "olderVideos": 0,
+   "slides": 29,
+   "assignments": 19
+  },
+  "cover": "gNv81_4X0uU",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "YouTube videos are linked from the Fall 2026 schedule; several late-term lectures have none yet."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8182,
+   "people": 64
+  }
+ },
+ {
+  "id": "berkeley-cs61b",
+  "code": "CS 61B",
+  "name": "Data Structures",
+  "school": "University of California, Berkeley",
+  "schoolShort": "UCB",
+  "term": "Fall 2026",
+  "topic": "Programming & SWE",
+  "color": "#2874A6",
+  "instructors": [],
+  "officialUrl": "https://fa26.datastructur.es/",
+  "firstOffered": "~1980s",
+  "firstOfferedYear": 1986,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 40,
+   "videos": 26,
+   "olderVideos": 0,
+   "slides": 39,
+   "assignments": 29
+  },
+  "cover": "SFj_57CSe2I",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Live lecture recordings for Fall 2026 are posted on the course site."
+  },
+  "hn": {
+   "grade": "C-",
+   "score": 0.7143,
+   "people": 12
+  }
+ },
+ {
+  "id": "stanford-cs106a",
+  "code": "CS 106A",
+  "name": "Programming Methodology",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Autumn 2026",
+  "topic": "Intro CS",
+  "color": "#6C3483",
+  "instructors": [
+   "Nick Parlante"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs106a/",
+  "firstOffered": "~1980s",
+  "firstOfferedYear": 1980,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 20,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 9
+  },
+  "cover": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lecture videos are on Stanford Canvas/Panopto behind a login; no public YouTube videos were found for any offering."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9583,
+   "people": 22
+  }
+ },
+ {
+  "id": "mit-1806",
+  "code": "18.06",
+  "name": "Linear Algebra",
+  "school": "MIT",
+  "schoolShort": "MIT",
+  "term": "Spring 2010",
+  "topic": "Math for CS",
+  "color": "#6C3483",
+  "instructors": [
+   "Gilbert Strang"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+  "firstOffered": "Fall 1970",
+  "firstOfferedYear": 1970,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 44,
+   "videos": 35,
+   "olderVideos": 35,
+   "slides": 0,
+   "assignments": 10
+  },
+  "cover": "J7DzL2_Na80",
+  "video": {
+   "status": "older",
+   "term": "Fall 1999",
+   "playlist": null,
+   "note": "Spring 2010 OpenCourseWare has no video; the lectures were recorded in Fall 1999 and are matched to Spring 2010 sessions by topic."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9778,
+   "people": 43
+  }
+ },
+ {
+  "id": "mit-6034",
+  "code": "6.034",
+  "name": "Artificial Intelligence",
+  "school": "MIT",
+  "schoolShort": "MIT",
+  "term": "Fall 2010",
+  "topic": "Machine Learning",
+  "color": "#6C3483",
+  "instructors": [
+   "Patrick Winston"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+  "firstOffered": "Fall 1970",
+  "firstOfferedYear": 1970,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "stats": {
+   "lectures": 23,
+   "videos": 22,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 6
+  },
+  "cover": "TjZBTDzGeGg",
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2010 OpenCourseWare is the newest public offering; its lecture videos are on YouTube. Lecture 20 (the AI business) is not published; Lecture 12 has two videos (12A, 12B)."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9375,
+   "people": 14
+  }
+ }
+]

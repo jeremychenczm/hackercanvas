@@ -1,0 +1,739 @@
+{
+ "id": "cmu-15440",
+ "code": "15-440/640",
+ "name": "Distributed Systems",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Distributed Systems",
+ "term": "Fall 2026",
+ "termStart": "2026-08-25",
+ "firstOffered": "2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Charlie Garrod",
+  "Yuvraj Agarwal",
+  "Ben Titzer"
+ ],
+ "language": "Go",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/",
+ "sourceUrl": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduction to the principles and practice of distributed systems: networking and RPC, consistency and synchronization, distributed file systems and transactions, replication and fault tolerance, security, consensus and large-scale computing. Students complete Go programming projects and homework.",
+ "hnAliases": [
+  "15-440",
+  "CMU 15-440",
+  "CMU distributed systems",
+  "15-640",
+  "CMU 440"
+ ],
+ "hnMatch": "\\b15-?[46]40\\b|cmu (15-?)?440",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lectures are not recorded and no public videos were found for any offering."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "P0",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: P0"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: P1 Part A"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW1",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "P1 Part A (checkpoint Sep 17)",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Go debugging"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Quiz 1"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "HW2",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "P1 Part B",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: P1 Part B"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "First Midterm Exam"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "P2 (checkpoint Oct 27)",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break"
+    },
+    {
+     "type": "event",
+     "title": "Fall Break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "HW3",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: P2"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Quiz 2"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Democracy Day - No Class"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "P3 (proposal due Oct 22; sprints Nov 16, Nov 24)",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "HW4",
+     "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: Quiz 3"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving Break"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam 8:30 - 11:30 AM"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-08-25",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1agg0rdBaLyQ9HOVXZpHN350pKwXsHqD7/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Communication 1, the Internet in a Day, day 1",
+   "date": "2026-08-27",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1OT-x95qnh8cVw7_e1g1HrYVWmcR_lQGD/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Communication 2, the Internet in a Day, day 2",
+   "date": "2026-09-01",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1-xZspe_6HepiibD-KXSqnqDpNU-lXsW7/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Consistency - Classical synchronization + Go-style concurrency",
+   "date": "2026-09-03",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1681XPHwMZlwbSrDolH2zm01yJqkCK_xL/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Time and Synchronization",
+   "date": "2026-09-08",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1SdJb5S0O3mWt6QqlZIdAo5LqtJJPRM6L/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Distributed Mutual Exclusion",
+   "date": "2026-09-10",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1mISrFRDCoFA_kuh8so0fsUdLgiHNc7Et/view?usp=drive_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Remote Procedure Calls",
+   "date": "2026-09-15",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1xNnaCHEHl90paRP6oIIiY0QQOeg622o3/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Distributed Filesystems - Part 1",
+   "date": "2026-09-17",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1bHJlign2pnYDgW5FFtbFLz4dIAOD_eAn/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Distributed Filesystems - Part 2",
+   "date": "2026-09-22",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1WIpy5SG4_BdxhVz-lCicKT6SoI0UyCCU/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Distributed Transactions / Concurrency Control (2PL, 2PC)",
+   "date": "2026-09-24",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1IzU9qO_EH7gK8DFu9HBX5EZk-UeE6Mnd/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Midterm REVIEW",
+   "date": "2026-09-29",
+   "lecturer": "All",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1id3nVIqZo-5qkGjOWNkaiZ8j9na8mqGR/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Logging, Checkpointing and Crash Recovery",
+   "date": "2026-10-06",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1GJ6e0knq3nfOd_l3jPSIgW5GrdPQcTJQ/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Distributed Replication",
+   "date": "2026-10-08",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/10k44AxoEojcFYaOhCJg-yXNc4lR34AW4/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Introduction to Crypto and Security 1",
+   "date": "2026-10-20",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1_LwHGKYRj4CPJxwqKomWfnNgeR6Helge/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Introduction to Crypto and Security 2",
+   "date": "2026-10-22",
+   "lecturer": "Yuvraj",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1ELRf0TzGCupM8WflRUFsbXLkCBgflCLE/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Fault Tolerance & RAID",
+   "date": "2026-10-27",
+   "lecturer": "Aditya",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1uF2lGE7tTJtazToz0tXvCCm3c5JB4k27/view?usp=drive_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Classical BFT",
+   "date": "2026-10-29",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1lEyCVpjat2PCmrYgspk8Nb26Uziipdi3/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Longest Chain Consensus + Blockchains",
+   "date": "2026-11-05",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Internet Content Delivery",
+   "date": "2026-11-10",
+   "lecturer": "Charlie",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Distributed Computing/MPI/MapReduce/Hadoop",
+   "date": "2026-11-12",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "In-memory cluster compute, Spark, Distributed ML",
+   "date": "2026-11-17",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Virtualization",
+   "date": "2026-11-19",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Publish-Subscribe, Kafka",
+   "date": "2026-11-24",
+   "lecturer": "Ben",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Debugging Large Scale Distributed Systems (guest lecture)",
+   "date": "2026-12-01",
+   "lecturer": "Rohan Padhye",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "FInal Exam Review",
+   "date": "2026-12-03",
+   "lecturer": "All",
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "P0",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-08-28",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "HW1",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-09-07",
+   "due": "2026-09-21"
+  },
+  {
+   "title": "P1 Part A (checkpoint Sep 17)",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-09-08",
+   "due": "2026-09-24"
+  },
+  {
+   "title": "HW2",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-09-21",
+   "due": "2026-10-05"
+  },
+  {
+   "title": "P1 Part B",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-09-24",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "P2 (checkpoint Oct 27)",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-10-08",
+   "due": "2026-11-05"
+  },
+  {
+   "title": "HW3",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-10-22",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "P3 (proposal due Oct 22; sprints Nov 16, Nov 24)",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-11-05",
+   "due": "2026-12-04"
+  },
+  {
+   "title": "HW4",
+   "url": "https://courseweb.sp.cs.cmu.edu/15-440/fall-2026/schedule",
+   "assigned": "2026-11-10",
+   "due": "2026-12-01"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#0E6655",
+ "stats": {
+  "lectures": 25,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 9
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "course": "stanford-cs224w",
+ "mode": "replace",
+ "note": "Fall 2026 has no public videos. Videos come from Jure Leskovec's Stanford Online playlist, mostly the 2021 offering split into short topic videos (grouped here as parts) plus a few 2023 lectures; each lecture shows its term.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rOP-ImU-O1rYRg2RFxomvFp",
+   "term": "2021",
+   "termByTitle": {
+    "I 2023 I": "2023"
+   },
+   "lectures": {
+    "l01": [
+     1,
+     2,
+     3
+    ],
+    "l02": [
+     7,
+     8,
+     9
+    ],
+    "l03": [
+     14
+    ],
+    "l04": [
+     15,
+     16,
+     17
+    ],
+    "l05": [
+     18,
+     19,
+     20
+    ],
+    "l06": [
+     21
+    ],
+    "l07": [
+     22
+    ],
+    "l09": [
+     24
+    ],
+    "l10": [
+     25
+    ],
+    "l11": [
+     36
+    ],
+    "l14": [
+     41
+    ],
+    "l18": [
+     37,
+     38,
+     39,
+     40
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      4,
+      5,
+      6
+     ],
+     "title": "Traditional feature-based methods"
+    },
+    {
+     "positions": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "title": "PageRank and matrix factorization"
+    },
+    {
+     "positions": [
+      23
+     ],
+     "title": "Label propagation on graphs"
+    },
+    {
+     "positions": [
+      26,
+      27,
+      28
+     ],
+     "title": "Reasoning in knowledge graphs"
+    },
+    {
+     "positions": [
+      29,
+      30,
+      31
+     ],
+     "title": "Subgraph matching and frequent subgraphs"
+    },
+    {
+     "positions": [
+      32,
+      33,
+      34,
+      35
+     ],
+     "title": "Community detection in networks"
+    },
+    {
+     "positions": [
+      42,
+      43,
+      44,
+      45
+     ],
+     "title": "Scaling up graph neural networks"
+    },
+    {
+     "positions": [
+      46
+     ],
+     "title": "Geometric graph learning"
+    },
+    {
+     "positions": [
+      47
+     ],
+     "title": "Trustworthy graph AI"
+    }
+   ]
+  }
+ ]
+}

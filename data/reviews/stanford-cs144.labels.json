@@ -1,0 +1,144 @@
+{
+ "course": "stanford-cs144",
+ "labels": [
+  {
+   "id": "38783776",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38610490",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33077201",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford CS144 (taught by McKeown and Levis) is excellent"
+  },
+  {
+   "id": "32162207",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "excellent intro to networking"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS 144 from Stanford is excellent at introducing this level of networking"
+  },
+  {
+   "id": "24783662",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "extensive coding assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "come with extensive coding assignments that include tests and have been crafted by talented TAs over many years"
+  },
+  {
+   "id": "23724019",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21794999",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21794752",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "flipped video lectures"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I would be miffed and feel short changed to be told to watch youtube lectures on my own time"
+  },
+  {
+   "id": "13301422",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6011371",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5274751",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4497437",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3276906",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Caltech CS144 (3276906) and Stanford CS244 (4497437) are other. 21794752 is a hypothetical complaint about the video-week format by someone not enrolled."
+}

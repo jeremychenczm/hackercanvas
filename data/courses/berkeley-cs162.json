@@ -1,0 +1,1075 @@
+{
+ "id": "berkeley-cs162",
+ "code": "CS 162",
+ "name": "Operating Systems and System Programming",
+ "school": "University of California, Berkeley",
+ "schoolShort": "UCB",
+ "topic": "Systems & OS",
+ "term": "Fall 2026",
+ "termStart": "2026-08-27",
+ "firstOffered": "~1990s",
+ "firstOfferedYear": 1990,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "John Kubiatowicz"
+ ],
+ "language": "C, Rust",
+ "prerequisites": "CS 61C",
+ "formerly": null,
+ "officialUrl": "https://cs162.org/",
+ "sourceUrl": "https://cs162.org/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers operating-system fundamentals: processes and threads, files and I/O, synchronization, scheduling, virtual memory, file systems, and distributed systems. Students complete homeworks and Pintos-based projects on user programs, threads and file systems.",
+ "hnAliases": [
+  "CS162",
+  "CS 162",
+  "Berkeley CS162",
+  "Berkeley CS 162"
+ ],
+ "hnMatch": "\\bcs ?162\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lecture videos are hosted on bCourses (login required) and older course archives require CalNet login; no public YouTube videos found."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0: Introduction",
+     "url": "https://cs162.org/static/hw/hw-intro/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 0: Pregame",
+     "url": "https://cs162.org/static/proj/proj-pregame/"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "Early Drop Deadline"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Labor Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: List",
+     "url": "https://cs162.org/static/hw/hw-list/"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1: User Programs",
+     "url": "https://cs162.org/static/proj/proj-userprog/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Homework 2: Shell",
+     "url": "https://cs162.org/static/hw/hw-shell/"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 1 (6-9pm)"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: HTTP",
+     "url": "https://cs162.org/static/hw/hw-http/"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2: Threads",
+     "url": "https://cs162.org/static/proj/proj-threads/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: Memory",
+     "url": "https://cs162.org/static/hw/hw-memory/"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 2 (6-9pm)"
+    },
+    {
+     "type": "event",
+     "title": "Release Homework 5: Map Reduce (due 11-20)"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Release Project 3: File Systems (due 12-03)"
+    },
+    {
+     "type": "assignment",
+     "title": "RPC Lab",
+     "url": "https://cs162.org/static/hw/lab-rpc/"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Veteran's Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "event",
+     "title": "Release Homework 6: Raft (due 12-11)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving: no lecture"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    },
+    {
+     "type": "event",
+     "title": "Midterm 3 (6-9pm)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "What is an Operating System?",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/1-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 0 worksheet",
+     "url": "https://cs162.org/static/dis/0.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Four Fundamental OS Concepts",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/2-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Abstractions 1: Threads and Processes",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/3.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/3-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 1 worksheet",
+     "url": "https://cs162.org/static/dis/1.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Abstractions 2: Process Management, Files and I/O",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/4.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 3, Ch 4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/4-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Abstractions 3: Files and I/O (Con't), Sockets, and IPC",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/5.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/5-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 2 worksheet",
+     "url": "https://cs162.org/static/dis/2.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Abstractions 4: Sockets and IPC (Finished), Synchronization 1: Concurrency and Mutual Exclusion",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/6.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/6-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Synchronization 1 (Con't): Concurrency, Mutual Exclusion, and Lock Implementation",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/7.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 5.1-5.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/7-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 3 worksheet",
+     "url": "https://cs162.org/static/dis/3.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Synchronization 2: Lock Implementation, Atomic Instructions, Futex, Semaphores and Monitors",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/8.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D 5.4-5.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/8-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Synchronization 3: Semaphores, Monitors, and Readers/Writers",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/9.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D 5.4-5.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/9-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 4 worksheet",
+     "url": "https://cs162.org/static/dis/4.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Scheduling 1: Core Concepts and Classic Policies",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/10.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch. 6, Ch. 7",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/10-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Scheduling 2: Classic Policies (Con't), Case Studies",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/11.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 7.1-7.2, 7.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/11-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Scheduling 3: Starvation, Priority Inversion, Realtime Scheduling",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/12.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 7.4&7.6",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/12-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Scheduling 4: Realtime Scheduling (Con't), Deadlock",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/13.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/13-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 5 worksheet",
+     "url": "https://cs162.org/static/dis/5.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Memory 1: Virtual Memory, Segments, Page Tables",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/14.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 8",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/14-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Memory 2: Multi-Level Page Tables, Caching and TLBs",
+   "date": "2026-10-15",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/15.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 9",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/15-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 6 worksheet",
+     "url": "https://cs162.org/static/dis/6.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Memory 3: TLBs (Con't) and Demand Paging Policies",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/16.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 10&12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/16-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Memory 4: Demand Paging Policies (Con't)",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/17.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/17-1up.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Discussion 7 worksheet",
+     "url": "https://cs162.org/static/dis/7.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "General I/O",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/18.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/18-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Device Drivers, Storage Devices, Performance",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/19.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 12",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/19-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "File Systems 1: Performance, Queueing Theory, Filesystem Design",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs162.org/static/lectures/20.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 11 & 13",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (1-up PDF)",
+     "url": "https://cs162.org/static/lectures/20-1up.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Special Lecture (Luca, Tim): Raft and More!",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Discussion 8 worksheet",
+     "url": "https://cs162.org/static/dis/8.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Filesystems 2: Filesystem Design (Con't), Filesystem Case Studies",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "A&D Ch 14",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Filesystems 3: Buffer Cache, Reliability, Transactions",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Distributed 1: Transactions (Con't), End-to-End Arguments, Distributed Decision Making",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Distributed 2: Distributed Decision Making (Con't), Networking and TCP/IP",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Distributed 3: Networking and TCP/IP (Con't), RPC, Distributed File Systems",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "[NFS](http://pages.cs.wisc.edu/~remzi/OSTEP/dist-nfs.pdf)",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Distributed 4: NFS, AFS, Chord",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "TBD: Special Lecture",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "|",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 0: Introduction",
+   "url": "https://cs162.org/static/hw/hw-intro/",
+   "assigned": "2026-08-27",
+   "due": "2026-09-07"
+  },
+  {
+   "title": "Project 0: Pregame",
+   "url": "https://cs162.org/static/proj/proj-pregame/",
+   "assigned": "2026-09-01",
+   "due": "2026-09-11"
+  },
+  {
+   "title": "Homework 1: List",
+   "url": "https://cs162.org/static/hw/hw-list/",
+   "assigned": "2026-09-08",
+   "due": "2026-09-20"
+  },
+  {
+   "title": "Project 1: User Programs",
+   "url": "https://cs162.org/static/proj/proj-userprog/",
+   "assigned": "2026-09-12",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "Homework 2: Shell",
+   "url": "https://cs162.org/static/hw/hw-shell/",
+   "assigned": "2026-09-21",
+   "due": "2026-10-05"
+  },
+  {
+   "title": "Homework 3: HTTP",
+   "url": "https://cs162.org/static/hw/hw-http/",
+   "assigned": "2026-10-06",
+   "due": "2026-10-14"
+  },
+  {
+   "title": "Project 2: Threads",
+   "url": "https://cs162.org/static/proj/proj-threads/",
+   "assigned": "2026-10-09",
+   "due": "2026-11-04"
+  },
+  {
+   "title": "Homework 4: Memory",
+   "url": "https://cs162.org/static/hw/hw-memory/",
+   "assigned": "2026-10-15",
+   "due": "2026-10-29"
+  },
+  {
+   "title": "RPC Lab",
+   "url": "https://cs162.org/static/hw/lab-rpc/",
+   "assigned": null,
+   "due": "2026-11-07"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#A93226",
+ "stats": {
+  "lectures": 28,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 20,
+  "assignments": 9
+ }
+}

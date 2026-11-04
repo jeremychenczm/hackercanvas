@@ -1,0 +1,110 @@
+{
+ "course": "stanford-cs228",
+ "labels": [
+  {
+   "id": "20302362",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "19634556",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "excellent lecture notes",
+    "rigorous math"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think this is an excellent self-contained resource."
+  },
+  {
+   "id": "15031287",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14179882",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14179464",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "flaws in notes"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The \"complete description\" part"
+  },
+  {
+   "id": "13537751",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "rigorous curriculum"
+   ],
+   "caveats": [
+    "very demanding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The toughest curriculum in any AI related MOOC I've seen so far."
+  },
+  {
+   "id": "3946232",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "learned a lot"
+   ],
+   "caveats": [
+    "rough programming assignments",
+    "very demanding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I probably used every curse I know while working on the 5th PGM assignment, but I am the first to admit that I did learn a lot"
+  },
+  {
+   "id": "2313414",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2091234",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ],
+ "notes": "Includes comments about the 2012 Coursera PGM class and Daphne Koller era (older editions); several are about the ermongroup course notes."
+}

@@ -1,0 +1,1922 @@
+{
+ "candidates": [
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS229",
+   "name": "Machine Learning",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 1999",
+   "firstOfferedYear": 1999,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: course exists since late 1990s (Andrew Ng era)",
+   "latestTerm": "Winter 2026",
+   "latestUrl": "https://cs229.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+   "formerCodes": [],
+   "hnAliases": [
+    "CS229",
+    "Stanford CS229",
+    "Andrew Ng ML course"
+   ],
+   "notes": "Andrew Ng's classic ML course; 2018 lectures on YouTube."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS231n",
+   "name": "Deep Learning for Computer Vision",
+   "topic": "Computer Vision",
+   "firstOffered": "Winter 2015",
+   "firstOfferedYear": 2015,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: launched Winter 2015 by Karpathy and Fei-Fei Li",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://cs231n.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLC1qU-LWwrF64f4QKQT-Vg5Wr4qEE1Zxk",
+   "formerCodes": [],
+   "hnAliases": [
+    "CS231n",
+    "cs231n",
+    "Stanford CS231n"
+   ],
+   "notes": "Canonical CNN course; notes and slides public; 2017 videos."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS224n",
+   "name": "Natural Language Processing with Deep Learning",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Winter 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: renamed from CS224d (2015) to CS224n in 2017",
+   "latestTerm": "Winter 2026",
+   "latestUrl": "https://web.stanford.edu/class/cs224n/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ",
+   "formerCodes": [
+    "CS224d"
+   ],
+   "hnAliases": [
+    "CS224n",
+    "cs224n",
+    "Stanford CS224N"
+   ],
+   "notes": "Manning's NLP course; Winter 2021 videos on YouTube."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS224W",
+   "name": "Machine Learning with Graphs",
+   "topic": "Machine Learning",
+   "firstOffered": "Winter 2018",
+   "firstOfferedYear": 2018,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: graph ML version since ~2018; earlier network analysis course",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://web.stanford.edu/class/cs224w/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLoROMvodv4rPLKxIpqhjhPgdQy7imNkDn",
+   "formerCodes": [],
+   "hnAliases": [
+    "CS224W",
+    "cs224w",
+    "Stanford CS224W"
+   ],
+   "notes": "Jure Leskovec's graph neural networks course."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS234",
+   "name": "Reinforcement Learning",
+   "topic": "Robotics & RL",
+   "firstOffered": "Winter 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Emma Brunskill's first offering at Stanford",
+   "latestTerm": "Winter 2026",
+   "latestUrl": "https://web.stanford.edu/class/cs234/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLoROMvodv4rOSOPzutgyCTapiGlY2Nd8u",
+   "formerCodes": [],
+   "hnAliases": [
+    "CS234",
+    "cs234",
+    "Stanford CS234"
+   ],
+   "notes": "Brunskill's RL course; 2019 videos on YouTube."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS25",
+   "name": "Transformers United",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Fall 2021",
+   "firstOfferedYear": 2021,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: V1 seminar Fall 2021",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://web.stanford.edu/class/cs25/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS25",
+    "Transformers United",
+    "Stanford CS25"
+   ],
+   "notes": "Seminar with guest talks from transformer researchers; videos public."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS230",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Fall 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Andrew Ng and Kian Katanforoosh, 2017-18",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://cs230.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS230",
+    "Stanford CS230"
+   ],
+   "notes": "Andrew Ng's deep learning course with project focus."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS221",
+   "name": "Artificial Intelligence: Principles and Techniques",
+   "topic": "Machine Learning",
+   "firstOffered": "Autumn 2010",
+   "firstOfferedYear": 2010,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running intro AI course",
+   "latestTerm": "Autumn 2026",
+   "latestUrl": "https://cs221.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS221",
+    "Stanford CS221"
+   ],
+   "notes": "Percy Liang-era AI course; search, MDPs, learning."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS236",
+   "name": "Deep Generative Models",
+   "topic": "Deep Learning",
+   "firstOffered": "Fall 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Stefano Ermon's first offering",
+   "latestTerm": "Fall 2023",
+   "latestUrl": "https://cs236.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8",
+   "formerCodes": [],
+   "hnAliases": [
+    "CS236",
+    "Stanford CS236"
+   ],
+   "notes": "VAEs, GANs, flows, diffusion; 2023 videos."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS330",
+   "name": "Deep Multi-Task and Meta-Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Fall 2019",
+   "firstOfferedYear": 2019,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Chelsea Finn's first offering",
+   "latestTerm": "Fall 2023",
+   "latestUrl": "https://cs330.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PLoROMvodv4rMC6zfYmnD7UG3LVvwaITY5",
+   "formerCodes": [],
+   "hnAliases": [
+    "CS330",
+    "Stanford CS330"
+   ],
+   "notes": "Meta-learning and multi-task; lecture videos on YouTube."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS224R",
+   "name": "Deep Reinforcement Learning",
+   "topic": "Robotics & RL",
+   "firstOffered": "Spring 2023",
+   "firstOfferedYear": 2023,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: new course Spring 2023",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://cs224r.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS224R",
+    "Stanford CS224R"
+   ],
+   "notes": "Chelsea Finn's deep RL; successor to CS330 topics."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS224U",
+   "name": "Natural Language Understanding",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2012",
+   "firstOfferedYear": 2012,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Bill MacCartney/Chris Potts since ~2012",
+   "latestTerm": "Spring 2023",
+   "latestUrl": "https://web.stanford.edu/class/cs224u/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS224U",
+    "Stanford CS224U"
+   ],
+   "notes": "Chris Potts NLU course; lectures, notebooks and videos."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS224S",
+   "name": "Spoken Language Processing",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Winter 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running speech course",
+   "latestTerm": "Spring 2025",
+   "latestUrl": "https://web.stanford.edu/class/cs224s/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS224S",
+    "Stanford CS224S"
+   ],
+   "notes": "Speech recognition and dialogue; slides public."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS231A",
+   "name": "Computer Vision, From 3D Reconstruction to Recognition",
+   "topic": "Computer Vision",
+   "firstOffered": "Winter 2008",
+   "firstOfferedYear": 2008,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Silvio Savarese era from ~2010",
+   "latestTerm": "Spring 2025",
+   "latestUrl": "https://web.stanford.edu/class/cs231a/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS231A",
+    "Stanford CS231A"
+   ],
+   "notes": "Geometry-based vision; complements CS231n."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS109",
+   "name": "Probability for Computer Scientists",
+   "topic": "Math for CS",
+   "firstOffered": "Fall 2004",
+   "firstOfferedYear": 2004,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Mehran Sahami era 2000s",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://cs109.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS109",
+    "Stanford CS109"
+   ],
+   "notes": "Chris Piech's probability course; lectures and videos."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS246",
+   "name": "Mining Massive Data Sets",
+   "topic": "Data Science",
+   "firstOffered": "Winter 2010",
+   "firstOfferedYear": 2010,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: companion to CS345A, ~2010",
+   "latestTerm": "Winter 2025",
+   "latestUrl": "https://web.stanford.edu/class/cs246/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS246",
+    "Stanford CS246",
+    "MMDS"
+   ],
+   "notes": "Leskovec's big-data mining course; Mining of Massive Datasets book."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS329S",
+   "name": "Machine Learning Systems Design",
+   "topic": "ML Systems",
+   "firstOffered": "Winter 2021",
+   "firstOfferedYear": 2021,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Chip Huyen's course started 2021",
+   "latestTerm": "Winter 2022",
+   "latestUrl": "https://stanford-cs329s.github.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS329S",
+    "Stanford CS329S",
+    "ML systems design"
+   ],
+   "notes": "Chip Huyen's ML production course; lecture notes public."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS324",
+   "name": "Large Language Models",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Winter 2022",
+   "firstOfferedYear": 2022,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: first offered Winter 2022 (site is winter2022)",
+   "latestTerm": "Winter 2022",
+   "latestUrl": "https://stanford-cs324.github.io/winter2022/",
+   "latestUrlStatus": 200,
+   "videosLatest": false,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS324",
+    "Stanford CS324"
+   ],
+   "notes": "Percy Liang's LLM course; lecture notes online."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS228",
+   "name": "Probabilistic Graphical Models",
+   "topic": "Machine Learning",
+   "firstOffered": "Winter 2010",
+   "firstOfferedYear": 2010,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: course existed since ~2010; Ermon notes 2017+",
+   "latestTerm": "Winter 2023",
+   "latestUrl": "https://cs228.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS228",
+    "Stanford CS228"
+   ],
+   "notes": "Ermon's PGM notes widely referenced."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS148",
+   "name": "Introduction to Computer Graphics and Imaging",
+   "topic": "Graphics",
+   "firstOffered": "Fall 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running intro graphics course",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://cs148.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS148",
+    "Stanford CS148"
+   ],
+   "notes": "Intro graphics, rendering and imaging."
+  },
+  {
+   "school": "Stanford University",
+   "schoolShort": "Stanford",
+   "code": "CS147",
+   "name": "Introduction to Human-Computer Interaction Design",
+   "topic": "HCI",
+   "firstOffered": "Autumn 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running HCI studio course",
+   "latestTerm": "Autumn 2026",
+   "latestUrl": "https://cs147.stanford.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS147",
+    "Stanford CS147"
+   ],
+   "notes": "Landay's HCI design course; project-based."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS188",
+   "name": "Introduction to Artificial Intelligence",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 1995",
+   "firstOfferedYear": 1995,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running AI course",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://inst.eecs.berkeley.edu/~cs188/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS188",
+    "Berkeley CS188",
+    "Pacman AI"
+   ],
+   "notes": "Pacman projects; famous undergrad AI course."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS285",
+   "name": "Deep Reinforcement Learning",
+   "topic": "Robotics & RL",
+   "firstOffered": "Fall 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: began as CS294-112 in Fall 2017",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": "https://www.youtube.com/playlist?list=PL_iWQOsE6TfVYGEGiAOMaOzzv41Jfm_Ps",
+   "formerCodes": [
+    "CS294-112"
+   ],
+   "hnAliases": [
+    "CS285",
+    "CS 285",
+    "CS294-112",
+    "Berkeley deep RL"
+   ],
+   "notes": "Sergey Levine's deep RL; all lectures public."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS294-158",
+   "name": "Deep Unsupervised Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Spring 2019",
+   "firstOfferedYear": 2019,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Pieter Abbeel's first offering Spring 2019",
+   "latestTerm": "Spring 2024",
+   "latestUrl": "https://sites.google.com/view/berkeley-cs294-158-sp24/home",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS294-158",
+    "Berkeley deep unsupervised learning"
+   ],
+   "notes": "Generative models; videos and slides."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS182",
+   "name": "Designing, Visualizing and Understanding Deep Neural Networks",
+   "topic": "Deep Learning",
+   "firstOffered": "Spring 2021",
+   "firstOfferedYear": 2021,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: CS182/282A started Spring 2021",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://eecs182.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CS282A"
+   ],
+   "hnAliases": [
+    "CS182",
+    "EECS 182",
+    "Berkeley CS182"
+   ],
+   "notes": "Berkeley's main deep learning course."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS189",
+   "name": "Introduction to Machine Learning",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2002",
+   "firstOfferedYear": 2002,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running ML course",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://eecs189.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CS289A"
+   ],
+   "hnAliases": [
+    "CS189",
+    "CS 189",
+    "Berkeley CS189"
+   ],
+   "notes": "Shewchuk-era ML; notes widely cited."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "Data 100",
+   "name": "Principles and Techniques of Data Science",
+   "topic": "Data Science",
+   "firstOffered": "Fall 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: launched Fall 2017",
+   "latestTerm": "Summer 2026",
+   "latestUrl": "https://ds100.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "Data 100",
+    "DS100",
+    "Data100"
+   ],
+   "notes": "Data science lifecycle with notebooks and lecture videos."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "Data 8",
+   "name": "The Foundations of Data Science",
+   "topic": "Data Science",
+   "firstOffered": "Fall 2015",
+   "firstOfferedYear": 2015,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: pilot 2015",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://www.data8.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "Data 8",
+    "Data8"
+   ],
+   "notes": "Intro data science; free textbook."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS184",
+   "name": "Foundations of Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Fall 2000",
+   "firstOfferedYear": 2000,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running; CS284A grad version",
+   "latestTerm": "Summer 2026",
+   "latestUrl": "https://cs184.eecs.berkeley.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CS284A"
+   ],
+   "hnAliases": [
+    "CS184",
+    "CS 184",
+    "Berkeley graphics"
+   ],
+   "notes": "Ren Ng-era graphics with strong notes."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS288",
+   "name": "Natural Language Processing",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Dan Klein era from 2000s",
+   "latestTerm": "Fall 2024",
+   "latestUrl": "https://inst.eecs.berkeley.edu/~cs288/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS288",
+    "Berkeley CS288"
+   ],
+   "notes": "Graduate NLP; materials on course site."
+  },
+  {
+   "school": "UC Berkeley",
+   "schoolShort": "Berkeley",
+   "code": "CS194-26",
+   "name": "Intro to Computer Vision and Computational Photography",
+   "topic": "Computer Vision",
+   "firstOffered": "Fall 2013",
+   "firstOfferedYear": 2013,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Efros-era course ~2013",
+   "latestTerm": "Fall 2022",
+   "latestUrl": "https://inst.eecs.berkeley.edu/~cs194-26/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CS280"
+   ],
+   "hnAliases": [
+    "CS194-26",
+    "CS 194-26"
+   ],
+   "notes": "Popular project-driven vision course."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "10-601",
+   "name": "Introduction to Machine Learning",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running ML course",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://www.cs.cmu.edu/~mgormley/courses/10601/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "10-701"
+   ],
+   "hnAliases": [
+    "10-601",
+    "CMU 10-601",
+    "CMU 10601"
+   ],
+   "notes": "Gormley's CMU ML intro; slides and recitations."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "10-703",
+   "name": "Deep Reinforcement Learning and Control",
+   "topic": "Robotics & RL",
+   "firstOffered": "Spring 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Fragkiadaki/Salakhutdinov era 2017",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://cmudeeprl.github.io/703website_f25/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "10-703",
+    "CMU 10-703",
+    "CMU deep RL"
+   ],
+   "notes": "Deep RL and control; slides public."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "10-714",
+   "name": "Deep Learning Systems: Algorithms and Implementation",
+   "topic": "ML Systems",
+   "firstOffered": "Fall 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Zico Kolter and Tianqi Chen first online 2020",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://dlsyscourse.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "10-414",
+    "DLSys"
+   ],
+   "hnAliases": [
+    "10-714",
+    "10-414",
+    "dlsys",
+    "CMU DLSys"
+   ],
+   "notes": "Build a deep learning library (needle); free online."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "11-785",
+   "name": "Introduction to Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Spring 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Bhiksha Raj, first offered ~2016-2017",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://deeplearning.cs.cmu.edu/F26/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "18-786"
+   ],
+   "hnAliases": [
+    "11-785",
+    "CMU 11-785",
+    "CMU IDL"
+   ],
+   "notes": "Bhiksha Raj's DL course; lecture videos public."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "15-462",
+   "name": "Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Fall 2000",
+   "firstOfferedYear": 2000,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running; 15-662 grad version",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://15462.courses.cs.cmu.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "15-662"
+   ],
+   "hnAliases": [
+    "15-462",
+    "CMU graphics",
+    "15462"
+   ],
+   "notes": "Keenan Crane-era graphics with Scotty3D."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "15-463",
+   "name": "Computational Photography",
+   "topic": "Graphics",
+   "firstOffered": "Fall 2009",
+   "firstOfferedYear": 2009,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Efros/Kalyan Sunkavalli era ~2009",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://graphics.cs.cmu.edu/courses/15-463/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "15-663"
+   ],
+   "hnAliases": [
+    "15-463",
+    "CMU computational photography"
+   ],
+   "notes": "Computational imaging and photography."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "16-385",
+   "name": "Computer Vision",
+   "topic": "Computer Vision",
+   "firstOffered": "Spring 2013",
+   "firstOfferedYear": 2013,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Kris Kitani era",
+   "latestTerm": "Spring 2020",
+   "latestUrl": "https://www.cs.cmu.edu/~16385/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "16-385",
+    "CMU 16-385"
+   ],
+   "notes": "Classical computer vision; lectures and slides."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "16-824",
+   "name": "Visual Learning and Recognition",
+   "topic": "Computer Vision",
+   "firstOffered": "Spring 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Gupta/Kitani offering ~2017",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://visual-learning.cs.cmu.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "16-824",
+    "CMU visual learning"
+   ],
+   "notes": "Modern recognition and self-supervised vision."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "10-708",
+   "name": "Probabilistic Graphical Models",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Eric Xing era",
+   "latestTerm": "Spring 2020",
+   "latestUrl": "https://www.cs.cmu.edu/~epxing/Class/10708-20/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "10-708",
+    "CMU PGM"
+   ],
+   "notes": "Eric Xing's PGM course; lectures online."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "11-667",
+   "name": "Large Language Models: Methods and Applications",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Fall 2023",
+   "firstOfferedYear": 2023,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: first offered Fall 2023 (site mentions fall 2023)",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://cmu-llms.org/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "11-967"
+   ],
+   "hnAliases": [
+    "11-667",
+    "CMU LLM course"
+   ],
+   "notes": "Methods and applications of LLMs; slides public."
+  },
+  {
+   "school": "Carnegie Mellon University",
+   "schoolShort": "CMU",
+   "code": "11-747",
+   "name": "Neural Networks for NLP",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Graham Neubig first offering 2017",
+   "latestTerm": "Spring 2021",
+   "latestUrl": "https://phontron.com/class/nn4nlp2021/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "11-711"
+   ],
+   "hnAliases": [
+    "CMU NN4NLP",
+    "11-747",
+    "nn4nlp"
+   ],
+   "notes": "Neubig's NLP course; later became 11-711 ANLP."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.S191",
+   "name": "Introduction to Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Winter 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: IAP 2017 launch",
+   "latestTerm": "2026",
+   "latestUrl": "http://introtodeeplearning.com/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "6.S191",
+    "MIT 6.S191",
+    "MIT deep learning"
+   ],
+   "notes": "Annual IAP intro; slides, labs, videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.390",
+   "name": "Introduction to Machine Learning",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 2016",
+   "firstOfferedYear": 2016,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: 6.036 earlier; 6.390 renaming 2022",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://introml.mit.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "6.036",
+    "6.3900"
+   ],
+   "hnAliases": [
+    "6.036",
+    "6.3900",
+    "6.390",
+    "MIT 6.036"
+   ],
+   "notes": "MIT intro ML; notes and lecture slides."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.5940",
+   "name": "TinyML and Efficient Deep Learning Computing",
+   "topic": "ML Systems",
+   "firstOffered": "Fall 2022",
+   "firstOfferedYear": 2022,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Song Han first offered Fall 2022",
+   "latestTerm": "Fall 2024",
+   "latestUrl": "https://hanlab.mit.edu/courses/2024-fall-65940",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "6.S965",
+    "EfficientML"
+   ],
+   "hnAliases": [
+    "6.5940",
+    "TinyML",
+    "MIT 6.5940",
+    "EfficientML"
+   ],
+   "notes": "Song Han's efficient ML; lecture videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "18.06",
+   "name": "Linear Algebra",
+   "topic": "Math for CS",
+   "firstOffered": "Fall 1970",
+   "firstOfferedYear": 1970,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Strang teaches for decades; OCW 2010",
+   "latestTerm": "Spring 2010 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "18.06",
+    "Gilbert Strang linear algebra",
+    "MIT 18.06"
+   ],
+   "notes": "Gilbert Strang's lectures; OCW videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "18.065",
+   "name": "Matrix Methods in Data Analysis, Signal Processing, and Machine Learning",
+   "topic": "Math for CS",
+   "firstOffered": "Spring 2018",
+   "firstOfferedYear": 2018,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: OCW Spring 2018 is first",
+   "latestTerm": "Spring 2018 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "18.065",
+    "Strang matrix methods"
+   ],
+   "notes": "Strang's linear algebra for ML; videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "18.S096",
+   "name": "Matrix Calculus for Machine Learning and Beyond",
+   "topic": "Math for CS",
+   "firstOffered": "IAP 2022",
+   "firstOfferedYear": 2022,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: IAP 2022; OCW has IAP 2023",
+   "latestTerm": "IAP 2023 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/18-s096-matrix-calculus-for-machine-learning-and-beyond-january-iap-2023/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "18.063"
+   ],
+   "hnAliases": [
+    "18.S096",
+    "matrix calculus MIT"
+   ],
+   "notes": "Edelman and Johnson on matrix derivatives; OCW videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.041",
+   "name": "Probabilistic Systems Analysis and Applied Probability",
+   "topic": "Math for CS",
+   "firstOffered": "Fall 1990",
+   "firstOfferedYear": 1990,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running; OCW SC Fall 2013",
+   "latestTerm": "Fall 2013 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "6.431"
+   ],
+   "hnAliases": [
+    "6.041",
+    "6.431",
+    "MIT probability"
+   ],
+   "notes": "Tsitsiklis probability with OCW videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.8300",
+   "name": "Advances in Computer Vision",
+   "topic": "Computer Vision",
+   "firstOffered": "Spring 2012",
+   "firstOfferedYear": 2012,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: as 6.869 from ~2012",
+   "latestTerm": "Spring 2024",
+   "latestUrl": "https://advances-in-vision.github.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "6.869"
+   ],
+   "hnAliases": [
+    "6.8300",
+    "6.869",
+    "MIT computer vision"
+   ],
+   "notes": "Torralba, Isola, Freeman; companion vision book."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.832",
+   "name": "Underactuated Robotics",
+   "topic": "Robotics & RL",
+   "firstOffered": "Spring 2009",
+   "firstOfferedYear": 2009,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Russ Tedrake, OCW Spring 2009",
+   "latestTerm": "Spring 2024",
+   "latestUrl": "https://underactuated.csail.mit.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "6.832",
+    "Underactuated Robotics",
+    "Russ Tedrake"
+   ],
+   "notes": "Free online textbook with videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.4210",
+   "name": "Robotic Manipulation",
+   "topic": "Robotics & RL",
+   "firstOffered": "Fall 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: 6.881 Fall 2020",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://manipulation.csail.mit.edu/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "6.881"
+   ],
+   "hnAliases": [
+    "6.4210",
+    "6.881",
+    "MIT manipulation"
+   ],
+   "notes": "Russ Tedrake's manipulation text and lectures."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.837",
+   "name": "Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Fall 1995",
+   "firstOfferedYear": 1995,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running; OCW Fall 2012",
+   "latestTerm": "Fall 2012 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "6.837",
+    "MIT computer graphics"
+   ],
+   "notes": "Durand course with OCW videos and assignments."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.S898",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Fall 2021",
+   "firstOfferedYear": 2021,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Fall 2021 on site",
+   "latestTerm": "Fall 2023",
+   "latestUrl": "https://phillipi.github.io/6.s898/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "6.S898",
+    "MIT 6.S898 deep learning"
+   ],
+   "notes": "Isola, Beery, Freeman; course notes and slides."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.034",
+   "name": "Artificial Intelligence",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 1970",
+   "firstOfferedYear": 1970,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Winston long-running; OCW Fall 2010",
+   "latestTerm": "Fall 2010 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "6.034",
+    "Patrick Winston AI"
+   ],
+   "notes": "Winston's classic AI lectures with OCW videos."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "6.0002",
+   "name": "Introduction to Computational Thinking and Data Science",
+   "topic": "Data Science",
+   "firstOffered": "Fall 2016",
+   "firstOfferedYear": 2016,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: OCW Fall 2016",
+   "latestTerm": "Fall 2016 (OCW)",
+   "latestUrl": "https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "6.0002",
+    "MIT data science"
+   ],
+   "notes": "Guttag; intro data science in Python."
+  },
+  {
+   "school": "MIT",
+   "schoolShort": "MIT",
+   "code": "18.S191",
+   "name": "Introduction to Computational Thinking",
+   "topic": "Data Science",
+   "firstOffered": "Spring 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Julia course; Fall 2020 site",
+   "latestTerm": "Fall 2024",
+   "latestUrl": "https://computationalthinking.mit.edu/Fall24/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "6.S083"
+   ],
+   "hnAliases": [
+    "18.S191",
+    "computational thinking MIT"
+   ],
+   "notes": "Julia-based data and modeling; videos."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 446",
+   "name": "Machine Learning",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2013",
+   "firstOfferedYear": 2013,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Pedro Domingos era CSE 446 ~2010s",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse446/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CSE 446",
+    "UW CSE 446"
+   ],
+   "notes": "UW undergraduate ML."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 447",
+   "name": "Natural Language Processing",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2012",
+   "firstOfferedYear": 2012,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running NLP course",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse447/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CSE 517"
+   ],
+   "hnAliases": [
+    "CSE 447",
+    "UW NLP"
+   ],
+   "notes": "UW NLP with LLM content."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 455",
+   "name": "Computer Vision",
+   "topic": "Computer Vision",
+   "firstOffered": "Winter 2008",
+   "firstOfferedYear": 2008,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running vision course",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse455/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CSE 455",
+    "UW CSE 455"
+   ],
+   "notes": "Joseph Redmon-era vision; Szeliski book."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 440",
+   "name": "Introduction to Human-Computer Interaction",
+   "topic": "HCI",
+   "firstOffered": "Winter 2007",
+   "firstOfferedYear": 2007,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running HCI course",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse440/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CSE 440",
+    "UW HCI"
+   ],
+   "notes": "Design-focused HCI studio."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 571",
+   "name": "Robotics",
+   "topic": "Robotics & RL",
+   "firstOffered": "Winter 2010",
+   "firstOfferedYear": 2010,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: graduate robotics ~2010",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse571/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CSE 571",
+    "UW robotics"
+   ],
+   "notes": "Graduate robotics; probabilistic robotics topics."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 457",
+   "name": "Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Spring 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running graphics course",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse457/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CSE 457",
+    "UW graphics"
+   ],
+   "notes": "Intro graphics with ray tracing projects."
+  },
+  {
+   "school": "University of Washington",
+   "schoolShort": "UW",
+   "code": "CSE 442",
+   "name": "Data Visualization",
+   "topic": "Data Science",
+   "firstOffered": "Winter 2013",
+   "firstOfferedYear": 2013,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Heer-era vis course ~2013",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://courses.cs.washington.edu/courses/cse442/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CSE 512"
+   ],
+   "hnAliases": [
+    "CSE 442",
+    "CSE 512",
+    "UW data visualization"
+   ],
+   "notes": "Jeffrey Heer's visualization course."
+  },
+  {
+   "school": "Cornell University",
+   "schoolShort": "Cornell",
+   "code": "CS 4780",
+   "name": "Machine Learning for Intelligent Systems",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 2014",
+   "firstOfferedYear": 2014,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Kilian Weinberger version ~2014",
+   "latestTerm": "Fall 2023",
+   "latestUrl": "https://www.cs.cornell.edu/courses/cs4780/2023fa/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": "https://www.cs.cornell.edu/courses/cs4780/2018fa/",
+   "formerCodes": [
+    "CS 5780"
+   ],
+   "hnAliases": [
+    "CS 4780",
+    "Cornell CS4780",
+    "Kilian Weinberger ML"
+   ],
+   "notes": "Kilian's popular ML lectures; 2018 lecture videos."
+  },
+  {
+   "school": "Cornell University",
+   "schoolShort": "Cornell",
+   "code": "CS 4620",
+   "name": "Introduction to Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Fall 2000",
+   "firstOfferedYear": 2000,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running graphics course",
+   "latestTerm": "2026 (see site)",
+   "latestUrl": "https://www.cs.cornell.edu/courses/cs4620/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS 4620",
+    "Cornell graphics"
+   ],
+   "notes": "Cornell graphics with assignments."
+  },
+  {
+   "school": "Princeton University",
+   "schoolShort": "Princeton",
+   "code": "COS 484",
+   "name": "Natural Language Processing",
+   "topic": "NLP & LLMs",
+   "firstOffered": "Spring 2019",
+   "firstOfferedYear": 2019,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Danqi Chen first offering Spring 2019",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://princeton-nlp.github.io/cos484/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "COS 484",
+    "Princeton NLP"
+   ],
+   "notes": "Danqi Chen's NLP; slides public."
+  },
+  {
+   "school": "University of Michigan",
+   "schoolShort": "Michigan",
+   "code": "EECS 442",
+   "name": "Computer Vision",
+   "topic": "Computer Vision",
+   "firstOffered": "Winter 2015",
+   "firstOfferedYear": 2015,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: David Fouhey version ~2015",
+   "latestTerm": "Winter 2024",
+   "latestUrl": "https://eecs442.github.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "EECS 442",
+    "Michigan CV"
+   ],
+   "notes": "Fouhey's vision course; slides public."
+  },
+  {
+   "school": "University of Toronto",
+   "schoolShort": "Toronto",
+   "code": "CSC413",
+   "name": "Neural Networks and Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Winter 2018",
+   "firstOfferedYear": 2018,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Roger Grosse CSC321 renamed 413 later",
+   "latestTerm": "Winter 2023",
+   "latestUrl": "https://uoft-csc413.github.io/2023/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CSC321"
+   ],
+   "hnAliases": [
+    "CSC413",
+    "CSC321",
+    "Toronto neural nets"
+   ],
+   "notes": "Slides, notes and lecture videos."
+  },
+  {
+   "school": "University of Amsterdam",
+   "schoolShort": "UvA",
+   "code": "UvA DL",
+   "name": "Deep Learning (UvA Deep Learning Course)",
+   "topic": "Deep Learning",
+   "firstOffered": "Fall 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: DL1 tutorial notebooks began 2020",
+   "latestTerm": "Spring 2026",
+   "latestUrl": "https://uvadlc-notebooks.readthedocs.io/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "UvA DLC",
+    "UvA deep learning tutorials"
+   ],
+   "notes": "Famous tutorial notebooks; lecture videos linked."
+  },
+  {
+   "school": "EPFL",
+   "schoolShort": "EPFL",
+   "code": "EE-559",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Spring 2018",
+   "firstOfferedYear": 2018,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Francois Fleuret launched 2018",
+   "latestTerm": "Spring 2022",
+   "latestUrl": "https://fleuret.org/dlc/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "EE-559",
+    "Fleuret deep learning"
+   ],
+   "notes": "Fleuret's PyTorch course; slides and videos."
+  },
+  {
+   "school": "New York University",
+   "schoolShort": "NYU",
+   "code": "DS-GA 1008",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Spring 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Spring 2020 site",
+   "latestTerm": "Spring 2020",
+   "latestUrl": "https://atcold.github.io/NYU-DLSP20/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "DS-GA 1008",
+    "NYU DLSP20",
+    "Yann LeCun deep learning"
+   ],
+   "notes": "LeCun and Alfredo Canziani; videos and notebooks."
+  },
+  {
+   "school": "Harvard University",
+   "schoolShort": "Harvard",
+   "code": "CS109A",
+   "name": "Introduction to Data Science",
+   "topic": "Data Science",
+   "firstOffered": "Fall 2013",
+   "firstOfferedYear": 2013,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Harvard IACS data science since ~2013",
+   "latestTerm": "Fall 2019",
+   "latestUrl": "https://harvard-iacs.github.io/2019-CS109A/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "CS109B"
+   ],
+   "hnAliases": [
+    "CS109A",
+    "Harvard CS109"
+   ],
+   "notes": "Lectures, notebooks and videos."
+  },
+  {
+   "school": "Harvard University",
+   "schoolShort": "Harvard",
+   "code": "CS50AI",
+   "name": "CS50's Introduction to Artificial Intelligence with Python",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: 2020 launch",
+   "latestTerm": "Fall 2023",
+   "latestUrl": "https://cs50.harvard.edu/ai/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS50AI",
+    "CS50 AI",
+    "Harvard CS50 AI"
+   ],
+   "notes": "Brian Yu; free lectures and projects."
+  },
+  {
+   "school": "Georgia Institute of Technology",
+   "schoolShort": "Georgia Tech",
+   "code": "CS 7643",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "firstOffered": "Spring 2017",
+   "firstOfferedYear": 2017,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: OMSCS launch ~2017",
+   "latestTerm": "Fall 2025",
+   "latestUrl": "https://www.cc.gatech.edu/classes/AY2025/cs7643_fall/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS 7643",
+    "OMSCS deep learning"
+   ],
+   "notes": "OMSCS deep learning; schedule page."
+  },
+  {
+   "school": "University of Illinois Urbana-Champaign",
+   "schoolShort": "UIUC",
+   "code": "CS 440",
+   "name": "Artificial Intelligence",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: long-running AI course",
+   "latestTerm": "Fall 2026",
+   "latestUrl": "https://courses.grainger.illinois.edu/cs440/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS 440",
+    "UIUC AI"
+   ],
+   "notes": "Intro AI with MPs."
+  },
+  {
+   "school": "University of British Columbia",
+   "schoolShort": "UBC",
+   "code": "CPSC 340",
+   "name": "Machine Learning and Data Mining",
+   "topic": "Machine Learning",
+   "firstOffered": "Fall 2014",
+   "firstOfferedYear": 2014,
+   "firstOfferedMonth": 9,
+   "firstOfferedEvidence": "estimate: Mark Schmidt era ~2014",
+   "latestTerm": "Fall 2022",
+   "latestUrl": "https://www.cs.ubc.ca/~schmidtm/Courses/340-F22/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CPSC 340",
+    "UBC ML"
+   ],
+   "notes": "Schmidt's ML with lecture notes."
+  },
+  {
+   "school": "Caltech",
+   "schoolShort": "Caltech",
+   "code": "CS 156",
+   "name": "Learning From Data",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2012",
+   "firstOfferedYear": 2012,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Yaser Abu-Mostafa telecourse 2012",
+   "latestTerm": "Spring 2012 (telecourse)",
+   "latestUrl": "https://work.caltech.edu/telecourse",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CS 156",
+    "Learning From Data",
+    "Abu-Mostafa"
+   ],
+   "notes": "Classic telecourse with 18 lectures."
+  },
+  {
+   "school": "University of Oxford",
+   "schoolShort": "Oxford",
+   "code": "ML 2015",
+   "name": "Machine Learning (Nando de Freitas)",
+   "topic": "Machine Learning",
+   "firstOffered": "Spring 2014",
+   "firstOfferedYear": 2014,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Hilary term 2014-15",
+   "latestTerm": "Hilary 2015",
+   "latestUrl": "https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "Nando de Freitas machine learning",
+    "Oxford ML"
+   ],
+   "notes": "Lectures with slides; strong foundations."
+  },
+  {
+   "school": "UCL",
+   "schoolShort": "UCL",
+   "code": "COMPM050",
+   "name": "Reinforcement Learning (David Silver)",
+   "topic": "Robotics & RL",
+   "firstOffered": "Spring 2015",
+   "firstOfferedYear": 2015,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: 2015 UCL lectures",
+   "latestTerm": "2015",
+   "latestUrl": "https://www.davidsilver.uk/teaching/",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [
+    "COMPGI13"
+   ],
+   "hnAliases": [
+    "David Silver RL",
+    "UCL RL"
+   ],
+   "notes": "Silver's RL lectures; foundational."
+  },
+  {
+   "school": "UC San Diego",
+   "schoolShort": "UCSD",
+   "code": "CSE 167",
+   "name": "Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Winter 2005",
+   "firstOfferedYear": 2005,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: long-running course",
+   "latestTerm": "Winter 2024",
+   "latestUrl": "https://cseweb.ucsd.edu/classes/wi24/cse167-a/",
+   "latestUrlStatus": 200,
+   "videosLatest": null,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "CSE 167",
+    "UCSD graphics"
+   ],
+   "notes": "Intro graphics course."
+  },
+  {
+   "school": "UC Santa Barbara",
+   "schoolShort": "UCSB",
+   "code": "GAMES101",
+   "name": "Introduction to Modern Computer Graphics",
+   "topic": "Graphics",
+   "firstOffered": "Winter 2020",
+   "firstOfferedYear": 2020,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Lingqi Yan, Winter 2020",
+   "latestTerm": "Winter 2020",
+   "latestUrl": "https://sites.cs.ucsb.edu/~lingqi/teaching/games101.html",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "GAMES101",
+    "Lingqi Yan graphics"
+   ],
+   "notes": "Very popular Chinese-language graphics lectures."
+  },
+  {
+   "school": "UC Santa Barbara",
+   "schoolShort": "UCSB",
+   "code": "GAMES202",
+   "name": "Real-Time High Quality Rendering",
+   "topic": "Graphics",
+   "firstOffered": "Spring 2021",
+   "firstOfferedYear": 2021,
+   "firstOfferedMonth": 1,
+   "firstOfferedEvidence": "estimate: Lingqi Yan 2021",
+   "latestTerm": "2021",
+   "latestUrl": "https://sites.cs.ucsb.edu/~lingqi/teaching/games202.html",
+   "latestUrlStatus": 200,
+   "videosLatest": true,
+   "olderVideoUrl": null,
+   "formerCodes": [],
+   "hnAliases": [
+    "GAMES202"
+   ],
+   "notes": "Real-time rendering lectures."
+  }
+ ]
+}

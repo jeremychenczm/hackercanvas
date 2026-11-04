@@ -1,0 +1,601 @@
+{
+ "course": "berkeley-cs61b",
+ "generated": "2026-11-03",
+ "scanned": 36,
+ "score": 0.7143,
+ "grade": "C-",
+ "counts": {
+  "people": 12,
+  "recommend": 8,
+  "mixed": 2,
+  "warn": 2,
+  "strong": 1,
+  "reviews": 14,
+  "mention": 18,
+  "other": 4
+ },
+ "liked": [
+  {
+   "phrase": "solid DS/algorithms",
+   "count": 3
+  },
+  {
+   "phrase": "solid foundation",
+   "count": 2
+  },
+  {
+   "phrase": "learn a lot",
+   "count": 1
+  },
+  {
+   "phrase": "among the best",
+   "count": 1
+  },
+  {
+   "phrase": "thoughtful course design",
+   "count": 1
+  },
+  {
+   "phrase": "best free course",
+   "count": 1
+  },
+  {
+   "phrase": "fun projects",
+   "count": 1
+  },
+  {
+   "phrase": "engaging lectures",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "avoided for difficulty",
+   "count": 1
+  },
+  {
+   "phrase": "very hard",
+   "count": 1
+  },
+  {
+   "phrase": "very hard exams",
+   "count": 1
+  },
+  {
+   "phrase": "weed-out course",
+   "count": 1
+  },
+  {
+   "phrase": "excessively difficult",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2016": 2,
+  "2017": 1,
+  "2019": 1,
+  "2020": 1,
+  "2021": 1,
+  "2022": 2,
+  "2023": 5,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "48393242",
+   "author": "alephnerd",
+   "date": "2026-06-04",
+   "story": "Failing grades soar with AI usage, dwindling math skills in Berkeley CS classes",
+   "url": "https://news.ycombinator.com/item?id=48393242",
+   "text": "\"According to Berkeleytime, 35.3% of CS 10 students and 10.6% of CS 61A students received F’s in spring 2026\"\n\nAlternatively, more students are taking CS10 and CS61A irrespective of aptitude.\n\nAnyone can code, but not everyone can become an employable SWE.\n\nAnyone who has first or second hand experience with Cal or any other university knows how impacted CS majors have become, and how everyone is attempting to become a CS major because it's the easiest path to multiple high paying white collar careers.\n\nAnd in all honesty, it's not like CS@Cal never had weedout classes (I remember CS70, CS61B, and Math54 had reputations of being the L&S weedout classes).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45719284",
+   "author": "kingkongjaffa",
+   "date": "2025-10-27",
+   "story": "Ask HN: How should new programmers learn in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=45719284",
+   "text": "I would do (and have done) CS50X online https://cs50.harvard.edu/x/ do all the problem sets and projects by hand using no AI to write any code. The lectures and tutorials are outstanding. By the time you're done you'll be ready to build whatever and research what you need to learn to build most things\n\nIf you need to go deeper, then do https://cs50.harvard.edu/web/ as well.\n\nIf you need to really nail DS/ Algorithms do the courses from Berkley:\n\nhttps://cs61a.org/ (if you did CS50x already you can skip)\n\nhttps://sp25.datastructur.es/ (CS61B)\n\nhttps://cs61c.org/fa25/  (Optional/advanced stuff)",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you need to really nail DS/ Algorithms do the courses from Berkley"
+  },
+  {
+   "id": "43085063",
+   "author": "asaiacai",
+   "date": "2025-02-18",
+   "story": "Ask HN: What fiction/non-fiction book should everyone read on the topic of CS?",
+   "url": "https://news.ycombinator.com/item?id=43085063",
+   "text": "John Ousterhout's \"A Philosophy of Software Design\" I liked. It was supposed to be assigned reading for Berkeley's data structures class CS61B, and I don't think I really internalized the lessons within, but after re-reading it recently, I appreciated it a lot more and found the material transcends how to write code but also how to architect things as well.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37594593",
+   "author": "kingkongjaffa",
+   "date": "2023-09-21",
+   "story": "Ask HN: I'm a SWE without a CS degree. Will online certs help me get into FAANG?",
+   "url": "https://news.ycombinator.com/item?id=37594593",
+   "text": "I am UK based. I also did CS50x and found it was worth doing and fun even if you don’t have a particular goal.\n\nIt won’t get you very far though it’s an intro, personally I am looking at CS61a/b/c next.\n\nhttps://cs61a.org/\n\nhttps://inst.eecs.berkeley.edu/~cs61b/sp22/\n\nMore concretely from reading your post the best thing you can do is move companies to a more engineering focused company where you can learn more, before you are ready to shoot for the likes of FANG",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37344052",
+   "author": "peterleiser",
+   "date": "2023-08-31",
+   "story": "Tell HN: UC Berkeley's CS61A/B/C are the best courses to learn CS and coding",
+   "url": "https://news.ycombinator.com/item?id=37344052",
+   "text": "I took CS61B with Hilfinger in '96. That guy was a character.  In one lecture he didn't let a person answer a C++ question because he said \"no, you already learned C++ in highschool. I want a virgin\". People tried to avoid his classes, but you learn a lot from Hilfinger.",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "learn a lot"
+   ],
+   "caveats": [
+    "avoided for difficulty"
+   ],
+   "hours": null,
+   "background": "took 61B in 1996",
+   "quote": "People tried to avoid his classes, but you learn a lot from Hilfinger."
+  },
+  {
+   "id": "37343706",
+   "author": "dsingh",
+   "date": "2023-08-31",
+   "story": "Tell HN: UC Berkeley's CS61A/B/C are the best courses to learn CS and coding",
+   "url": "https://news.ycombinator.com/item?id=37343706",
+   "text": "I agree although at the time these classes seemed so unnecessarily hard.\n\nI was fortunate to take -\n- CS60A with Stuart Russell\n- CS60B with John Ousterhout (now Stanford)\n- CS60C with Paul Hilfinger\n- CS150 with Randy Katz\n\nI believe (after watching videos online) that CS10 The Beauty and Joy of Computing is also a wonderful intro course to take before the CS61 series.\n\nMy daughter took CS61B with Paul Hilfinger and he was so gracious to take a picture with the 3 of us together. I have it here on my office desk!!!",
+   "label": "mixed",
+   "strong": false,
+   "liked": [
+    "among the best"
+   ],
+   "caveats": [
+    "very hard"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I agree although at the time these classes seemed so unnecessarily hard."
+  },
+  {
+   "id": "37342393",
+   "author": "jdale27",
+   "date": "2023-08-31",
+   "story": "Tell HN: UC Berkeley's CS61A/B/C are the best courses to learn CS and coding",
+   "url": "https://news.ycombinator.com/item?id=37342393",
+   "text": "The semester I took CS61B (data structures), my grade on the final was 21, out of 100. The average grade was 16, and the highest score was 35.\n\nHilfinger?",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "very hard exams"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "my grade on the final was 21, out of 100. The average grade was 16, and the highest score was 35"
+  },
+  {
+   "id": "37341998",
+   "author": "gamblor956",
+   "date": "2023-08-31",
+   "story": "Tell HN: UC Berkeley's CS61A/B/C are the best courses to learn CS and coding",
+   "url": "https://news.ycombinator.com/item?id=37341998",
+   "text": "The CS61 series was excessively difficult compared to the upper-level material, and it was absolutely because it was intended to weed people out of the major.\n\nI got A's in all of my upper-level CS courses at Cal. Cryptography and compilers were a breeze compared to the CS61 courses. My average grade in the CS61 series was a B-. The semester I took CS61B (data structures), my grade on the final was 21, out of 100. The average grade was 16, and the highest score was 35. (The 35 is a VC now and is fairly active on HN.)",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "excessively difficult",
+    "weed-out course"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The CS61 series was excessively difficult compared to the upper-level material, and it was absolutely because it was intended to weed people out of the major."
+  },
+  {
+   "id": "35965315",
+   "author": "cobaltoxide",
+   "date": "2023-05-16",
+   "story": "CS 61B Data Structures, Spring 2023 UC Berkeley",
+   "url": "https://news.ycombinator.com/item?id=35965315",
+   "text": "One of the lectures is actually \"The Design of CS61B\" which explains a lot about how the course is structured and how it has evolved!\n\nhttps://docs.google.com/presentation/d/1dWqymxQxZrMWYl76GfJo...\n\nIn my mind this is the most interesting aspect of this course website - the meta reflection aspect.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "thoughtful course design"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "In my mind this is the most interesting aspect of this course website - the meta reflection aspect."
+  },
+  {
+   "id": "35965271",
+   "author": "cobaltoxide",
+   "date": "2023-05-16",
+   "story": "CS 61B Data Structures, Spring 2023 UC Berkeley",
+   "url": "https://news.ycombinator.com/item?id=35965271",
+   "text": "The data structures and algorithms themselves should be the same regardless of what language you are using.\n\nThe bigger difference here would be C versus C++, as the language features present in the latter allow significantly more abstraction than the former. Implementing fundamental data structures in C can be very instructive but you will also spend more time on low-level details.\n\nWith Java and Python you can ignore memory management to some extent, as these languages are garbage-collected. That could also be a plus or a minus depending on your point of view. When learning the subject, it might be better to be forced to do manual memory management, to learn about the pertinent issues. And then once in \"production\", you can appreciate the convenience of a garbage-collected language.\n\nWhen I studied EECS at Berkeley in the late 20th century, we used the following languages:\n\n1. CS61A \"Structure and Interpretation of Computer Programs\" - Scheme/Lisp. Very highly abstracted from the machine details.\n\n2. CS61B Algorithms and data structures - C++/Java. Allows \"just enough\" machine details.\n\n3. CS61C Machine structures - MIPS assembly language and some C. All the machine details.\n\n4. EECS 152 Computer Architecture - Implement a RISC/MIPS CPU and SDRAM controller using VHDL.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35964923",
+   "author": "ulfw",
+   "date": "2023-05-16",
+   "story": "CS 61B Data Structures, Spring 2023 UC Berkeley",
+   "url": "https://news.ycombinator.com/item?id=35964923",
+   "text": "Oh man that brings back nostalgia from my 1997/98 student days. CS61B was okay. But I still have nightmares from CS61A which was taught in Scheme back then. I've hated recursions and using an ((excessive amount) of brackets) ever since.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35958645",
+   "author": "ly3xqhl8g9",
+   "date": "2023-05-16",
+   "story": "My 20 year career is technical debt or deprecated",
+   "url": "https://news.ycombinator.com/item?id=35958645",
+   "text": "If you don't want to be replaced you must solve real issues, like centering a div vertically. Joke aside, the good part of LLMs replacing the programming jobs is that programming can become fully an art [1], such as calligraphy or manual woodworking [2].\n\n[1] Was looking at another HN thread, CS 61B Data Structures, Spring 2023 UC Berkeley, https://news.ycombinator.com/item?id=35957811 and in one of the videos, Lecture 27 - Software Engineering I, https://youtu.be/fHEVKqYb9x8?t=387 the professor says \"Programming is an act of almost pure creativity\"\n\n[2] Japanese Joinery, https://www.youtube.com/watch?v=P-ODWGUfBEM",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32747281",
+   "author": "elipsitz",
+   "date": "2022-09-07",
+   "story": "Campus College of Letters and Science plans to limit high-demand majors",
+   "url": "https://news.ycombinator.com/item?id=32747281",
+   "text": "The largest classes (CS 61A and CS 61B) have roughly 1800 and 1600 students respectively during peak semesters.\n\nA 20 hour TA is paid ~$2250/mo for approximately 4.5 months per semester, plus ~$7000/semester in tuition remission (so ~$17k). $350 is the total cost for the whole semester per student. 17k/350 is about 50 students per TA, which sounds about right (and even that is a higher than ideal ratio). There are other costs too, but these are the some of the highest.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32672680",
+   "author": "tanganian",
+   "date": "2022-09-01",
+   "story": "Ask HN: Where should someone start learning to code in 2022?",
+   "url": "https://news.ycombinator.com/item?id=32672680",
+   "text": "Take UCB CS61A (at https://inst.eecs.berkeley.edu/~cs61a/sp22/) and CS61B (at https://sp21.datastructur.es/). You can now go build whatever you want, but if you want to dive deeper you should also do CS61C which is about computer achitecture.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Take UCB CS61A (at https://inst.eecs.berkeley.edu/~cs61a/sp22/) and CS61B (at https://sp21.datastructur.es/). You can now go build whatever you want"
+  },
+  {
+   "id": "32518116",
+   "author": "tanganian",
+   "date": "2022-08-19",
+   "story": "Ask HN: As of 2022, which are some of the best MOOCs to get into CS/programming?",
+   "url": "https://news.ycombinator.com/item?id=32518116",
+   "text": "Not MOOCs but college courses open to audit. Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C. It's CS50 on steroids, spread across 3 courses. Tried a lot of things before finding those, nothing comes close.",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "best free course",
+    "solid foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Hands down the 3 introduction courses at UC Berkeley: CS61A, CS61B, CS61C. It's CS50 on steroids, spread across 3 courses. Tried a lot of things before finding those, nothing comes close."
+  },
+  {
+   "id": "32189187",
+   "author": "tanganian",
+   "date": "2022-07-22",
+   "story": "Ask HN: What Are You Learning?",
+   "url": "https://news.ycombinator.com/item?id=32189187",
+   "text": "I'm learning Computer Science by auditing University of California, Berkeley CS61A, CS61B, CS61C. Later I will be learning web developement through Full Stack Open.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "31215095",
+   "author": "e-pelaza",
+   "date": "2022-04-30",
+   "story": "Ask HN: What's on your learning list?",
+   "url": "https://news.ycombinator.com/item?id=31215095",
+   "text": "Berkeley - CS 61A Spring 2021\n\nBerkeley - CS 61B Spring 2021\n\nHelsinki - Full Stack Open 2022\n\nSome LeetCode here and there.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29437422",
+   "author": "nayuki",
+   "date": "2021-12-04",
+   "story": "The Deadlock Empire",
+   "url": "https://news.ycombinator.com/item?id=29437422",
+   "text": "You made an awesome game that really hits home the concept that arbitrary execution interleavings throws a wrench in poorly designed concurrent algorithms.\n\nI was teaching some people about threading recently. Some materials I used include https://inst.eecs.berkeley.edu/~cs61b/fa15/book1/java.pdf#pa... (4 examples of the producer-consumer problem) and https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf (even more examples of broken producer-consumer). I would love to see these textbook examples incorporated into the game as new levels!",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26788110",
+   "author": "Mistri",
+   "date": "2021-04-13",
+   "story": "Gitlet.js – Git implemented in 1k lines of JavaScript (2015)",
+   "url": "https://news.ycombinator.com/item?id=26788110",
+   "text": "We have a project at UC Berkeley for CS 61B (undergrad data structures) called \"Gitlet\", where we need to make a git implementation in Java. Was super fun!\n\nIf you're curious: https://inst.eecs.berkeley.edu/~cs61b/sp20/materials/proj/pr...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fun projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Berkeley student",
+   "quote": "Was super fun!"
+  },
+  {
+   "id": "23591261",
+   "author": "vitus",
+   "date": "2020-06-21",
+   "story": "Teach Yourself Computer Science",
+   "url": "https://news.ycombinator.com/item?id=23591261",
+   "text": "I went to Berkeley for undergrad.\n\nAnyone in the EECS department who was serious about a future in programming took, at a minimum, two courses on algorithms / data structures (CS61B / CS170), one of which was required for the degree. I suspect that's partially covered by what any crack-the-coding-interview study course would try to teach you anyways (dynamic programming, tree / graph traversal; NP completeness and reductions probably less so).\n\nIn general, each CS course at Cal had ~3 hours a week of lecture, 1-3 of discussion / labs, and ~2-10+ hours of homework, varying on the individual and course (not to mention whatever auxiliary studying one might do for exams). With 15 weeks of instruction, that adds up to a minimum of 90 hours, but realistically, 200 might not even begin to describe some courses. A full courseload might look like 4 classes (potentially 3 CS classes + 1 humanities course) and is designed to be ~40 hours a week.\n\nAgreed with the sibling comment that this list seems to have a number of notable omissions -- in particular, it looks to be very systems-oriented. But I also don't think that you _need_ all these courses to be a fully-fledged programmer. Sure, knowing how compilers / languages work might make it easier to pick up more languages, but learning languages across multiple programming paradigms (e.g. functional vs imperative vs declarative), which you'll get anyways if you follow this course list, is more valuable than implementing a recursive descen",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22529145",
+   "author": "8589934591",
+   "date": "2020-03-09",
+   "story": "Ask HN: What is your learning plan for 2020?",
+   "url": "https://news.ycombinator.com/item?id=22529145",
+   "text": "Core CS:\n\n* DSA - Princeton Algorithms, CS61B UCB\n\n* Computer Systems - CSAPP, CS61C UCB\n\nTools/Frameworks:\n\n* Intermediate Apache Airflow\n\n* Elasticsearch\n\n* Django\n\n* AWS",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22287614",
+   "author": "8589934591",
+   "date": "2020-02-10",
+   "story": "Ask HN: How Sound Is the “Teach Yourself CS” Learning Resource?",
+   "url": "https://news.ycombinator.com/item?id=22287614",
+   "text": "I really like the resource but some of the courses I prefer some alternatives.\n\n1. Programming - IntroCS by princeton - available on coursera with videos and graded assignments. If you require a slightly easier course, then you can check out CS61A from Berkeley or MIT's Intro course in python.\n\n2. Algorithms and Data Structures - Princeton 2 courses in algorithms - coursera. Alongwith their book and booksite this was a very good resource for me with their graded assignments. I also would suggest CS61B from berkeley.\n\n3. Databases - I started learning from Stanford Widom's course, but now I actually recommend CMU's course. I have heard good reviews for berkeley's course CS186 as well.\n\nSide Note:\n\nhttps://bradfieldcs.com/courses/\nThese are the makers of https://teachyourselfcs.com/. I notice that there are many courses, but at the same time $1800 per course is a bit too much considering USD conversion. So, I am looking for reviews if anyone has taken it, and whether the cost is justified. On the fence of joining it because of the cost.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also would suggest CS61B from berkeley."
+  },
+  {
+   "id": "21920900",
+   "author": "8589934591",
+   "date": "2019-12-31",
+   "story": "Ask HN: How do I choose the right resource to learn CS fundamentals?",
+   "url": "https://news.ycombinator.com/item?id=21920900",
+   "text": "I think I might go with this recommendation, maybe watch the CS61B videos as and when necessary.\n\nI did the intro course from the sedgewick and wayne from coursera along with their book and loved it. Would recommend it to anyone who likes a decent challenge while learning. The book is pretty dense.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20731227",
+   "author": "resouer",
+   "date": "2019-08-18",
+   "story": "Ask HN: What book to read to get a footing in CS theory?",
+   "url": "https://news.ycombinator.com/item?id=20731227",
+   "text": "For CS theory, I would rather suggest you to focus on classic CS courses, here's my list:\n\n0. Do not touch \"Introduction to Algorithms\" until you are in a dream job.\n\n1. CS 61A: The Structure and Interpretation of Computer Programs\nhttps://cs61a.org/\n\n2. CS61B: Data Structures\nhttp://datastructur.es/sp16/\n\n3. Coursera: Princeton Algorithm\nhttps://coursera.org/learn/algorithms-part1\n\n4. CMU 15213 CSAPP\nhttps://courses.cs.washington.edu/courses/cse351/16sp/videos...\n\n5. Keep moving.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "2. CS61B: Data Structures"
+  },
+  {
+   "id": "18927355",
+   "author": "QML",
+   "date": "2019-01-17",
+   "story": "How to teach Git",
+   "url": "https://news.ycombinator.com/item?id=18927355",
+   "text": "As unorthodox as it is, the way I learned Git was through re-implementing it as a project for the data structures course I was taking [1]. This isn't the method I would entirely recommend to most people: instead, like the author, make a diagram for each of the (most-used/basic) commands and sketch out how they interact with the data structures. [2] is a good starting point.\n\n[1] https://inst.eecs.berkeley.edu/~cs61b/fa17/materials/proj/pr...\n\n[2] https://git-scm.com/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15476441",
+   "author": "QML",
+   "date": "2017-10-15",
+   "story": "Notes on Data Structures and Programming Techniques",
+   "url": "https://news.ycombinator.com/item?id=15476441",
+   "text": "This semester's: http://inst.eecs.berkeley.edu/~cs61b/fa17/\n\nLike to mention this is with Java, and not C.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13895660",
+   "author": "jasonkostempski",
+   "date": "2017-03-17",
+   "story": "Best online video courses for Data Structures and Algorithms",
+   "url": "https://news.ycombinator.com/item?id=13895660",
+   "text": "CS 61B UC Berkeley. I don't know if it's the best but it's the only series on the topic I've ever watched all the way through: https://www.youtube.com/watch?v=QMV45tHCYNI&list=PL4BBB74C7D...",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "engaging lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's the only series on the topic I've ever watched all the way through"
+  },
+  {
+   "id": "13871065",
+   "author": "Dangeranger",
+   "date": "2017-03-14",
+   "story": "Ask HN: Which Berkeley Courses Should I Archive?",
+   "url": "https://news.ycombinator.com/item?id=13871065",
+   "text": "Has anyone been able to use youtube-dl to archive the CS61B-2016-Spring? 'Computer Science 61B, 002 - Spring 2015'\n\nhttps://www.youtube.com/playlist?list=PL-XXv-cvA_iDD4nnsfVIq...\n\nUnfortunately this content appears to be throwing HTTP 500 server errors while downloading according to the verbose output.\n\nIf anyone has that content I'd be interested to know what worked for you.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12878609",
+   "author": "yogeshp",
+   "date": "2016-11-05",
+   "story": "Advanced Data Structures",
+   "url": "https://news.ycombinator.com/item?id=12878609",
+   "text": "If you are interested in Video lectures, there are plenty of resources available at this link: https://github.com/Developer-Y/cs-video-courses\n\nFor data structures in specific, You can go through following courses\n\n1. CS 61B, Prof Jonathan Shewchuk, UC Berkeley -> [1]\n\n2. COP 3530 Data Structures and Algorithms, Prof Sahni, UFL ->  [2], videos are available at [3]\n\n3. COP 5536 Advanced Data Structures, Prof Sahni - UFL [4]\n\nAll above courses focus on ideas than on mathematical rigour.\n\n[1] https://www.youtube.com/playlist?list=PL4BBB74C7D2A1049C\n\n[2] http://www.cise.ufl.edu/~sahni/cop3530/\n\n[3] http://www.cise.ufl.edu/academics/courses/preview/cop3530sah...\n\n[4] http://www.cise.ufl.edu/~sahni/cop5536/index.html",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For data structures in specific, You can go through following courses"
+  },
+  {
+   "id": "12260483",
+   "author": "yogeshp",
+   "date": "2016-08-10",
+   "story": "Ask HN: 8 years working, now 3-4 months off to learn. Looking for advice",
+   "url": "https://news.ycombinator.com/item?id=12260483",
+   "text": "Here are some of resources you can use for learning CS topics related to interviewing. You don't have to do all of them, do as per whatever combination suits you.\n\nFor learning Algorithms and data structures for interviews\n\n1. Coursera courses on Algorithms by Prof Roughgarden\n\n2. Coursera courses on Algorithms by Prof Sedgewick\n\n3. OCW 6.006 as listed above would be good too.\n\n4. Prof Skiena's algorithms course\n\n5. Berkeley CS 61b by Prof Shewchuk for refreshing basic Data structures like Linked list, tree traversals which are not covered in above mentioned courses.\n\nFor practice,\n\n1. geeksforgeeks.org\n\n2. leetcode.com\n\n3. interviewbit.com\n\n4. careercup.com\n\n5. Hiredintech.com\n\n6. topcoder, hackerrank , spoj etc are good sites for practice in general but their problems are embedded with extraneous information not seen in interviews. For example, interviewer is not going to explain you 2 page story, instead he will tell you directly what needs to be done.\n\nIn books,\n\n1. Cracking the Coding Interview\n\n2. Programming Interviews Exposed\n\n3. Elements of Programming Interviews\n\nBooks on Design Patterns\n\n1. GoF\n\n2. Head first design patterns\n\n3. Software Architecture books by Robert Martin\n\n4. Elements of Enterprise Architecture Patterns by Fowler\n\n5. System Design research papers, gainlo.co has many design questions",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "solid DS/algorithms"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Berkeley CS 61b by Prof Shewchuk for refreshing basic Data structures like Linked list, tree traversals"
+  },
+  {
+   "id": "9973876",
+   "author": "dschiptsov",
+   "date": "2015-07-30",
+   "story": "Scheme vs. Python (2011)",
+   "url": "https://news.ycombinator.com/item?id=9973876",
+   "text": "What students cannot understand is that after passing the classic CS61A in Scheme, languages such as Python or Julia   could be picked up in a few hours with occasional consulting of reference manual for particular details. Erlang in a couple of days.\n\nWell, for Java (a dogmatic religion) one have to be thoroughly brainwashed, so there is CS61B for that.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8594636",
+   "author": "joshAg",
+   "date": "2014-11-12",
+   "story": "Show HN: Meet me, I'll buy you coffee",
+   "url": "https://news.ycombinator.com/item?id=8594636",
+   "text": "Can Confirm that it is insanely easy to hustle your way into berkeley. I had a friend or two do while I was there.\n\nIn the meantime, there's no need to not follow along, and there's no need for enrollment through extension (and with no added work for the teaching staff).\n\nthe intro websites archives are at:\n1) http://inst.eecs.berkeley.edu/~cs61a/archives\n2) http://inst.eecs.berkeley.edu/~cs61b/archives\n3) http://inst.eecs.berkeley.edu/~cs61c/archives\n\nthe current semester is at http://inst.eecs.berkeley.edu/~cs61a/ and so on.\n\nIf you click through you should notice that all the readings and lecture notes and assignments are totally publicly viewable. the only thing standing between you and doing that whole class on your own (minus, the final) is your will power. At least one semester of the courses are at webcast.berkeley.edu or on youtube. Again, totally public.\n\nIf you really want to, you can even attend lecture since berkeley is an open campus and no one will check to see what you're doing there. Be warned, though, the classes are really impacted right now, so you might not even get a seat.\n\nThe only downside to doing it this way is that you don't get official credit. If you really want that, you could take it via extension, but I highly doubt they'll let you in since even declared majors are having all sorts of trouble signing up for classes (the intro series went from like 300 students to >1200 per semester in like 2 years, so they are having some growth issues :).",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

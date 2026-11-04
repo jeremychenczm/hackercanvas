@@ -1,0 +1,643 @@
+{
+ "id": "stanford-cs231n",
+ "code": "CS231n",
+ "name": "Deep Learning for Computer Vision",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Computer Vision",
+ "term": "Spring 2026",
+ "termStart": "2026-03-31",
+ "firstOffered": "Winter 2015",
+ "firstOfferedYear": 2015,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Fei-Fei Li",
+  "Ehsan Adeli",
+  "Justin Johnson"
+ ],
+ "language": "Python",
+ "prerequisites": "Proficiency in Python; calculus and linear algebra",
+ "formerly": null,
+ "officialUrl": "https://cs231n.stanford.edu/",
+ "sourceUrl": "https://cs231n.stanford.edu/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A deep dive into neural network architectures for visual recognition, from linear classifiers and backpropagation through CNNs, transformers, generative models and 3D vision. Students implement and train networks in three programming assignments and a final project.",
+ "hnAliases": [
+  "CS231n",
+  "cs231n",
+  "Stanford CS231n",
+  "Karpathy CS231n"
+ ],
+ "hnMatch": "\\bcs-?231n\\b",
+ "video": {
+  "status": "older",
+  "term": "Spring 2025",
+  "playlist": "PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16",
+  "note": "Spring 2026 has no public videos. Videos come from the Stanford Online Spring 2025 playlist, replacing the 2017 recordings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Image Classification, kNN, Softmax, Fully-Connected Neural Network",
+     "url": "https://cs231n.github.io/assignments2026/assignment1/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Batch Normalization, Dropout, Convolutional Nets, Network Visualization, Image Captioning with RNNs",
+     "url": "https://cs231n.github.io/assignments2026/assignment2/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "event",
+     "title": "In-Class Midterm (May 12)"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Image Captioning with Transformers, Self-Supervised Learning, Diffusion Models, CLIP and DINO",
+     "url": "https://cs231n.github.io/assignments2026/assignment3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Jun 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Jun 8",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Project Poster Session (Jun 10)"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Spring 2025",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-03-31",
+   "lecturer": null,
+   "youtube": "2fq9wYslV0A",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_1_part_1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides part 2",
+     "url": "https://cs231n.stanford.edu/slides/2026/lecture_1_part_2.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": "Computer vision overview, course overview, course logistics.",
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Image Classification with Linear Classifiers",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": "pdqofxJeBN8",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Image Classification Problem",
+     "url": "https://cs231n.github.io/classification/"
+    },
+    {
+     "title": "Linear Classification",
+     "url": "https://cs231n.github.io/linear-classify/"
+    }
+   ],
+   "links": [],
+   "description": "The data-driven approach, k-nearest neighbor, linear classifiers, softmax loss.",
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Regularization and Optimization",
+   "date": "2026-04-07",
+   "lecturer": null,
+   "youtube": "dyNGd06MWn4",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_3.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optimization",
+     "url": "https://cs231n.github.io/optimization-1/"
+    }
+   ],
+   "links": [],
+   "description": "Regularization, SGD, momentum, AdaGrad, Adam, learning rate schedules.",
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "Neural Networks and Backpropagation",
+   "date": "2026-04-09",
+   "lecturer": null,
+   "youtube": "25zD5qJHYsk",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_4.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Backprop",
+     "url": "http://cs231n.github.io/optimization-2"
+    },
+    {
+     "title": "Linear backprop example",
+     "url": "https://cs231n.stanford.edu/handouts/linear-backprop.pdf"
+    },
+    {
+     "title": "Why Momentum Really Works",
+     "url": "https://distill.pub/2017/momentum/"
+    },
+    {
+     "title": "Derivatives notes",
+     "url": "https://cs231n.stanford.edu/handouts/derivatives.pdf"
+    },
+    {
+     "title": "Efficient backprop",
+     "url": "https://cs231n.stanford.edu/papers/lecun-98b.pdf"
+    }
+   ],
+   "links": [],
+   "description": "Multi-layer perceptron and backpropagation.",
+   "videoParts": []
+  },
+  "l05": {
+   "num": 5,
+   "title": "Image Classification with CNNs",
+   "date": "2026-04-14",
+   "lecturer": null,
+   "youtube": "f3g1zGdxptI",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_5.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Convolutional Networks",
+     "url": "http://cs231n.github.io/convolutional-networks"
+    }
+   ],
+   "links": [],
+   "description": "History, higher-level representations, convolution and pooling.",
+   "videoParts": []
+  },
+  "l06": {
+   "num": 6,
+   "title": "CNN Architectures",
+   "date": "2026-04-16",
+   "lecturer": null,
+   "youtube": "aVJy4O5TOk8",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_6.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AlexNet",
+     "url": "https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf"
+    },
+    {
+     "title": "VGGNet",
+     "url": "https://arxiv.org/abs/1409.1556"
+    },
+    {
+     "title": "GoogLeNet",
+     "url": "https://arxiv.org/abs/1409.4842"
+    },
+    {
+     "title": "ResNet",
+     "url": "https://arxiv.org/abs/1512.03385"
+    }
+   ],
+   "links": [],
+   "description": "Batch normalization, transfer learning, AlexNet, VGG, ResNet.",
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "Recurrent Neural Networks",
+   "date": "2026-04-21",
+   "lecturer": null,
+   "youtube": "kG2lAPBF7zA",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_7.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DL book RNN chapter",
+     "url": "http://www.deeplearningbook.org/contents/rnn.html"
+    },
+    {
+     "title": "Understanding LSTM Networks",
+     "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/"
+    }
+   ],
+   "links": [],
+   "description": "RNN, LSTM, GRU, language modeling, image captioning, sequence-to-sequence.",
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Attention and Transformers",
+   "date": "2026-04-23",
+   "lecturer": null,
+   "youtube": "RQowiOF_FvQ",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_8.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Attention is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "Attention? Attention (Lilian Weng)",
+     "url": "https://lilianweng.github.io/posts/2018-06-24-attention/"
+    },
+    {
+     "title": "The Illustrated Transformer",
+     "url": "http://jalammar.github.io/illustrated-transformer/"
+    },
+    {
+     "title": "ViT: Transformers for Image Recognition",
+     "url": "https://arxiv.org/abs/2010.11929"
+    }
+   ],
+   "links": [],
+   "description": "Self-attention and transformers.",
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "Object Detection, Image Segmentation, Visualizing and Understanding",
+   "date": "2026-04-28",
+   "lecturer": null,
+   "youtube": "PTypu6GqEd4",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_9.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "FCN",
+     "url": "https://arxiv.org/abs/1411.4038"
+    },
+    {
+     "title": "R-CNN",
+     "url": "https://arxiv.org/abs/1311.2524"
+    },
+    {
+     "title": "Fast R-CNN",
+     "url": "https://arxiv.org/abs/1504.08083"
+    },
+    {
+     "title": "Faster R-CNN",
+     "url": "https://arxiv.org/abs/1506.01497"
+    },
+    {
+     "title": "YOLO",
+     "url": "https://arxiv.org/abs/1506.02640"
+    },
+    {
+     "title": "DETR",
+     "url": "https://arxiv.org/abs/2005.12872"
+    }
+   ],
+   "links": [],
+   "description": "Single- and two-stage detectors, segmentation, feature visualization, adversarial examples, style transfer.",
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "Video Understanding",
+   "date": "2026-04-30",
+   "lecturer": null,
+   "youtube": "wElqklprhPE",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_10.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Video classification, 3D CNNs, two-stream networks, multimodal video understanding.",
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Large Scale Distributed Training",
+   "date": "2026-05-05",
+   "lecturer": null,
+   "youtube": "9MvD-XsowsE",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_11.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Utilization, parallelism, and activation checkpointing.",
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "Self-supervised Learning",
+   "date": "2026-05-07",
+   "lecturer": null,
+   "youtube": "4howBU7THbM",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_12.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Lilian Weng Blog Post",
+     "url": "https://lilianweng.github.io/lil-log/2019/11/10/self-supervised-learning.html"
+    },
+    {
+     "title": "DINO",
+     "url": "https://arxiv.org/abs/2104.14294"
+    }
+   ],
+   "links": [],
+   "description": "Pretext tasks, contrastive learning, multisensory supervision.",
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Generative Models 1",
+   "date": "2026-05-14",
+   "lecturer": null,
+   "youtube": "zbHXQRUNlH0",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_13.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ELBO - What & Why",
+     "url": "https://yunfanj.com/blog/2021/01/11/ELBO.html"
+    }
+   ],
+   "links": [],
+   "description": "Variational autoencoders, GANs, autoregressive models.",
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Generative Models 2",
+   "date": "2026-05-19",
+   "lecturer": null,
+   "youtube": "Edr4uZFh4EE",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_14.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Diffusion models.",
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "3D Vision",
+   "date": "2026-05-21",
+   "lecturer": null,
+   "youtube": "7lxrKDKtykM",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "3D shape representations, reconstruction, neural implicit representations.",
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Vision and Language",
+   "date": "2026-05-26",
+   "lecturer": null,
+   "youtube": "mQOK0Mfyrkk",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": "https://cs231n.stanford.edu/slides/2026/lecture_16.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "World Modeling",
+   "date": "2026-05-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Guest lecturer: Prof. Gordon Wetzstein.",
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "Human-Centered AI",
+   "date": "2026-06-02",
+   "lecturer": null,
+   "youtube": "g8UaBfj6Sh8",
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Robot Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "XSfmOH_xVSU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Image Classification, kNN, Softmax, Fully-Connected Neural Network",
+   "url": "https://cs231n.github.io/assignments2026/assignment1/",
+   "assigned": "2026-04-02",
+   "due": "2026-04-16"
+  },
+  {
+   "title": "Assignment 2: Batch Normalization, Dropout, Convolutional Nets, Network Visualization, Image Captioning with RNNs",
+   "url": "https://cs231n.github.io/assignments2026/assignment2/",
+   "assigned": "2026-04-23",
+   "due": "2026-05-08"
+  },
+  {
+   "title": "Assignment 3: Image Captioning with Transformers, Self-Supervised Learning, Diffusion Models, CLIP and DINO",
+   "url": "https://cs231n.github.io/assignments2026/assignment3/",
+   "assigned": "2026-05-14",
+   "due": "2026-05-28"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1F618D",
+ "stats": {
+  "lectures": 19,
+  "videos": 18,
+  "olderVideos": 18,
+  "slides": 16,
+  "assignments": 3
+ }
+}

@@ -1,0 +1,1108 @@
+{
+ "id": "cmu-15150",
+ "code": "15-150",
+ "name": "Principles of Functional Programming",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "PL & Compilers",
+ "term": "Fall 2026",
+ "termStart": "2026-08-25",
+ "firstOffered": "2011",
+ "firstOfferedYear": 2011,
+ "firstOfferedMonth": 9,
+ "instructors": [],
+ "language": "Standard ML",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://www.cs.cmu.edu/~15150/",
+ "sourceUrl": "https://www.cs.cmu.edu/~15150/lect.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Introduces functional programming in Standard ML, with an emphasis on computation as evaluation and on types. Students prove programs correct with induction, analyze work and span, use higher-order functions, modules and functors, and explore parallelism, laziness and imperative features.",
+ "hnAliases": [
+  "15-150",
+  "CMU 15-150",
+  "CMU functional programming",
+  "15150"
+ ],
+ "hnMatch": "\\b15-?150\\b",
+ "video": {
+  "status": "older",
+  "term": "Summer 2023",
+  "playlist": "PLsydD1kw8jng2t2G8USQNLz0faYZetPnH",
+  "note": "Fall 2026 has no public recordings. Videos are the Summer 2023 (M23) lectures posted by that term's instructor, Brandon Wu, matched to Fall 2026 lectures by topic."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Basics Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Basics HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Induction Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Induction HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Datatypes Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Datatypes HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Work/Span Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Midterm Exam #1"
+    },
+    {
+     "type": "assignment",
+     "title": "Polymorphism/Midterm 1 Review Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Polysort HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Higher-Order Functions Lab I",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Higher-Order Functions HW Part I",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Higher-Order Functions Lab II",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Higher-Order Functions HW Part II",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break: no class"
+    },
+    {
+     "type": "event",
+     "title": "Fall Break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Exceptions/Regex Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Exceptions/Regex HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Modules Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Modules HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Democracy Day: no class"
+    },
+    {
+     "type": "event",
+     "title": "Midterm Exam #2"
+    },
+    {
+     "type": "assignment",
+     "title": "Midterm 2 Review Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Sequences Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Sequences HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Lazy/Imperative Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    },
+    {
+     "type": "assignment",
+     "title": "Lazy/Imperative HW",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving Break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Review Lab",
+     "url": "https://www.cs.cmu.edu/~15150/assign.html"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Summer 2023",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-08-25",
+   "lecturer": null,
+   "youtube": "jjX68oHAw-Y",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/01/lecture01.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/01/values-expressions-declarations.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/01/code01.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l02": {
+   "num": 2,
+   "title": "Functions and Patterns",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/02/lecture02.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/02/functions-patterns-substitution.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/02/code02.sml",
+     "kind": "code"
+    },
+    {
+     "title": "previous lecture",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/01/lecture01.html",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l03": {
+   "num": 3,
+   "title": "Induction and Recursion",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": "6HsZypI7Osg",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/03/03-recursion-induction-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/03/induction.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/03/code03.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l04": {
+   "num": 4,
+   "title": "Lists and Structural Induction",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": "BlOKPMMCiNM",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/04/04-tail-recursion-equiv-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/04/structural.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/04/code04.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l05": {
+   "num": 5,
+   "title": "Datatypes I",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/05/lec05-trees.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/04/structural.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/05/code05.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l06": {
+   "num": 6,
+   "title": "Datatypes II and Introduction to Cost Analysis",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/06/lecture06-Pt1.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/06/WorkAnalysis.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/06/code06.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l07": {
+   "num": 7,
+   "title": "Cost Analysis: Introduction",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": "ycsTdaJWc2g",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/07/07-cost-analysis-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/06/WorkAnalysis.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/07/code07-f26.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l08": {
+   "num": 8,
+   "title": "Cost Analysis: Sorting",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": "cy5B4iSohxY",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/08/08-sorting-lists-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/07/Sorting.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/08/code08-f26.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l09": {
+   "num": 9,
+   "title": "Polymorphism",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": "kQ9Zo7bbIWA",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/09/lecture09-polymorphism.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/09/code09.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l10": {
+   "num": 10,
+   "title": "Higher-Order Functions I",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": "c78ypORDm0Q",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/10/10-higher-order-functions-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/10/HigherOrderFunctions.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/10/code10.sml",
+     "kind": "code"
+    },
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/10/origami.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l11": {
+   "num": 11,
+   "title": "Higher-Order Functions II",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": "w-WpXPUMtM4",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/11/11-staging-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/11/MoreHigherOrder.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/11/code11.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "Higher-Order Functions III",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/12/lecture12.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/12/continuations.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/12/code12.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Exceptions",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": "SREtX_MwCTM",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/13/lecture13-dk.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/13/Exceptions.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/13/code13.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Regular Expressions I",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": "cVkPmxI2MO0",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/14/lecture14-dk.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/14/regexp.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/14/code14.sml",
+     "kind": "code"
+    },
+    {
+     "title": "Example evaluation of the matcher",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/14/match.html",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Regular Expressions II",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/15/lecture15-dk.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture 11",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/11/lecture11.html",
+     "kind": "code"
+    },
+    {
+     "title": "Lecture 14",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/14/lecture14.html",
+     "kind": "code"
+    },
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/15/code15.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l16": {
+   "num": 16,
+   "title": "Modules I: Signatures and Structures",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": "qLjeuTyFNHo",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/16/16-modules-I-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/16/Modules.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/16/code16.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l17": {
+   "num": 17,
+   "title": "Modules II: Functors",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": "2d5-DdZyRDE",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": "https://www.cs.cmu.edu/~15150/resources/lectures/17/17-modules-II-short.pdf",
+   "notes": "https://www.cs.cmu.edu/~15150/resources/lectures/17/Functors.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Sample code",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/17/code17.sml",
+     "kind": "code"
+    },
+    {
+     "title": "Sample code (opaque ascription)",
+     "url": "https://www.cs.cmu.edu/~15150/resources/lectures/17/code17_opaque.sml",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "videoParts": []
+  },
+  "l18": {
+   "num": 18,
+   "title": "Parallelism and Sequences",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": "Y9YuN4Aw3LE",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l19": {
+   "num": 19,
+   "title": "Modules III: Red-Black Trees",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": "csS1WNGTEFc",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l20": {
+   "num": 20,
+   "title": "Lazy Programming",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": "dBb1HnvPX0A",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l21": {
+   "num": 21,
+   "title": "Imperative Programming",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": "x49LBQzRt80",
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l22": {
+   "num": 22,
+   "title": "TBD",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l23": {
+   "num": 23,
+   "title": "Games",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l24": {
+   "num": 24,
+   "title": "Review",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "r01": {
+   "num": 1,
+   "title": "Equivalence, Binding, and Scope",
+   "date": null,
+   "lecturer": null,
+   "youtube": "QTXrbizKQOs",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r02": {
+   "num": 2,
+   "title": "Trees",
+   "date": null,
+   "lecturer": null,
+   "youtube": "2s1o_oqcEHI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r03": {
+   "num": 3,
+   "title": "Continuation-Passing Style",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0-h8bwNXaTc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r04": {
+   "num": 4,
+   "title": "Compilers",
+   "date": null,
+   "lecturer": null,
+   "youtube": "4tVxgxeS1Pc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r05": {
+   "num": 5,
+   "title": "Program Analysis",
+   "date": null,
+   "lecturer": null,
+   "youtube": "VVWLOyO4X94",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r06": {
+   "num": 6,
+   "title": "Finale",
+   "date": null,
+   "lecturer": null,
+   "youtube": "DSGXB9G5dxk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Summer 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Basics Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-08-26",
+   "due": null
+  },
+  {
+   "title": "Basics HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-08-26",
+   "due": "2026-09-01"
+  },
+  {
+   "title": "Induction Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-02",
+   "due": null
+  },
+  {
+   "title": "Induction HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-02",
+   "due": "2026-09-08"
+  },
+  {
+   "title": "Datatypes Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-09",
+   "due": null
+  },
+  {
+   "title": "Datatypes HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-09",
+   "due": "2026-09-15"
+  },
+  {
+   "title": "Work/Span Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-16",
+   "due": null
+  },
+  {
+   "title": "Polymorphism/Midterm 1 Review Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-23",
+   "due": null
+  },
+  {
+   "title": "Polysort HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-24",
+   "due": "2026-09-29"
+  },
+  {
+   "title": "Higher-Order Functions Lab I",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-30",
+   "due": null
+  },
+  {
+   "title": "Higher-Order Functions HW Part I",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-09-30",
+   "due": "2026-10-06"
+  },
+  {
+   "title": "Higher-Order Functions Lab II",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-10-07",
+   "due": null
+  },
+  {
+   "title": "Higher-Order Functions HW Part II",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-10-07",
+   "due": "2026-10-20"
+  },
+  {
+   "title": "Exceptions/Regex Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-10-21",
+   "due": null
+  },
+  {
+   "title": "Exceptions/Regex HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-10-21",
+   "due": "2026-10-27"
+  },
+  {
+   "title": "Modules Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-10-28",
+   "due": null
+  },
+  {
+   "title": "Modules HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-10-28",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Midterm 2 Review Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-11-04",
+   "due": null
+  },
+  {
+   "title": "Sequences Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-11-11",
+   "due": null
+  },
+  {
+   "title": "Sequences HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-11-11",
+   "due": "2026-11-17"
+  },
+  {
+   "title": "Lazy/Imperative Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-11-18",
+   "due": null
+  },
+  {
+   "title": "Lazy/Imperative HW",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-11-18",
+   "due": "2026-12-01"
+  },
+  {
+   "title": "Final Review Lab",
+   "url": "https://www.cs.cmu.edu/~15150/assign.html",
+   "assigned": "2026-12-02",
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#1E8449",
+ "stats": {
+  "lectures": 30,
+  "videos": 22,
+  "olderVideos": 22,
+  "slides": 17,
+  "assignments": 23
+ }
+}

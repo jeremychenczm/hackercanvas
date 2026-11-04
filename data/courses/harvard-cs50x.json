@@ -1,0 +1,755 @@
+{
+ "id": "harvard-cs50x",
+ "code": "CS50x",
+ "name": "CS50's Introduction to Computer Science",
+ "school": "Harvard University",
+ "schoolShort": "Harvard",
+ "topic": "Intro CS",
+ "term": "Fall 2025",
+ "termStart": "2025-09-01",
+ "firstOffered": "1989",
+ "firstOfferedYear": 1989,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "David J. Malan"
+ ],
+ "language": "C, Python, SQL, JavaScript",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://cs50.harvard.edu/x/",
+ "sourceUrl": "https://cs50.harvard.edu/x/weeks/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Harvard's flagship introduction to computer science and programming, open to anyone online. It starts with Scratch and C, then covers algorithms, memory, data structures, Python, SQL, and web programming with HTML, CSS, JavaScript and Flask. Students submit weekly problem sets and a final project.",
+ "hnAliases": [
+  "CS50",
+  "CS50x",
+  "Harvard CS50",
+  "David Malan"
+ ],
+ "hnMatch": "\\bcs50x?\\b|harvard cs ?50|malan",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Full lecture videos for every week are on the course site and YouTube."
+ },
+ "modules": [
+  {
+   "title": "Week 0 · Scratch",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w00"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 0",
+     "url": "https://cs50.harvard.edu/x/psets/0/"
+    }
+   ]
+  },
+  {
+   "title": "Week 1 · C",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w01"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1",
+     "url": "https://cs50.harvard.edu/x/psets/1/"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Arrays",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w02"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2",
+     "url": "https://cs50.harvard.edu/x/psets/2/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Algorithms",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w03"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3",
+     "url": "https://cs50.harvard.edu/x/psets/3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Memory",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4",
+     "url": "https://cs50.harvard.edu/x/psets/4/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Data Structures",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w05"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5",
+     "url": "https://cs50.harvard.edu/x/psets/5/"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Python",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w06"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 6",
+     "url": "https://cs50.harvard.edu/x/psets/6/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · SQL",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w07"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 7",
+     "url": "https://cs50.harvard.edu/x/psets/7/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · HTML, CSS, JavaScript",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w08"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 8",
+     "url": "https://cs50.harvard.edu/x/psets/8/"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Flask",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w09"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 9",
+     "url": "https://cs50.harvard.edu/x/psets/9/"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · The End",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "w10"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Project",
+     "url": "https://cs50.harvard.edu/x/project/"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "w00": {
+   "num": 0,
+   "title": "Scratch",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "UuIEbpQms8o",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/0/lecture0.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/0/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/0/src0/",
+     "kind": "code"
+    }
+   ],
+   "description": "Computer Science. Computational Thinking. Problem Solving: Inputs, Outputs. Representation: Unary, Binary, Decimal, ASCII, Unicode, RGB. Abstraction. Algorithms. Running Times. Pseudocode. Scratch: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops; Events;..."
+  },
+  "w01": {
+   "num": 1,
+   "title": "C",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "SlqjA04_dpk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/1/lecture1.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/1/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/1/src1/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/1/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Data Types",
+     "url": "https://cs50.harvard.edu/x/shorts/data_types/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Operators",
+     "url": "https://cs50.harvard.edu/x/shorts/operators/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Conditional Statements",
+     "url": "https://cs50.harvard.edu/x/shorts/conditional_statements/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Loops",
+     "url": "https://cs50.harvard.edu/x/shorts/loops/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Command Line",
+     "url": "https://cs50.harvard.edu/x/shorts/command_line/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Magic Numbers",
+     "url": "https://cs50.harvard.edu/x/shorts/magic_numbers/",
+     "kind": "link"
+    }
+   ],
+   "description": "C. Source Code. Machine Code. Compiler. Correctness, Design, Style. Visual Studio Code. Syntax Highlighting. Escape Sequences. Header Files. Libraries. Manual Pages. Types. Conditionals. Variables. Loops. Linux. Graphical User Interface (GUI). Command-Line Interface (CLI). Constants. Comments...."
+  },
+  "w02": {
+   "num": 2,
+   "title": "Arrays",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "h5Gc1n8ZuU8",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/2/lecture2.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/2/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/2/src2/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/2/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Functions",
+     "url": "https://cs50.harvard.edu/x/shorts/functions/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Variables and Scope",
+     "url": "https://cs50.harvard.edu/x/shorts/variables_and_scope/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Debugging (“Step through”)",
+     "url": "https://cs50.harvard.edu/x/shorts/debugging_step_through/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Debugging (“Step into”)",
+     "url": "https://cs50.harvard.edu/x/shorts/debugging_step_into/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Arrays",
+     "url": "https://cs50.harvard.edu/x/shorts/arrays/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Command Line Arguments",
+     "url": "https://cs50.harvard.edu/x/shorts/command_line_arguments/",
+     "kind": "link"
+    }
+   ],
+   "description": "Preprocessing. Compiling. Assembling. Linking. Debugging. Arrays. Strings. Command-Line Arguments. Cryptography."
+  },
+  "w03": {
+   "num": 3,
+   "title": "Algorithms",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "6Svu_ae5ebk",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/3/lecture3.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/3/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/3/src3/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/3/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Linear Search",
+     "url": "https://cs50.harvard.edu/x/shorts/linear_search/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Binary Search",
+     "url": "https://cs50.harvard.edu/x/shorts/binary_search/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Bubble Sort",
+     "url": "https://cs50.harvard.edu/x/shorts/bubble_sort/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Selection Sort",
+     "url": "https://cs50.harvard.edu/x/shorts/selection_sort/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Call Stacks",
+     "url": "https://cs50.harvard.edu/x/shorts/call_stacks/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Recursion",
+     "url": "https://cs50.harvard.edu/x/shorts/recursion/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Merge Sort",
+     "url": "https://cs50.harvard.edu/x/shorts/merge_sort/",
+     "kind": "link"
+    }
+   ],
+   "description": "Searching: Linear Search, Binary Search. Sorting: Bubble Sort, Selection Sort, Merge Sort. Asymptotic Notation: \\(O\\), \\(\\Omega\\), \\(\\Theta\\). Recursion."
+  },
+  "w04": {
+   "num": 4,
+   "title": "Memory",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "db0H0U13YsA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/4/lecture4.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/4/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/4/src4/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/4/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Hexadecimal",
+     "url": "https://cs50.harvard.edu/x/shorts/hexadecimal/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Pointers",
+     "url": "https://cs50.harvard.edu/x/shorts/pointers/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Defining Custom Types",
+     "url": "https://cs50.harvard.edu/x/shorts/defining_custom_types/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Dynamic Memory Allocation",
+     "url": "https://cs50.harvard.edu/x/shorts/dynamic_memory_allocation/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Call Stacks",
+     "url": "https://cs50.harvard.edu/x/shorts/call_stacks/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: File Pointers",
+     "url": "https://cs50.harvard.edu/x/shorts/file_pointers/",
+     "kind": "link"
+    }
+   ],
+   "description": "Pointers. Segmentation Faults. Dynamic Memory Allocation. Stack. Heap. Buffer Overflow. File I/O. Images."
+  },
+  "w05": {
+   "num": 5,
+   "title": "Data Structures",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "PmAI76OGE_E",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/5/lecture5.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/5/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/5/src5/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/5/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Structures",
+     "url": "https://cs50.harvard.edu/x/shorts/structures/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Singly-Linked Lists",
+     "url": "https://cs50.harvard.edu/x/shorts/singly_linked_lists/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Doubly-Linked Lists",
+     "url": "https://cs50.harvard.edu/x/shorts/doubly_linked_lists/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Stacks",
+     "url": "https://cs50.harvard.edu/x/shorts/stacks/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Queues",
+     "url": "https://cs50.harvard.edu/x/shorts/queues/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Hash Tables",
+     "url": "https://cs50.harvard.edu/x/shorts/hash_tables/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Tries",
+     "url": "https://cs50.harvard.edu/x/shorts/tries/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Data Structures",
+     "url": "https://cs50.harvard.edu/x/shorts/data_structures/",
+     "kind": "link"
+    }
+   ],
+   "description": "Abstract Data Types. Queues, Stacks. Linked Lists. Trees, Binary Search Trees. Hash Tables. Tries."
+  },
+  "w06": {
+   "num": 6,
+   "title": "Python",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "Rl0ludWTLxs",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/6/lecture6.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/6/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/6/src6/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/6/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Python",
+     "url": "https://cs50.harvard.edu/x/shorts/python/",
+     "kind": "link"
+    }
+   ],
+   "description": "Python: Functions, Arguments, Return Values; Variables; Boolean Expressions, Conditionals; Loops. Modules, Packages."
+  },
+  "w07": {
+   "num": 7,
+   "title": "SQL",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "oqRU2So6Z2Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/7/lecture7.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/7/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/7/src7/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/7/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: SQL",
+     "url": "https://cs50.harvard.edu/x/shorts/sql/",
+     "kind": "link"
+    }
+   ],
+   "description": "SQL: Tables; Types; Statements; Constraints; Indexes; Keywords, Functions; Transactions. Race Conditions. SQL Injection Attacks."
+  },
+  "w08": {
+   "num": 8,
+   "title": "HTML, CSS, JavaScript",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "yYst7puZXjw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/8/lecture8.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/8/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/8/src8/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/8/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Internet Primer",
+     "url": "https://cs50.harvard.edu/x/shorts/internet_primer/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: IP",
+     "url": "https://cs50.harvard.edu/x/shorts/ip/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: TCP",
+     "url": "https://cs50.harvard.edu/x/shorts/tcp/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: HTTP",
+     "url": "https://cs50.harvard.edu/x/shorts/http/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: HTML",
+     "url": "https://cs50.harvard.edu/x/shorts/html/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: CSS",
+     "url": "https://cs50.harvard.edu/x/shorts/css/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: JavaScript",
+     "url": "https://cs50.harvard.edu/x/shorts/javascript/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: DOM",
+     "url": "https://cs50.harvard.edu/x/shorts/dom/",
+     "kind": "link"
+    }
+   ],
+   "description": "Internet: Routers; TCP/IP; DNS. HTTP: URLs, GET, POST. HTML: Tags; Attributes. Servers. Regular Expressions. CSS: Properties; Selectors. Frameworks. JavaScript: Variables; Conditionals; Loops. Events."
+  },
+  "w09": {
+   "num": 9,
+   "title": "Flask",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "am7POvSZ4GE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2025/fall/lectures/9/lecture9.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/9/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Source code",
+     "url": "https://cdn.cs50.net/2025/fall/lectures/9/src9/",
+     "kind": "code"
+    },
+    {
+     "title": "Section",
+     "url": "https://cs50.harvard.edu/x/sections/9/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: Flask",
+     "url": "https://cs50.harvard.edu/x/shorts/flask/",
+     "kind": "link"
+    },
+    {
+     "title": "Short: AJAX",
+     "url": "https://cs50.harvard.edu/x/shorts/ajax/",
+     "kind": "link"
+    }
+   ],
+   "description": "Flask. Route. Decorators. Requests, Responses. Sessions. Cookies."
+  },
+  "w10": {
+   "num": 10,
+   "title": "The End",
+   "date": null,
+   "lecturer": "David J. Malan",
+   "youtube": "ApQTgFkf8TU",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cdn.cs50.net/2024/fall/lectures/10/lecture10.pdf",
+   "notes": "https://cs50.harvard.edu/x/notes/10/",
+   "readings": [],
+   "links": [],
+   "description": "Fun. Games."
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0",
+   "url": "https://cs50.harvard.edu/x/psets/0/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 1",
+   "url": "https://cs50.harvard.edu/x/psets/1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 2",
+   "url": "https://cs50.harvard.edu/x/psets/2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 3",
+   "url": "https://cs50.harvard.edu/x/psets/3/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 4",
+   "url": "https://cs50.harvard.edu/x/psets/4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 5",
+   "url": "https://cs50.harvard.edu/x/psets/5/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 6",
+   "url": "https://cs50.harvard.edu/x/psets/6/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 7",
+   "url": "https://cs50.harvard.edu/x/psets/7/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 8",
+   "url": "https://cs50.harvard.edu/x/psets/8/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Problem Set 9",
+   "url": "https://cs50.harvard.edu/x/psets/9/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Final Project",
+   "url": "https://cs50.harvard.edu/x/project/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 11,
+  "videos": 11,
+  "olderVideos": 0,
+  "slides": 11,
+  "assignments": 11
+ }
+}

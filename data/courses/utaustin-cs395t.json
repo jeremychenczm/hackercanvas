@@ -1,0 +1,1011 @@
+{
+ "id": "utaustin-cs395t",
+ "code": "CS395T",
+ "name": "Foundations of Machine Learning for Systems Researchers",
+ "school": "University of Texas at Austin",
+ "schoolShort": "UT Austin",
+ "topic": "ML Systems",
+ "term": "Fall 2025",
+ "termStart": "2025-08-26",
+ "firstOffered": "Fall 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Keshav Pingali"
+ ],
+ "language": "Python",
+ "prerequisites": "Python, undergraduate algorithms and data structures, calculus, statistics and linear algebra; CS342-level AI/ML recommended",
+ "formerly": null,
+ "officialUrl": "https://www.cs.utexas.edu/~pingali/CS395TFall25/",
+ "sourceUrl": "https://www.cs.utexas.edu/~pingali/CS395TFall25/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Covers the breakthroughs behind systems like AlphaGo, DeepSeek and AlphaEvolve: deep neural networks, reinforcement learning and evolutionary computing, taught with PL/systems concepts. Weekly student paper presentations complement lectures. Students do three programming assignments and a term project.",
+ "hnAliases": [
+  "CS395T",
+  "UT Austin CS395T",
+  "Pingali ML for systems",
+  "Foundations of ML for Systems Researchers"
+ ],
+ "hnMatch": "\\bcs ?395t\\b|foundations of (machine learning|ml) for systems researchers",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public lecture videos; one MDP lecture recording is linked as an mp4 on the course site."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 1: Scalable Transformer Training & Profiling",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Assignment_1_Instructions.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 29",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Final Project Instructions",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Final_Project_Instructions.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 2: Policy Gradients with Intrinsic Exploration",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Assignment_2_Instructions.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 3: Neuroevolution in MuJoCo",
+     "url": "https://github.com/sumust/cs395t"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 24",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving break: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l27"
+    },
+    {
+     "type": "lecture",
+     "id": "l28"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2025-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/lectures/Lecture%201%20Slides.pptx",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery",
+     "url": "https://arxiv.org/abs/2506.13131"
+    },
+    {
+     "title": "DeepSeek-V3 Technical Report",
+     "url": "https://arxiv.org/html/2412.19437v1"
+    },
+    {
+     "title": "AlphaGo",
+     "url": "https://www.nature.com/articles/nature16961"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Abstract NN & gradient computation",
+   "date": "2025-08-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%202%20Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Haykin Textbook: Introduction; Ch. 1 Perceptron; Ch. 4 MLPs",
+     "url": null
+    },
+    {
+     "title": "Who invented backpropagation?",
+     "url": "https://people.idsia.ch/~juergen/who-invented-backpropagation.html"
+    },
+    {
+     "title": "Tutorial on Autograd",
+     "url": "https://github.com/HIPS/autograd/blob/master/docs/tutorial.md"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "DNNs, CNNs, RNNs, practical issues",
+   "date": "2025-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%203%20Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep Residual Learning for Image Recognition (ResNet)",
+     "url": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+     "title": "Haykin Textbook: Chapter 15 RNNs",
+     "url": null
+    },
+    {
+     "title": "Neural Machine Translation by Jointly Learning to Align & Translate",
+     "url": "https://arxiv.org/abs/1409.0473"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Attention, Transformers, LLMs",
+   "date": "2025-09-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%204%20-%20Attention,%20Transformers,%20LLMs.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "Understanding and Coding Self-Attention",
+     "url": "https://sebastianraschka.com/blog/2020/understanding-self-attention.html"
+    },
+    {
+     "title": "How to Scale Your Model",
+     "url": "https://jax-ml.github.io/scaling-book/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Presentations: Optimizing Attention",
+   "date": "2025-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/tanziyang_flashattention.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "FlashAttention",
+     "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+     "title": "FlashAttention-3",
+     "url": "https://arxiv.org/abs/2407.08608"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Monte Carlo methods & variance reduction",
+   "date": "2025-09-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%205.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Barto & Sutton: Ch. 5 Monte Carlo Methods",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Presentations: Optimizing LLMs",
+   "date": "2025-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PagedAttention",
+     "url": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+     "title": "DeepSeek-V3 Technical Report",
+     "url": "https://arxiv.org/html/2412.19437v1"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: PagedAttention",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/grassi_pagedattention.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides: DeepSeek-V3",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/bozhi_deepseek.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Markov Decision Processes (MDPs)",
+   "date": "2025-09-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%206%20-%20MDPs.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Barto & Sutton: Ch. 3 MDPs",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture recording (mp4)",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/MDP%20Lecture%20Recording.mp4",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Sampling (TD(0), TD(n), Q-learning)",
+   "date": "2025-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%207%20-%20Sampling.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Barto & Sutton: Ch. 6 Temporal Difference Learning",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Sampling II (MC)",
+   "date": "2025-09-25",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%207%20-%20Sampling.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Barto & Sutton: Ch. 5 Monte Carlo Methods",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Presentations: Deep Q-Networks (DQN), Hindsight Experience Replay",
+   "date": "2025-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Human-level Control through Deep Reinforcement Learning",
+     "url": "https://www.nature.com/articles/nature14236"
+    },
+    {
+     "title": "Hindsight Experience Replay",
+     "url": "https://arxiv.org/abs/1707.01495"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: DQN",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/karatzikosaris_dqn.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides: Hindsight Experience Replay",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/yamamoto_her.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Policy gradients (I): REINFORCE",
+   "date": "2025-10-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%208%20-%20Policy%20Gradients.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Barto & Sutton: Ch. 13 Policy Gradients",
+     "url": null
+    },
+    {
+     "title": "OpenAI DRL: Intro to Policy Optimization",
+     "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html"
+    },
+    {
+     "title": "Definitive Guide to Policy Gradients, Sec. 1-2",
+     "url": "https://arxiv.org/abs/2401.13662"
+    },
+    {
+     "title": "Deep RL: Pong from Pixels",
+     "url": "https://karpathy.github.io/2016/05/31/rl/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Presentations: RL Environments",
+   "date": "2025-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "ViZDoom: A Doom-based AI Research Platform for Visual Reinforcement Learning",
+     "url": "https://arxiv.org/abs/1605.02097"
+    },
+    {
+     "title": "Gymnasium",
+     "url": "https://gymnasium.farama.org/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: ViZDoom",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/medich_vizdoom.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides: Gymnasium",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/patel_gym.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Policy gradients (II): Baseline methods",
+   "date": "2025-10-09",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%209%20-%20Baselines.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Presentations: Actor-Critics & DDPG",
+   "date": "2025-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Asynchronous Methods for Deep Reinforcement Learning",
+     "url": "https://arxiv.org/abs/1602.01783"
+    },
+    {
+     "title": "Continuous Control with Deep Reinforcement Learning (DDPG)",
+     "url": "https://arxiv.org/abs/1509.02971"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: A2C/A3C",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/tavangarifard_a2c.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides: DDPG",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/lain_ddpg.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Policy gradients (III): Trust-region methods",
+   "date": "2025-10-16",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%2010%20-%20Trust%20Regions.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Definitive Guide to Policy Gradients, Sec. 3-4",
+     "url": "https://arxiv.org/abs/2401.13662"
+    },
+    {
+     "title": "Trust Region Policy Optimization (TRPO)",
+     "url": "https://arxiv.org/abs/1502.05477"
+    },
+    {
+     "title": "Proximal Policy Optimization (PPO)",
+     "url": "https://arxiv.org/abs/1707.06347"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Presentations: Policy Optimization Methods",
+   "date": "2025-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+     "url": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+     "title": "Simple Policy Optimization",
+     "url": "https://arxiv.org/abs/2401.16025"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: GRPO (DeepSeekMath)",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/chaudhuri_grpo.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides: Simple Policy Optimization",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/yadav_spo.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Reinforcement Learning from Human Feedback (RLHF) and Imitation Learning",
+   "date": "2025-10-23",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%2011%20-%20Learning%20from%20Humans.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training language models to follow instructions with human feedback",
+     "url": "https://arxiv.org/abs/2204.05862"
+    },
+    {
+     "title": "Open Problems and Fundamental Limitations of RLHF",
+     "url": "https://arxiv.org/abs/2307.15217"
+    },
+    {
+     "title": "Tutorial on Imitation Learning",
+     "url": "https://web.stanford.edu/class/cs237b/pdfs/lecture/lecture_10111213.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Presentations: RLHF",
+   "date": "2025-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep Reinforcement Learning from Human Preferences",
+     "url": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+     "title": "RLTF: Reinforcement Learning from Unit Test Feedback",
+     "url": "https://arxiv.org/abs/2307.04349"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Presentations: Imitation Learning",
+   "date": "2025-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations",
+     "url": "https://arxiv.org/abs/1709.10087"
+    },
+    {
+     "title": "Guided Cost Learning: Deep Inverse Optimal Control via Policy Optimization",
+     "url": "https://arxiv.org/abs/1603.00448"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Evolutionary Computation",
+   "date": "2025-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Lecture%2012%20-%20Evolution.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Neuroevolution",
+     "url": "https://nn.cs.utexas.edu/downloads/papers/miikkulainen.encyclopedia20-ne.pdf"
+    },
+    {
+     "title": "Evolving neural networks through augmenting topologies",
+     "url": "https://dl.acm.org/doi/10.1162/106365602320169811"
+    },
+    {
+     "title": "Evolutionary Policy Optimization",
+     "url": "https://arxiv.org/abs/2504.12568"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Presentations: Applications of Evolutionary Computation",
+   "date": "2025-11-06",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Evolution Strategies as a Scalable Alternative to Reinforcement Learning",
+     "url": "https://arxiv.org/abs/1703.03864"
+    },
+    {
+     "title": "AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery",
+     "url": "https://arxiv.org/abs/2506.13131"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Presentations: ML for Systems",
+   "date": "2025-11-11",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Meta Large Language Model Compiler: Foundation Models of Compiler Optimization",
+     "url": "https://arxiv.org/abs/2407.02524"
+    },
+    {
+     "title": "PrefixRL: Optimization of Parallel Prefix Circuits using Deep Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2205.07000"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Presentations: ML for Systems (II)",
+   "date": "2025-11-13",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The AI CUDA Engineer: Agentic CUDA Kernel Discovery, Optimization and Composition",
+     "url": "https://pub.sakana.ai/static/paper.pdf"
+    },
+    {
+     "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+     "url": "https://arxiv.org/abs/2502.10517"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Presentations: Large-scale distributed RL",
+   "date": "2025-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures",
+     "url": "https://arxiv.org/abs/1802.01561"
+    },
+    {
+     "title": "SEED RL: Scalable & Efficient Deep-RL",
+     "url": "https://arxiv.org/abs/1910.06591"
+    },
+    {
+     "title": "Recurrent Experience Replay in Distributed Reinforcement Learning",
+     "url": "https://openreview.net/forum?id=r1lyTjAqYX"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: IMPALA",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/cs395t-presentation-impala.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Slides: Recurrent Experience Replay",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/presentations/cao_recurrentexperiencereplay.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Presentations: Other RL Topics",
+   "date": "2025-11-20",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Surprising Effectiveness of PPO in Cooperative Multi-Agent Games",
+     "url": "https://arxiv.org/pdf/2103.01955"
+    },
+    {
+     "title": "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+     "url": "https://arxiv.org/pdf/2106.01345"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l27": {
+   "num": 27,
+   "title": "Project presentations",
+   "date": "2025-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project presentation slides",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/CS395T%20Fall%202025%20Project%20Presentations.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l28": {
+   "num": 28,
+   "title": "Project presentations",
+   "date": "2025-12-04",
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project presentation slides",
+     "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/CS395T%20Fall%202025%20Project%20Presentations.pptx",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Programming Assignment 1: Scalable Transformer Training & Profiling",
+   "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Assignment_1_Instructions.pdf",
+   "assigned": "2025-09-04",
+   "due": "2025-09-18"
+  },
+  {
+   "title": "Programming Assignment 2: Policy Gradients with Intrinsic Exploration",
+   "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Assignment_2_Instructions.pdf",
+   "assigned": "2025-10-09",
+   "due": "2025-10-23"
+  },
+  {
+   "title": "Programming Assignment 3: Neuroevolution in MuJoCo",
+   "url": "https://github.com/sumust/cs395t",
+   "assigned": null,
+   "due": "2025-11-23"
+  },
+  {
+   "title": "Final Project Instructions",
+   "url": "https://www.cs.utexas.edu/~pingali/CS395TFall25/Final_Project_Instructions.pdf",
+   "assigned": "2025-09-30",
+   "due": "2025-12-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 28,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 14,
+  "assignments": 4
+ }
+}

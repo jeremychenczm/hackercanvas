@@ -1,0 +1,275 @@
+{
+ "id": "cmu-15251",
+ "code": "15-251",
+ "name": "Great Ideas in Theoretical Computer Science",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Algorithms & Theory",
+ "term": "Spring 2026",
+ "termStart": "2026-01-01",
+ "firstOffered": "2000",
+ "firstOfferedYear": 2000,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Klaus Sutner",
+  "David Woodruff"
+ ],
+ "language": null,
+ "prerequisites": "Ability to write proofs; basic discrete probability",
+ "formerly": null,
+ "officialUrl": "https://www.cs251.com/",
+ "sourceUrl": "https://www.cs251.com/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A rigorous introduction to theoretical computer science: formal models of computation, automata, Turing machines, undecidability, complexity, P vs NP, randomness and cryptography. The course site hosts lecture videos for the first part; later modules are still under construction.",
+ "hnAliases": [
+  "15-251",
+  "CMU 15-251",
+  "CS251",
+  "CMU 251",
+  "Great Ideas in Theoretical Computer Science"
+ ],
+ "hnMatch": "\\b15-?251\\b|cmu\\s*(cs)?\\s*251|great (theoretical )?ideas in theoretical",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are embedded on the course website cs251.com, which the Spring 2026 catalog entry links to. Modules 6-11 are not yet posted."
+ },
+ "modules": [
+  {
+   "title": "Module 1 · Introduction",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Module 2 · Finite Automata",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Module 3 · Formalizing Computation",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Module 4 · Limits of Computation",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Module 5 · Limits of Human Reasoning",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BKyWvce2yAY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Mathematical Reasoning and Proofs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "lnGYfVxFnnI",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "What Is Information",
+   "date": null,
+   "lecturer": null,
+   "youtube": "CQ6uSitbLtE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Deterministic Finite Automata 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": "FmQBWlDMh9A",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Deterministic Finite Automata 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Cma4FjmFWSw",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Turing Machines",
+   "date": null,
+   "lecturer": null,
+   "youtube": "aaRvSWTRjGA",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Universality of Computation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "apQbGf3gnF0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Limits of Computation, Part 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": "A-XdxZfAxhY",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Limits of Computation, Part 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yBMqsFf3M7Y",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Limits of Computation, Part 3",
+   "date": null,
+   "lecturer": null,
+   "youtube": "qit_D-mFrF0",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Limits of Human Reasoning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "IaX6B-CIUmE",
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-03",
+ "color": "#0E6655",
+ "stats": {
+  "lectures": 11,
+  "videos": 11,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 0
+ }
+}

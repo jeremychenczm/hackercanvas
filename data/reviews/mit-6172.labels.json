@@ -1,0 +1,216 @@
+{
+ "course": "mit-6172",
+ "labels": [
+  {
+   "id": "46541869",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44651569",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44651403",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44308734",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "41172885",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39580390",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39447022",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37894343",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Solid performance foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT's 6.172 gave students a solid foundation to understand performance engineering - a key skill in building large systems."
+  },
+  {
+   "id": "32086402",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29069888",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24783662",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20877731",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18207811",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14567935",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12021871",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Great course",
+    "Videos available"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Another great course (started it yesterday) is 6.172 Performance Engineering of Software Systems [3] and it also has videos available."
+  },
+  {
+   "id": "10205473",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9879213",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Worth working through"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.172 (High performance engineering)"
+  },
+  {
+   "id": "7239310",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5372327",
+   "label": "other",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2730929",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "Excellent",
+    "Fast code with C and Cilk"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the excellent 6.172, about Making Things Fast(tm), which uses C and Cilk"
+  }
+ ],
+ "notes": "Several comments are unrelated hex dumps or the Opteron 6172 CPU; labeled other. List-only references are mention. 20877731 author says they were MITPOSSE staff for the class."
+}

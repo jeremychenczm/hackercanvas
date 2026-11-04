@@ -1,0 +1,539 @@
+{
+ "id": "stanford-cs106a",
+ "code": "CS 106A",
+ "name": "Programming Methodology",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Intro CS",
+ "term": "Autumn 2026",
+ "termStart": "2026-09-01",
+ "firstOffered": "~1980s",
+ "firstOfferedYear": 1980,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Nick Parlante"
+ ],
+ "language": "Python",
+ "prerequisites": "None",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs106a/",
+ "sourceUrl": "https://web.stanford.edu/class/cs106a/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Stanford's introductory programming course teaches Python from first principles: simple Bit functions, loops, images and grids, strings, files, lists, dictionaries, and whole-program design. Students build programs such as image filters, a cryptography tool, and data visualizations.",
+ "hnAliases": [
+  "CS106A",
+  "CS 106A",
+  "Stanford CS106A",
+  "Stanford intro programming"
+ ],
+ "hnMatch": "\\bcs ?106a\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lecture videos are on Stanford Canvas/Panopto behind a login; no public YouTube videos were found for any offering."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "0. Welcome Survey",
+     "url": "https://forms.gle/SE27Xcm159qE8xvL9"
+    },
+    {
+     "type": "assignment",
+     "title": "1. Bit",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-1-bit.html"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "2a. Images Warmups",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-2a-image.html"
+    },
+    {
+     "type": "assignment",
+     "title": "2b. Image Grid",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-2b-image-grid.html"
+    },
+    {
+     "type": "assignment",
+     "title": "2c. Bluescreen",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-2c-bluescreen.html"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "3. Sand",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-3-sand.html"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "Lecture 16 skipped, no class"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "4. Cryptography",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-4-cryptography.html"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 17–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "5a. Quilt",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-5-quilt.html"
+    },
+    {
+     "type": "assignment",
+     "title": "5b. Data Stripes",
+     "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-5-data-stripes.html"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Intro and Course Logistics",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-1-intro.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Bit and While Loops",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-1-code.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "While, If, More Bit Functions",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-2.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Function Calls and Decomposition",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-3.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Intro to Images",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-4.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Images and Nested Loops",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-5.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Int vs Float, Function Calls, Bluescreen",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-6.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "More Functions, Booleans, and Strings",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-7.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Doctests, More Strings, and Grids",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-8.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "More Grids, String Functions",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-9.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "String Searching, If/Elif",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-10.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Counting and Summing, File Reading",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-11.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Lists, Main",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-12.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Encryption Ethics",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-13-ethics.pdf",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Software Design",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-13.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Exam Info, Hardware, and Unicode",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-14.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Better/Shorter Code",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-15.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Drawing",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-17.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Truthy Logic and Flex Arrow",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-18.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Nesting, Intro to Dictionaries, Dict-Count",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://web.stanford.edu/class/cs106a/handouts_w2021/lecture-19.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "0. Welcome Survey",
+   "url": "https://forms.gle/SE27Xcm159qE8xvL9",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "1. Bit",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-1-bit.html",
+   "assigned": null,
+   "due": "2026-09-30"
+  },
+  {
+   "title": "2a. Images Warmups",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-2a-image.html",
+   "assigned": null,
+   "due": "2026-10-07"
+  },
+  {
+   "title": "2b. Image Grid",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-2b-image-grid.html",
+   "assigned": null,
+   "due": "2026-10-07"
+  },
+  {
+   "title": "2c. Bluescreen",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-2c-bluescreen.html",
+   "assigned": null,
+   "due": "2026-10-07"
+  },
+  {
+   "title": "3. Sand",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-3-sand.html",
+   "assigned": null,
+   "due": "2026-10-14"
+  },
+  {
+   "title": "4. Cryptography",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-4-cryptography.html",
+   "assigned": null,
+   "due": "2026-10-21"
+  },
+  {
+   "title": "5a. Quilt",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-5-quilt.html",
+   "assigned": null,
+   "due": "2026-11-04"
+  },
+  {
+   "title": "5b. Data Stripes",
+   "url": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-5-data-stripes.html",
+   "assigned": null,
+   "due": "2026-11-04"
+  }
+ ],
+ "fetched": "2026-11-03",
+ "color": "#6C3483",
+ "stats": {
+  "lectures": 20,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 9
+ }
+}

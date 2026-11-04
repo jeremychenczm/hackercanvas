@@ -1,0 +1,493 @@
+{
+ "course": "mit-6046j",
+ "generated": "2026-11-03",
+ "scanned": 30,
+ "score": 0.8333,
+ "grade": "B-",
+ "counts": {
+  "people": 10,
+  "recommend": 9,
+  "mixed": 0,
+  "warn": 1,
+  "strong": 1,
+  "reviews": 11,
+  "mention": 15,
+  "other": 4
+ },
+ "liked": [
+  {
+   "phrase": "lectures useful for teaching",
+   "count": 1
+  },
+  {
+   "phrase": "suitable without CS training",
+   "count": 1
+  },
+  {
+   "phrase": "Demaine is a wonderful teacher",
+   "count": 1
+  },
+  {
+   "phrase": "worth working through",
+   "count": 1
+  },
+  {
+   "phrase": "good interview preparation",
+   "count": 1
+  },
+  {
+   "phrase": "fun take-home test",
+   "count": 1
+  },
+  {
+   "phrase": "good fundamentals",
+   "count": 1
+  },
+  {
+   "phrase": "teaches fundamentals in depth",
+   "count": 1
+  },
+  {
+   "phrase": "great class",
+   "count": 1
+  },
+  {
+   "phrase": "full materials online",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "TA never implemented algorithm",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2008": 2,
+  "2009": 1,
+  "2011": 1,
+  "2012": 1,
+  "2013": 1,
+  "2015": 1,
+  "2016": 2,
+  "2019": 1,
+  "2020": 1
+ },
+ "reviews": [
+  {
+   "id": "42683553",
+   "author": "synchronousq",
+   "date": "2025-01-13",
+   "story": "Northeastern's redesign of the CS curriculum",
+   "url": "https://news.ycombinator.com/item?id=42683553",
+   "text": "I believe this is a fundamental misjudgement of the CS curriculums at MIT and NEU and, apologies for being blunt, probably the worst take on this thread.\n\nThe student populations at MIT and NEU, particularly in CS, are fundamentally different. The majority of undergraduates at CS MIT participate in academic research while the vast majority of CS undergraduates at NEU do not (do not let NEU's exceptionally high computer science research output [1] confuse you - the undergraduate and graduate schools are very separate). MIT educates significantly less students than NEU. MIT's algorithms class (6.046) is significantly more rigorous than NEU's equivalent (CS3000) - just compare the publicly available curriculum and problem sets [2,3]. In general, MIT's CS curriculum caters towards the third of the student body that go on to do PhDs, while NEU's CS curriculum caters towards the vast majority of students that beeline towards industry [4,5]. The institutional goals and educational values between MIT and NEU could not be more different. I know all of this to be true because I've spent a significant amount of time at both institutions.\n\nI don't know if NEU will butcher its CS curriculum. I hope not. I guess we'll just have to see.\n\nP.S. it's worth checking out Pyret [4], essentially a functional teaching programming language. The language is mostly written by NEU staff, so I wager NEU's future CS curriculum plans to phase out Racket in favor of Pyret.\n\n[1] https://csrankings.org/#/fro",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28823285",
+   "author": "PennRobotics",
+   "date": "2021-10-11",
+   "story": "MIT 18.404J – Theory of Computation [video]",
+   "url": "https://news.ycombinator.com/item?id=28823285",
+   "text": "There are a few classes that are posted on Youtube or other sites (not via the official OCW channel) by instructors or students, like 6.004 and the Underactuated Robotics course.\n\nI would argue 6.046 doesn't necessarily represent the bleeding edge of algorithms. For the most advanced/modern, there's the graduate-level course, 6.854: https://courses.csail.mit.edu/6.854/21/course_materials.html\n\n(The 2021 videos are on Youtube, unlisted.)",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "28822922",
+   "author": "DelightOne",
+   "date": "2021-10-10",
+   "story": "MIT 18.404J – Theory of Computation [video]",
+   "url": "https://news.ycombinator.com/item?id=28822922",
+   "text": "Agreed.\n\nDo you know how is decided what courses are uploaded? Some courses like 6.046 only have recordings from 2015, but the field and the teaching probably advanced since then.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26789729",
+   "author": "andi999",
+   "date": "2021-04-13",
+   "story": "Quantum computing’s reproducibility crisis: Majorana fermions",
+   "url": "https://news.ycombinator.com/item?id=26789729",
+   "text": "Na. If one follows the comparison with physics: the subject is about what is taught to undergrads (they do not get taught building particle accelerators) but the essence of physics. So if I use the test what do professors believe is the essence of the field, you get something like: http://catalog.mit.edu/degree-charts/computer-science-engine...\nAnd the computer science part is:\n\nComputation Structures 12\n6.006 Introduction to Algorithms 12\n\n6.009 Fundamentals of Programming 12\n\n6.031 Elements of Software Construction 15\n\n6.033 Computer Systems Engineering (CI-M) 12\n\n6.034 Artificial Intelligence 12\nor 6.036 Introduction to Machine Learning\n\n6.045[J] Computability and Complexity Theory 12\nor 6.046[J] Design and Analysis of Algorithms\n\nI would say all but (maybe) the last two (one) are about computers (maybe the first one in between). I just picked MIT as a random example, just to illustrate my general impression.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24088078",
+   "author": "frob",
+   "date": "2020-08-08",
+   "story": "Geometric Folding Algorithms: Linkages, Origami, Polyhedra",
+   "url": "https://news.ycombinator.com/item?id=24088078",
+   "text": "When I taught an algorithms course, Erik's 6.006 and 6.046 lectures were one of my main sources for lesson plans and other inspiration.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "lectures useful for teaching"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "taught an algorithms course",
+   "quote": "Erik's 6.006 and 6.046 lectures were one of my main sources for lesson plans and other inspiration."
+  },
+  {
+   "id": "20978387",
+   "author": "caspper69",
+   "date": "2019-09-15",
+   "story": "Introduction to Algorithms (2011)",
+   "url": "https://news.ycombinator.com/item?id=20978387",
+   "text": "Better than the Fall 2015 6.046J where the TA admits he's never implemented the tree algorithm he's teaching in code.  At MIT.  As a graduate student.\n\nLet that sink in.",
+   "label": "warn",
+   "strong": false,
+   "liked": [],
+   "caveats": [
+    "TA never implemented algorithm"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Better than the Fall 2015 6.046J where the TA admits he's never implemented the tree algorithm he's teaching in code."
+  },
+  {
+   "id": "12877142",
+   "author": "nhatbui",
+   "date": "2016-11-04",
+   "story": "Advanced Data Structures",
+   "url": "https://news.ycombinator.com/item?id=12877142",
+   "text": "> If you haven't taken 6.854, you must have a strong understanding of algorithms at the undergraduate level, such as receiving an A in 6.046, having had a relevant UROP, involvement in computer competitions, etc.\n\nQuite the pre-reqs...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12875240",
+   "author": "markchen90",
+   "date": "2016-11-04",
+   "story": "Advanced Data Structures",
+   "url": "https://news.ycombinator.com/item?id=12875240",
+   "text": "Are you serious? This class is intended for students with deep knowledge of CS theory who want to learn more about recent data structures research. 6.006 and 6.046 are much more suitable if you aren't formally trained in computer science.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "suitable without CS training"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.006 and 6.046 are much more suitable if you aren't formally trained in computer science."
+  },
+  {
+   "id": "12704159",
+   "author": "mtrn",
+   "date": "2016-10-13",
+   "story": "Ask HN: What is your favorite YouTube channel for developers?",
+   "url": "https://news.ycombinator.com/item?id=12704159",
+   "text": "Erik Demaine is a wonderful teacher, I always enjoy refreshing algorithms with his 6.046J lectures: https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PLfPEUgnJ0a...",
+   "label": "recommend",
+   "strong": true,
+   "liked": [
+    "Demaine is a wonderful teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine is a wonderful teacher, I always enjoy refreshing algorithms with his 6.046J lectures"
+  },
+  {
+   "id": "11638102",
+   "author": "bps4484",
+   "date": "2016-05-05",
+   "story": "Programming by poking: why MIT stopped teaching SICP",
+   "url": "https://news.ycombinator.com/item?id=11638102",
+   "text": "No, there were many changes to the curriculum, and for a variety for reasons.\n\nThey created 6.01, which serves at an \"intro to EECS\" so it involves both EE and CS, as opposed to the old intro 6.001 which was really an introduction to CS.  Some argue that this course is easier (I never took it, so I can't say) which could definitely be argued is to make EECS a little more gentle and open in response to the dot com crash.\n\nThey also broke up 2 very difficult courses, 6.046 introduction to algorithms and 6.170 lab for computer science, and at least put some of their course work into new courses.  Again this could be seen as making the entire major a little gentler.\n\nThey also changed requirements.  In the past there had been a lot of CS focused students who were uninterested in doing any EE, and were choosing to major in 18.c (math with computer science) to avoid an EE course load.  The department right thought it was a little crazy that people were leaving the CS department in order to focus more on CS, so they lightened the required EE coursed for 6.3 (a major focused on CS) and vice versa.\n\nThis is all my recollection from the 07-09 era and from talking to some students since.  There could be some errors in details.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9879213",
+   "author": "karamazov",
+   "date": "2015-07-13",
+   "story": "Ask HN: How do you stay sharp?",
+   "url": "https://news.ycombinator.com/item?id=9879213",
+   "text": "I try to work through hard technical material. Personally, I enjoy both technical books and MIT OCW lectures. There were a number of courses in school that I was interested in and didn't have time for, so I've been looking at the online equivalents.\n\n\"Working through\" means doing exercises and projects. Reading or watching material without applying it doesn't help.\n\nI aim to spend an hour a day on this. It doesn't always happen, but it's a reasonable enough goal that I can find time for it most days. Occasionally, I'll take a full day to study on the weekend.\n\nSome specific recommendations:\n\n  books:\n    SICP (https://mitpress.mit.edu/sicp/)\n    K&R\n    The Art of Computer Programming (if you have lots of time)\n    On Lisp (http://www.paulgraham.com/onlisp.html)\n    Learn you a Haskell\n    Types and Programming Languages\n    CLRS\n    The Dragon Book (Compilers, http://www.amazon.com/Compilers-Principles-Techniques-Tools-2nd/dp/0321486811)\n\n  OCW Courses:\n    6.172 (High performance engineering)\n    6.046 (Algorithms)\n\nThis is just what I've been interested in and is by no means comprehensive. Outside of CS, math is great to learn if you haven't studied it formally.\n\nI've found it's best to pick a topic you know enough about to be motivated to study it, but haven't done serious work in.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "worth working through"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "OCW Courses:\n    6.172 (High performance engineering)\n    6.046 (Algorithms)"
+  },
+  {
+   "id": "9775920",
+   "author": "kwantam",
+   "date": "2015-06-25",
+   "story": "Cache-friendly binary search",
+   "url": "https://news.ycombinator.com/item?id=9775920",
+   "text": "A \"simple\" memory layout for cache friendliness (assuming you don't have to do updates on your tree; there exists a more complicated cache-friendly dynamic tree structure, too) is a recursive van Emde Boas layout. This memory layout will achieve performance no more than a (small) constant multiple worse than an omniscent cache in terms of the number of cache misses, and it requires almost no tuning to work in any caching hierarchy.\n\nhttp://supertech.csail.mit.edu/cacheObliviousBTree.html\n\nMore generally: in the last 10-15 years there has been a lot of work on developing algorithms that are compatible with caching, but which do not need to be tuned to the details of a particular cache hierarchy on which they run. For more info, see\n\nDemaine, Erik D. \"Cache-Oblivious Algorithms and Data Structures.\" http://erikdemaine.org/papers/BRICS2002/paper.pdf\n\nErik Demaine's 6.046 lectures on this topic are available on YouTube: https://www.youtube.com/watch?v=cJOHERGcGm4 and https://www.youtube.com/watch?v=zjUDy6a5vx4\n\nOne cache-oblivious dynamic tree structure is also due to Demaine: http://erikdemaine.org/papers/CacheObliviousBTrees_SICOMP/",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5536135",
+   "author": "bridgeyman",
+   "date": "2013-04-12",
+   "story": "Jack Of No Trade",
+   "url": "https://news.ycombinator.com/item?id=5536135",
+   "text": "My experience with technical questions during interviews is that they did not need a deep understanding of any particular technology. Instead, they mostly rely on some knowledge of algorithms and data structures. Almost all of my coding questions came from the following classes I took at MIT: \nIntro to Algorithms (6.006)\nDesign and Analysis of Algorithms (6.046)\nMathematics for Computer Science (6.042)\n\nTake some version of those classes (maybe OCW, edX, or Coursera) and you will be good to go — at least for technical interviews. If you like reading then Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein is the book that these courses cover.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good interview preparation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took the MIT classes",
+   "quote": "Take some version of those classes (maybe OCW, edX, or Coursera) and you will be good to go"
+  },
+  {
+   "id": "4456714",
+   "author": "danielweber",
+   "date": "2012-08-30",
+   "story": "Harvard investigates 125 students for cheating on final exam",
+   "url": "https://news.ycombinator.com/item?id=4456714",
+   "text": "Take-home assignments in course VI are ripe for co-work.\n\nBut the take-home test in 6.046, in my day, required us to affirm that we had worked on it alone.  It was a lot of fun (I'm an algorithm dork), and I felt really bad  -- like I had cheated -- when someone looked over my shoulder at what I was working on and shouted out the answer.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "fun take-home test"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It was a lot of fun"
+  },
+  {
+   "id": "3340763",
+   "author": "karamazov",
+   "date": "2011-12-11",
+   "story": "Getting a job in software development: A Reddit discussion round-up",
+   "url": "https://news.ycombinator.com/item?id=3340763",
+   "text": "For reference, MIT has two undergrad courses - 6.006 and 6.046 - which use CLRS, covering about half the book each.  An undergrad course at MIT is expected to take up about 140 hours, including lectures, reading, and assignments.  So, working for 10 hours per day, one could theoretically complete each course in two weeks.\n\nThere are a few other things to consider.  One is that it's probably not necessary to go through all of the material to be able to manage interview-type questions.  (It would obviously be best to undertand CLRS from cover to cover for the purpose of becoming a better engineer, but that's not what's under discussion.)\n\nSecond, it's really questionable whether someone can effectively work for 10 hours per day on this sort of material.  My guess is that people fall into two categories - those who are not used to algorithmic thinking, and those who are.  People from the first category would not be able to absorb that much new information that quickly, so for them, what I said is inaccurate.  However, people in the second category would not only be able to process CLRS in large batches, but would need much less than 140 hours to work through half the book; someone familiar with the underlying concepts (basic programming, probability, etc.) and with a background in proofwriting could very well get through enough information to answer interview questions twice as fast or faster, so in about a week or less.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2730929",
+   "author": "kelleyk",
+   "date": "2011-07-05",
+   "story": "MIT 6.006: Algorithms in Python",
+   "url": "https://news.ycombinator.com/item?id=2730929",
+   "text": "Yes, it will still be taught using Python.  Almost all of the undergraduate CS courses are moving from Scheme or Java to Python if they haven't already.  (One notable exception is the excellent 6.172, about Making Things Fast(tm), which uses C and Cilk.)\n\nThe videos will be recorded this fall semester; Erik will be lecturing again, along with the equally awesome Srini Devadas.  In the past, when Erik has recorded his own lectures, I recall that they were posted as soon as they were edited.  Every time I've worked with OCW, though, one of their staff members comes in and collects materials at the end of the semester.\n\nI'm not sure exactly what the material differences will be; that's the lecturers' call (way above my pay grade!).  If you want more than 6.006 offers, though, check out 6.046, which is the follow-on undergraduate algorithms course.\n\nSince we're doing as much of our planning now as possible, I'm curious: what sorts of things do you wish we'd include?   Does anyone have suggestions?",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2700436",
+   "author": "bfung",
+   "date": "2011-06-27",
+   "story": "Ask HN: I want to learn how to code. Can anyone tell me how to start learning?",
+   "url": "https://news.ycombinator.com/item?id=2700436",
+   "text": "I've been in the process of teaching/pointing in a general direction a couple of friends on how to program.  \"Learn Python the Hard Way\" was far too boring, and wasn't practical enough  for my friends.\n\nIf you're used to and good at learning in a school format, MIT OpenCourseWare is excellent.  My friends also liked the videos better than learning by book.\n\nhttp://ocw.mit.edu/courses/electrical-engineering-and-comput...\n\nI would go in this general order for beginners.  Do all the assignments, and don't cheat. Ask for help on explaining the solution.  These courses help in building good fundamentals, then apply what you learn to a personal project.\n\n  1. 6.00 - Introduction to CS and Programming (Python)\n  2. One of: 6.087, 6.092, or 6.096&6.088, (C, Java, C++) respectively.  \n     For scientific computing, pick C and/or C++.\n  3. 6.046J - Introduction to Algorithms\nFrom there, 6.001, and perhaps the database course (I think experiencing databases is much easier that a taught course)\n\nDoing #1 already goes a long way to your proposed project.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "3. 6.046J - Introduction to Algorithms"
+  },
+  {
+   "id": "2414999",
+   "author": "achompas",
+   "date": "2011-04-06",
+   "story": "Must Read CS Books For Self Self-Taught Programmers",
+   "url": "https://news.ycombinator.com/item?id=2414999",
+   "text": "Great list. Two things:\n\n(1) MIT has also posted lectures for \"Intro to Algorithms\" taught by Leiserson (one of the authors of the famous textbook). The course number is 6.046J[0].\n\n(2) You mention shell scripting and sed/awk/grep...can you recommend any resources for those?\n\n[0] http://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1751259",
+   "author": "rottencupcakes",
+   "date": "2010-10-02",
+   "story": "MIT Video lectures - Introduction to Algorithms",
+   "url": "https://news.ycombinator.com/item?id=1751259",
+   "text": "The thing about 6.046 is that a lot of the lectures are taken straight from CLRS chapters. Reading the book is equivalent to what you're saying.\n\nWhen you start having classes without textbooks, some upper level algorithms classes at MIT have what they call 'scribes' to do almost exactly what you're planning on doing.\n\nFor example, here is the Advanced Algorithms home page (http://courses.csail.mit.edu/6.854/current/) and here for example are the scribe notes on Min-Cost Flows. http://courses.csail.mit.edu/6.854/06/scribe/s11-minCostFlow...\n\nWorthwhile searching around if you're looking for this kind of thing.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "784743",
+   "author": "sdfx",
+   "date": "2009-08-25",
+   "story": "Hacking a Google Interview - MIT's guide to Google interviews",
+   "url": "https://news.ycombinator.com/item?id=784743",
+   "text": "From their introductory page:\n\nIt covers time complexity, hash tables, binary search trees, and some other things you might learn in 6.046. However, most of the time is devoted to topics you won't learn in class, such as crafty bitwise logic and tricks to solving problems.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "667101",
+   "author": "Elcho",
+   "date": "2009-06-21",
+   "story": "Ask HN: Do you read math & hard science books? How?",
+   "url": "https://news.ycombinator.com/item?id=667101",
+   "text": "You can get podcasts based on this book, from the MIT's itunes page; MIT 6.046J introduction to algorithms.\n\nIts not quite as good as seeing it on the page but it might help if your out for a walk or in the car.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "603154",
+   "author": "cyen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=603154",
+   "text": "Interestingly enough, I'm also an MIT '09 (hi) - and while yes, I loved the old curriculum and I wish they were still on it, you're making all these claims about the new curriculum that are simply not true. The \"entire undergrad CS curriculum\" has NOT changed to accommodate the shift to Python. 6.034 was the only one that changed at all.\n\n6.006 does Python, but it's new and 6.046 had no practical edge to it at all. As a student who had a little bit of difficulty with the theoretical steps in 046, I can understand why they added the \"test this and prove to yourself that this makes sense\" exercises in Python.\n\nAs lame as it sounds, look into 6.00 - it's an \"intro intro\" programming class mostly required for Course 20 (Biological Engineering) students, but it's surprisingly robust as an introductory class - covering a lot of the topics you just listed, and well.",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "602730",
+   "author": "silentOpen",
+   "date": "2009-05-11",
+   "story": "Why Did M.I.T. Switch from Scheme to Python?",
+   "url": "https://news.ycombinator.com/item?id=602730",
+   "text": "6.003 (Signals and Systems) and 6.004 (\"Computation Structures\" -- transistors to microprocessors) were great classes. I don't know what they've done to them since I took them. 6.033 (Systems Engineering) and 6.046 (Intro to Algorithms) were also great classes. 6.046 has become 6.006 and 6.046' now. I've heard mediocre things about 6.006.\n\n6.945 (Large-scale Symbolic Systems) is an excellent class. Afaik, it's still taught in Scheme by Sussman.\n\nAll these classes cover quite a bit of material in not-very-much time. They don't get bogged down by whatever language they use (if any) and they straightforwardly teach fundamental concepts in some depth. They have high throughput.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "great class",
+    "teaches fundamentals in depth"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "6.046 (Intro to Algorithms) were also great classes."
+  },
+  {
+   "id": "445452",
+   "author": "bd",
+   "date": "2009-01-22",
+   "story": "Burstsort: Fastest known algorithm to sort large set of strings",
+   "url": "https://news.ycombinator.com/item?id=445452",
+   "text": "See also this lecture on cache oblivious algorithms by Erik Demaine from MIT 6.046 \"Introduction to Algorithms\" course:\n\n\"This is a particularly fun area, one dear to my heart because I've done a lot of research in this area. This is an area co-founded by Professor Leiserson. So, in fact, the first context in which I met Professor Leiserson was him giving a talk about cache oblivious algorithms at WADS '99 in Vancouver I think. Yeah, that has to be an odd year. So, I learned about cache oblivious algorithms then, started working in the area, and it's been a fun place to play. But this topic in some sense was also developed in the context of this class. I think there was one semester, probably also '98-'99 where all of the problem sets were about cache oblivious algorithms.\"\n\nhttp://ocw.mit.edu/OcwWeb/Electrical-Engineering-and-Compute...",
+   "label": "mention",
+   "strong": false,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "297321",
+   "author": "michael_dorfman",
+   "date": "2008-09-07",
+   "story": "Ask HN: Recommended path for self-study math and CS?",
+   "url": "https://news.ycombinator.com/item?id=297321",
+   "text": "I'd definitely recommend trying some self-study before grad school-- better to find out on your own if the work really interests you enough for the required investment.\n\nAs to recommendations, I second the recommendation for SICP, but I'd also suggest the video lectures: http://groups.csail.mit.edu/mac/classes/6.001/abelson-sussma...\n\nThen, I'd move on to various online courses (with video)-- besides the MIT OCW resources, there are some good CS courses from UC Berkeley.  Specifically, for someone getting started, I'd recommend MIT 6.046J (Introduction to Algorithms), and the Berkeley CS 61A/B/C and CS162, but your interest may vary.\n\nNaturally, there are a lot of good video course for mathematics as well-- I enjoyed Gilbert Strang's Linear Algebra from course from MIT as a nice brush-up in Linear Algebra, for example (and as a companion to his textbook).\n\nBut the guiding thread has got to be your own interest.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "good for getting started"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd recommend MIT 6.046J (Introduction to Algorithms)"
+  },
+  {
+   "id": "184324",
+   "author": "michael_dorfman",
+   "date": "2008-05-08",
+   "story": "Ask YC: Which is the best book for Data Structures and Algorithms?",
+   "url": "https://news.ycombinator.com/item?id=184324",
+   "text": "I'd start with CLRS (\"An Introduction to Algorithms\") and follow the MIT 6.046 course through online video (http://ocw.mit.edu/OcwWeb/Electrical-Engineering-and-Compute...)\n\nThat way you get book, study plan, lectures, lecture notes, problem sets and exam questions.",
+   "label": "recommend",
+   "strong": false,
+   "liked": [
+    "full materials online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "That way you get book, study plan, lectures, lecture notes, problem sets and exam questions."
+  }
+ ]
+}
