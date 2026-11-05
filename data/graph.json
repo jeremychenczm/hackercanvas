@@ -31,6 +31,18 @@
    "videos": 0
   },
   {
+   "id": "cmu-11768",
+   "code": "11-768",
+   "school": "CMU",
+   "name": "AI Agents",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 14
+  },
+  {
    "id": "berkeley-cs294265",
    "code": "CS294-265",
    "school": "Berkeley",
@@ -904,7 +916,7 @@
    "firstOfferedYear": 1998,
    "hnScore": 35.0,
    "grade": "A",
-   "videos": 0
+   "videos": 26
   },
   {
    "id": "berkeley-cs188",
@@ -1218,7 +1230,8 @@
    "target": "berkeley-cs188",
    "kind": "required",
    "quote": "CS 61A or 61B: Prior computer programming experience is expected",
-   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/",
+   "anyOf": "berkeley-cs188:a"
   },
   {
    "type": "prereq",
@@ -1226,7 +1239,8 @@
    "target": "berkeley-cs188",
    "kind": "required",
    "quote": "CS 61A or 61B: Prior computer programming experience is expected",
-   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/",
+   "anyOf": "berkeley-cs188:a"
   },
   {
    "type": "prereq",
@@ -1234,7 +1248,8 @@
    "target": "berkeley-cs188",
    "kind": "required",
    "quote": "CS 70 or Math 55: Familiarity with basic concepts of propositional logic and probability are expected",
-   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/"
+   "url": "https://inst.eecs.berkeley.edu/~cs188/fa26/policies/",
+   "anyOf": "berkeley-cs188:b"
   },
   {
    "type": "prereq",
@@ -1258,7 +1273,8 @@
    "target": "berkeley-cs294",
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "url": "https://rdi.berkeley.edu/agentic-ai/f25"
+   "url": "https://rdi.berkeley.edu/agentic-ai/f25",
+   "anyOf": "berkeley-cs294:a"
   },
   {
    "type": "prereq",
@@ -1266,7 +1282,8 @@
    "target": "berkeley-cs294",
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "url": "https://rdi.berkeley.edu/agentic-ai/f25"
+   "url": "https://rdi.berkeley.edu/agentic-ai/f25",
+   "anyOf": "berkeley-cs294:a"
   },
   {
    "type": "prereq",
@@ -1274,7 +1291,8 @@
    "target": "berkeley-cs294194280",
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "url": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+   "url": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+   "anyOf": "berkeley-cs294194280:a"
   },
   {
    "type": "prereq",
@@ -1282,7 +1300,8 @@
    "target": "berkeley-cs294194280",
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "url": "https://rdi.berkeley.edu/adv-llm-agents/sp25"
+   "url": "https://rdi.berkeley.edu/adv-llm-agents/sp25",
+   "anyOf": "berkeley-cs294194280:a"
   },
   {
    "type": "prereq",
@@ -1290,7 +1309,8 @@
    "target": "berkeley-cs61b",
    "kind": "required",
    "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
-   "url": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS61B/",
+   "anyOf": "berkeley-cs61b:a"
   },
   {
    "type": "prereq",
@@ -1306,7 +1326,8 @@
    "target": "berkeley-cs61c",
    "kind": "required",
    "quote": "Prerequisites: 61A, along with either 61B or 61BL",
-   "url": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+   "url": "https://www2.eecs.berkeley.edu/Courses/CS61C/",
+   "anyOf": "berkeley-cs61c:a"
   },
   {
    "type": "prereq",
@@ -1322,7 +1343,8 @@
    "target": "berkeley-data100",
    "kind": "required",
    "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
-   "url": "https://ds100.org/fa26/syllabus/"
+   "url": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "berkeley-data100:a"
   },
   {
    "type": "prereq",
@@ -1330,7 +1352,17 @@
    "target": "cmu-10202",
    "kind": "required",
    "quote": "Programming: 15-112 or 15-122.",
-   "url": "https://modernaicourse.org/"
+   "url": "https://modernaicourse.org/",
+   "anyOf": "cmu-10202:a"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-10202",
+   "target": "cmu-11768",
+   "kind": "recommended",
+   "quote": "Recommended background includes 11-667, 11-711, 10-202, or equivalent experience.",
+   "url": "https://www.cmu-agents.com/#/syllabus",
+   "anyOf": "cmu-11768:a"
   },
   {
    "type": "prereq",
@@ -1338,7 +1370,8 @@
    "target": "cmu-15150",
    "kind": "required",
    "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
-   "url": "https://www.cs.cmu.edu/~15150/"
+   "url": "https://www.cs.cmu.edu/~15150/",
+   "anyOf": "cmu-15150:b"
   },
   {
    "type": "prereq",
@@ -1378,7 +1411,8 @@
    "target": "cmu-17356",
    "kind": "required",
    "quote": "15-214/17-214 or 15-213, or equivalent.",
-   "url": "https://cmu-17-356.github.io/syllabus/"
+   "url": "https://cmu-17-356.github.io/syllabus/",
+   "anyOf": "cmu-17356:a"
   },
   {
    "type": "prereq",
@@ -1458,7 +1492,8 @@
    "target": "mit-65660",
    "kind": "required",
    "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
-   "url": "https://catalog.mit.edu/search/?P=6.5660"
+   "url": "https://catalog.mit.edu/search/?P=6.5660",
+   "anyOf": "mit-65660:a"
   },
   {
    "type": "prereq",
@@ -1466,7 +1501,8 @@
    "target": "mit-65660",
    "kind": "required",
    "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
-   "url": "https://catalog.mit.edu/search/?P=6.5660"
+   "url": "https://catalog.mit.edu/search/?P=6.5660",
+   "anyOf": "mit-65660:a"
   },
   {
    "type": "prereq",
@@ -1482,7 +1518,8 @@
    "target": "mit-65840",
    "kind": "required",
    "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
-   "url": "https://pdos.csail.mit.edu/6.824/"
+   "url": "https://pdos.csail.mit.edu/6.824/",
+   "anyOf": "mit-65840:a"
   },
   {
    "type": "prereq",
@@ -1490,7 +1527,8 @@
    "target": "mit-65840",
    "kind": "required",
    "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
-   "url": "https://pdos.csail.mit.edu/6.824/"
+   "url": "https://pdos.csail.mit.edu/6.824/",
+   "anyOf": "mit-65840:a"
   },
   {
    "type": "prereq",
@@ -1570,7 +1608,8 @@
    "target": "stanford-cs155",
    "kind": "required",
    "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
-   "url": "https://cs155.stanford.edu/info.html"
+   "url": "https://cs155.stanford.edu/info.html",
+   "anyOf": "stanford-cs155:a"
   },
   {
    "type": "prereq",
@@ -1626,7 +1665,8 @@
    "target": "stanford-cs224n",
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "url": "https://web.stanford.edu/class/cs224n/"
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "stanford-cs224n:a"
   },
   {
    "type": "prereq",
@@ -1634,7 +1674,8 @@
    "target": "stanford-cs224n",
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "url": "https://web.stanford.edu/class/cs224n/"
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "stanford-cs224n:a"
   },
   {
    "type": "prereq",
@@ -1642,7 +1683,8 @@
    "target": "stanford-cs224n",
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "url": "https://web.stanford.edu/class/cs224n/"
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "stanford-cs224n:a"
   },
   {
    "type": "prereq",
@@ -1650,7 +1692,8 @@
    "target": "stanford-cs224w",
    "kind": "recommended",
    "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
-   "url": "http://snap.stanford.edu/class/cs224w-2019/"
+   "url": "http://snap.stanford.edu/class/cs224w-2019/",
+   "anyOf": "stanford-cs224w:a"
   },
   {
    "type": "prereq",
@@ -1658,7 +1701,8 @@
    "target": "stanford-cs224w",
    "kind": "required",
    "quote": "Familiarity with the basic probability theory (CS109 or Stat116 are sufficient but not necessary)",
-   "url": "http://snap.stanford.edu/class/cs224w-2019/"
+   "url": "http://snap.stanford.edu/class/cs224w-2019/",
+   "anyOf": "stanford-cs224w:b"
   },
   {
    "type": "prereq",
@@ -1666,7 +1710,8 @@
    "target": "stanford-cs229",
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "url": "https://cs229.stanford.edu/"
+   "url": "https://cs229.stanford.edu/",
+   "anyOf": "stanford-cs229:a"
   },
   {
    "type": "prereq",
@@ -1674,7 +1719,8 @@
    "target": "stanford-cs229",
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "url": "https://cs229.stanford.edu/"
+   "url": "https://cs229.stanford.edu/",
+   "anyOf": "stanford-cs229:a"
   },
   {
    "type": "prereq",
@@ -1682,7 +1728,8 @@
    "target": "stanford-cs229",
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "url": "https://cs229.stanford.edu/"
+   "url": "https://cs229.stanford.edu/",
+   "anyOf": "stanford-cs229:b"
   },
   {
    "type": "prereq",
@@ -1690,7 +1737,8 @@
    "target": "stanford-cs230",
    "kind": "required",
    "quote": "Familiarity with the probability theory (CS 109 or STATS 116).",
-   "url": "https://cs230.stanford.edu/"
+   "url": "https://cs230.stanford.edu/",
+   "anyOf": "stanford-cs230:a"
   },
   {
    "type": "prereq",
@@ -1698,7 +1746,8 @@
    "target": "stanford-cs246",
    "kind": "recommended",
    "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
-   "url": "https://web.stanford.edu/class/cs246/"
+   "url": "https://web.stanford.edu/class/cs246/",
+   "anyOf": "stanford-cs246:a"
   },
   {
    "type": "prereq",
@@ -1706,7 +1755,8 @@
    "target": "stanford-cs246",
    "kind": "required",
    "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
-   "url": "https://web.stanford.edu/class/cs246/"
+   "url": "https://web.stanford.edu/class/cs246/",
+   "anyOf": "stanford-cs246:b"
   },
   {
    "type": "prereq",
@@ -1730,7 +1780,8 @@
    "target": "stanford-cs329a",
    "kind": "required",
    "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
-   "url": "https://bulletin.stanford.edu/courses/2263721"
+   "url": "https://bulletin.stanford.edu/courses/2263721",
+   "anyOf": "stanford-cs329a:a"
   },
   {
    "type": "prereq",
@@ -1738,7 +1789,8 @@
    "target": "stanford-cs329z",
    "kind": "recommended",
    "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
-   "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+   "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+   "anyOf": "stanford-cs329z:a"
   },
   {
    "type": "prereq",
@@ -1746,7 +1798,8 @@
    "target": "stanford-cs329z",
    "kind": "recommended",
    "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
-   "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"
+   "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+   "anyOf": "stanford-cs329z:a"
   },
   {
    "type": "prereq",
@@ -1762,7 +1815,8 @@
    "target": "stanford-cs336",
    "kind": "required",
    "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
-   "url": "https://cs336.stanford.edu/"
+   "url": "https://cs336.stanford.edu/",
+   "anyOf": "stanford-cs336:b"
   },
   {
    "type": "prereq",
@@ -1770,7 +1824,8 @@
    "target": "stanford-cs336",
    "kind": "required",
    "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
-   "url": "https://cs336.stanford.edu/"
+   "url": "https://cs336.stanford.edu/",
+   "anyOf": "stanford-cs336:b"
   },
   {
    "type": "prereq",
@@ -1778,7 +1833,8 @@
    "target": "stanford-cs336",
    "kind": "required",
    "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
-   "url": "https://cs336.stanford.edu/"
+   "url": "https://cs336.stanford.edu/",
+   "anyOf": "stanford-cs336:b"
   },
   {
    "type": "prereq",
@@ -1786,7 +1842,8 @@
    "target": "stanford-cs336",
    "kind": "required",
    "quote": "Machine Learning (e.g. CS221, CS229, CS230, CS124, CS224N)",
-   "url": "https://cs336.stanford.edu/"
+   "url": "https://cs336.stanford.edu/",
+   "anyOf": "stanford-cs336:b"
   },
   {
    "type": "related",
@@ -1896,5 +1953,353 @@
    "target": "stanford-cs229",
    "shared": 2
   }
- ]
+ ],
+ "anyOf": {
+  "berkeley-cs184:a": [
+   {
+    "code": "MATH 54",
+    "id": null
+   },
+   {
+    "code": "MATH 110",
+    "id": null
+   }
+  ],
+  "berkeley-cs188:a": [
+   {
+    "code": "CS 61A",
+    "id": "berkeley-cs61a"
+   },
+   {
+    "code": "CS 61B",
+    "id": "berkeley-cs61b"
+   }
+  ],
+  "berkeley-cs188:b": [
+   {
+    "code": "CS 70",
+    "id": "berkeley-cs70"
+   },
+   {
+    "code": "MATH 55",
+    "id": null
+   }
+  ],
+  "berkeley-cs294:a": [
+   {
+    "code": "CS 182",
+    "id": null
+   },
+   {
+    "code": "CS 188",
+    "id": "berkeley-cs188"
+   },
+   {
+    "code": "CS 189",
+    "id": "berkeley-cs189"
+   }
+  ],
+  "berkeley-cs294194280:a": [
+   {
+    "code": "CS 182",
+    "id": null
+   },
+   {
+    "code": "CS 188",
+    "id": "berkeley-cs188"
+   },
+   {
+    "code": "CS 189",
+    "id": "berkeley-cs189"
+   }
+  ],
+  "berkeley-cs61b:a": [
+   {
+    "code": "CS 61A",
+    "id": "berkeley-cs61a"
+   },
+   {
+    "code": "CS 88",
+    "id": null
+   },
+   {
+    "code": "ENGIN 7",
+    "id": null
+   }
+  ],
+  "berkeley-cs61c:a": [
+   {
+    "code": "CS 61B",
+    "id": "berkeley-cs61b"
+   },
+   {
+    "code": "CS 61BL",
+    "id": null
+   }
+  ],
+  "berkeley-data100:a": [
+   {
+    "code": "CS 61A",
+    "id": "berkeley-cs61a"
+   },
+   {
+    "code": "Data 88C",
+    "id": null
+   }
+  ],
+  "berkeley-data100:b": [
+   {
+    "code": "MATH 54",
+    "id": null
+   },
+   {
+    "code": "EECS 16A",
+    "id": null
+   },
+   {
+    "code": "MATH 56",
+    "id": null
+   },
+   {
+    "code": "MATH 110",
+    "id": null
+   },
+   {
+    "code": "STAT 89A",
+    "id": null
+   }
+  ],
+  "cmu-10202:a": [
+   {
+    "code": "15-112",
+    "id": "cmu-15112"
+   },
+   {
+    "code": "15-122",
+    "id": null
+   }
+  ],
+  "cmu-11768:a": [
+   {
+    "code": "11-667",
+    "id": null
+   },
+   {
+    "code": "11-711",
+    "id": null
+   },
+   {
+    "code": "10-202",
+    "id": "cmu-10202"
+   }
+  ],
+  "cmu-15150:a": [
+   {
+    "code": "15-151",
+    "id": null
+   },
+   {
+    "code": "21-127",
+    "id": null
+   },
+   {
+    "code": "21-128",
+    "id": null
+   }
+  ],
+  "cmu-15150:b": [
+   {
+    "code": "15-112",
+    "id": "cmu-15112"
+   },
+   {
+    "code": "15-122",
+    "id": null
+   }
+  ],
+  "cmu-17356:a": [
+   {
+    "code": "15-213",
+    "id": "cmu-15213"
+   },
+   {
+    "code": "15-214",
+    "id": null
+   }
+  ],
+  "mit-65660:a": [
+   {
+    "code": "6.1800",
+    "id": "mit-61800"
+   },
+   {
+    "code": "6.1810",
+    "id": "mit-61810"
+   }
+  ],
+  "mit-65840:a": [
+   {
+    "code": "6.1800",
+    "id": "mit-61800"
+   },
+   {
+    "code": "6.1810",
+    "id": "mit-61810"
+   }
+  ],
+  "stanford-cs155:a": [
+   {
+    "code": "CS 110",
+    "id": "stanford-cs110"
+   },
+   {
+    "code": "CS 111",
+    "id": null
+   }
+  ],
+  "stanford-cs224n:a": [
+   {
+    "code": "CS 221",
+    "id": "stanford-cs221"
+   },
+   {
+    "code": "CS 229",
+    "id": "stanford-cs229"
+   },
+   {
+    "code": "CS 230",
+    "id": "stanford-cs230"
+   },
+   {
+    "code": "CS 124",
+    "id": null
+   }
+  ],
+  "stanford-cs224w:a": [
+   {
+    "code": "CS 107",
+    "id": "stanford-cs107"
+   },
+   {
+    "code": "CS 145",
+    "id": null
+   }
+  ],
+  "stanford-cs224w:b": [
+   {
+    "code": "CS 109",
+    "id": "stanford-cs109"
+   },
+   {
+    "code": "STATS 116",
+    "id": null
+   }
+  ],
+  "stanford-cs229:a": [
+   {
+    "code": "CS 106A",
+    "id": "stanford-cs106a"
+   },
+   {
+    "code": "CS 106B",
+    "id": "stanford-cs106b"
+   }
+  ],
+  "stanford-cs229:b": [
+   {
+    "code": "CS 109",
+    "id": "stanford-cs109"
+   },
+   {
+    "code": "MATH 151",
+    "id": null
+   }
+  ],
+  "stanford-cs230:a": [
+   {
+    "code": "CS 109",
+    "id": "stanford-cs109"
+   },
+   {
+    "code": "STATS 116",
+    "id": null
+   }
+  ],
+  "stanford-cs246:a": [
+   {
+    "code": "CS 107",
+    "id": "stanford-cs107"
+   },
+   {
+    "code": "CS 145",
+    "id": null
+   }
+  ],
+  "stanford-cs246:b": [
+   {
+    "code": "CS 109",
+    "id": "stanford-cs109"
+   },
+   {
+    "code": "STATS 116",
+    "id": null
+   }
+  ],
+  "stanford-cs329a:a": [
+   {
+    "code": "CS 224N",
+    "id": "stanford-cs224n"
+   },
+   {
+    "code": "CS 229S",
+    "id": null
+   }
+  ],
+  "stanford-cs329z:a": [
+   {
+    "code": "CS 224N",
+    "id": "stanford-cs224n"
+   },
+   {
+    "code": "CS 224V",
+    "id": null
+   },
+   {
+    "code": "CS 336",
+    "id": "stanford-cs336"
+   }
+  ],
+  "stanford-cs336:a": [
+   {
+    "code": "MATH 51",
+    "id": null
+   },
+   {
+    "code": "CME 100",
+    "id": null
+   }
+  ],
+  "stanford-cs336:b": [
+   {
+    "code": "CS 221",
+    "id": "stanford-cs221"
+   },
+   {
+    "code": "CS 229",
+    "id": "stanford-cs229"
+   },
+   {
+    "code": "CS 230",
+    "id": "stanford-cs230"
+   },
+   {
+    "code": "CS 124",
+    "id": null
+   },
+   {
+    "code": "CS 224N",
+    "id": "stanford-cs224n"
+   }
+  ]
+ }
 }

@@ -27,11 +27,11 @@
    "count": 1
   },
   {
-   "phrase": "great lecturer",
+   "phrase": "great lecture notes",
    "count": 1
   },
   {
-   "phrase": "great lecture notes",
+   "phrase": "great lecturer",
    "count": 1
   },
   {
@@ -39,19 +39,19 @@
    "count": 1
   },
   {
-   "phrase": "great course",
-   "count": 1
-  },
-  {
-   "phrase": "teaches principles",
-   "count": 1
-  },
-  {
    "phrase": "excellent notes and slides",
    "count": 1
   },
   {
+   "phrase": "great course",
+   "count": 1
+  },
+  {
    "phrase": "great lecturers",
+   "count": 1
+  },
+  {
+   "phrase": "teaches principles",
    "count": 1
   },
   {
@@ -77,11 +77,11 @@
    "count": 1
   },
   {
-   "phrase": "oversubscribed",
+   "phrase": "TA shortage",
    "count": 1
   },
   {
-   "phrase": "TA shortage",
+   "phrase": "oversubscribed",
    "count": 1
   }
  ],

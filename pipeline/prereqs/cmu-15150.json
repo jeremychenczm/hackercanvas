@@ -7,7 +7,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
-   "source": "https://www.cs.cmu.edu/~15150/"
+   "source": "https://www.cs.cmu.edu/~15150/",
+   "anyOf": "a"
   },
   {
    "code": "21-127",
@@ -15,7 +16,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
-   "source": "https://www.cs.cmu.edu/~15150/"
+   "source": "https://www.cs.cmu.edu/~15150/",
+   "anyOf": "a"
   },
   {
    "code": "21-128",
@@ -23,7 +25,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
-   "source": "https://www.cs.cmu.edu/~15150/"
+   "source": "https://www.cs.cmu.edu/~15150/",
+   "anyOf": "a"
   },
   {
    "code": "15-112",
@@ -31,7 +34,8 @@
    "catalogId": "cmu-15112",
    "kind": "required",
    "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
-   "source": "https://www.cs.cmu.edu/~15150/"
+   "source": "https://www.cs.cmu.edu/~15150/",
+   "anyOf": "b"
   },
   {
    "code": "15-122",
@@ -39,7 +43,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisite courses are (15-151 or 21-127 or 21-128) and (15-112 or 15-122)",
-   "source": "https://www.cs.cmu.edu/~15150/"
+   "source": "https://www.cs.cmu.edu/~15150/",
+   "anyOf": "b"
   }
  ],
  "notes": ""

@@ -1,0 +1,881 @@
+{
+ "id": "cmu-11768",
+ "code": "11-768",
+ "name": "AI Agents",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "AI Agents",
+ "term": "Fall 2026",
+ "termStart": "2026-08-25",
+ "firstOffered": "Fall 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 8,
+ "instructors": [
+  "Graham Neubig",
+  "Daniel Fried"
+ ],
+ "language": "Python",
+ "prerequisites": "Prior experience training neural language models; recommended 11-667, 11-711 or 10-202, or equivalent",
+ "formerly": null,
+ "officialUrl": "https://www.cmu-agents.com/",
+ "sourceUrl": "https://www.cmu-agents.com/#/schedule",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate course from CMU's Language Technologies Institute on LLM-based agents: tool use, context management, skills and memory, planning, and coding, computer-use and deep-research agents, then training agents with supervised fine-tuning and reinforcement learning, agent safety, and frameworks such as OpenHands. Students build a coding-agent harness, design an agent evaluation and train an agent with RL in three individual assignments, then do a team research project that ends in a poster.",
+ "hnAliases": [
+  "11-768",
+  "CMU 11-768",
+  "CMU AI Agents course",
+  "cmu-agents.com"
+ ],
+ "hnMatch": "(?<![\\d.])\\b11-?768\\b|cmu-agents\\.com|\\bcmu\\b.{0,20}\\bai agents (course|class)",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLSN0qpDfUvTM",
+  "note": "Fall 2026 lectures 1-14 are on Graham Neubig's official YouTube playlist, which the course schedule links; matched by title. Later lectures are not posted yet."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Assignment 1 · Harness",
+     "url": "https://github.com/cmu-agents/assignment-1"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2 · Eval",
+     "url": "https://github.com/cmu-agents/assignment-2"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break - No class"
+    },
+    {
+     "type": "event",
+     "title": "Fall Break - No class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3 · Training",
+     "url": "https://github.com/cmu-agents/assignment-3"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "University holiday (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Project hours"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving - No class"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final presentations (posters)"
+    },
+    {
+     "type": "event",
+     "title": "Final presentations (posters)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Overview: What Is an Agent?",
+   "date": "2026-08-25",
+   "lecturer": null,
+   "youtube": "UwfjzyLnvMg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Toolformer",
+     "url": null
+    },
+    {
+     "title": "ReAct",
+     "url": null
+    },
+    {
+     "title": "Mini-SWE-Agent",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Agent Capabilities 1: Tool Use",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": "jXChFB4JSyw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "What Are Tools Anyway?",
+     "url": null
+    },
+    {
+     "title": "CodeAct",
+     "url": null
+    },
+    {
+     "title": "Toolformer",
+     "url": null
+    },
+    {
+     "title": "XGrammar",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Agent Capabilities 2: Context Management for Long-Context Agents",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": "AiwCCvFW1uE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Agent Capabilities 3: Skills and Memory",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": "6zigF2a-2Pw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "OpenHands: How to Create Effective Agent Skills",
+     "url": null
+    },
+    {
+     "title": "SkillsBench",
+     "url": null
+    },
+    {
+     "title": "MemGPT",
+     "url": null
+    },
+    {
+     "title": "Agent Workflow Memory (AWM)",
+     "url": null
+    },
+    {
+     "title": "Agent Skill Induction (ASI)",
+     "url": null
+    },
+    {
+     "title": "ReasoningBank",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Agent Capabilities 4: Planning, Task Decomposition, and Multi-Agent Coordination",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": "S8v-dR4s29M",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Cursor: Introducing Plan Mode",
+     "url": null
+    },
+    {
+     "title": "Least-to-Most Prompting",
+     "url": null
+    },
+    {
+     "title": "Decomposed Prompting",
+     "url": null
+    },
+    {
+     "title": "Code as Policies",
+     "url": null
+    },
+    {
+     "title": "SayCan",
+     "url": null
+    },
+    {
+     "title": "Plan-and-Act",
+     "url": null
+    },
+    {
+     "title": "Thinking vs. Doing",
+     "url": null
+    },
+    {
+     "title": "Calibrate-Then-Act",
+     "url": null
+    },
+    {
+     "title": "Recursive Agent Optimization (RAO)",
+     "url": null
+    },
+    {
+     "title": "Multi-Agent Computer Use (MACU)",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Domains 1: Coding Agents",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": "1BWeH1oOM7k",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Computer Use Agents",
+   "date": "2026-09-15",
+   "lecturer": "JY Koh",
+   "youtube": "jwGluLrrqjQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "WebArena",
+     "url": null
+    },
+    {
+     "title": "VisualWebArena",
+     "url": null
+    },
+    {
+     "title": "OSWorld",
+     "url": null
+    },
+    {
+     "title": "OpenCUA",
+     "url": null
+    },
+    {
+     "title": "CUA-Gym",
+     "url": null
+    },
+    {
+     "title": "Multi-Agent Computer Use (MACU)",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "Training 1: Supervised Fine-Tuning (SFT)",
+   "date": "2026-09-17",
+   "lecturer": "Yueqi Song",
+   "youtube": "O3HSU0AoILc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Training 2: Reinforcement Learning Basics",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": "paAcPaaYZGM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "ReST",
+     "url": null
+    },
+    {
+     "title": "ReST-EM",
+     "url": null
+    },
+    {
+     "title": "DeepSeekMath",
+     "url": null
+    },
+    {
+     "title": "DrGRPO",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Domains 3: Deep Research Agents",
+   "date": "2026-09-24",
+   "lecturer": "Akari Asai",
+   "youtube": "nKUBrXFQBUM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "OpenScholar",
+     "url": null
+    },
+    {
+     "title": "BrowseComp",
+     "url": null
+    },
+    {
+     "title": "DeepResearch Bench",
+     "url": null
+    },
+    {
+     "title": "Tongyi DeepResearch",
+     "url": null
+    },
+    {
+     "title": "DR Tulu",
+     "url": null
+    },
+    {
+     "title": "AgentIR",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Training 3: Advanced RL Algorithms",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": "jKx7_fOZRzg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l12": {
+   "num": 12,
+   "title": "Training 4: RL Systems",
+   "date": "2026-10-01",
+   "lecturer": "Apurva Gandhi",
+   "youtube": "dwR6NP9nI-8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l13": {
+   "num": 13,
+   "title": "Safety 1: Agent Safety",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": "Mbonnq-PUGM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l14": {
+   "num": 14,
+   "title": "Frameworks 1: OpenHands",
+   "date": "2026-10-08",
+   "lecturer": "Graham Neubig",
+   "youtube": "VAzZkT68h2Q",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l15": {
+   "num": 15,
+   "title": "Frameworks 2: Orchestration and Monitoring",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Building effective agents",
+     "url": null
+    },
+    {
+     "title": "Thinking in LangGraph",
+     "url": null
+    },
+    {
+     "title": "Diagnosing a performance regression on Terminal-Bench with Docent",
+     "url": null
+    },
+    {
+     "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Safety 2: Observability and Monitoring",
+   "date": "2026-10-22",
+   "lecturer": "Eric Wallace",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Securing our frontier model training environment",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Agents and the Future of Work",
+   "date": "2026-10-27",
+   "lecturer": "Zora Wang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "How Well Does Agent Development Reflect Real-World Work?",
+     "url": null
+    },
+    {
+     "title": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
+     "url": null
+    },
+    {
+     "title": "CollabSkill: Evaluating Human-Agent Collaboration on Real-World Tasks",
+     "url": null
+    },
+    {
+     "title": "Efficient Test-Time Adaptation through Human-AI Interaction",
+     "url": null
+    },
+    {
+     "title": "Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the U.S. Workforce",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Interaction 1: Multi-Agent Interaction",
+   "date": "2026-10-29",
+   "lecturer": "Saujas Vaduguru",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+     "url": null
+    },
+    {
+     "title": "Multi-Agent Computer Use",
+     "url": null
+    },
+    {
+     "title": "Scaling Discovery through Test-Time Communication",
+     "url": null
+    },
+    {
+     "title": "SWEET-RL: Training Multi-Turn LLM Agents on Collaborative Reasoning Tasks",
+     "url": null
+    },
+    {
+     "title": "Don’t lie to your friends: Learning what you know from collaborative self-play",
+     "url": null
+    },
+    {
+     "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Interaction 2: Human-Agent Interaction",
+   "date": "2026-11-10",
+   "lecturer": "Valerie Chen",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Search 1: Reranking and Critic Models",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Search 2: Tree Search",
+   "date": "2026-11-17",
+   "lecturer": "JY Koh",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Guest Lecture",
+   "date": "2026-11-19",
+   "lecturer": "Karthik Narasimhan",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Guest Lecture",
+   "date": "2026-11-24",
+   "lecturer": "Sasha Rush",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1 · Harness",
+   "url": "https://github.com/cmu-agents/assignment-1",
+   "assigned": null,
+   "due": "2026-09-14"
+  },
+  {
+   "title": "Assignment 2 · Eval",
+   "url": "https://github.com/cmu-agents/assignment-2",
+   "assigned": null,
+   "due": "2026-10-01"
+  },
+  {
+   "title": "Assignment 3 · Training",
+   "url": "https://github.com/cmu-agents/assignment-3",
+   "assigned": null,
+   "due": "2026-10-29"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: three coding assignments, then team research project",
+  "bestFor": "ML grad students building and training LLM agents",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs",
+   "Robotics & RL"
+  ]
+ },
+ "color": "#2874A6",
+ "stats": {
+  "lectures": 23,
+  "videos": 14,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 3
+ }
+}

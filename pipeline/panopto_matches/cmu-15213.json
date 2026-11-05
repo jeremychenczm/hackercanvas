@@ -1,0 +1,38 @@
+{
+ "course": "cmu-15213",
+ "host": "scs.hosted.panopto.com",
+ "folder": "b96d90ae-9871-4fae-91e2-b1627b43e25e",
+ "folderPage": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/schedule.html",
+ "term": "Fall 2015",
+ "note": "Fall 2026 recordings need a CMU login, and every offering after Spring 2016 does too. Spring 2016 reused the Fall 2015 recordings. So videos come from the official Fall 2015 Panopto folder (Bryant and O'Hallaron), which the Fall 2015 schedule links. Slides and labs stay Fall 2026. Machine Programming Parts I-IV are matched by order to the 2015 Basics, Control, Procedures and Data lectures, because the 2026 schedule names them only by number. Frontiers of Computing is matched loosely to the 2015 closing lecture, Future of Computing. Design and Debugging has no 2015 lecture.",
+ "lectures": {
+  "l01": ["Lecture 01: Course Overview"],
+  "l02": ["Lecture 02: Bits, Bytes, and Integers", "Lecture 03: Bits, Bytes, and Integers (cont.)"],
+  "l03": ["Lecture 05: Machine-Level Programming I: Basics"],
+  "l04": ["Lecture 06: Machine-Level Programming II: Control"],
+  "l05": ["Lecture 07: Machine-Level Programming III: Procedures"],
+  "l06": ["Lecture 08: Machine-Level Programming IV: Data"],
+  "l07": ["Lecture 13: Linking"],
+  "l09": ["Lecture 11: The Memory Hierarchy"],
+  "l10": ["Lecture 12: Cache Memories"],
+  "l11": ["Lecture 17: Virtual Memory: Concepts"],
+  "l12": ["Lecture 18: Virtual Memory: Systems"],
+  "l13": ["Lecture 19: Dynamic Memory Allocation: Basic Concepts"],
+  "l14": ["Lecture 20: Dynamic Memory Allocation: Advanced Concepts"],
+  "l15": ["Lecture 10: Program Optimization"],
+  "l16": ["Lecture 14: Exceptional Control Flow: Exceptions and Processes"],
+  "l17": ["Lecture 15: Exceptional Control Flow: Signals and Nonlocal Jumps"],
+  "l18": ["Lecture 16: System Level I/O"],
+  "l19": ["Lecture 21: Network Programming: Part 1"],
+  "l20": ["Lecture 22: Network Programming: Part II"],
+  "l21": ["Lecture 23: Concurrent Programming"],
+  "l22": ["Lecture 24: Synchronization: Basics"],
+  "l23": ["Lecture 25: Synchronization: Advanced"],
+  "l24": ["Lecture 26: Thread-Level Parallelism"],
+  "l25": ["Lecture 27: Future of Computing"]
+ },
+ "older": [
+  {"sessions": ["Lecture 04: Floating Point"], "title": "Floating Point"},
+  {"sessions": ["Lecture 09: Machine-Level Programming V: Advanced Topics"], "title": "Machine-Level Programming V: Advanced Topics"}
+ ]
+}

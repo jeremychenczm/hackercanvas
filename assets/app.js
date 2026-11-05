@@ -68,10 +68,17 @@
     const label = id.startsWith("w") ? `Week ${l.num}` : id.startsWith("r") ? `Recording ${l.num}` : `Lecture ${l.num}`;
     return l.materialsTerm ? `${l.materialsTerm} · ${label}` : label; // materials kept from an older offering
   };
-  const hasVideo = (l) => Boolean(l.youtube || l.playlist);
+  const hasVideo = (l) => Boolean(l.youtube || l.playlist || l.panopto);
+  // Official recordings in a school's public Panopto folder (e.g. CMU 15-213 Fall 2015).
+  const panoptoBase = (p) => `https://${encodeURIComponent(p.host)}/Panopto`;
+  const panoptoEmbed = (p, id = p.id) => `${panoptoBase(p)}/Pages/Embed.aspx?id=${encodeURIComponent(id)}&autoplay=true&offerviewer=true&showtitle=true&showbrand=false&interactivity=all`;
+  const panoptoViewer = (p, id = p.id) => `${panoptoBase(p)}/Pages/Viewer.aspx?id=${encodeURIComponent(id)}`;
+  const panoptoThumb = (p) => `${panoptoBase(p)}/Services/FrameGrabber.svc/FrameRedirect?objectId=${encodeURIComponent(p.id)}&mode=Delivery`;
+  const videoPartCount = (l) => 1 + ((l.panopto ? l.panopto.parts : l.videoParts)?.length || 0);
   const codeOf = (c) => (/^\s*(tbd|n\/a)?\s*$/i.test(c.code || "") ? "" : c.code); // some new courses have no number yet
   const embedId = (id) => `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`;
-  const embedSrc = (l) => l.youtube
+  const embedSrc = (l) => l.panopto ? panoptoEmbed(l.panopto)
+    : l.youtube
     ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(l.youtube)}?autoplay=1&rel=0`
     : `https://www.youtube-nocookie.com/embed?listType=playlist&list=${encodeURIComponent(l.playlist.list)}&index=${l.playlist.index}&autoplay=1&rel=0`;
   const videoSummary = (course) => {
@@ -113,6 +120,8 @@
     // Every card shows its course code on the image, with or without a video thumbnail.
     const hero = (c.cover
       ? `<img src="${thumb(c.cover)}" onerror="${thumbFallback(c.cover)}" alt="" loading="lazy"><div class="tint" style="background:${c.color}"></div>`
+      : c.coverImg
+      ? `<img src="${esc(c.coverImg)}" onerror="this.remove()" alt="" loading="lazy"><div class="tint" style="background:${c.color}"></div>`
       : `<div class="tint" style="background:${c.color};opacity:1"></div>`)
       + `<span class="hero-code">${esc(codeOf(c) || c.schoolShort)}</span>`;
     const grade = c.hn?.grade ? `<span class="grade-badge" title="Grade from Hacker News reviews">HN ${esc(c.hn.grade)}</span>` : "";
@@ -144,7 +153,7 @@
     return header([["Dashboard"]]) + `<div class="dash"><div class="dash-main">
       <h1>Dashboard</h1>
       <p class="muted">${plural(catalog.length, "course")} · ${totals.l} lectures · ${totals.v} videos · ${totals.p} HN reviewers · <a href="#/courses">Browse all courses</a></p>
-      <a class="map-banner" href="#/map"><span>✦</span><div><b>Course map</b><br>See how all the courses connect: fields as constellations, prerequisites as arrows.</div></a>
+      <a class="map-banner" href="#/map"><span>✦</span><div><b>Course map</b><br>See how all the courses connect: one lane per field, prerequisites from left to right.</div></a>
       <h2 style="margin-top:28px">Newest courses</h2>
       <p class="muted small">Sorted by when the course was first taught.</p>
       <div class="cards">${catalog.slice(0, 8).map(courseCard).join("")}</div>
@@ -200,7 +209,7 @@
         <dt>Prerequisites</dt><dd>${esc(course.prerequisites || "Not listed")}</dd>
         <dt>First offered</dt><dd>${esc(course.firstOffered || "—")}</dd>
         <dt>Materials</dt><dd>${course.stats.lectures} lectures · ${course.stats.videos} videos · ${course.stats.slides} slide decks · ${course.stats.assignments} assignments</dd>
-        <dt>Videos</dt><dd>${esc(videoSummary(course))}${course.video?.playlist ? ` · <a href="https://www.youtube.com/playlist?list=${encodeURIComponent(course.video.playlist)}" target="_blank" rel="noopener">course playlist</a>` : ""}</dd>
+        <dt>Videos</dt><dd>${esc(videoSummary(course))}${course.video?.playlist ? ` · <a href="https://www.youtube.com/playlist?list=${encodeURIComponent(course.video.playlist)}" target="_blank" rel="noopener">course playlist</a>` : ""}${course.video?.panoptoFolder ? ` · <a href="${panoptoBase(course.video.panoptoFolder)}/Pages/Sessions/List.aspx#folderID=%22${encodeURIComponent(course.video.panoptoFolder.id)}%22" target="_blank" rel="noopener">recordings on Panopto</a>` : ""}</dd>
         <dt>Official site</dt><dd><a href="${esc(course.officialUrl)}" target="_blank" rel="noopener">${esc(course.officialUrl)}</a></dd>
       </dl>
       <div class="notice">${esc(course.license)} Data fetched ${fmtDate(course.fetched)} from <a href="${esc(course.sourceUrl)}" target="_blank" rel="noopener">the course schedule</a>.</div>
@@ -232,9 +241,19 @@
     const pre = (prereqs || {})[course.id] || [];
     const rel = ((related || {})[course.id] || []).filter((r) => byId[r.id]);
     const after = Object.entries(prereqs || {}).filter(([, ps]) => ps.some((p) => p.catalogId === course.id)).map(([id]) => byId[id]).filter(Boolean);
+    // alternatives ("CS 109 or STATS 116") share an anyOf key and show as one "one of" item
+    const one = (p) => (p.catalogId && byId[p.catalogId] ? `<a href="#/c/${p.catalogId}">${esc(name(byId[p.catalogId]))}</a>` : `${esc(p.school || "")} ${esc(p.code)}`);
+    const items = [], seenAlt = new Set();
+    for (const p of pre) {
+      if (!p.anyOf) { items.push({ p, head: `${one(p)}${p.catalogId && byId[p.catalogId] ? ` ${esc(byId[p.catalogId].name)}` : ""}` }); continue; }
+      if (seenAlt.has(p.anyOf)) continue;
+      seenAlt.add(p.anyOf);
+      items.push({ p, head: `One of ${pre.filter((q) => q.anyOf === p.anyOf).map(one).join(", ")}` });
+    }
     box.innerHTML = `
-      ${pre.length ? `<div class="side-box"><h3>Before this course</h3>${pre.map((p) => `<div class="feed-item"><div>${p.catalogId && byId[p.catalogId] ? `<a href="#/c/${p.catalogId}">${esc(name(byId[p.catalogId]))}</a> ${esc(byId[p.catalogId].name)}` : `${esc(p.school || "")} ${esc(p.code)}`}
-          <span class="muted">· ${p.kind === "recommended" ? "recommended" : "required"}</span>${p.quote ? `<q>${esc(clip(p.quote, 110))}</q>` : ""}${p.source ? `<a class="small" href="${esc(p.source)}" target="_blank" rel="noopener">source ↗</a>` : ""}</div></div>`).join("")}</div>` : ""}
+      ${pre.length ? `<div class="side-box"><h3>Before this course</h3>${items.map(({ p, head }) => `<div class="feed-item"><div>${head}
+          <span class="muted">· ${p.kind === "recommended" ? "recommended" : "required"}</span>${p.quote ? `<q>${esc(clip(p.quote, 110))}</q>` : ""}${p.source ? `<a class="small" href="${esc(p.source)}" target="_blank" rel="noopener">source ↗</a>` : ""}</div></div>`).join("")}
+          <p class="small"><a href="#/map/${course.id}">Show it on the course map →</a></p></div>` : ""}
       ${after.length ? `<div class="side-box"><h3>Courses that build on it</h3>${after.map((c) => `<div class="feed-item"><div><a href="#/c/${c.id}">${esc(name(c))}</a> ${esc(c.name)}</div></div>`).join("")}</div>` : ""}
       ${rel.length ? `<div class="side-box"><h3>Recommended together</h3>${rel.map((r) => `<div class="feed-item"><div><a href="#/c/${r.id}">${esc(name(byId[r.id]))}</a> ${esc(byId[r.id].name)} <span class="muted">· ${plural(r.shared, "shared recommender")}</span></div></div>`).join("")}</div>` : ""}`;
   }
@@ -242,7 +261,8 @@
   // ---------------------------------------------------------------- modules
   function lectureRow(course, lid) {
     const l = course.lectures[lid];
-    const tags = [hasVideo(l) && `Video${l.videoTerm || l.videoParts?.length ? ` (${[l.videoTerm && esc(l.videoTerm), l.videoParts?.length && `${l.videoParts.length + 1} parts`].filter(Boolean).join(", ")})` : ""}`, l.slides && "Slides", l.notes && "Notes", l.readings?.length && "Readings"].filter(Boolean);
+    const parts = videoPartCount(l);
+    const tags = [hasVideo(l) && `Video${l.videoTerm || parts > 1 ? ` (${[l.videoTerm && esc(l.videoTerm), parts > 1 && `${parts} parts`].filter(Boolean).join(", ")})` : ""}`, l.slides && "Slides", l.notes && "Notes", l.readings?.length && "Readings"].filter(Boolean);
     const on = isDone(course.id, lid);
     return `<div class="item-row">
       ${icon(hasVideo(l) ? "video" : "page", "ico " + (hasVideo(l) ? "video" : ""))}
@@ -287,7 +307,9 @@
     const prev = order[i - 1], next = order[i + 1];
     const on = isDone(course.id, lid);
     // Show the mid-video frame first; load the YouTube player only on click.
-    const poster = l.youtube
+    const poster = l.panopto
+      ? `<img src="${esc(panoptoThumb(l.panopto))}" onerror="this.remove()" alt="">`
+      : l.youtube
       ? `<img src="${thumb(l.youtube)}" onerror="${thumbFallback(l.youtube)}" alt="">`
       : `<span class="poster" style="background:${course.color}">${esc(l.title)}<small>Plays item ${l.playlist?.index} of the course playlist</small></span>`;
     const older = l.videoTerm ? `<div class="notice small">Video from <b>${esc(l.videoTerm)}</b>, the newest offering with a public recording. Slides and notes are from ${esc(course.term)}.</div>` : "";
@@ -304,6 +326,7 @@
       l.notes && `<a class="btn" href="${esc(l.notes)}" target="_blank" rel="noopener">${icon("page")}${course.id === "mit-missing" ? "Lecture notes page" : "Lecture notes"}</a>`,
       l.youtube && `<a class="btn" href="https://www.youtube.com/watch?v=${encodeURIComponent(l.youtube)}" target="_blank" rel="noopener">${icon("external")}Open on YouTube</a>`,
       !l.youtube && l.playlist && `<a class="btn" href="https://www.youtube.com/playlist?list=${encodeURIComponent(l.playlist.list)}" target="_blank" rel="noopener">${icon("external")}Open playlist on YouTube</a>`,
+      l.panopto && `<a class="btn" href="${esc(panoptoViewer(l.panopto))}" target="_blank" rel="noopener">${icon("external")}Open on Panopto</a>`,
       ...(l.links || []).map((x) => `<a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${icon(x.kind === "code" ? "code" : "external")}${esc(x.title)}</a>`),
       `<button class="btn ${on ? "primary" : ""}" data-action="toggle-done" data-course="${course.id}" data-lid="${lid}">${icon("check")}${on ? "Done" : "Mark as done"}</button>`,
     ].filter(Boolean).join("");
@@ -317,6 +340,8 @@
       ${l.youtube && l.videoParts?.length ? `<div class="filters part-bar" role="group" aria-label="Video parts">${[l.youtube, ...l.videoParts].map((id, i) =>
         offsite ? `<a class="chip" href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Part ${i + 1} ↗</a>`
         : `<button class="chip ${i === 0 ? "on" : ""}" data-action="part" data-src="${esc(embedId(id))}" data-title="${esc(l.title)}, part ${i + 1}">Part ${i + 1}</button>`).join("")}</div>` : ""}
+      ${l.panopto?.parts?.length ? `<div class="filters part-bar" role="group" aria-label="Video parts">${[l.panopto.id, ...l.panopto.parts].map((id, i) =>
+        `<button class="chip ${i === 0 ? "on" : ""}" data-action="part" data-src="${esc(panoptoEmbed(l.panopto, id))}" data-title="${esc(l.title)}, part ${i + 1}">Part ${i + 1}</button>`).join("")}</div>` : ""}
       <div class="resources">${res}</div>
       ${l.description ? `<p class="desc">${esc(l.description)}</p>` : ""}
       ${readings}
@@ -617,110 +642,214 @@
       <div class="module"><div class="items" id="search-results"></div></div></div>`;
   }
 
-  // ---------------------------------------------------------------- course map (constellations)
-  // Stars = courses, constellations = fields. Solid arrows = prerequisites stated by the course;
-  // dashed lines = recommended together by the same HN users. Layout: d3-force (loaded on demand).
-  const D3 = "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-  const GROUP_COLOR = { "Foundations": "#7fdbff", "Systems": "#ffb347", "Machine Learning": "#b39dff", "LLMs & Agents": "#ff7fbf" };
-  function viewMap() {
-    setTimeout(drawMap);
+  // ---------------------------------------------------------------- course map (lanes)
+  // One lane per field; columns are prerequisite steps (the longest chain of stated prerequisites
+  // before a course, so every arrow points right). Only arrows inside a lane are drawn; links to
+  // other fields show as dots on the card and are drawn when a course is hovered or selected.
+  // "Any one of" alternatives meet at an "or" pill. Plain DOM + SVG, no library.
+  const MAP_COLOR = { "Foundations": "#3a78b8", "Systems": "#23917f", "Machine Learning": "#7357b8", "LLMs & Agents": "#c0457a" };
+  function viewMap(pin) {
+    setTimeout(() => drawMap(pin));
+    const line = (cls, style, label) => `<span><i class="ln ${cls}"${style ? ` style="${style}"` : ""}></i>${label}</span>`;
     return header([["Course map"]]) + `<div class="dash-main map-page">
       <h1>Course map</h1>
-      <p class="muted">Each star is a course and each constellation a field. <b>Solid arrows</b> are prerequisites the course itself states (prerequisite → course); dotted arrows are recommended background. <b>Dashed lines</b> join courses that the same Hacker News users recommend. Bigger stars are recommended more on HN. Hover a star to light up what comes before and after it; click to open it.</p>
-      <div class="filters">
-        <label class="chip"><input type="checkbox" id="map-prereq" checked> Prerequisites</label>
-        <label class="chip"><input type="checkbox" id="map-related" checked> Recommended together</label>
-        <input id="map-q" class="search" type="search" placeholder="Find a course on the map" aria-label="Find a course on the map">
+      <p class="muted map-intro">One lane per field. Left to right is prerequisite order: a Step 1 course needs nothing else on the map, a Step 2 course needs a Step 1 course, and so on. Arrows are drawn inside a lane only; a dot on a card means it connects to another field. Hover or click a course to draw its whole chain. Every prerequisite comes from the course's own pages.</p>
+      <div class="filters map-tools"><input id="map-q" class="search" type="search" placeholder="Find a course on the map (Enter selects it)" aria-label="Find a course on the map"></div>
+      <div class="map-legend">
+        ${Object.entries(MAP_COLOR).map(([g, c]) => `<span><i class="sw" style="background:${c}"></i>${esc(g)}</span>`).join("")}
+        ${line("", "", "required")}${line("dash", "", "recommended")}<span><i class="or">or</i>any one of</span>
+        ${line("", "border-color:var(--brand)", "comes before")}${line("", "border-color:var(--map-next)", "comes after")}${line("dot", "border-color:var(--map-rel)", "recommended together on HN")}
       </div>
-      <div class="map-legend">${Object.entries(GROUP_COLOR).map(([g, c]) => `<span><i style="background:${c}"></i>${esc(g)}</span>`).join("")}</div>
-      <div id="map" class="map"><p class="loading" style="color:#cfd8ff">Drawing the map…</p></div>
-      <div id="map-tip" class="map-tip" hidden></div>
+      <div class="map-wrap"><div class="map-stage" id="map"><p class="loading">Drawing the map…</p></div><aside class="map-panel empty" id="map-panel" aria-live="polite"></aside></div>
     </div>`;
   }
-  async function drawMap() {
-    const el = document.getElementById("map");
-    if (!el) return;
-    let graph, d3;
-    try { [graph, d3] = await Promise.all([json("data/graph.json"), import(D3)]); }
-    catch (err) { el.innerHTML = `<p class="loading" style="color:#cfd8ff">The map needs data/graph.json and the d3 library (from cdn.jsdelivr.net).</p>`; return; }
-    if (!graph) { el.innerHTML = `<p class="loading" style="color:#cfd8ff">No graph data yet: run pipeline/build_graph.py.</p>`; return; }
-    const W = el.clientWidth || 1000, H = Math.max(640, Math.min(900, window.innerHeight - 160));
-    const groups = graph.constellations;
-    const center = Object.fromEntries(groups.map((g, i) => {
-      const a = -Math.PI / 2 + (i * 2 * Math.PI) / groups.length;
-      return [g, { x: W / 2 + Math.cos(a) * W * 0.33, y: H / 2 + Math.sin(a) * H * 0.33 }];
-    }));
-    const nodes = graph.nodes.map((n) => ({ ...n, r: Math.min(15, 4 + Math.sqrt(n.hnScore || 0) * 1.5) }));
-    const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
-    const links = graph.edges.filter((e) => byId[e.source] && byId[e.target]).map((e) => ({ ...e }));
-    const sim = d3.forceSimulation(nodes)
-      .force("link", d3.forceLink(links).id((d) => d.id).distance((l) => (l.type === "prereq" ? 70 : 130)).strength((l) => (l.type === "prereq" ? 0.06 : 0.01)))
-      .force("charge", d3.forceManyBody().strength(-55))
-      .force("x", d3.forceX((d) => center[d.group].x).strength(0.22))
-      .force("y", d3.forceY((d) => center[d.group].y).strength(0.22))
-      .force("collide", d3.forceCollide((d) => d.r + 6))
-      .stop();
-    for (let i = 0; i < 320; i++) sim.tick();
-    for (const n of nodes) { n.x = Math.max(20, Math.min(W - 20, n.x)); n.y = Math.max(20, Math.min(H - 20, n.y)); }
-
-    el.innerHTML = "";
-    const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("width", "100%").attr("height", H).attr("role", "img").attr("aria-label", "Course map");
-    const defs = svg.append("defs");
-    const glow = defs.append("filter").attr("id", "glow").attr("x", "-50%").attr("y", "-50%").attr("width", "200%").attr("height", "200%");
-    glow.append("feGaussianBlur").attr("stdDeviation", 3).attr("result", "b");
-    const merge = glow.append("feMerge"); merge.append("feMergeNode").attr("in", "b"); merge.append("feMergeNode").attr("in", "SourceGraphic");
-    defs.append("marker").attr("id", "arrow").attr("viewBox", "0 0 10 10").attr("refX", 9).attr("refY", 5).attr("markerWidth", 7).attr("markerHeight", 7).attr("orient", "auto-start-reverse")
-      .append("path").attr("d", "M0,0 L10,5 L0,10 z").attr("fill", "#dfe6ff");
-    const root = svg.append("g");
-    svg.call(d3.zoom().scaleExtent([0.6, 4]).on("zoom", (ev) => root.attr("transform", ev.transform)));
-    // background stars (fixed seed so the sky looks the same every time)
-    let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-    root.append("g").selectAll("circle").data(d3.range(260)).join("circle")
-      .attr("cx", () => rnd() * W).attr("cy", () => rnd() * H).attr("r", () => rnd() * 1.2 + 0.2).attr("fill", "#ffffff").attr("opacity", () => rnd() * 0.5 + 0.15);
-    root.append("g").selectAll("text").data(groups).join("text")
-      .attr("x", (g) => center[g].x).attr("y", (g) => center[g].y - Math.min(W, H) * 0.24).attr("text-anchor", "middle")
-      .attr("class", "map-group").attr("fill", (g) => GROUP_COLOR[g]).text((g) => g);
-    const shorten = (l) => {  // stop arrows at the target star's edge
-      const dx = l.target.x - l.source.x, dy = l.target.y - l.source.y, d = Math.hypot(dx, dy) || 1;
-      return { x1: l.source.x, y1: l.source.y, x2: l.target.x - (dx / d) * (l.target.r + 3), y2: l.target.y - (dy / d) * (l.target.r + 3) };
+  async function drawMap(pinId) {
+    const stage = document.getElementById("map"), panel = document.getElementById("map-panel");
+    if (!stage) return;
+    const graph = await json("data/graph.json");
+    if (!stage.isConnected) return;
+    if (!graph) { stage.innerHTML = `<p class="loading">No map data yet: run pipeline/build_graph.py.</p>`; return; }
+    const nodes = graph.nodes, alts = graph.anyOf || {};
+    const byId = new Map(nodes.map((n) => [n.id, n]));
+    const P = graph.edges.filter((e) => e.type === "prereq" && byId.has(e.source) && byId.has(e.target));
+    const R = graph.edges.filter((e) => e.type === "related" && byId.has(e.source) && byId.has(e.target));
+    const pre = new Map(nodes.map((n) => [n.id, []])), nxt = new Map(nodes.map((n) => [n.id, []])), rel = new Map(nodes.map((n) => [n.id, []]));
+    for (const e of P) { pre.get(e.target).push(e); nxt.get(e.source).push(e); }
+    for (const e of R) { rel.get(e.source).push(e.target); rel.get(e.target).push(e.source); }
+    const step = new Map();
+    const stepOf = (id, seen = new Set()) => {
+      if (step.has(id)) return step.get(id);
+      if (seen.has(id)) return 0; // a cycle in the data: stop here
+      seen.add(id);
+      const v = pre.get(id).reduce((m, e) => Math.max(m, 1 + stepOf(e.source, seen)), 0);
+      seen.delete(id); step.set(id, v);
+      return v;
     };
-    const rel = root.append("g").attr("class", "edges-related").selectAll("line").data(links.filter((l) => l.type === "related")).join("line")
-      .attr("x1", (l) => l.source.x).attr("y1", (l) => l.source.y).attr("x2", (l) => l.target.x).attr("y2", (l) => l.target.y)
-      .attr("stroke", "#8fa3d1").attr("stroke-opacity", 0.28).attr("stroke-dasharray", "3 4");
-    const pre = root.append("g").attr("class", "edges-prereq").selectAll("line").data(links.filter((l) => l.type === "prereq")).join("line")
-      .each(function (l) { const s = shorten(l); d3.select(this).attr("x1", s.x1).attr("y1", s.y1).attr("x2", s.x2).attr("y2", s.y2); })
-      .attr("stroke", "#dfe6ff").attr("stroke-opacity", 0.6).attr("stroke-width", 1.3).attr("marker-end", "url(#arrow)")
-      .attr("stroke-dasharray", (l) => (l.kind === "recommended" ? "1.5 3" : null));
-    const star = root.append("g").selectAll("g").data(nodes).join("g").attr("class", "map-star")
-      .attr("transform", (n) => `translate(${n.x},${n.y})`).style("cursor", "pointer");
-    star.append("circle").attr("r", (n) => n.r).attr("fill", (n) => GROUP_COLOR[n.group]).attr("filter", "url(#glow)");
-    const labelOn = (n) => (n.r >= 7.5 ? 0.85 : 0); // small stars show their name on hover only, so dense clusters stay readable
-    const label = star.append("text").attr("y", (n) => n.r + 11).attr("text-anchor", "middle").attr("class", "map-label").attr("opacity", labelOn).text((n) => `${n.school} ${n.code}`.slice(0, 22));
+    nodes.forEach((n) => stepOf(n.id));
+    const steps = Math.max(...step.values()) + 1;
+    const alone = (n) => !pre.get(n.id).length && !nxt.get(n.id).length;
+    const hasCode = (n) => n.code && n.code !== "TBD";
+    const code = (n) => (hasCode(n) ? n.code : n.name);
+    const full = (n) => (hasCode(n) ? `${n.school} ${n.code}` : `${n.school} · ${n.name}`);
+    const CW = 122, CH = 40, GX = 30, GY = 9, COL = CW + GX, gridW = steps * COL - GX;
 
-    const up = {}, down = {};
-    for (const l of links.filter((l) => l.type === "prereq")) { (up[l.target.id] ??= []).push(l.source.id); (down[l.source.id] ??= []).push(l.target.id); }
-    const reach = (start, adj) => { const seen = new Set(), stack = [start]; while (stack.length) for (const x of adj[stack.pop()] || []) if (!seen.has(x)) { seen.add(x); stack.push(x); } return seen; };
-    const tip = document.getElementById("map-tip");
-    const reset = () => { star.attr("opacity", 1); label.attr("opacity", labelOn); pre.attr("stroke-opacity", 0.6).attr("marker-end", "url(#arrow)"); rel.attr("stroke-opacity", 0.28); tip.hidden = true; };
-    star.on("mouseenter", (ev, n) => {
-      const before = reach(n.id, up), after = reach(n.id, down), lit = new Set([n.id, ...before, ...after]);
-      star.attr("opacity", (m) => (lit.has(m.id) ? 1 : 0.18));
-      label.attr("opacity", (m) => (lit.has(m.id) ? 1 : 0));
-      pre.attr("stroke-opacity", (l) => (lit.has(l.source.id) && lit.has(l.target.id) ? 0.95 : 0.05))
-        .attr("marker-end", (l) => (lit.has(l.source.id) && lit.has(l.target.id) ? "url(#arrow)" : null));
-      rel.attr("stroke-opacity", (l) => (l.source.id === n.id || l.target.id === n.id ? 0.7 : 0.04));
-      const pr = (up[n.id] || []).map((id) => `${byId[id].school} ${byId[id].code}`);
-      tip.innerHTML = `<b>${esc(n.school)} ${esc(n.code)}</b> ${esc(n.name)}<br><span>${esc(n.topic)}${n.grade ? ` · HN ${esc(n.grade)}` : ""}${n.videos ? ` · ${n.videos} videos` : ""}</span>
-        ${pr.length ? `<br><span>Needs: ${esc(pr.join(", "))}</span>` : ""}${after.size ? `<br><span>Leads to ${plural(after.size, "course")}</span>` : ""}`;
-      const box = el.getBoundingClientRect();
-      tip.style.left = `${Math.min(ev.clientX - box.left + 14, box.width - 260)}px`; tip.style.top = `${ev.clientY - box.top + el.offsetTop + 14}px`; tip.hidden = false;
-    }).on("mouseleave", reset).on("click", (ev, n) => { location.hash = `#/c/${n.id}`; });
-    document.getElementById("map-prereq").onchange = (e) => pre.style("display", e.target.checked ? null : "none");
-    document.getElementById("map-related").onchange = (e) => rel.style("display", e.target.checked ? null : "none");
-    document.getElementById("map-q").oninput = (e) => {
-      const q = e.target.value.trim().toLowerCase();
-      star.attr("opacity", (n) => (!q || `${n.school} ${n.code} ${n.name}`.toLowerCase().includes(q) ? 1 : 0.15));
+    let html = `<div class="lanes" style="--cw:${CW}px;--ch:${CH}px;--col:${COL}px;--gridw:${gridW}px"><svg class="lane-edges" aria-hidden="true"></svg>
+      <div class="lane-steps">${Array.from({ length: steps }, (_, i) => `<span>Step ${i + 1}</span>`).join("")}</div>`;
+    for (const g of graph.constellations) {
+      const ns = nodes.filter((n) => n.group === g), color = MAP_COLOR[g] || "#8a949c";
+      const chain = ns.filter((n) => !alone(n)), solo = ns.filter(alone).sort((a, b) => (b.hnScore || 0) - (a.hnScore || 0));
+      const cols = Array.from({ length: steps }, (_, d) => chain.filter((n) => step.get(n.id) === d)
+        .sort((a, b) => (b.hnScore || 0) - (a.hnScore || 0) || a.id.localeCompare(b.id)));
+      const rows = Math.max(1, ...cols.map((c) => c.length));
+      // order each column by the average row of its neighbours in this lane (barycenter sweeps) to cut crossings
+      const slot = new Map();
+      const assign = () => cols.forEach((c) => c.forEach((n, i) => slot.set(n.id, (rows - c.length) / 2 + i)));
+      const sweep = (d, up) => {
+        const key = new Map(cols[d].map((n) => {
+          const ids = (up ? pre.get(n.id).map((e) => e.source) : nxt.get(n.id).map((e) => e.target)).filter((x) => slot.has(x));
+          return [n.id, ids.length ? ids.reduce((s, x) => s + slot.get(x), 0) / ids.length : slot.get(n.id)];
+        }));
+        cols[d].sort((a, b) => key.get(a.id) - key.get(b.id));
+        assign();
+      };
+      assign();
+      for (let it = 0; it < 10; it++) { for (let d = 1; d < steps; d++) sweep(d, true); for (let d = steps - 2; d >= 0; d--) sweep(d, false); }
+      const dots = (ids, side) => {
+        const gs = [...new Set(ids.map((id) => byId.get(id).group))].filter((x) => x !== g);
+        return gs.length ? `<span class="xdots ${side}">${gs.map((x) => `<i style="--c:${MAP_COLOR[x]}" title="${side === "l" ? "Needs a course from" : "Leads into"} ${esc(x)}"></i>`).join("")}</span>` : "";
+      };
+      const card = (n, d) => `<button type="button" class="lane-card" data-id="${n.id}" style="--g:${color};left:${d * COL}px;top:${slot.get(n.id) * (CH + GY)}px">${dots(pre.get(n.id).map((e) => e.source), "l")}${dots(nxt.get(n.id).map((e) => e.target), "r")}
+          <span class="c1"><span class="code">${esc(code(n))}</span>${n.grade ? `<span class="grade" title="Hacker News grade">${esc(n.grade)}</span>` : ""}</span>
+          <span class="c2">${esc(n.school)}${hasCode(n) ? ` · ${esc(n.name)}` : ""}</span></button>`;
+      const chip = (n) => `<button type="button" class="lane-chip" data-id="${n.id}" style="--g:${color}"><i></i><b>${esc(clip(code(n), 22))}</b><span>${esc(n.school)}</span></button>`;
+      html += `<section class="lane" style="--g:${color}"><div class="lane-head"><b>${esc(g)}</b><small>${plural(ns.length, "course")}</small></div>
+        <div class="lane-grid" style="height:${rows * (CH + GY) - GY}px">${cols.map((c, d) => c.map((n) => card(n, d)).join("")).join("")}</div>
+        ${solo.length ? `<div class="lane-solo"><span class="lbl">No prerequisite links on the map</span>${solo.map(chip).join("")}</div>` : ""}</section>`;
+    }
+    stage.innerHTML = html + `</div>`;
+
+    const root = stage.querySelector(".lanes"), svg = root.querySelector(".lane-edges");
+    const cards = new Map([...root.querySelectorAll("[data-id]")].map((el) => [el.dataset.id, el]));
+    const closure = (id, up) => {
+      const out = new Set(), todo = [id];
+      while (todo.length) for (const e of up ? pre.get(todo.pop()) : nxt.get(todo.pop())) { const y = up ? e.source : e.target; if (!out.has(y)) { out.add(y); todo.push(y); } }
+      return out;
     };
+    let pinned = byId.has(pinId) ? pinId : null, hover = null, query = "", f = null;
+    const roleOf = (id) => (!f ? null : id === f.id ? "focus" : f.anc.has(id) ? "anc" : f.desc.has(id) ? "desc" : f.rel.has(id) ? "rel" : "dim");
+    const edgeRole = (e) => {
+      if (!f) return null;
+      if ((e.target === f.id || f.anc.has(e.target)) && f.anc.has(e.source)) return "anc";
+      if ((e.source === f.id || f.desc.has(e.source)) && f.desc.has(e.target)) return "desc";
+      return null;
+    };
+    const curve = (x1, y1, x2, y2) => { const dx = Math.max(24, (x2 - x1) / 2); return `M${x1},${y1}C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`; };
+    const edgeCls = (e, role) => `e${e.kind === "recommended" ? " rec" : ""}${role ? " " + role : f ? " dim" : ""}`;
+    function drawEdges() {
+      if (!root.isConnected) return;
+      const cr = root.getBoundingClientRect();
+      if (!cr.width) return;
+      svg.setAttribute("width", root.scrollWidth); svg.setAttribute("height", root.scrollHeight);
+      const box = (id) => { const r = cards.get(id).getBoundingClientRect(); return { l: r.left - cr.left, r: r.right - cr.left, t: r.top - cr.top, b: r.bottom - cr.top, x: r.left - cr.left + r.width / 2, y: r.top - cr.top + r.height / 2 }; };
+      const shown = P.filter((e) => edgeRole(e) || byId.get(e.source).group === byId.get(e.target).group);
+      const joins = new Map(), perCard = new Map(); // anyOf group -> its visible edges; target -> its groups
+      for (const e of shown) if (e.anyOf) { if (!joins.has(e.anyOf)) joins.set(e.anyOf, []); joins.get(e.anyOf).push(e); }
+      for (const [k, es] of joins) {
+        if (es.length < 2) { joins.delete(k); continue; }
+        if (!perCard.has(es[0].target)) perCard.set(es[0].target, []);
+        perCard.get(es[0].target).push(k);
+      }
+      const pill = (k) => { const t = joins.get(k)[0].target, b = box(t), ks = perCard.get(t); return { b, x: b.l - 16, y: b.y + (ks.indexOf(k) - (ks.length - 1) / 2) * 15 }; };
+      const parts = [];
+      for (const e of shown) {
+        const a = box(e.source), role = edgeRole(e), j = joins.has(e.anyOf);
+        const end = j ? pill(e.anyOf) : { x: box(e.target).l - 1, y: box(e.target).y };
+        parts.push([!!role, `<path class="${edgeCls(e, role)}${j ? " to-or" : ""}" style="--ec:${MAP_COLOR[byId.get(e.source).group]}" d="${curve(a.r, a.y, end.x, end.y)}"/>`]);
+      }
+      for (const [k, es] of joins) {
+        const { b, x, y } = pill(k), role = es.map(edgeRole).find(Boolean) || null, state = role ? " " + role : f ? " dim" : "";
+        parts.push([!!role, `<path class="${edgeCls(es[0], role)}" d="M${x + 9},${y}C${x + 13},${y} ${b.l - 5},${b.y} ${b.l - 1},${b.y}"/><g class="or-pill${state}" transform="translate(${x},${y})"><rect x="-9" y="-6.5" width="18" height="13" rx="6.5"/><text y="3" text-anchor="middle">or</text></g>`]);
+      }
+      if (f) for (const id of f.rel) {
+        let a = box(f.id), b = box(id);
+        if (a.x > b.x) [a, b] = [b, a];
+        let d;
+        if (b.l > a.r + 8) d = curve(a.r, a.y, b.l, b.y);
+        else { const [p, q] = a.y < b.y ? [a, b] : [b, a], dy = Math.max(20, (q.t - p.b) / 2); d = `M${p.x},${p.b}C${p.x},${p.b + dy} ${q.x},${q.t - dy} ${q.x},${q.t}`; }
+        parts.push([true, `<path class="e relx" d="${d}"/>`]);
+      }
+      parts.sort((p, q) => p[0] - q[0]); // highlighted paths on top
+      svg.innerHTML = `<defs>${["base", "anc", "desc"].map((k) => `<marker id="mk-${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="${k === "base" ? 7 : 8}" markerHeight="${k === "base" ? 7 : 8}" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1.5L10,5L0,8.5z"/></marker>`).join("")}</defs>${parts.map((p) => p[1]).join("")}`;
+    }
+    const pick = (id) => { const m = byId.get(id); return `<button type="button" class="pick" data-pick="${id}"><i style="background:${MAP_COLOR[m.group]}"></i><b>${esc(code(m))}</b><span>${esc(m.school)}</span></button>`; };
+    const quote = (e) => (e.quote ? `<div class="q"><em>${e.kind === "recommended" ? "recommended" : "required"}</em>“${esc(clip(e.quote, 120))}”${e.url ? ` <a href="${esc(e.url)}" target="_blank" rel="noopener">source ↗</a>` : ""}</div>` : "");
+    function renderPanel() {
+      panel.classList.toggle("empty", !f);
+      if (!f) {
+        panel.innerHTML = `<p class="muted"><b>Hover a course</b> to see what comes before and after it. Click to keep it selected; press Esc or click empty space to clear. Double-click opens the course.</p>
+          <ul class="map-key"><li><i style="background:var(--brand)"></i>Orange: everything to take first</li><li><i style="background:var(--map-next)"></i>Green: courses that build on it</li><li><i class="ring"></i>Purple: the same HN users also recommend</li></ul>`;
+        return;
+      }
+      const n = byId.get(f.id), needs = [], groupsSeen = new Set();
+      for (const e of pre.get(n.id)) {
+        if (!e.anyOf) { needs.push(`<li>${pick(e.source)}${quote(e)}</li>`); continue; }
+        if (groupsSeen.has(e.anyOf)) continue;
+        groupsSeen.add(e.anyOf);
+        const inMap = pre.get(n.id).filter((x) => x.anyOf === e.anyOf), outside = (alts[e.anyOf] || []).filter((a) => !a.id).map((a) => a.code);
+        needs.push(`<li><div class="alts"><span class="tag">one of</span>${inMap.map((x) => pick(x.source)).join("")}${outside.length ? `<span class="out">or ${esc(outside.join(", "))} (not on the map)</span>` : ""}</div>${quote(e)}</li>`);
+      }
+      const after = nxt.get(n.id), together = rel.get(n.id);
+      panel.innerHTML = `<div class="mp-group" style="color:${MAP_COLOR[n.group]}">${esc(n.group)} · Step ${step.get(n.id) + 1}</div>
+        <h2><a href="#/c/${n.id}">${esc(full(n))}</a></h2><div>${esc(n.name)}</div>
+        <div class="muted small">${[n.grade ? `HN grade <b>${esc(n.grade)}</b>` : "not graded on HN", n.videos ? plural(n.videos, "video") : "no public video"].join(" · ")}</div>
+        <a class="btn mp-open" href="#/c/${n.id}">Open course</a>
+        <h3><i style="background:var(--brand)"></i>Prerequisites</h3>
+        ${needs.length ? `<ul>${needs.join("")}</ul>` : `<p class="none">None on the map: its pages name no prerequisite, or only courses outside this catalog.</p>`}
+        <h3><i style="background:var(--map-next)"></i>Leads to</h3>
+        ${after.length ? `<ul class="flat">${after.map((e) => `<li>${pick(e.target)}</li>`).join("")}</ul>` : `<p class="none">Nothing on the map lists it as a prerequisite.</p>`}
+        ${together.length ? `<h3><i class="ring"></i>Recommended together on HN</h3><ul class="flat">${together.map((id) => `<li>${pick(id)}</li>`).join("")}</ul>` : ""}
+        <p class="muted small mp-hint">${plural(f.anc.size, "course")} before it, ${f.desc.size} after it. ${pinned ? "Press Esc or click empty space to clear." : "Click to keep it selected."}</p>`;
+    }
+    function refresh() {
+      const id = hover || pinned;
+      f = id ? { id, anc: closure(id, true), desc: closure(id, false), rel: new Set(rel.get(id)) } : null;
+      for (const [cid, el] of cards) {
+        const r = roleOf(cid), n = byId.get(cid);
+        for (const c of ["focus", "anc", "desc", "rel", "dim"]) el.classList.toggle(c, r === c);
+        el.classList.toggle("miss", !f && !!query && !`${n.school} ${n.code} ${n.name}`.toLowerCase().includes(query));
+      }
+      drawEdges();
+      renderPanel();
+    }
+    // scroll the map sideways and the page up/down only as far as needed to show a card
+    const reveal = (id, behavior = "smooth") => {
+      const r = cards.get(id).getBoundingClientRect(), s = stage.getBoundingClientRect();
+      if (r.left < s.left) stage.scrollBy({ left: r.left - s.left - 24, behavior });
+      else if (r.right > s.right) stage.scrollBy({ left: r.right - s.right + 24, behavior });
+      if (r.top < 0 || r.bottom > window.innerHeight) window.scrollBy({ top: r.top - window.innerHeight / 2, behavior });
+    };
+    const select = (id) => { pinned = id; hover = null; refresh(); if (id) reveal(id); };
+    for (const [id, el] of cards) {
+      el.addEventListener("mouseenter", () => { hover = id; refresh(); });
+      el.addEventListener("mouseleave", () => { hover = null; refresh(); });
+      el.addEventListener("click", (ev) => { ev.stopPropagation(); pinned = pinned === id ? null : id; hover = null; refresh(); });
+      el.addEventListener("dblclick", () => { location.hash = `#/c/${id}`; });
+    }
+    root.addEventListener("click", () => { if (pinned) select(null); });
+    panel.addEventListener("click", (ev) => { const b = ev.target.closest("[data-pick]"); if (b) select(b.dataset.pick); });
+    const onKey = (ev) => { if (!stage.isConnected) return document.removeEventListener("keydown", onKey); if (ev.key === "Escape") select(null); };
+    document.addEventListener("keydown", onKey);
+    const q = document.getElementById("map-q");
+    q.addEventListener("input", () => { query = q.value.trim().toLowerCase(); refresh(); });
+    q.addEventListener("keydown", (ev) => {
+      if (ev.key !== "Enter" || !query) return;
+      const hit = nodes.find((n) => `${n.school} ${n.code} ${n.name}`.toLowerCase().includes(query));
+      if (hit) select(hit.id);
+    });
+    new ResizeObserver(drawEdges).observe(root);
+    document.fonts?.ready.then(drawEdges);
+    refresh();
+    if (pinned) reveal(pinned, "auto");
   }
 
   // ---------------------------------------------------------------- router
@@ -733,7 +862,7 @@
       else if (parts[0] === "courses") { nav = "courses"; html = await viewCourses(); }
       else if (parts[0] === "topics") { nav = "topics"; html = await viewTopics(); }
       else if (parts[0] === "search") { nav = "search"; html = viewSearch(); }
-      else if (parts[0] === "map") { nav = "map"; html = viewMap(); }
+      else if (parts[0] === "map") { nav = "map"; html = viewMap(parts[1]); }
       else if (parts[0] === "calendar") { nav = "calendar"; html = await viewCalendar(); }
       else if (parts[0] === "about") { nav = "about"; html = viewAbout(); }
       else if (parts[0] === "c" && parts[1]) {

@@ -1,0 +1,33 @@
+{
+ "course": "cmu-11768",
+ "prereqs": [
+  {
+   "code": "11-667",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Recommended background includes 11-667, 11-711, 10-202, or equivalent experience.",
+   "source": "https://www.cmu-agents.com/#/syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-711",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Recommended background includes 11-667, 11-711, 10-202, or equivalent experience.",
+   "source": "https://www.cmu-agents.com/#/syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-202",
+   "school": "CMU",
+   "catalogId": "cmu-10202",
+   "kind": "recommended",
+   "quote": "Recommended background includes 11-667, 11-711, 10-202, or equivalent experience.",
+   "source": "https://www.cmu-agents.com/#/syllabus",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "The syllabus also states the skill 'Prior experience training neural language models.' CMU's Schedule of Classes (F26) lists formal prerequisites as None. 11-667 is a separate course, not a former code of cmu-11766; left unlinked."
+}

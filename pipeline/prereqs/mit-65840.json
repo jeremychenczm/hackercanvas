@@ -15,7 +15,8 @@
    "catalogId": "mit-61800",
    "kind": "required",
    "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
-   "source": "https://pdos.csail.mit.edu/6.824/"
+   "source": "https://pdos.csail.mit.edu/6.824/",
+   "anyOf": "a"
   },
   {
    "code": "6.1810",
@@ -23,7 +24,8 @@
    "catalogId": "mit-61810",
    "kind": "required",
    "quote": "Prerequisites: 6.1910 (6.004) and one of 6.1800 (6.033) or 6.1810, or equivalent.",
-   "source": "https://pdos.csail.mit.edu/6.824/"
+   "source": "https://pdos.csail.mit.edu/6.824/",
+   "anyOf": "a"
   }
  ],
  "notes": "course page; 6.1800 or 6.1810 is an either-or"

@@ -23,11 +23,11 @@
  "grade": "B-",
  "liked": [
   {
-   "phrase": "Linear algebra refresher",
+   "phrase": "Julia notebook assignments",
    "count": 1
   },
   {
-   "phrase": "Julia notebook assignments",
+   "phrase": "Linear algebra refresher",
    "count": 1
   },
   {
@@ -59,7 +59,7 @@
    "count": 1
   },
   {
-   "phrase": "Hands-on Julia coding",
+   "phrase": "Applications emphasis",
    "count": 1
   }
  ],
@@ -69,11 +69,11 @@
    "count": 1
   },
   {
-   "phrase": "Repeats 18.06",
+   "phrase": "Few real applications",
    "count": 1
   },
   {
-   "phrase": "Few real applications",
+   "phrase": "Repeats 18.06",
    "count": 1
   }
  ],

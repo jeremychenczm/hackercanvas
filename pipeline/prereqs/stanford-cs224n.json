@@ -31,7 +31,8 @@
    "catalogId": "stanford-cs221",
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "source": "https://web.stanford.edu/class/cs224n/"
+   "source": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "a"
   },
   {
    "code": "CS 229",
@@ -39,7 +40,8 @@
    "catalogId": "stanford-cs229",
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "source": "https://web.stanford.edu/class/cs224n/"
+   "source": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "a"
   },
   {
    "code": "CS 230",
@@ -47,7 +49,8 @@
    "catalogId": "stanford-cs230",
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "source": "https://web.stanford.edu/class/cs224n/"
+   "source": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "a"
   },
   {
    "code": "CS 124",
@@ -55,7 +58,8 @@
    "catalogId": null,
    "kind": "recommended",
    "quote": "Foundations of Machine Learning (e.g. CS221, CS229, CS230, or CS124)",
-   "source": "https://web.stanford.edu/class/cs224n/"
+   "source": "https://web.stanford.edu/class/cs224n/",
+   "anyOf": "a"
   }
  ],
  "notes": "ML foundations marked recommended since page says the course is possible without it"

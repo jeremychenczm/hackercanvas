@@ -7,7 +7,8 @@
    "catalogId": "stanford-cs106a",
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "source": "https://cs229.stanford.edu/"
+   "source": "https://cs229.stanford.edu/",
+   "anyOf": "a"
   },
   {
    "code": "CS 106B",
@@ -15,7 +16,8 @@
    "catalogId": "stanford-cs106b",
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "source": "https://cs229.stanford.edu/"
+   "source": "https://cs229.stanford.edu/",
+   "anyOf": "a"
   },
   {
    "code": "CS 109",
@@ -23,7 +25,8 @@
    "catalogId": "stanford-cs109",
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "source": "https://cs229.stanford.edu/"
+   "source": "https://cs229.stanford.edu/",
+   "anyOf": "b"
   },
   {
    "code": "MATH 151",
@@ -31,7 +34,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "to the equivalency of CS106A or CS106B, familiarity with probability theory to the equivalency of CS 109 or MATH151",
-   "source": "https://cs229.stanford.edu/"
+   "source": "https://cs229.stanford.edu/",
+   "anyOf": "b"
   },
   {
    "code": "MATH 51",

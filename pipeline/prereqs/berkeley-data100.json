@@ -15,7 +15,8 @@
    "catalogId": "berkeley-cs61a",
    "kind": "required",
    "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "a"
   },
   {
    "code": "Data 88C",
@@ -23,7 +24,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Computing: The Structure and Interpretation of Computer Programs (CS 61A) or Computational Structures in Data Science (Data 88C)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "a"
   },
   {
    "code": "MATH 54",
@@ -31,7 +33,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "b"
   },
   {
    "code": "EECS 16A",
@@ -39,7 +42,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "b"
   },
   {
    "code": "MATH 56",
@@ -47,7 +51,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "b"
   },
   {
    "code": "MATH 110",
@@ -55,7 +60,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "b"
   },
   {
    "code": "STAT 89A",
@@ -63,7 +69,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Math: Linear Algebra (Math 54, EECS 16A, Math 56, Math 110, or Stat 89A)",
-   "source": "https://ds100.org/fa26/syllabus/"
+   "source": "https://ds100.org/fa26/syllabus/",
+   "anyOf": "b"
   }
  ],
  "notes": "alternatives within each group; prerequisites enforced per syllabus"

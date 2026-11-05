@@ -7,7 +7,8 @@
    "catalogId": "berkeley-cs61a",
    "kind": "required",
    "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/",
+   "anyOf": "a"
   },
   {
    "code": "CS 88",
@@ -15,7 +16,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/",
+   "anyOf": "a"
   },
   {
    "code": "ENGIN 7",
@@ -23,7 +25,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisites: COMPSCI 61A, COMPSCI 88, or ENGIN 7.",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61B/",
+   "anyOf": "a"
   }
  ],
  "notes": "Any one of 61A, 88, ENGIN 7"

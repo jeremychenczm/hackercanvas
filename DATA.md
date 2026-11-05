@@ -1,6 +1,6 @@
 # HackerCanvas data
 
-HackerCanvas lays out 93 public university CS courses from 20 schools lecture by lecture and adds Hacker News reviews. This file describes the data in `data/`, how it was built, and how to reuse it.
+HackerCanvas lays out 94 public university CS courses from 20 schools lecture by lecture and adds Hacker News reviews. This file describes the data in `data/`, how it was built, and how to reuse it.
 
 The review method follows Karpathy's HackerTube DATA.md:
 - scan the full HN archive;
@@ -13,14 +13,14 @@ Snapshot: 2026-11-04.
 
 | | |
 |---|---|
-| Courses | 93 from 20 schools; 27 first taught in 2024 or later |
-| Lectures | 2,204 |
-| Lectures with a video | 988; 381 of them come from an older offering of the same course |
-| Slide decks / assignments | 1,246 / 703 |
+| Courses | 94 from 20 schools; 28 first taught in 2024 or later |
+| Lectures | 2,229 |
+| Lectures with a video | 1,028; 407 of them come from an older offering of the same course |
+| Slide decks / assignments | 1,246 / 706 |
 | HN comments naming a course | 4,073 (100+ characters of own text) |
 | Labeled comments | 3,171 |
 | Reviewers | 933 people across courses; 51 courses have a letter grade |
-| Prerequisite links between catalog courses | 83 |
+| Prerequisite links between catalog courses | 84 |
 
 ## How it was built
 
@@ -37,6 +37,9 @@ Snapshot: 2026-11-04.
    - Playlists from official channels (Stanford Online, MIT OpenCourseWare, CS50, instructors' own channels) are read with the YouTube Data API.
    - They are matched to lectures by title (`pipeline/playlist_matches/<id>.json`, `pipeline/apply_playlists.py`).
    - Fan re-uploads are not used.
+   - Some schools post official recordings in a public Panopto folder and link only the folder. CMU 15-213 does this for Fall 2015.
+     - `pipeline/fetch_panopto.py` saves the folder's session list as provenance.
+     - Sessions are matched to lectures by title in `pipeline/panopto_matches/<id>.json`, and `pipeline/apply_panopto.py` applies them.
 4. **Check videos** (`pipeline/check_videos.py`):
    - Deleted or private videos are dropped.
    - Videos whose uploader turned off embedding get `"embed": false`, and the site opens them on YouTube.
@@ -50,7 +53,7 @@ Snapshot: 2026-11-04.
 7. **Score** (`pipeline/build_reviews.py`): see Scores below.
 8. **Cards, prerequisites, related courses and search**:
    - `pipeline/CARD_PROMPT.md` produces `whyHN`, level, workload and 1–3 topics.
-   - Prerequisites (`pipeline/prereqs/`) come only from official course or catalog pages, each with a quote and its source URL.
+   - Prerequisites (`pipeline/prereqs/`) come only from official course or catalog pages, each with a quote and its source URL. Alternatives ("CS 109 or STATS 116", "e.g. CS221, CS229, CS230") share an `anyOf` key, so one of them is enough. These keys were set by hand from the quotes.
    - `pipeline/build_related.py` finds courses recommended by the same people.
    - `pipeline/build_embeddings.py` builds the search index with BAAI/bge-small-en-v1.5, the same model as HackerTube.
 
@@ -62,13 +65,14 @@ Snapshot: 2026-11-04.
 | `data/courses/<id>.json` | a course: modules, lectures, assignments, video provenance, card | `id`; lectures by `l01…`, `w00…` (weekly), `r01…` (older recordings) |
 | `data/reviews/<id>.json` | a course's HN reviews, counts, grade, score, liked/caveats, mentions by year | `course`; reviews link to `https://news.ycombinator.com/item?id=<id>` |
 | `data/reviews/<id>.labels.json` | the raw labels (scheme v2) | comment `id` |
-| `data/prereqs.json` | stated prerequisites per course, with quote and source | course id → list |
+| `data/prereqs.json` | stated prerequisites per course, with quote, source and `anyOf` group | course id → list |
 | `data/related.json` | courses recommended by the same HN users | course id → `[{id, shared}]` |
-| `data/graph.json` | course map nodes (by constellation) and edges (`prereq`, `related`) | `nodes[].id`, `edges[].source/target` |
+| `data/graph.json` | course map nodes (by field), edges (`prereq`, `related`), and `anyOf` groups listing every alternative, including those not on the map | `nodes[].id`, `edges[].source/target`, `edges[].anyOf` |
 | `data/search/items.json` + `vectors.bin` | search rows and their embeddings (int8, 384-d, scale 1/127) | row i ↔ vector i |
 
 Lecture fields:
 - `youtube` (part 1) and `videoParts` (the other parts);
+- `panopto`: `{host, id, parts}` for an official recording in a public Panopto folder; it plays at `https://<host>/Panopto/Pages/Embed.aspx?id=<id>`;
 - `videoTerm`: set when the video is from an older offering;
 - `embed`: false when the video plays only on YouTube;
 - `slides`, `notes`, `readings[]`, `links[]`, `date`;
@@ -92,12 +96,14 @@ Lecture fields:
 - LLM labels are good but not perfect. Expect a few percent to be off. Every review links to its comment.
 - Matching by course number can still let in a stray comment, but those are labeled `other`. Comments that name a course only by nickname can be missed.
 - Videos from older offerings are matched by topic. A few matches are loose; they are listed in `pipeline/playlist_matches/`.
-- 43 courses have no public recordings. Their videos need a campus login.
+- 42 courses have no public recordings. Their videos need a campus login.
+- CMU 15-213 plays its Fall 2015 recordings, because every offering after Spring 2016 needs a login. Fall 2026's four "Machine Programming" lectures are named only by number, so they are matched by order.
 
 ## Reuse
 
 - **Search**: embed the query with bge-small-en-v1.5 (CLS pooling, normalized, no instruction prefix), then take dot products with `vectors.bin / 127`.
 - **Thumbnails**: `i.ytimg.com/vi/<id>/hq2.jpg`. **Player**: `youtube-nocookie.com/embed/<id>` (skip it when `embed` is false).
+- **Panopto**: thumbnail at `https://<host>/Panopto/Services/FrameGrabber.svc/FrameRedirect?objectId=<id>&mode=Delivery`, player at `Embed.aspx?id=<id>`.
 - **YouTube metadata** is not redistributed, because the API terms forbid it. Fetch it yourself with a free YouTube Data API key (`pipeline/fetch_youtube.py`). Keep the key private and refresh the data from time to time.
 
 ## License and attribution

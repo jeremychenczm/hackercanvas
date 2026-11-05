@@ -15,7 +15,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/",
+   "anyOf": "a"
   },
   {
    "code": "MATH 110",
@@ -23,7 +24,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisites: COMPSCI 61B; and MATH 54 OR MATH 110",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS184/",
+   "anyOf": "a"
   }
  ],
  "notes": "MATH 54 or MATH 110"

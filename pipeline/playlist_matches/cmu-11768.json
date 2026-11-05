@@ -1,0 +1,27 @@
+{
+ "course": "cmu-11768",
+ "mode": "replace",
+ "note": "Fall 2026 lectures 1-14 are on Graham Neubig's official YouTube playlist, which the course schedule links; matched by title. Later lectures are not posted yet.",
+ "sources": [
+  {
+   "playlist": "PLSN0qpDfUvTM",
+   "term": "Fall 2026",
+   "lectures": {
+    "l01": [1],
+    "l02": [2],
+    "l03": [3],
+    "l04": [4],
+    "l05": [5],
+    "l06": [6],
+    "l07": [7],
+    "l08": [8],
+    "l09": [9],
+    "l10": [10],
+    "l11": [11],
+    "l12": [12],
+    "l13": [13],
+    "l14": [14]
+   }
+  }
+ ]
+}

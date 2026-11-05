@@ -7,7 +7,8 @@
    "catalogId": null,
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25",
+   "anyOf": "a"
   },
   {
    "code": "CS 188",
@@ -15,7 +16,8 @@
    "catalogId": "berkeley-cs188",
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25",
+   "anyOf": "a"
   },
   {
    "code": "CS 189",
@@ -23,7 +25,8 @@
    "catalogId": "berkeley-cs189",
    "kind": "recommended",
    "quote": "e.g., have taken courses such as CS182, CS188, and CS189",
-   "source": "https://rdi.berkeley.edu/agentic-ai/f25"
+   "source": "https://rdi.berkeley.edu/agentic-ai/f25",
+   "anyOf": "a"
   }
  ],
  "notes": "strongly encouraged ML/DL background, CS182 not in catalog"

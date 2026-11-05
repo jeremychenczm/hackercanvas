@@ -7,7 +7,8 @@
    "catalogId": "cmu-15213",
    "kind": "required",
    "quote": "15-214/17-214 or 15-213, or equivalent.",
-   "source": "https://cmu-17-356.github.io/syllabus/"
+   "source": "https://cmu-17-356.github.io/syllabus/",
+   "anyOf": "a"
   },
   {
    "code": "15-214",
@@ -15,7 +16,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "15-214/17-214 or 15-213, or equivalent.",
-   "source": "https://cmu-17-356.github.io/syllabus/"
+   "source": "https://cmu-17-356.github.io/syllabus/",
+   "anyOf": "a"
   }
  ],
  "notes": ""

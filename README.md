@@ -1,6 +1,6 @@
 # HackerCanvas
 
-93 public university CS courses from 20 schools in a Canvas-style layout. Each course has:
+94 public university CS courses from 20 schools in a Canvas-style layout. Each course has:
 
 - a page per lecture with the video, slides, notes and readings in one place;
 - weekly modules with done checkmarks, and a Files page with one folder per lecture;
@@ -8,7 +8,7 @@
 - a short card (level, workload, who it is for) and its stated prerequisites.
 
 The site also has:
-- a course map: four constellations of courses, with prerequisite arrows and "recommended by the same people" links;
+- a course map: one lane per field, with courses ordered left to right by their stated prerequisites. It also marks "any one of" alternatives and links courses recommended by the same people;
 - semantic search over lectures and courses, which runs in the browser.
 
 It is built the way Karpathy's HackerTube is: scan the full HN archive, let an LLM label the comments, and put a familiar UI on top. [DATA.md](DATA.md) describes the data and the method.
@@ -21,9 +21,7 @@ python -m http.server 8765
 
 Then open <http://127.0.0.1:8765/>. Opening `index.html` directly from disk does not work, because the page loads its data with `fetch`.
 
-The front end is static HTML, CSS and JavaScript with no build step. It loads two libraries from a CDN:
-- d3 for the map;
-- transformers.js for search; the search model (about 33 MB) downloads the first time someone searches.
+The front end is static HTML, CSS and JavaScript with no build step. The map is plain DOM and SVG. The only library loaded from a CDN is transformers.js for search; its model (about 33 MB) downloads the first time someone searches.
 
 ## How courses get in
 
@@ -49,6 +47,11 @@ The front end is static HTML, CSS and JavaScript with no build step. It loads tw
    - `python -I pipeline/check_videos.py --fix` drops deleted or private videos. It also marks videos whose uploader turned off embedding, and the site opens those on YouTube.
 
    These scripts need a YouTube Data API key in `.env` (`YOUTUBE_API_KEY=...`). The file is ignored by git.
+
+   Some schools post official recordings in a public Panopto folder and link only the folder. CMU 15-213 does this for Fall 2015.
+   - `python -I pipeline/fetch_panopto.py <id> <host> <folder>` saves the folder's session list to `pipeline/cache/panopto/<id>.json`.
+   - Matches by session title go in `pipeline/panopto_matches/<id>.json`, and `python -I pipeline/apply_panopto.py` applies them.
+   - The site plays these videos with Panopto's own embed player. No key is needed.
 6. **HN mentions.** This step follows HackerTube's method; [DATA.md](DATA.md) has the details.
    ```bash
    python -I pipeline/download_hn_dump.py D:/hackercanvas-data/hn   # full HN archive, about 12 GB of Parquet
@@ -87,7 +90,7 @@ pipeline/cache/            fetched pages and HN scan results (ignored by git; re
 
 ## Disk use
 
-Videos are embedded from YouTube and files are linked, so the repo is small:
+Videos are embedded from YouTube or Panopto and files are linked, so the repo is small:
 
 | | Size |
 |---|---|
@@ -111,15 +114,15 @@ You can delete the HN archive after the scan. `download_hn_dump.py` resumes from
 
 | | |
 |---|---|
-| Courses | 93 from 20 schools; 27 first taught in 2024 or later |
-| Lectures | 2,204 |
-| Lectures with a video | 988 in 50 courses; 381 of them come from an older offering |
-| Slide decks / assignments | 1,246 / 703 |
+| Courses | 94 from 20 schools; 28 first taught in 2024 or later |
+| Lectures | 2,229 |
+| Lectures with a video | 1,028 in 52 courses; 407 of them come from an older offering |
+| Slide decks / assignments | 1,246 / 706 |
 | HN comments naming a course | 4,073; 3,171 labeled |
 | Reviewers | 933; 51 courses have a grade |
-| Prerequisite links / related links on the map | 83 / 18 |
+| Prerequisite links / related links on the map | 84 / 18 |
 
-The selection had 100 courses. Seven were skipped because nothing usable is public:
+Discovery missed CMU 11-768 AI Agents (Fall 2026), so it was added by hand on 2026-11-05. The selection had 100 courses. Seven were skipped because nothing usable is public:
 - `unc-comp790199` and `nyustern-foundationsofaiagents`: the site has only a schedule or an overview.
 - `caltech-cs159`: the schedule is an embedded Google Drive file.
 - `princeton-cos568`: the syllabi are Google Docs that need a login.
@@ -128,7 +131,8 @@ The selection had 100 courses. Seven were skipped because nothing usable is publ
 
 ## Known gaps
 
-- **Videos behind a login.** 43 courses have no public video. Their recordings are on Canvas, Panopto, Kaltura or bCourses. No older offering of those courses posted official YouTube videos.
+- **Videos behind a login.** 42 courses have no public video. Their recordings are on Canvas, Panopto, Kaltura or bCourses behind a campus login. No older offering of those courses posted official YouTube videos.
+- **15-213's videos are from 2015.** Every 15-213 offering after Spring 2016 needs a CMU login. So the lectures play the official Fall 2015 Panopto recordings by Bryant and O'Hallaron, matched by topic to the Fall 2026 schedule. Fall 2026 has four "Machine Programming" lectures, named only by number, and those are matched by order.
 - **Some videos play only on YouTube.** Stanford Online turned off embedding for its uploads. Those lectures show a thumbnail that opens YouTube.
 - **Playlist order is not lecture order.** CS285 splits each lecture into parts, and CS224n mixes 2023 and 2024 recordings. Videos are matched to lectures by title, not by position.
 - **6.1800's 2005 videos have no topics.** The YouTube titles say only "Lec N", and the OCW page for 6.033 Spring 2005 redirects to itself. The 22 videos sit in "Older recordings" by number.
@@ -140,7 +144,7 @@ The selection had 100 courses. Seven were skipped because nothing usable is publ
 ## Materials and licenses
 
 - Slides, notes and assignments stay on each course's own site. HackerCanvas only links to them.
-- Videos are embedded from YouTube. YouTube API metadata is not stored in the repo.
+- Videos are embedded from YouTube, plus CMU's public Panopto folder for 15-213. YouTube API metadata is not stored in the repo.
 - The data in `data/` is under ODC-By 1.0; see [DATA.md](DATA.md). HN comments belong to their authors.
 - Missing Semester and CS50 say they are CC BY-NC-SA. The other courses state no license.
 - This is a personal project. It is not affiliated with Instructure/Canvas, Y Combinator, YouTube or any university.

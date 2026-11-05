@@ -31,10 +31,15 @@
  ],
  "hnMatch": "\\b1[58]-?213\\b|cs:?app.{0,60}\\b(course|class|labs?|cmu|lectures?)\\b|\\b(cmu|carnegie)\\b.{0,40}cs:?app|\\b(bomb|malloc|attack) ?lab\\b",
  "video": {
-  "status": "none",
-  "term": null,
+  "status": "older",
+  "term": "Fall 2015",
   "playlist": null,
-  "note": "Fall 2026 lectures are not published as individual public videos; older course pages link only login-gated or folder-level recordings."
+  "panoptoFolder": {
+   "host": "scs.hosted.panopto.com",
+   "id": "b96d90ae-9871-4fae-91e2-b1627b43e25e",
+   "page": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/schedule.html"
+  },
+  "note": "Fall 2026 recordings need a CMU login, and every offering after Spring 2016 does too. Spring 2016 reused the Fall 2015 recordings. So videos come from the official Fall 2015 Panopto folder (Bryant and O'Hallaron), which the Fall 2015 schedule links. Slides and labs stay Fall 2026. Machine Programming Parts I-IV are matched by order to the 2015 Basics, Control, Procedures and Data lectures, because the 2026 schedule names them only by number. Frontiers of Computing is matched loosely to the 2015 closing lecture, Future of Computing. Design and Debugging has no 2015 lecture."
  },
  "modules": [
   {
@@ -298,6 +303,19 @@
      "title": "In-Person Final Exam"
     }
    ]
+  },
+  {
+   "title": "Older recordings · Fall 2015",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    }
+   ]
   }
  ],
  "lectures": {
@@ -308,7 +326,7 @@
    "lecturer": "pg/sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/01-overview.pdf",
    "notes": null,
    "readings": [
@@ -334,7 +352,13 @@
      "kind": "code"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "d8c83d3a-8074-4afe-ae3b-693e2250999a",
+    "parts": []
+   }
   },
   "l02": {
    "num": 2,
@@ -343,7 +367,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/02-bits-bytes-ints.pdf",
    "notes": null,
    "readings": [
@@ -389,7 +413,15 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "6ca8cdb4-6961-42d9-8fac-299e53759a17",
+    "parts": [
+     "526e6341-aa53-4107-8fa1-d13c0e92342e"
+    ]
+   }
   },
   "l03": {
    "num": 3,
@@ -398,7 +430,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/03-machine.pdf",
    "notes": null,
    "readings": [
@@ -414,7 +446,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "6e410255-3858-4e85-89c7-812c5845d197",
+    "parts": []
+   }
   },
   "l04": {
    "num": 4,
@@ -423,7 +461,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/04-machine-beta.pdf",
    "notes": null,
    "readings": [
@@ -459,7 +497,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "fc93c499-8fc9-4652-9a99-711058054afb",
+    "parts": []
+   }
   },
   "l05": {
    "num": 5,
@@ -468,7 +512,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/05-machine-gamma.pdf",
    "notes": null,
    "readings": [
@@ -494,7 +538,13 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "2994255f-923b-4ad4-8fb4-5def7fd802cd",
+    "parts": []
+   }
   },
   "l06": {
    "num": 6,
@@ -503,7 +553,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/06-machine-delta.pdf",
    "notes": null,
    "readings": [
@@ -539,7 +589,13 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "03308c94-fc20-40d8-8978-1a9b81c344ed",
+    "parts": []
+   }
   },
   "l07": {
    "num": 7,
@@ -548,7 +604,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/07-linking.pdf",
    "notes": null,
    "readings": [
@@ -564,7 +620,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "0aef84fc-a53b-49c6-bb43-14cb2b175249",
+    "parts": []
+   }
   },
   "l08": {
    "num": 8,
@@ -618,7 +680,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/09-memory-hierarchy.pdf",
    "notes": null,
    "readings": [
@@ -634,7 +696,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "06dfcd19-1024-49eb-add8-3486a38d1426",
+    "parts": []
+   }
   },
   "l10": {
    "num": 10,
@@ -643,7 +711,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/10-cache-memories.pdf",
    "notes": null,
    "readings": [
@@ -669,7 +737,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "3395b86e-0bd4-425d-8872-251e714acdd7",
+    "parts": []
+   }
   },
   "l11": {
    "num": 11,
@@ -678,7 +752,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/11-vm-concepts.pdf",
    "notes": null,
    "readings": [
@@ -699,7 +773,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "80cd47f9-2eba-4e7b-bbab-a2867f87b7fa",
+    "parts": []
+   }
   },
   "l12": {
    "num": 12,
@@ -708,7 +788,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/12-vm-details.pdf",
    "notes": null,
    "readings": [
@@ -734,7 +814,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "d3ac31f4-331d-469c-91bf-6ac6692f0159",
+    "parts": []
+   }
   },
   "l13": {
    "num": 13,
@@ -743,7 +829,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/13-malloc-basic.pdf",
    "notes": null,
    "readings": [
@@ -759,7 +845,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "d69a8072-3d23-4604-8081-0edeba33bb52",
+    "parts": []
+   }
   },
   "l14": {
    "num": 14,
@@ -768,7 +860,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/14-malloc-advanced.pdf",
    "notes": null,
    "readings": [
@@ -804,7 +896,13 @@
      "kind": "link"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "3efacbed-aa6d-4d18-b354-24cdc453e1e8",
+    "parts": []
+   }
   },
   "l15": {
    "num": 15,
@@ -813,7 +911,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/15-optimization.pdf",
    "notes": null,
    "readings": [
@@ -834,7 +932,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "4b1da67c-2980-4b96-82e7-2f99139a2c0d",
+    "parts": []
+   }
   },
   "l16": {
    "num": 16,
@@ -843,7 +947,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/16-processes.pdf",
    "notes": null,
    "readings": [
@@ -864,7 +968,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "d2759175-d59e-4f80-ab9e-24c2f15c8adb",
+    "parts": []
+   }
   },
   "l17": {
    "num": 17,
@@ -873,7 +983,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": "https://www.cs.cmu.edu/~213/lectures/17-ecf.pdf",
    "notes": null,
    "readings": [
@@ -899,7 +1009,13 @@
      "kind": "slides"
     }
    ],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "aa227a4e-543a-4192-bef4-4eaf6aee1c21",
+    "parts": []
+   }
   },
   "l18": {
    "num": 18,
@@ -908,7 +1024,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -918,7 +1034,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "f107c2ce-79d5-4529-baeb-2bb495d8c11a",
+    "parts": []
+   }
   },
   "l19": {
    "num": 19,
@@ -927,7 +1049,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -937,7 +1059,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "54178cf8-d57e-4984-b46c-b66db645431a",
+    "parts": []
+   }
   },
   "l20": {
    "num": 20,
@@ -946,7 +1074,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -956,7 +1084,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "0015deb4-3584-4b10-98c9-38f27784feb4",
+    "parts": []
+   }
   },
   "l21": {
    "num": 21,
@@ -965,7 +1099,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -975,7 +1109,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "0be3c53f-5d35-40f0-a5ab-55897a2c91a5",
+    "parts": []
+   }
   },
   "l22": {
    "num": 22,
@@ -984,7 +1124,7 @@
    "lecturer": "sg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -994,7 +1134,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "aae5ff94-1551-42b6-8981-7d19157afa0c",
+    "parts": []
+   }
   },
   "l23": {
    "num": 23,
@@ -1003,7 +1149,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -1013,7 +1159,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "06892ab8-1a16-46de-8910-537dab546828",
+    "parts": []
+   }
   },
   "l24": {
    "num": 24,
@@ -1022,7 +1174,7 @@
    "lecturer": "pg, tk",
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [
@@ -1032,7 +1184,13 @@
     }
    ],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "9ba08262-5318-45f2-a7e1-475e33a98e53",
+    "parts": []
+   }
   },
   "l25": {
    "num": 25,
@@ -1041,12 +1199,58 @@
    "lecturer": null,
    "youtube": null,
    "playlist": null,
-   "videoTerm": null,
+   "videoTerm": "Fall 2015",
    "slides": null,
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "7fdc2275-4390-46fb-a436-435e7c535c86",
+    "parts": []
+   }
+  },
+  "r01": {
+   "num": 1,
+   "title": "Floating Point",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2015",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "8dd08ed5-7688-4b34-937f-201b909f61c7",
+    "parts": []
+   }
+  },
+  "r02": {
+   "num": 2,
+   "title": "Machine-Level Programming V: Advanced Topics",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2015",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "panopto": {
+    "host": "scs.hosted.panopto.com",
+    "id": "3f0bf9ca-d640-4798-b91a-73aed656a10a",
+    "parts": []
+   }
   }
  },
  "assignments": [
@@ -1114,9 +1318,9 @@
  "fetched": "2026-11-03",
  "color": "#21618C",
  "stats": {
-  "lectures": 25,
-  "videos": 0,
-  "olderVideos": 0,
+  "lectures": 27,
+  "videos": 26,
+  "olderVideos": 26,
   "slides": 17,
   "assignments": 10
  },

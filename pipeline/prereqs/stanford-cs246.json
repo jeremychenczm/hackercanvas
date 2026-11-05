@@ -7,7 +7,8 @@
    "catalogId": "stanford-cs107",
    "kind": "recommended",
    "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
-   "source": "https://web.stanford.edu/class/cs246/"
+   "source": "https://web.stanford.edu/class/cs246/",
+   "anyOf": "a"
   },
   {
    "code": "CS 145",
@@ -15,7 +16,8 @@
    "catalogId": null,
    "kind": "recommended",
    "quote": "(e.g., CS107 or CS145 or equivalent are recommended)",
-   "source": "https://web.stanford.edu/class/cs246/"
+   "source": "https://web.stanford.edu/class/cs246/",
+   "anyOf": "a"
   },
   {
    "code": "CS 109",
@@ -23,7 +25,8 @@
    "catalogId": "stanford-cs109",
    "kind": "required",
    "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
-   "source": "https://web.stanford.edu/class/cs246/"
+   "source": "https://web.stanford.edu/class/cs246/",
+   "anyOf": "b"
   },
   {
    "code": "STATS 116",
@@ -31,7 +34,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Familiarity with basic probability theory (CS109 or Stat116 or equivalent is sufficient but not necessary).",
-   "source": "https://web.stanford.edu/class/cs246/"
+   "source": "https://web.stanford.edu/class/cs246/",
+   "anyOf": "b"
   },
   {
    "code": "CS 103",

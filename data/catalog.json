@@ -31,6 +31,7 @@
    "assignments": 4
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -73,11 +74,59 @@
    "assignments": 2
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
    "playlist": null,
    "note": "No public videos."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
+  "id": "cmu-11768",
+  "code": "11-768",
+  "name": "AI Agents",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "AI Agents",
+  "color": "#2874A6",
+  "instructors": [
+   "Graham Neubig",
+   "Daniel Fried"
+  ],
+  "officialUrl": "https://www.cmu-agents.com/",
+  "firstOffered": "Fall 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 8,
+  "formerly": null,
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs",
+   "Robotics & RL"
+  ],
+  "stats": {
+   "lectures": 23,
+   "videos": 14,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 3
+  },
+  "cover": "UwfjzyLnvMg",
+  "coverImg": null,
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLSN0qpDfUvTM",
+   "note": "Fall 2026 lectures 1-14 are on Graham Neubig's official YouTube playlist, which the course schedule links; matched by title. Later lectures are not posted yet."
   },
   "hn": {
    "grade": null,
@@ -117,6 +166,7 @@
    "assignments": 0
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -161,6 +211,7 @@
    "assignments": 2
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -205,6 +256,7 @@
    "assignments": 8
   },
   "cover": "37mSOtgYIjM",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -250,6 +302,7 @@
    "assignments": 4
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -295,6 +348,7 @@
    "assignments": 3
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -339,6 +393,7 @@
    "assignments": 6
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -383,6 +438,7 @@
    "assignments": 0
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -428,6 +484,7 @@
    "assignments": 1
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -472,6 +529,7 @@
    "assignments": 0
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -518,6 +576,7 @@
    "assignments": 3
   },
   "cover": "6YnLB0XbTnI",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -563,6 +622,7 @@
    "assignments": 4
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -608,6 +668,7 @@
    "assignments": 13
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -653,6 +714,7 @@
    "assignments": 0
   },
   "cover": "0MYt0u3CW5I",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -699,6 +761,7 @@
    "assignments": 0
   },
   "cover": "g0Dwtf3BH-0",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -744,6 +807,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -790,6 +854,7 @@
    "assignments": 3
   },
   "cover": "9eJQQVrUUoI",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -834,6 +899,7 @@
    "assignments": 0
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -879,6 +945,7 @@
    "assignments": 0
   },
   "cover": "114i2Kz-LZA",
+  "coverImg": null,
   "video": {
    "status": "mixed",
    "term": "Autumn 2025",
@@ -923,6 +990,7 @@
    "assignments": 0
   },
   "cover": "r1qZpYAmqmg",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -967,6 +1035,7 @@
    "assignments": 1
   },
   "cover": "_pBgzfzOT_8",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 2024",
@@ -1011,6 +1080,7 @@
    "assignments": 10
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1057,6 +1127,7 @@
    "assignments": 5
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1101,6 +1172,7 @@
    "assignments": 3
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1145,6 +1217,7 @@
    "assignments": 1
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1188,6 +1261,7 @@
    "assignments": 0
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1233,6 +1307,7 @@
    "assignments": 6
   },
   "cover": "tY75czj43_4",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1279,6 +1354,7 @@
    "assignments": 0
   },
   "cover": "MSgoeuMqUmU",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1324,6 +1400,7 @@
    "assignments": 4
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1368,6 +1445,7 @@
    "assignments": 33
   },
   "cover": "YiqIkSHSmyc",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1412,6 +1490,7 @@
    "assignments": 0
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1457,6 +1536,7 @@
    "assignments": 7
   },
   "cover": "JAB_plj2rbA",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "2021",
@@ -1501,6 +1581,7 @@
    "assignments": 5
   },
   "cover": "SupFHGbytvA",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 2023",
@@ -1545,6 +1626,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1590,6 +1672,7 @@
    "assignments": 3
   },
   "cover": "_NLHFoVNlbg",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1635,6 +1718,7 @@
    "assignments": 10
   },
   "cover": "VCj1dPzaiyU",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1679,6 +1763,7 @@
    "assignments": 4
   },
   "cover": "_GMenT2mLnA",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1724,6 +1809,7 @@
    "assignments": 4
   },
   "cover": "DzpHeXVSC5I",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Spring 2024",
@@ -1770,6 +1856,7 @@
    "assignments": 25
   },
   "cover": "kkC8qQEiaE0",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Spring 2023",
@@ -1815,6 +1902,7 @@
    "assignments": 10
   },
   "cover": "M2rdcGH53k4",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1859,6 +1947,7 @@
    "assignments": 10
   },
   "cover": "PlhFWT7vAEw",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -1905,6 +1994,7 @@
    "assignments": 3
   },
   "cover": "2fq9wYslV0A",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Spring 2025",
@@ -1949,6 +2039,7 @@
    "assignments": 8
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -1993,6 +2084,7 @@
    "assignments": 9
   },
   "cover": "mbyG85GZ0PI",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2035,6 +2127,7 @@
    "assignments": 23
   },
   "cover": "jjX68oHAw-Y",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Summer 2023",
@@ -2079,6 +2172,7 @@
    "assignments": 7
   },
   "cover": "yaLEGZuIIgE",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Autumn 2025",
@@ -2124,6 +2218,7 @@
    "assignments": 12
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2166,6 +2261,7 @@
    "assignments": 6
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2210,6 +2306,7 @@
    "assignments": 5
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2255,6 +2352,7 @@
    "assignments": 14
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2300,6 +2398,7 @@
    "assignments": 10
   },
   "cover": "o7h_sYMk_oc",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2345,6 +2444,7 @@
    "assignments": 15
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2390,6 +2490,7 @@
    "assignments": 6
   },
   "cover": "nykOeWgQcHM",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2434,6 +2535,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2478,6 +2580,7 @@
    "assignments": 9
   },
   "cover": "ZA-tUyM_y7s",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2523,6 +2626,7 @@
    "assignments": 10
   },
   "cover": "2P-yW7LQr08",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2567,6 +2671,7 @@
    "assignments": 7
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2609,6 +2714,7 @@
    "assignments": 5
   },
   "cover": "GqmQg-cszw4",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 2014",
@@ -2653,6 +2759,7 @@
    "assignments": 5
   },
   "cover": "EGgMCE2AgyU",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "2022",
@@ -2698,6 +2805,7 @@
    "assignments": 0
   },
   "cover": "wIq4CssPoO0",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2743,6 +2851,7 @@
    "assignments": 31
   },
   "cover": "L6YqHxYHa7A",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 2020",
@@ -2788,6 +2897,7 @@
    "assignments": 0
   },
   "cover": "JzlMrqaa_-A",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Spring 2026",
@@ -2832,6 +2942,7 @@
    "assignments": 6
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2876,6 +2987,7 @@
    "assignments": 14
   },
   "cover": "9gzmFcPmpbY",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -2920,6 +3032,7 @@
    "assignments": 12
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -2965,6 +3078,7 @@
    "assignments": 0
   },
   "cover": "BKyWvce2yAY",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3011,6 +3125,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3054,6 +3169,7 @@
    "assignments": 12
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3098,6 +3214,7 @@
    "assignments": 5
   },
   "cover": "5YzdwZwRvqM",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3142,6 +3259,7 @@
    "assignments": 5
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3185,6 +3303,7 @@
    "assignments": 8
   },
   "cover": "zm2VP0kHl1M",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Spring 2005",
@@ -3230,6 +3349,7 @@
    "assignments": 6
   },
   "cover": "WtZ7pcRSkOA",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Spring 2025",
@@ -3275,6 +3395,7 @@
    "assignments": 5
   },
   "cover": "DATnpGoGhM8",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3314,18 +3435,24 @@
    "Architecture"
   ],
   "stats": {
-   "lectures": 25,
-   "videos": 0,
-   "olderVideos": 0,
+   "lectures": 27,
+   "videos": 26,
+   "olderVideos": 26,
    "slides": 17,
    "assignments": 10
   },
   "cover": null,
+  "coverImg": "https://scs.hosted.panopto.com/Panopto/Services/FrameGrabber.svc/FrameRedirect?objectId=d8c83d3a-8074-4afe-ae3b-693e2250999a&mode=Delivery",
   "video": {
-   "status": "none",
-   "term": null,
+   "status": "older",
+   "term": "Fall 2015",
    "playlist": null,
-   "note": "Fall 2026 lectures are not published as individual public videos; older course pages link only login-gated or folder-level recordings."
+   "panoptoFolder": {
+    "host": "scs.hosted.panopto.com",
+    "id": "b96d90ae-9871-4fae-91e2-b1627b43e25e",
+    "page": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-f15/www/schedule.html"
+   },
+   "note": "Fall 2026 recordings need a CMU login, and every offering after Spring 2016 does too. Spring 2016 reused the Fall 2015 recordings. So videos come from the official Fall 2015 Panopto folder (Bryant and O'Hallaron), which the Fall 2015 schedule links. Slides and labs stay Fall 2026. Machine Programming Parts I-IV are matched by order to the 2015 Basics, Control, Procedures and Data lectures, because the 2026 schedule names them only by number. Frontiers of Computing is matched loosely to the 2015 closing lecture, Future of Computing. Design and Debugging has no 2015 lecture."
   },
   "hn": {
    "grade": "A",
@@ -3366,6 +3493,7 @@
    "assignments": 17
   },
   "cover": "16Dir4QqCUg",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3410,6 +3538,7 @@
    "assignments": 8
   },
   "cover": "7NPIENPr-zk",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 2025",
@@ -3455,6 +3584,7 @@
    "assignments": 11
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3499,6 +3629,7 @@
    "assignments": 18
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3543,6 +3674,7 @@
    "assignments": 11
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3586,6 +3718,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3631,6 +3764,7 @@
    "assignments": 10
   },
   "cover": "KQfvsl0NgA8",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 2025",
@@ -3675,6 +3809,7 @@
    "assignments": 0
   },
   "cover": "R0tFDXBZvKI",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3718,6 +3853,7 @@
    "assignments": 11
   },
   "cover": "j9WZyLZCBzs",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3761,6 +3897,7 @@
    "assignments": 11
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3805,6 +3942,7 @@
    "assignments": 6
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3848,6 +3986,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -3892,6 +4031,7 @@
    "assignments": 11
   },
   "cover": "UuIEbpQms8o",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3936,6 +4076,7 @@
    "assignments": 19
   },
   "cover": "gNv81_4X0uU",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -3978,6 +4119,7 @@
    "assignments": 29
   },
   "cover": "SFj_57CSe2I",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,
@@ -4021,6 +4163,7 @@
    "assignments": 9
   },
   "cover": null,
+  "coverImg": null,
   "video": {
    "status": "none",
    "term": null,
@@ -4064,6 +4207,7 @@
    "assignments": 10
   },
   "cover": "J7DzL2_Na80",
+  "coverImg": null,
   "video": {
    "status": "older",
    "term": "Fall 1999",
@@ -4108,6 +4252,7 @@
    "assignments": 6
   },
   "cover": "TjZBTDzGeGg",
+  "coverImg": null,
   "video": {
    "status": "latest",
    "term": null,

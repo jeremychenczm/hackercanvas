@@ -1,0 +1,12 @@
+{
+ "course": "cmu-11768",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: three coding assignments, then team research project",
+ "bestFor": "ML grad students building and training LLM agents",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs",
+  "Robotics & RL"
+ ]
+}

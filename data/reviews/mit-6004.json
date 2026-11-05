@@ -57,11 +57,11 @@
  ],
  "caveats": [
   {
-   "phrase": "slides useless without lecturer",
+   "phrase": "prefer nand2tetris",
    "count": 1
   },
   {
-   "phrase": "prefer nand2tetris",
+   "phrase": "slides useless without lecturer",
    "count": 1
   },
   {

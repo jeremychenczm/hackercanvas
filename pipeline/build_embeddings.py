@@ -26,7 +26,7 @@ def main():
         items.append({"t": "c", "c": c["id"], "n": f"{c['schoolShort']} {c['code']}: {c['name']}"})
         texts.append(f"{c['schoolShort']} {c['code']}: {c['name']}. {c.get('topic', '')}. {c.get('summary', '')}")
         for lid, l in c["lectures"].items():
-            items.append({"t": "l", "c": c["id"], "l": lid, "n": l["title"], "k": f"{c['schoolShort']} {c['code']}", "v": bool(l.get("youtube") or l.get("playlist"))})
+            items.append({"t": "l", "c": c["id"], "l": lid, "n": l["title"], "k": f"{c['schoolShort']} {c['code']}", "v": bool(l.get("youtube") or l.get("playlist") or l.get("panopto"))})
             texts.append(f"{l['title']}. {l.get('description') or ''} ({c['name']})")
     model = TextEmbedding("BAAI/bge-small-en-v1.5", cache_dir=os.environ.get("FASTEMBED_CACHE_PATH"))
     vecs = np.array(list(model.embed(texts, batch_size=64)), dtype=np.float32)

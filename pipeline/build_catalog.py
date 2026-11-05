@@ -17,12 +17,21 @@ PALETTE = ["#C0392B", "#7D3C98", "#1E8449", "#A93226", "#1F618D", "#B9770E", "#1
            "#AF601A", "#21618C", "#943126", "#0E6655"]
 
 
+def has_video(l):
+    return bool(l.get("youtube") or l.get("playlist") or l.get("panopto"))
+
+
+def panopto_thumb(p):
+    # Panopto's frame grabber redirects to a public CDN image for public sessions.
+    return f"https://{p['host']}/Panopto/Services/FrameGrabber.svc/FrameRedirect?objectId={p['id']}&mode=Delivery"
+
+
 def stats(c):
     ls = list(c["lectures"].values())
     return {
         "lectures": len(ls),
-        "videos": sum(1 for l in ls if l.get("youtube") or l.get("playlist")),
-        "olderVideos": sum(1 for l in ls if (l.get("youtube") or l.get("playlist")) and l.get("videoTerm")),
+        "videos": sum(1 for l in ls if has_video(l)),
+        "olderVideos": sum(1 for l in ls if has_video(l) and l.get("videoTerm")),
         "slides": sum(1 for l in ls if l.get("slides")),
         "assignments": len(c.get("assignments") or []),
     }
@@ -49,10 +58,11 @@ def main():
         ordered = [c["lectures"][i["id"]] for m in c["modules"] for i in m["items"] if i.get("type") == "lecture"]
         cover = next((l["youtube"] for l in ordered if l.get("youtube") and not l.get("videoTerm")), None) \
             or next((l["youtube"] for l in ordered if l.get("youtube")), None)
+        cover_img = None if cover else next((panopto_thumb(l["panopto"]) for l in ordered if l.get("panopto")), None)
         entry = {k: c.get(k) for k in ("id", "code", "name", "school", "schoolShort", "term", "topic", "color",
                                         "instructors", "officialUrl", "firstOffered", "firstOfferedYear", "firstOfferedMonth", "formerly")}
         entry["topics"] = (c.get("card") or {}).get("topics") or [c.get("topic")]
-        entry.update({"stats": s, "cover": cover, "video": c.get("video") or {"status": "latest" if s["videos"] else "none"}})
+        entry.update({"stats": s, "cover": cover, "coverImg": cover_img, "video": c.get("video") or {"status": "latest" if s["videos"] else "none"}})
         rpath = REVIEWS / f"{c['id']}.json"
         if rpath.exists():
             r = json.loads(rpath.read_text("utf-8"))

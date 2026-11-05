@@ -7,7 +7,9 @@ Two kinds of checks:
   1. Shape: required fields, types, every lecture in exactly one module, ...
   2. Provenance: every URL, YouTube video id and playlist id in the course
      file must appear on a page saved by fetch.py for that course. This is
-     what stops made-up links.
+     what stops made-up links. A Panopto session id may instead appear in the
+     folder listing saved by fetch_panopto.py (pipeline/cache/panopto/<id>.json);
+     the folder id itself must be on a fetched page.
 Exit code 1 if any course has errors.
 """
 import html
@@ -27,6 +29,9 @@ TOPICS = {
     "Data Science", "HCI", "Tools",
 }
 YT = re.compile(r"^[\w-]{11}$")
+UUID = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
+PANOPTO_HOST = re.compile(r"^[a-z0-9-]+\.hosted\.panopto\.com$")
+PANOPTO = ROOT / "pipeline" / "cache" / "panopto"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ATTR = re.compile(r"""(?:href|src|data-src|data-href)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))""", re.I)
 BARE = re.compile(r"""https?://[^\s"'<>()\]]+""")
@@ -129,7 +134,13 @@ def validate(cid: str):
         if seen.get(lid) != 1:
             E(f"lecture {lid} appears in {seen.get(lid, 0)} modules (must be exactly 1)")
 
-    urls_to_check, ids_to_check = [], []
+    urls_to_check, ids_to_check, panopto_ids = [], [], []
+    folder = video.get("panoptoFolder")
+    if folder:
+        if not PANOPTO_HOST.match(str(folder.get("host"))) or not UUID.match(str(folder.get("id"))):
+            E("video.panoptoFolder must be {host: <school>.hosted.panopto.com, id: <folder id>}")
+        else:
+            ids_to_check.append(("video.panoptoFolder", folder["id"]))
     for key in ("officialUrl", "sourceUrl"):
         if c.get(key):
             urls_to_check.append((key, c[key]))
@@ -159,7 +170,17 @@ def validate(cid: str):
                 E(f"{lid}: playlist must be {{list: str, index: int >= 1}}")
             else:
                 ids_to_check.append((f"{lid}.playlist", pl["list"]))
-        if l.get("youtube") or pl:
+        pn = l.get("panopto")
+        if pn:
+            ok = PANOPTO_HOST.match(str(pn.get("host"))) and UUID.match(str(pn.get("id"))) \
+                and all(UUID.match(str(x)) for x in pn.get("parts") or [])
+            if not ok:
+                E(f"{lid}: panopto must be {{host: <school>.hosted.panopto.com, id: <session id>, parts: [<session id>]}}")
+            elif l.get("youtube") or pl:
+                E(f"{lid}: has both a Panopto and a YouTube video")
+            else:
+                panopto_ids += [(f"{lid}.panopto", x) for x in [pn["id"], *(pn.get("parts") or [])]]
+        if l.get("youtube") or pl or pn:
             vids += 1
             if l.get("videoTerm"):
                 older += 1
@@ -219,6 +240,14 @@ def validate(cid: str):
             E(f"video/playlist id not found on any fetched page ({w}): {i}")
         if len(bad_ids) > 15:
             E(f"... and {len(bad_ids) - 15} more ids not found")
+        if panopto_ids:
+            listing = PANOPTO / f"{cid}.json"
+            listed = {s["id"] for s in json.loads(listing.read_text("utf-8"))["sessions"]} if listing.exists() else set()
+            bad_pn = [(w, i) for w, i in panopto_ids if i not in listed and i not in blob]
+            for w, i in bad_pn[:15]:
+                E(f"Panopto session not in the saved folder listing or any fetched page ({w}): {i}")
+            if len(bad_pn) > 15:
+                E(f"... and {len(bad_pn) - 15} more Panopto ids not found")
     summary = f"{len(lectures)} lectures, {vids} with video ({older} from an older term), {slides} with slides, {len(c.get('assignments') or [])} assignments"
     return errs, warns, summary
 

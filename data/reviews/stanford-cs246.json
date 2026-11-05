@@ -43,11 +43,7 @@
    "count": 1
   },
   {
-   "phrase": "thorough on data mining topics",
-   "count": 1
-  },
-  {
-   "phrase": "taught by esteemed faculty",
+   "phrase": "excellent faculty",
    "count": 1
   },
   {
@@ -55,7 +51,11 @@
    "count": 1
   },
   {
-   "phrase": "excellent faculty",
+   "phrase": "taught by esteemed faculty",
+   "count": 1
+  },
+  {
+   "phrase": "thorough on data mining topics",
    "count": 1
   }
  ],
@@ -65,11 +65,11 @@
    "count": 1
   },
   {
-   "phrase": "not a good ML intro",
+   "phrase": "idiosyncratic topic choice",
    "count": 1
   },
   {
-   "phrase": "idiosyncratic topic choice",
+   "phrase": "not a good ML intro",
    "count": 1
   },
   {

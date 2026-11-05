@@ -54,8 +54,8 @@ def build(cid):
     by_author = defaultdict(list)
     for r in reviews:
         by_author[r["author"]].append(r)
-    liked = Counter(p for rs in by_author.values() for p in {x for r in rs for x in (r["liked"] or [])})
-    caveats = Counter(p for rs in by_author.values() for p in {x for r in rs for x in (r["caveats"] or [])})
+    liked = Counter(p for rs in by_author.values() for p in sorted({x for r in rs for x in (r["liked"] or [])}))  # sorted: stable tie order
+    caveats = Counter(p for rs in by_author.values() for p in sorted({x for r in rs for x in (r["caveats"] or [])}))
     hours = [r["hours"] for r in reviews if isinstance(r.get("hours"), (int, float))]
     out = {
         "course": cid,

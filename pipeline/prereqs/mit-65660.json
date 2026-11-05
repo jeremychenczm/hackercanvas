@@ -15,7 +15,8 @@
    "catalogId": "mit-61800",
    "kind": "required",
    "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
-   "source": "https://catalog.mit.edu/search/?P=6.5660"
+   "source": "https://catalog.mit.edu/search/?P=6.5660",
+   "anyOf": "a"
   },
   {
    "code": "6.1810",
@@ -23,7 +24,8 @@
    "catalogId": "mit-61810",
    "kind": "required",
    "quote": "Prereq: 6.1020 and (6.1800 or 6.1810)",
-   "source": "https://catalog.mit.edu/search/?P=6.5660"
+   "source": "https://catalog.mit.edu/search/?P=6.5660",
+   "anyOf": "a"
   }
  ],
  "notes": "MIT catalog entry (course page itself says \"6.102 and 6.180\", older numbering); 6.1800 or 6.1810 is an either-or"

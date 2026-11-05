@@ -7,7 +7,8 @@
    "catalogId": "cmu-15112",
    "kind": "required",
    "quote": "Programming: 15-112 or 15-122.",
-   "source": "https://modernaicourse.org/"
+   "source": "https://modernaicourse.org/",
+   "anyOf": "a"
   },
   {
    "code": "15-122",
@@ -15,7 +16,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Programming: 15-112 or 15-122.",
-   "source": "https://modernaicourse.org/"
+   "source": "https://modernaicourse.org/",
+   "anyOf": "a"
   },
   {
    "code": "21-111",

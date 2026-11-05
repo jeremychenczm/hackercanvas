@@ -15,7 +15,8 @@
    "catalogId": "berkeley-cs61b",
    "kind": "required",
    "quote": "Prerequisites: 61A, along with either 61B or 61BL",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/",
+   "anyOf": "a"
   },
   {
    "code": "CS 61BL",
@@ -23,7 +24,8 @@
    "catalogId": null,
    "kind": "required",
    "quote": "Prerequisites: 61A, along with either 61B or 61BL",
-   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/"
+   "source": "https://www2.eecs.berkeley.edu/Courses/CS61C/",
+   "anyOf": "a"
   }
  ],
  "notes": "61B or 61BL"
