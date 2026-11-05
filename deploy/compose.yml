@@ -1,0 +1,33 @@
+# HackerCanvas on the shared server: a static site served by one small, read-only nginx container.
+#
+# Lives in /srv/hackercanvas next to:
+#   nginx.conf   the site config (this folder)
+#   releases/    one folder per upload by pipeline/deploy.py
+#   current      a link to the live release
+#
+# Nothing here publishes a port: the edge proxy (/srv/edge) reaches the site as `hackercanvas-web` on the shared
+# `edge` network. The container only sees its own folder, read-only, and is capped at 32 MB of memory.
+# After changing nginx.conf, recreate the container (`docker compose up -d --force-recreate`): the file is
+# bind-mounted alone, so a replaced file is not seen by a running container.
+name: hackercanvas
+
+services:
+  web:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    read_only: true
+    mem_limit: 32m
+    volumes:
+      - /srv/hackercanvas:/srv/hackercanvas:ro # same path inside, so the `current` link resolves
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    tmpfs:
+      - /var/cache/nginx
+      - /var/run
+      - /tmp
+    networks:
+      edge:
+        aliases: [hackercanvas-web]
+
+networks:
+  edge:
+    external: true

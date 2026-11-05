@@ -8,15 +8,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <!-- bump ?v= when assets change, so browsers drop their cached copy -->
-  <link rel="stylesheet" href="assets/style.css?v=2026-11-05">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff6600'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='bold' font-size='15' fill='white' text-anchor='middle'%3EHC%3C/text%3E%3C/svg%3E">
+  <!-- ?v= busts browser caches; pipeline/deploy.py replaces it with a hash of the files on upload -->
+  <link rel="stylesheet" href="assets/style.css?v=2026-11-05c">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <meta name="theme-color" content="#4c0a3e">
+  <meta property="og:image" content="assets/icon-512.png">
 </head>
 <body>
   <nav id="global-nav" aria-label="Global navigation"></nav>
   <div id="app">
     <main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
   </div>
-  <script src="assets/app.js?v=2026-11-05"></script>
+  <script src="assets/app.js?v=2026-11-05c"></script>
 </body>
 </html>

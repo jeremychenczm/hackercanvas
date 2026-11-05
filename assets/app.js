@@ -102,7 +102,7 @@
   ];
   function renderGlobalNav(active) {
     document.getElementById("global-nav").innerHTML =
-      `<a class="logo" href="#/" title="HackerCanvas"><span>HC</span></a>` +
+      `<a class="logo" href="#/" title="HackerCanvas"><img src="assets/logo-96.png" alt="HackerCanvas" width="52" height="52"></a>` +
       NAV.map(([key, label, href]) =>
         `<a class="item ${key === active ? "active" : ""}" href="${href}">${icon(key)}<span>${label}</span></a>`).join("") +
       `<div class="spacer"></div>`;
@@ -647,7 +647,7 @@
   // before a course, so every arrow points right). Only arrows inside a lane are drawn; links to
   // other fields show as dots on the card and are drawn when a course is hovered or selected.
   // "Any one of" alternatives meet at an "or" pill. Plain DOM + SVG, no library.
-  const MAP_COLOR = { "Foundations": "#3a78b8", "Systems": "#23917f", "Machine Learning": "#7357b8", "LLMs & Agents": "#c0457a" };
+  const MAP_COLOR = { "Foundations": "#3a78b8", "Systems": "#23917f", "Machine Learning": "#7357b8", "LLMs & Agents": "#c7792a" };
   function viewMap(pin) {
     setTimeout(() => drawMap(pin));
     const line = (cls, style, label) => `<span><i class="ln ${cls}"${style ? ` style="${style}"` : ""}></i>${label}</span>`;
@@ -787,7 +787,7 @@
       panel.classList.toggle("empty", !f);
       if (!f) {
         panel.innerHTML = `<p class="muted"><b>Hover a course</b> to see what comes before and after it. Click to keep it selected; press Esc or click empty space to clear. Double-click opens the course.</p>
-          <ul class="map-key"><li><i style="background:var(--brand)"></i>Orange: everything to take first</li><li><i style="background:var(--map-next)"></i>Green: courses that build on it</li><li><i class="ring"></i>Purple: the same HN users also recommend</li></ul>`;
+          <ul class="map-key"><li><i style="background:var(--brand)"></i>Plum: everything to take first</li><li><i style="background:var(--map-next)"></i>Green: courses that build on it</li><li><i class="ring"></i>Gold: the same HN users also recommend</li></ul>`;
         return;
       }
       const n = byId.get(f.id), needs = [], groupsSeen = new Set();

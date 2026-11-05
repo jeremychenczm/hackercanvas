@@ -1,11 +1,11 @@
 {
  "course": "cmu-15445",
- "generated": "2026-11-04",
+ "generated": "2026-11-05",
  "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule, plus HN Algolia for newer comments; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
  "counts": {
-  "mentions": 120,
-  "mentionPeople": 93,
-  "mentionMonths": 73,
+  "mentions": 121,
+  "mentionPeople": 94,
+  "mentionMonths": 74,
   "labeled": 77,
   "people": 31,
   "reviewMonths": 27,
@@ -74,7 +74,7 @@
   "2023": 26,
   "2024": 8,
   "2025": 10,
-  "2026": 4
+  "2026": 5
  },
  "reviews": [
   {

@@ -84,7 +84,11 @@ def build(cid):
         "byYear": dict(sorted(Counter(m["date"][:4] for m in mentions).items())),
         "reviews": sorted([r for r in labeled if r["stance"] != "other"], key=lambda r: r["date"], reverse=True),
     }
-    (REVIEWS / f"{cid}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
+    path = REVIEWS / f"{cid}.json"
+    old = json.loads(path.read_text("utf-8")) if path.exists() else None
+    if old and {**old, "generated": None} == {**out, "generated": None}:
+        out["generated"] = old.get("generated")  # nothing changed: keep the date, so updates don't touch every file
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
     return out
 
 

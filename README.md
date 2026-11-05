@@ -13,15 +13,21 @@ The site also has:
 
 It is built the way Karpathy's HackerTube is: scan the full HN archive, let an LLM label the comments, and put a familiar UI on top. [DATA.md](DATA.md) describes the data and the method.
 
+Live at <https://hackercanvas.com>.
+
 ## Run it
 
 ```bash
 python -m http.server 8765
 ```
 
-Then open <http://127.0.0.1:8765/>. Opening `index.html` directly from disk does not work, because the page loads its data with `fetch`.
+Then open <http://127.0.0.1:8765/>. Opening `index.html` directly from disk does not work, because the page loads its data with `fetch`. On Windows, Hyper-V sometimes reserves port ranges; if the port is refused (WinError 10013), pick another one, such as 8600.
 
 The front end is static HTML, CSS and JavaScript with no build step. The map is plain DOM and SVG. The only library loaded from a CDN is transformers.js for search; its model (about 33 MB) downloads the first time someone searches.
+
+## Update and deploy
+
+The data is refreshed on a local computer, not on the server: `python -I pipeline/update.py` fetches new HN comments, playlist videos and course-page changes, rebuilds and validates, and lists what needs judgment. `python -I pipeline/deploy.py` then uploads `index.html`, `assets/` and `data/` (about 2 MB packed) to the server, where one read-only nginx container serves them. [pipeline/UPDATE.md](pipeline/UPDATE.md) has the full procedure.
 
 ## How courses get in
 
@@ -87,6 +93,7 @@ data/graph.json            the course map: nodes and prerequisite/related edges
 data/search/               search rows and int8 embeddings
 pipeline/                  scripts, prompts and specs that produce data/
 pipeline/cache/            fetched pages and HN scan results (ignored by git; re-run to rebuild)
+deploy/                    the server's container (compose.yml) and site config (nginx.conf)
 ```
 
 ## Disk use

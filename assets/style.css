@@ -1,9 +1,10 @@
-/* HackerCanvas: a Canvas-style layout in its own colors (HN orange + slate). */
+/* HackerCanvas: a Canvas-style layout in its own colors (plum from the seal + slate). */
 :root {
   --nav-bg: #22272e;
   --nav-fg: #ffffff;
-  --brand: #ff6600;
-  --brand-dark: #d45500;
+  --brand: #5a1249;
+  --brand-dark: #400c34;
+  --brand-soft: #f6edf4;
   --ink: #2d3b45;
   --ink-soft: #6b7780;
   --line: #c7cdd1;
@@ -43,10 +44,7 @@ h3 { font-size: 17px; font-weight: 700; }
   display: flex; align-items: center; justify-content: center;
   height: 84px; border-bottom: 1px solid rgba(255,255,255,.12);
 }
-#global-nav .logo span {
-  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 10px;
-  background: var(--brand); color: #fff; font-weight: 900; font-size: 19px; letter-spacing: -.5px;
-}
+#global-nav .logo img { display: block; width: 52px; height: 52px; border-radius: 50%; background: #fff; }
 #global-nav a.item {
   display: flex; flex-direction: column; align-items: center; gap: 4px;
   padding: 12px 4px; color: var(--nav-fg); font-size: 12px; text-align: center;
@@ -265,7 +263,7 @@ table.list td.num { text-align: right; white-space: nowrap; }
 .kv dd { margin: 0; }
 .notice {
   border: 1px solid var(--line); border-left: 6px solid var(--brand); border-radius: 4px;
-  padding: 12px 16px; background: #fffaf5; max-width: 860px; margin: 16px 0; font-size: 14px;
+  padding: 12px 16px; background: var(--brand-soft); max-width: 860px; margin: 16px 0; font-size: 14px;
 }
 .empty { color: var(--ink-soft); padding: 24px 0; }
 
@@ -297,7 +295,7 @@ table.list td.num { text-align: right; white-space: nowrap; }
 .module-head .folder-ico { width: 20px; height: 20px; color: #c9a227; fill: #f6e7a8; flex: none; }
 
 /* ---------- course map: one lane per field, prerequisite steps left to right ---------- */
-:root { --map-next: #18936a; --map-rel: #8a63d2; --map-faint: #9aa3aa; --map-bg: #fbfaf7; }
+:root { --map-next: #18936a; --map-rel: #b8860b; --map-faint: #9aa3aa; --map-bg: #fbfaf7; }
 .map-intro { max-width: 980px; }
 .map-tools { margin: 14px 0 8px; max-width: 520px; }
 .map-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 12.5px; color: var(--ink-soft); margin-bottom: 12px; }
@@ -340,7 +338,7 @@ table.list td.num { text-align: right; white-space: nowrap; }
 .lane-chip i { width: 7px; height: 7px; border-radius: 50%; background: var(--g); }
 .lane-chip span { color: var(--ink-soft); }
 .lane-card.focus, .lane-chip.focus { box-shadow: 0 0 0 2px var(--ink); }
-.lane-card.anc { border-color: var(--brand); background: #fff4ec; }
+.lane-card.anc { border-color: var(--brand); background: var(--brand-soft); }
 .lane-card.desc { border-color: var(--map-next); background: #eefaf4; }
 .lane-card.rel, .lane-chip.rel { border-color: var(--map-rel); border-style: dashed; }
 .lane-card.dim, .lane-chip.dim, .lane-card.miss, .lane-chip.miss { opacity: .28; }
