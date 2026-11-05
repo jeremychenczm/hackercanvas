@@ -1,6 +1,6 @@
 # HackerCanvas
 
-94 public university CS courses from 20 schools in a Canvas-style layout. Each course has:
+117 public university CS courses from 21 schools in a Canvas-style layout. Each course has:
 
 - a page per lecture with the video, slides, notes and readings in one place;
 - weekly modules with done checkmarks, and a Files page with one folder per lecture;
@@ -25,14 +25,15 @@ The front end is static HTML, CSS and JavaScript with no build step. The map is 
 
 ## How courses get in
 
-1. **Discover.** Three agents list candidate courses into `pipeline/discovery/*.json`:
-   - one covers courses first taught in 2024–2026;
-   - two cover older courses (systems and AI), seeded from cs-video-courses, csdiy.wiki and HN.
+1. **Discover.** Agents list candidate courses into `pipeline/discovery/*.json`, following `pipeline/DISCOVERY_SPEC.md`:
+   - first they sweep each school's official course listings (registrar and department pages, special-topics numbers);
+   - then they use roundups, HN, cs-video-courses and csdiy.wiki as leads;
+   - renumbered courses keep their current code.
 
-   Every candidate URL must return HTTP 200.
+   Every candidate URL must return HTTP 200. The first pass used only searches and memory, and it missed about 20 strong courses; see the spec.
 2. **Select.** `python -I pipeline/select_courses.py --target 100` writes `pipeline/selected.json`:
    - every course first taught in 2024 or later is in;
-   - the remaining places go to older courses that HN comments name most often;
+   - the remaining places go to older courses with the strongest HN signal: comments that name them, plus a tenth of the points of the best stories that name them or link their site;
    - the order is newest course first, in waves of 20.
 3. **Extract.** Agents follow `pipeline/COURSE_SPEC.md`:
    - materials come from the newest offering whose materials are public;
@@ -114,15 +115,15 @@ You can delete the HN archive after the scan. `download_hn_dump.py` resumes from
 
 | | |
 |---|---|
-| Courses | 94 from 20 schools; 28 first taught in 2024 or later |
-| Lectures | 2,229 |
-| Lectures with a video | 1,028 in 52 courses; 407 of them come from an older offering |
-| Slide decks / assignments | 1,246 / 706 |
-| HN comments naming a course | 4,073; 3,171 labeled |
-| Reviewers | 933; 51 courses have a grade |
-| Prerequisite links / related links on the map | 84 / 18 |
+| Courses | 117 from 21 schools; 36 first taught in 2024 or later |
+| Lectures | 2,734 |
+| Lectures with a video | 1,228 in 63 courses; 569 of them come from an older offering |
+| Slide decks / assignments | 1,553 / 850 |
+| HN comments naming a course | 5,415; 3,465 labeled |
+| Reviewers | 1,106; 59 courses have a grade |
+| Prerequisite links / related links on the map | 109 / 22 |
 
-Discovery missed CMU 11-768 AI Agents (Fall 2026), so it was added by hand on 2026-11-05. The selection had 100 courses. Seven were skipped because nothing usable is public:
+On 2026-11-05 an audit found 23 strong courses that discovery had missed or the old ranking had dropped. These include CMU 11-768, MIT 6.S978, 6.851 and 6.S191, Stanford CS146S and CS193p, CMU 17-445 and Nand to Tetris. They were added by hand, and `pipeline/DISCOVERY_SPEC.md` now describes a fuller sweep. The original selection had 100 courses. Seven were skipped because nothing usable is public:
 - `unc-comp790199` and `nyustern-foundationsofaiagents`: the site has only a schedule or an overview.
 - `caltech-cs159`: the schedule is an embedded Google Drive file.
 - `princeton-cos568`: the syllabi are Google Docs that need a login.
@@ -131,7 +132,7 @@ Discovery missed CMU 11-768 AI Agents (Fall 2026), so it was added by hand on 20
 
 ## Known gaps
 
-- **Videos behind a login.** 42 courses have no public video. Their recordings are on Canvas, Panopto, Kaltura or bCourses behind a campus login. No older offering of those courses posted official YouTube videos.
+- **Videos behind a login.** 54 courses have no public video. Most record their lectures, but the recordings are on Canvas, Panopto, Kaltura or bCourses behind a campus login. A few are not recorded at all (CS146S, CS166, CS2680). No older offering of these courses posted official public videos.
 - **15-213's videos are from 2015.** Every 15-213 offering after Spring 2016 needs a CMU login. So the lectures play the official Fall 2015 Panopto recordings by Bryant and O'Hallaron, matched by topic to the Fall 2026 schedule. Fall 2026 has four "Machine Programming" lectures, named only by number, and those are matched by order.
 - **Some videos play only on YouTube.** Stanford Online turned off embedding for its uploads. Those lectures show a thumbnail that opens YouTube.
 - **Playlist order is not lecture order.** CS285 splits each lecture into parts, and CS224n mixes 2023 and 2024 recordings. Videos are matched to lectures by title, not by position.

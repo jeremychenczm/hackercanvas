@@ -1,0 +1,1118 @@
+{
+ "id": "mit-6001",
+ "code": "6.001",
+ "name": "Structure and Interpretation of Computer Programs",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Intro CS",
+ "term": "Spring 2005",
+ "termStart": "2005-02-01",
+ "firstOffered": "1980",
+ "firstOfferedYear": 1980,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Eric Grimson",
+  "Peter Szolovits",
+  "Trevor Darrell"
+ ],
+ "language": "Scheme",
+ "prerequisites": null,
+ "formerly": null,
+ "officialUrl": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/",
+ "sourceUrl": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/pages/calendar/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "MIT's classic introductory subject built on the textbook Structure and Interpretation of Computer Programs: procedures and processes, higher-order procedures, data abstraction, symbols and tagged data, mutation and the environment model, object-oriented programming, streams and lazy evaluation, and a metacircular evaluator for Scheme. Students write Scheme in six programming projects. The videos are Abelson and Sussman's 1986 lectures of the course, recorded for Hewlett-Packard.",
+ "hnAliases": [
+  "6.001",
+  "MIT 6.001",
+  "SICP lectures",
+  "SICP videos",
+  "SICP course",
+  "Abelson and Sussman lectures"
+ ],
+ "hnMatch": "(?<![\\d.$€£/])\\b6\\.001\\b(?!\\.?\\d|%)(?=.{0,80}\\b(mit|sicp|scheme|lisp|abelson|sussman|course|class|lectures?|ocw|intro)\\b)|\\b(mit|mit's|sicp|scheme|lisp|abelson|sussman|course|class|took|taking|taught)\\b.{0,60}(?<![\\d.$€£/])\\b6\\.001\\b(?!\\.?\\d|%)|\\bsicp\\b.{0,30}\\b(video )?(lectures?|videos?|course|class)\\b(?! notes)|\\b(abelson|sussman)('s)?\\b.{0,40}\\b(lectures?|videos?|course|class)\\b",
+ "video": {
+  "status": "older",
+  "term": "1986",
+  "playlist": null,
+  "note": "Spring 2005 lectures were not recorded on video. The videos are the twenty 1986 lectures by Hal Abelson and Gerald Jay Sussman, given for Hewlett-Packard employees and posted on OCW's 6.001 page from MIT OpenCourseWare's YouTube channel. Ten are attached to the 2005 lecture on the same topic; the other ten are under Older recordings."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 0",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project0/"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project1/"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project2/"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/web/"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 17–20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 4",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/st05project4/"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 21–24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 5",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project5_eval/"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 25–26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l25"
+    },
+    {
+     "type": "lecture",
+     "id": "l26"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · 1986",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    },
+    {
+     "type": "lecture",
+     "id": "r10"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction to Computation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-J_xL4IGhJA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture1webhand/",
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page: 1A Overview and Introduction to Lisp (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/1a-overview-and-introduction-to-lisp/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Scheme Basics",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture2webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 1.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "A Story about using Lisp in a Startup Company",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture2lispstor/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Procedures, Processes, and Recursion",
+   "date": null,
+   "lecturer": null,
+   "youtube": "V_7mmwpgJHU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture3webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 1.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 1B Procedures and Processes; Substitution Model (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/1b-procedures-and-processes-substitution-model/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Orders of Growth and Kinds of Procedures",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture4webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 1.2",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Data Abstraction",
+   "date": null,
+   "lecturer": null,
+   "youtube": "DrFkf-T-6Co",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture5webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 2.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 2B Compound Data (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/2b-compound-data/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Higher Order Procedures",
+   "date": null,
+   "lecturer": null,
+   "youtube": "eJeMOEiHv8c",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture6webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 1.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 2A Higher-order Procedures (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/2a-higher-order-procedures/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Good Programming Practices",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture7webhand/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Using Higher Order Procedures",
+   "date": null,
+   "lecturer": null,
+   "youtube": "PEwZL3H2oKg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture8webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 1.3",
+     "url": null
+    },
+    {
+     "title": "SICP Section 2.2.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 3A Henderson Escher Example (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/3a-henderson-escher-example/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Symbols and Quotation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "bV87UzKMRtE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture9webhand/",
+   "readings": [
+    {
+     "title": "SICP Section 2.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 3B Symbolic Differentiation; Quotation (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/3b-symbolic-differentiation-quotation/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Tagged Data",
+   "date": null,
+   "lecturer": null,
+   "youtube": "OscT4N2qq7o",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture10webhan/",
+   "readings": [
+    {
+     "title": "SICP Section 2.4",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 4B Generic Operators (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/4b-generic-operators/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Advanced Data Types",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture11webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Data Mutation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "yedzRWhi-9E",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture12webhan/",
+   "readings": [
+    {
+     "title": "SICP Section 3.3.1-3.3.3",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "OCW video page: 5B Computational Objects (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/5b-computational-objects/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l13": {
+   "num": 13,
+   "title": "Live Lecture: Trees, Graphs and Search",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture13webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Live Lecture: Graphs and Search",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Environment Model",
+   "date": null,
+   "lecturer": null,
+   "youtube": "dO1aqPBJCPg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture15webhan/",
+   "readings": [
+    {
+     "title": "SICP Section 3.1",
+     "url": null
+    },
+    {
+     "title": "SICP Section 3.2",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Online lecture notes, part 2",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture15webha2/",
+     "kind": "notes"
+    },
+    {
+     "title": "OCW video page: 5A Assignment, State, and Side-effects (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/5a-assignment-state-and-side-effects/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l16": {
+   "num": 16,
+   "title": "Object Oriented Programming I",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture16webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Object Oriented Programming II",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture17_webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Object Oriented Programming III",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture18_webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Interpretation",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture19webhan/",
+   "readings": [],
+   "links": [
+    {
+     "title": "Online lecture notes, part 2",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture19webha2/",
+     "kind": "notes"
+    },
+    {
+     "title": "Interpreter code",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture19interco/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "The Meta-circular Evaluator",
+   "date": null,
+   "lecturer": null,
+   "youtube": "aAlR3cezPJg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture20webhan/",
+   "readings": [
+    {
+     "title": "SICP Section 4.1",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Evaluator code",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture20evalco/",
+     "kind": "code"
+    },
+    {
+     "title": "OCW video page: 7A Metacircular Evaluator, Part 1 (1986)",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/7a-metacircular-evaluator-part-1/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l21": {
+   "num": 21,
+   "title": "Lazy Evaluation",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture21webhan/",
+   "readings": [
+    {
+     "title": "SICP Section 4.2",
+     "url": null
+    },
+    {
+     "title": "SICP Section 3.5",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Online lecture notes, part 2",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture21webha2/",
+     "kind": "notes"
+    },
+    {
+     "title": "Lazy evaluator code",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture21lazyeva/",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Asynchronous Computing",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture22webhan/",
+   "readings": [
+    {
+     "title": "SICP Section 3.4",
+     "url": null
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Universal Machines",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture23webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Live Lecture: Geometric Folding Algorithms: Origami, Linkages, and Polyhedra (Guest lecture by Erik Demaine)",
+   "date": null,
+   "lecturer": "Erik Demaine",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Live Lecture: Peer-To-Peer Computing Research: A Fad? (Guest lecture by Frans Kaashoek)",
+   "date": null,
+   "lecturer": "Frans Kaashoek",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Computability",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/lecture26webhan/",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "4A: Pattern Matching and Rule-based Substitution",
+   "date": null,
+   "lecturer": null,
+   "youtube": "_fXQ1SwKjDg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/4a-pattern-matching-and-rule-based-substitution/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r02": {
+   "num": 2,
+   "title": "6A: Streams, Part 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": "JkGKLILLy0I",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/6a-streams-part-1/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r03": {
+   "num": 3,
+   "title": "6B: Streams, Part 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": "qp05AtXbOP0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/6b-streams-part-2/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r04": {
+   "num": 4,
+   "title": "7B: Metacircular Evaluator, Part 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": "QVEOq5k6Xi0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/7b-metacircular-evaluator-part-2/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r05": {
+   "num": 5,
+   "title": "8A: Logic Programming, Part 1",
+   "date": null,
+   "lecturer": null,
+   "youtube": "rCqMiPk1BJE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/8a-logic-programming-part-1/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r06": {
+   "num": 6,
+   "title": "8B: Logic Programming, Part 2",
+   "date": null,
+   "lecturer": null,
+   "youtube": "GReBwkGFZcs",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/8b-logic-programming-part-2/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r07": {
+   "num": 7,
+   "title": "9A: Register Machines",
+   "date": null,
+   "lecturer": null,
+   "youtube": "cIc8ZBMcqAc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/9a-register-machines/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r08": {
+   "num": 8,
+   "title": "9B: Explicit-control Evaluator",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Z8-qWEEwTCk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/9b-explicit-control-evaluator/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r09": {
+   "num": 9,
+   "title": "10A: Compilation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "TqO6V3qR9Ws",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/10a-compilation/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "r10": {
+   "num": 10,
+   "title": "10B: Storage Allocation and Garbage Collection",
+   "date": null,
+   "lecturer": null,
+   "youtube": "AbK4bZhUk48",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "1986",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "OCW video page",
+     "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/10b-storage-allocation-and-garbage-collection/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "Project 0",
+   "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project0/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 1",
+   "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project1/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 2",
+   "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project2/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 3",
+   "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/web/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 4",
+   "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/st05project4/",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 5",
+   "url": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/resources/project5_eval/",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Reviewers call Abelson and Sussman's 1986 lectures charming and mind-opening, a companion to the SICP book that builds deep programming fundamentals; a few find them hard going and the delivery terse.",
+  "level": "Intro",
+  "workload": "Heavy: six Scheme projects, very challenging material",
+  "bestFor": "programmers wanting deep foundations in abstraction",
+  "topics": [
+   "Intro CS",
+   "PL & Compilers"
+  ]
+ },
+ "color": "#2E4053",
+ "stats": {
+  "lectures": 36,
+  "videos": 20,
+  "olderVideos": 20,
+  "slides": 0,
+  "assignments": 6
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "course": "cmu-15418",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "5805255",
+   "stance": "rec",
+   "why": "Former student calls it a great class; CUDA grep was their final project.",
+   "liked": [
+    "great class",
+    "memorable final project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "CMU student, Spring 2012",
+   "quote": "This was a final project for 15-418 in Spring of 2012 (that was a great class)."
+  },
+  {
+   "id": "5804217",
+   "stance": "reference",
+   "why": "Notes that CUDA grep was a homework project for the course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17042231",
+   "stance": "reference",
+   "why": "Lists it as one option for CMU's CS systems requirement.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23172876",
+   "stance": "rec",
+   "why": "Points to its lecture as a good presentation on micropolygon rendering.",
+   "liked": [
+    "good lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here is a good presentation on micropolygon rendering"
+  },
+  {
+   "id": "33762741",
+   "stance": "reference",
+   "why": "Links its micropolygon rendering pipeline lecture as a resource.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39937953",
+   "stance": "reference",
+   "why": "Cites its interconnect lecture slides when discussing network scaling.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

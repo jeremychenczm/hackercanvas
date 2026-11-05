@@ -1,0 +1,11 @@
+{
+ "course": "cmu-11711",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: LLaMA build, NLP system, team project",
+ "bestFor": "aspiring NLP researchers learning LLM foundations",
+ "topics": [
+  "NLP & LLMs",
+  "Deep Learning"
+ ]
+}

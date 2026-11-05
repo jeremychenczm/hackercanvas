@@ -1,0 +1,10 @@
+{
+ "course": "stanford-cs166",
+ "whyHN": "Commenters praise Schwarz's exceptionally clear slides and handouts, and use the suggested project topics as a tour of obscure data structures; there are no public videos.",
+ "level": "Advanced",
+ "workload": "Moderate: six problem sets, proofs plus C++",
+ "bestFor": "algorithms students wanting advanced data structures",
+ "topics": [
+  "Algorithms & Theory"
+ ]
+}

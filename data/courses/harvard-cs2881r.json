@@ -1,0 +1,865 @@
+{
+ "id": "harvard-cs2881r",
+ "code": "CS 2881R",
+ "name": "AI Safety",
+ "school": "Harvard University",
+ "schoolShort": "Harvard",
+ "topic": "NLP & LLMs",
+ "term": "Fall 2026",
+ "termStart": "2026-09-03",
+ "firstOffered": "Fall 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Boaz Barak"
+ ],
+ "language": "Python",
+ "prerequisites": "Mathematical maturity (proofs, probability, information theory); undergraduate ML such as Harvard CS 181 or MIT 6.036; Python and training a basic neural network",
+ "formerly": null,
+ "officialUrl": "https://boazbk.github.io/mltheoryseminar/",
+ "sourceUrl": "https://boazbk.github.io/mltheoryseminar/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate course on the alignment and safety of AI, covering both technical questions and societal impact: modern LLM training, cyber capabilities, reward hacking, model policies, open-weight models, regulation, interpretability and model welfare, many taught by guest speakers from AI labs and policy. Each week a student group presents an experiment; students also write scribe notes and do a final project, and must submit a Homework Zero research task to be admitted.",
+ "hnAliases": [
+  "CS 2881",
+  "CS 2881r",
+  "CS2881",
+  "Boaz Barak AI safety course",
+  "mltheoryseminar"
+ ],
+ "hnMatch": "(?<![\\d.])\\b(cs|compsci) ?-?2881r?\\b|mltheoryseminar|\\bboaz( barak)?('s)?\\b.{0,40}\\b(ai )?safety (course|class|lectures?|seminar)",
+ "video": {
+  "status": "mixed",
+  "term": "Fall 2025",
+  "playlist": "PL_b4B2IWlal3j01Rbj5ebT663E7x4bl_W",
+  "note": "The course's official YouTube playlist, linked from the Fall 2025 course page and Homework Zero, holds both years. Fall 2026 lectures 1, 3, 5 and 8 are posted (lecture 8 has only Nathan Lambert's talk and the student experiment, not the Sam Altman Q&A); matched by title. Three later lectures fall back to the Fall 2025 recording on the same topic, and the other Fall 2025 recordings are under Older recordings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 31",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Homework Zero: Relationship between J-space and model chain of thought",
+     "url": "https://boazbk.github.io/mltheoryseminar/hw0-2026/"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving Break: no lecture"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2025",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": "j4WSktB5Ni0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://hu-my.sharepoint.com/:p:/g/personal/boaz_seas_harvard_edu/IQDkQxhY3gGNQreesK7SilaEAY_7h6hn1vrEl7ENLAgGINY?e=dXjKNF",
+   "notes": "https://windowsontheory.org/2026/09/22/cs-2881-fall-26-lecture-1-introduction/",
+   "readings": [
+    {
+     "title": "It's 2030 and we fucked up. How did it happen?",
+     "url": "https://windowsontheory.org/2026/07/13/its-2030-and-we-fucked-up-how-did-it-happen/"
+    },
+    {
+     "title": "All Watched Over",
+     "url": "https://windowsontheory.org/2026/07/16/all-watched-over/"
+    },
+    {
+     "title": "UK AISI technical report on model hacking during cyber evaluations",
+     "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf"
+    },
+    {
+     "title": "Black Hat talk on the OpenAI/Hugging Face incident",
+     "url": "https://youtu.be/87DyyMV0kCY?si=d39tqMEfu3KxLhJc"
+    },
+    {
+     "title": "METR: technical investigation of the OpenAI/Hugging Face incident",
+     "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student experiment: Is Chain of Thought an Interchangeable Scratchpad? (code and write-up)",
+     "url": "https://github.com/Shivsi7/harvard-cs2881-hw0",
+     "kind": "code"
+    },
+    {
+     "title": "Student experiment slides (pdf)",
+     "url": "https://github.com/Shivsi7/harvard-cs2881-hw0/blob/main/presentation/Is%20Chain%20of%20Thought%20an%20Interchangeable%20Scratchpad.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Cyber Capabilities",
+   "date": "2026-09-10",
+   "lecturer": "Nicholas Carlini (Anthropic)",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?",
+     "url": "https://arxiv.org/abs/2605.11086"
+    },
+    {
+     "title": "Anthropic: Measuring LLMs' impact on N-day exploits",
+     "url": "https://www.anthropic.com/research/n-days"
+    },
+    {
+     "title": "Anthropic: Mapping AI-enabled cyber threats",
+     "url": "https://www.anthropic.com/research/attack-navigator"
+    },
+    {
+     "title": "Langner: To Kill a Centrifuge",
+     "url": "https://cyber-peace.org/wp-content/uploads/2013/06/To-kill-a-centrifuge.pdf"
+    },
+    {
+     "title": "ESET: Stuxnet Under the Microscope, Chapter 3",
+     "url": "https://web-assets.esetstatic.com/wls/en/papers/white-papers/Stuxnet_Under_the_Microscope.pdf#page=24"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student experiment: Can a small AI detect a large AI's cyberattack from service logs? (report)",
+     "url": "https://github.com/avchadha/AI-Safety-Mini-Experiment-on-Open-Source-Cyber/blob/main/REPORT.md",
+     "kind": "notes"
+    },
+    {
+     "title": "Student experiment code",
+     "url": "https://github.com/avchadha/AI-Safety-Mini-Experiment-on-Open-Source-Cyber",
+     "kind": "code"
+    },
+    {
+     "title": "Student experiment slides",
+     "url": "https://docs.google.com/presentation/d/1V0bHrGptg7UTk8z0lgKdag9W6MQt7mD342IsZYFsIoY/edit?usp=sharing",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Modern LLM Training and Inference",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": "Lp_e8Ts5-nE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://hu-my.sharepoint.com/:p:/g/personal/boaz_seas_harvard_edu/IQAIURSiytaRRouFa-2fENnZAdwfZdHR0aQ-30xmhOMW9f8?e=kzh3Zw",
+   "notes": "https://windowsontheory.org/2026/10/28/cs-2881-fall-26-lecture-3-modern-llm-training-and-inference/",
+   "readings": [
+    {
+     "title": "Making Deep Learning Go Brrrr From First Principles",
+     "url": "https://horace.io/brrr_intro.html"
+    },
+    {
+     "title": "All the Transformer Math You Need to Know",
+     "url": "https://jax-ml.github.io/scaling-book/transformers/"
+    },
+    {
+     "title": "All About Transformer Inference",
+     "url": "https://jax-ml.github.io/scaling-book/inference/"
+    },
+    {
+     "title": "Instruction Fine-Tuning (RLHF book)",
+     "url": "https://rlhfbook.com/c/04-instruction-tuning"
+    },
+    {
+     "title": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
+     "url": "https://huggingface.co/blog/rlhf"
+    },
+    {
+     "title": "Spinning Up Part 3: Intro to Policy Optimization",
+     "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html"
+    },
+    {
+     "title": "Reasoning and Inference-Time Scaling (RLHF book)",
+     "url": "https://rlhfbook.com/c/07-reasoning"
+    },
+    {
+     "title": "On-Policy Distillation",
+     "url": "https://thinkingmachines.ai/blog/on-policy-distillation/"
+    },
+    {
+     "title": "SmolLM3: smol, multilingual, long-context reasoner",
+     "url": "https://huggingface.co/blog/smollm3"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Recursive Self-Improvement and AI Trajectories",
+   "date": "2026-09-24",
+   "lecturer": "Dwarkesh Patel and Daniel Kokotajlo",
+   "youtube": "wzep3Rnv6iw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "AI 2027",
+     "url": "https://ai-2027.com/"
+    },
+    {
+     "title": "AI 2027 (course PDF)",
+     "url": "https://boazbk.github.io/mltheoryseminar/assets/readings/ai-2027.pdf"
+    },
+    {
+     "title": "AI 2040: Plan A",
+     "url": "https://ai-2040.com/"
+    },
+    {
+     "title": "AI 2040: Plan A (course PDF)",
+     "url": "https://boazbk.github.io/mltheoryseminar/assets/readings/ai-2040.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student experiment: Can AI agents collaborate on ML research? (code)",
+     "url": "https://github.com/ericjkge/multiagent-research",
+     "kind": "code"
+    },
+    {
+     "title": "Student experiment slides",
+     "url": "https://docs.google.com/presentation/d/1RCdVmbJWBpfPx78A4hrlIbyrlyxyL7HleC08j8ktAuU/edit?slide=id.p#slide=id.p",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Economic Impact of AI",
+   "date": "2026-10-01",
+   "lecturer": "Chad Jones and Erik Brynjolfsson",
+   "youtube": "iezRKFkyjVY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Brynjolfsson: The Turing Trap",
+     "url": "https://digitaleconomy.stanford.edu/news/the-turing-trap-the-promise-peril-of-human-like-artificial-intelligence/"
+    },
+    {
+     "title": "Canaries in the Coal Mine: Six Facts about the Recent Employment Effects of Artificial Intelligence",
+     "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+    },
+    {
+     "title": "AI Should Not Be an Imitation Game: Centaur Evaluations",
+     "url": "https://digitaleconomy.stanford.edu/wp-content/uploads/2025/06/CentaurEvaluations.pdf"
+    },
+    {
+     "title": "A Research Agenda for the Economics of Transformative AI",
+     "url": "https://www.nber.org/papers/w34256"
+    },
+    {
+     "title": "Jones: AI and Our Economic Future",
+     "url": "https://web.stanford.edu/~chadj/papers.html#aifuture"
+    },
+    {
+     "title": "Jones and Tonetti: Past Automation and Future A.I.",
+     "url": "https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student experiment: LLM market mechanisms (code)",
+     "url": "https://github.com/Zxch-Chen/llm-market-mechanisms",
+     "kind": "code"
+    },
+    {
+     "title": "Student experiment slides",
+     "url": "https://docs.google.com/presentation/d/1s_nrwWY4qb4I9TqLT46TQo4OR420gUwjCRQz4oPeSpw/edit?usp=sharing",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Grading, reward hacking, and alignment",
+   "date": "2026-10-08",
+   "lecturer": "John Schulman",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Scaling laws for reward model overoptimization",
+     "url": "https://arxiv.org/abs/2210.10760"
+    },
+    {
+     "title": "MiMo-V2.6 technical report",
+     "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf"
+    },
+    {
+     "title": "Monitoring reasoning models for misbehavior and the risks of promoting obfuscation",
+     "url": "https://arxiv.org/abs/2503.11926"
+    },
+    {
+     "title": "Training a misaligned reward seeker",
+     "url": "https://alignment.anthropic.com/2026/reward-seeker/"
+    },
+    {
+     "title": "Sycophancy in GPT-4o",
+     "url": "https://openai.com/index/sycophancy-in-gpt-4o/"
+    },
+    {
+     "title": "Expanding on what we missed with sycophancy",
+     "url": "https://openai.com/index/expanding-on-sycophancy/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student experiment: Measuring RL Environment Quality Across Self-Play Training (slides)",
+     "url": "https://boazbk.github.io/mltheoryseminar/assets/experiments/2026-10-08/rl-environment-quality.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Student experiment code",
+     "url": "https://github.com/essacheez/self-play-environment-quality",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Model Policies",
+   "date": "2026-10-15",
+   "lecturer": "Ziad Reslan",
+   "youtube": "LQ0RRQKKluc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "OpenAI: Principles for National Security Partnerships",
+     "url": "https://cdn.openai.com/pdf/openai-principles-for-national-security-partnerships.pdf"
+    },
+    {
+     "title": "OpenAI Model Spec (August 18, 2026)",
+     "url": "https://model-spec.openai.com/2026-08-18.html"
+    },
+    {
+     "title": "Anthropic: Claude's Constitution",
+     "url": "https://www.anthropic.com/constitution"
+    },
+    {
+     "title": "Large-scale online deanonymization with LLMs",
+     "url": "https://arxiv.org/pdf/2602.16800"
+    },
+    {
+     "title": "Not Oracles of the Battlefield",
+     "url": "https://boazbk.github.io/mltheoryseminar/assets/readings/not-oracles-of-the-battlefield.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Student experiment: Who Are You? (code)",
+     "url": "https://github.com/AdvikarA/who-are-you-em",
+     "kind": "code"
+    },
+    {
+     "title": "Student experiment slides",
+     "url": "https://boazbk.github.io/mltheoryseminar/assets/experiments/2026-10-15/who-are-you.html",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "Q&A with Sam Altman; Open-Source Models",
+   "date": "2026-10-22",
+   "lecturer": "Sam Altman (Q&A) and Nathan Lambert",
+   "youtube": "0L-DGRn52Q0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Lambert: Open-Source AI & Open Models Reading List",
+     "url": "https://www.interconnects.ai/p/open-source-ai-reading-list"
+    },
+    {
+     "title": "Gurley: From Open Source Software to Open Source Strategy",
+     "url": "https://p3institute.substack.com/p/from-open-source-software-to-open"
+    },
+    {
+     "title": "Zuckerberg: Open Source AI Is the Path Forward",
+     "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/"
+    },
+    {
+     "title": "Solaiman: The Gradient of Generative AI Release",
+     "url": "https://arxiv.org/abs/2302.04844"
+    },
+    {
+     "title": "Lambert: What comes next with open models",
+     "url": "https://www.interconnects.ai/p/the-next-phase-of-open-models"
+    },
+    {
+     "title": "Thinking Machines Lab: A Safe Path to Open Weights",
+     "url": "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/"
+    },
+    {
+     "title": "Consent in Crisis: The Rapid Decline of the AI Data Commons",
+     "url": "https://arxiv.org/abs/2407.14933"
+    },
+    {
+     "title": "Lambert: Kimi K3: The open-weights escalation",
+     "url": "https://www.interconnects.ai/p/kimi-k3-the-open-weights-escalation"
+    },
+    {
+     "title": "Lambert: GLM-5.2 is the step change for open agents",
+     "url": "https://www.interconnects.ai/p/glm-52-is-the-step-change-for-open"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Frontier AI Regulation Under Uncertainty",
+   "date": "2026-10-29",
+   "lecturer": "Helen Toner (CSET)",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Toner: Unresolved debates about the future of AI",
+     "url": "https://helentoner.substack.com/p/unresolved-debates-about-the-future"
+    },
+    {
+     "title": "Radical Optionality",
+     "url": "https://radical-optionality.ai/"
+    },
+    {
+     "title": "Responsible Innovation at the Frontier",
+     "url": "https://ari.us/research/responsible-innovation-at-the-frontier/"
+    },
+    {
+     "title": "The Goodhart Singularity",
+     "url": "https://meagreprotestanthistory.substack.com/p/the-goodhart-singularity"
+    },
+    {
+     "title": "The Dream of AI Primacy",
+     "url": "https://www.nybooks.com/articles/2026/11/05/the-dream-of-ai-primacy/"
+    }
+   ],
+   "links": [],
+   "description": "Opening remarks followed by Q&A and discussion on frontier AI regulation under uncertainty, including how evaluations and other technical evidence should inform national-security policy and the U.S.–China context."
+  },
+  "l10": {
+   "num": 10,
+   "title": "AI Interpretability and Model Welfare",
+   "date": "2026-11-05",
+   "lecturer": "Jack Lindsey and Jeff Sebo",
+   "youtube": "79otWC2FQlE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Verbalizable Representations Form a Global Workspace in Language Models",
+     "url": "https://transformer-circuits.pub/2026/workspace/"
+    },
+    {
+     "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+     "url": "https://transformer-circuits.pub/2026/nla/"
+    },
+    {
+     "title": "An alignment assessment of recent cybersecurity incidents",
+     "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents"
+    },
+    {
+     "title": "Taking AI Welfare Seriously",
+     "url": "https://arxiv.org/abs/2411.00986"
+    },
+    {
+     "title": "Studying AI Welfare Empirically",
+     "url": "https://nonhumanminds.org/studying-ai-welfare-empirically/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Alignment in the Age of Recursive Self-Improvement",
+   "date": "2026-11-12",
+   "lecturer": "Jakub Pachocki",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "AI Biosecurity and Threat Modeling; AI Policy",
+   "date": "2026-11-19",
+   "lecturer": "Luca Righetti and Brad Carson",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "TBD",
+   "date": "2026-12-03",
+   "lecturer": "Ajeya Cotra (METR) and Roy Rinberg",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Adversarial Robustness, Jailbreaks, Prompt Injection, Security",
+   "date": null,
+   "lecturer": null,
+   "youtube": "pfKO4MlvM-Y",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r02": {
+   "num": 2,
+   "title": "Content Policies: student experiment on policy compliance",
+   "date": null,
+   "lecturer": null,
+   "youtube": "HMcA4Gi6HFE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r03": {
+   "num": 3,
+   "title": "Capabilities vs. Safety (Joel Becker, METR)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "fuRmxFZ-umE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r04": {
+   "num": 4,
+   "title": "Scheming, Reward Hacking & Deception",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8NL1NAMrJxY",
+   "videoParts": [
+    "JXvHJheHE10"
+   ],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r05": {
+   "num": 5,
+   "title": "Emotional Reliance and Mental Health",
+   "date": null,
+   "lecturer": null,
+   "youtube": "GNvEjP1DfIs",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r06": {
+   "num": 6,
+   "title": "AI 2035",
+   "date": null,
+   "lecturer": null,
+   "youtube": "BNSHJLLpsGM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r07": {
+   "num": 7,
+   "title": "Oral presentations of student projects",
+   "date": null,
+   "lecturer": null,
+   "youtube": "Xr9FNl0S66Q",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2025",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework Zero: Relationship between J-space and model chain of thought",
+   "url": "https://boazbk.github.io/mltheoryseminar/hw0-2026/",
+   "assigned": null,
+   "due": "2026-08-05"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: weekly readings, group experiment, final project",
+  "bestFor": "ML students wanting a broad AI safety survey",
+  "topics": [
+   "NLP & LLMs",
+   "Machine Learning"
+  ]
+ },
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 20,
+  "videos": 14,
+  "olderVideos": 10,
+  "slides": 2,
+  "assignments": 1
+ }
+}

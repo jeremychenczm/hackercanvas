@@ -1,0 +1,38 @@
+{
+ "course": "cmu-11711",
+ "mode": "replace",
+ "note": "Spring 2026 (Sean Welleck) lectures are not posted publicly, and neither are Spring or Fall 2025. Videos are Graham Neubig's Fall 2024 11-711 recordings from his official YouTube channel (playlist \"CMU Advanced NLP Fall 2024\"), matched to the Spring 2026 lectures by topic; Fall 2024 lectures with no matching topic are under Older recordings.",
+ "sources": [
+  {
+   "playlist": "PL8PYTP1V4I8D4BeyjwWczukWq9d8PNyZp",
+   "term": "Fall 2024",
+   "lectures": {
+    "l01": [1],
+    "l02": [2],
+    "l03": [3],
+    "l05": [4],
+    "l06": [5],
+    "l08": [6],
+    "l09": [22],
+    "l10": [10],
+    "l11": [17],
+    "l14": [9],
+    "l16": [8],
+    "l18": [15],
+    "l19": [11],
+    "l21": [14],
+    "l22": [13]
+   },
+   "older": [
+    {"positions": [7], "title": "Prompting and Complex Reasoning"},
+    {"positions": [12], "title": "Domain Specific Modeling: Code and Math"},
+    {"positions": [16], "title": "Agents for Software Development and Web Browsing"},
+    {"positions": [18], "title": "Linguistics and Computational Linguistics"},
+    {"positions": [19], "title": "Learning From/For Knowledge Bases"},
+    {"positions": [20], "title": "Multilingual NLP"},
+    {"positions": [21], "title": "Safety, Ethics, and Bias in NLP Systems"},
+    {"positions": [23], "title": "MagicPIG & Factor: Methods for Long Context LMs (guest lecture, Beidi Chen)"}
+   ]
+  }
+ ]
+}

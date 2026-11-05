@@ -1,0 +1,758 @@
+{
+ "id": "stanford-cs166",
+ "code": "CS166",
+ "name": "Advanced Data Structures",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Algorithms & Theory",
+ "term": "Spring 2026",
+ "termStart": "2026-03-31",
+ "firstOffered": "Spring 2013",
+ "firstOfferedYear": 2013,
+ "firstOfferedMonth": 4,
+ "instructors": [
+  "Keith Schwarz"
+ ],
+ "language": "C++",
+ "prerequisites": "CS161 and CS107 (and so, by transitivity, CS103 and CS109)",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs166/",
+ "sourceUrl": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Keith Schwarz's course on the design, analysis and implementation of advanced data structures: range minimum queries and the Method of Four Russians, succinct rank and select, hashing and streaming sketches, balanced and randomized search trees, amortized analysis with binomial and Fibonacci heaps, splay trees, cuckoo hashing and filters, peeling algorithms and disjoint-set forests. Six problem sets mix proofs with C++ implementations.",
+ "hnAliases": [
+  "CS166",
+  "CS 166",
+  "Stanford CS166",
+  "Keith Schwarz",
+  "Keith Schwartz",
+  "cs166.stanford.edu"
+ ],
+ "hnMatch": "(?<![\\w.-])cs ?-?166\\b(?!\\.\\d)|keith schwart?z.{0,60}\\b(advanced data structures|cs ?166)\\b|stanford.{0,30}advanced data structures",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The syllabus says lectures are not recorded this quarter. The course site links no public recordings of earlier offerings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l00"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 0",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps1/"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps2/"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps3/"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps4/"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps5/"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Jun 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l00": {
+   "num": 0,
+   "title": "Range Minimum Queries, Part I",
+   "date": "2026-03-31",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/00/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/00/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l01": {
+   "num": 1,
+   "title": "Range Minimum Queries, Part II",
+   "date": "2026-04-02",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/01/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Johannes Fischer and Volker Heun. Theoretical and Practical Improvements on the RMQ-Problem with Applications to LCA and LCE",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/01/Condensed slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Succinct Rank Queries",
+   "date": "2026-04-07",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/02/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/02/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Succinct Select Queries",
+   "date": "2026-04-09",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/03/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/03/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Hashing and Sketching, Part I",
+   "date": "2026-04-14",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/04/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Graham Cormode and S. Muthukrishnan. An Improved Data Stream Summary: The Count-Min Sketch and its Applications",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/04/Condensed Lecture Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Hashing and Sketching, Part II",
+   "date": "2026-04-16",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/05/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Moses Charikar et al. Finding Frequent Items in Data Streams",
+     "url": null
+    },
+    {
+     "title": "Flajolet et al. HyperLogLog: the analysis of a near-optimal cardinality estimation algorithm",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/05/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": "Today we explore the count sketch, another frequency estimation data structure, and see how to count the number of distinct items in a stream in a shockingly small number of bits."
+  },
+  "l06": {
+   "num": 6,
+   "title": "Balanced Trees, Part I",
+   "date": "2026-04-21",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/06/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Rudolf Bayer and Edward McCreight. Organization and Maintenance of Large Ordered Indices",
+     "url": null
+    },
+    {
+     "title": "Leo Guibas and Robert Sedgewick. A Dichromatic Framework for Balanced Trees",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/06/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": "Balanced search trees are among the most versatile and flexible data structures. They're used extensively in theory and in practice. What sorts of balanced trees exist? How would you design them? And what can you do with them?"
+  },
+  "l07": {
+   "num": 7,
+   "title": "Balanced Trees, Part II",
+   "date": "2026-04-23",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/07/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CLRS Chapter 14",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/07/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": "Our last lecture concluded with a view of red/black trees as isometries of 2-3-4 trees. How far does this connection go? How can we use it to derive the rules for red/black trees? And now that we've got red/black trees, what else can we do with them?"
+  },
+  "l08": {
+   "num": 8,
+   "title": "Random Binary Search Trees",
+   "date": "2026-04-28",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/08/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Luc Devroye. A Note on the Height of Binary Search Trees",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/08/Condensed Slides.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "DevroyeRobson.py",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/08/DevroyeRobson.py",
+     "kind": "code"
+    }
+   ],
+   "description": "We balance binary search trees to guard against adversarially-chosen inputs. But what if the data to store are random? In that case, no balancing is needed, and through a clever probabilistic analysis we can see exactly why this is."
+  },
+  "l09": {
+   "num": 9,
+   "title": "Amortized Analysis",
+   "date": "2026-04-30",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/09/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CLRS Chapter 17",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/09/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Binomial Heaps",
+   "date": "2026-05-05",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/10/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Jean Vuillemin. A Data Structure for Manipulating Priority Queues",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/10/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Fibonacci Heaps",
+   "date": "2026-05-07",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/11/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Michael Fredman and Robert Tarjan. Fibonacci Heaps and Their Uses in Improved Network Optimization Algorithms",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/11/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Better-than-Balanced BSTs",
+   "date": "2026-05-12",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/12/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Kurt Melhorn. Nearly-Optimal Binary Search Trees",
+     "url": null
+    },
+    {
+     "title": "John Iacono. Alternatives to Splay Trees with O(log n) Worst-Case Access Times",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/12/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Splay Trees",
+   "date": "2026-05-14",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/13/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Daniel Sleator and Robert Tarjan. Self-Adjusting Binary Search Trees",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/13/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Cuckoo Hashing",
+   "date": "2026-05-19",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/14/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Rasmus Pagh and Fleming Rodler. Cuckoo Hashing",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/14/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Cuckoo Filters",
+   "date": "2026-05-21",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/15/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Burton Bloom. Space/Time Trade-offs in Hash Coding with Allowable Errors",
+     "url": null
+    },
+    {
+     "title": "Bin Fan et al. Cuckoo Filter: Practically Better Than Bloom",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/15/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": "Approximate membership query structures (e.g. Bloom filters, cuckoo filters, XOR filters, etc.) are designed to store approximations of sets in surprisingly few bits. Today we see how that's possible and pull together a bunch of techniques from elsewhere in the quarter."
+  },
+  "l16": {
+   "num": 16,
+   "title": "Peeling Algorithms, Part I",
+   "date": "2026-05-26",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/16/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Michael Goodrich and Michael Mitzenmacher. Invertible Bloom Lookup Tables",
+     "url": null
+    },
+    {
+     "title": "Thomas Graf and Daniel Lemire. Xor Filters: Faster and Smaller Than Bloom and Cuckoo Filters",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/16/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": "Two seemingly unrelated problems - set reconcilation and approximate membership queries - that can both be solved elegantly using a technique called peeling algorithms. Today we explore what peeling algorithms are and how to apply them."
+  },
+  "l17": {
+   "num": 17,
+   "title": "Peeling Algorithms, Part II",
+   "date": "2026-05-28",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/17/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Martin Dietzfelbinger et al. Tight Bounds for Cuckoo Hashing via XORSAT",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/17/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Disjoint-Set Forests",
+   "date": "2026-06-02",
+   "lecturer": "Keith Schwarz",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/18/Lecture Slides.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Raimund Seidel and Micha Sharir. Top-Down Analysis of Path Compression",
+     "url": null
+    }
+   ],
+   "links": [
+    {
+     "title": "Condensed slides (PDF)",
+     "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/lectures/18/Condensed Slides.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 0",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/",
+   "assigned": null,
+   "due": "2026-04-07"
+  },
+  {
+   "title": "Problem Set 1",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps1/",
+   "assigned": null,
+   "due": "2026-04-14"
+  },
+  {
+   "title": "Problem Set 2",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps2/",
+   "assigned": null,
+   "due": "2026-04-23"
+  },
+  {
+   "title": "Problem Set 3",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps3/",
+   "assigned": null,
+   "due": "2026-05-05"
+  },
+  {
+   "title": "Problem Set 4",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps4/",
+   "assigned": null,
+   "due": "2026-05-14"
+  },
+  {
+   "title": "Problem Set 5",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps5/",
+   "assigned": null,
+   "due": "2026-05-26"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Commenters praise Schwarz's exceptionally clear slides and handouts, and use the suggested project topics as a tour of obscure data structures; there are no public videos.",
+  "level": "Advanced",
+  "workload": "Moderate: six problem sets, proofs plus C++",
+  "bestFor": "algorithms students wanting advanced data structures",
+  "topics": [
+   "Algorithms & Theory"
+  ]
+ },
+ "color": "#196F3D",
+ "stats": {
+  "lectures": 19,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 19,
+  "assignments": 6
+ }
+}

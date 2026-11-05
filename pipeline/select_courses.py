@@ -4,8 +4,12 @@
 
 Selection rule:
   * every course first offered in 2024 or later is in;
-  * the remaining places go to older courses with the most Hacker News
-    comments that name them (HN Algolia comment hits for their best alias).
+  * the remaining places go to older courses with the strongest Hacker News
+    signal: comments that name them (HN Algolia comment hits for their best
+    alias) plus a tenth of the points of the best stories about them (stories
+    that name them, or that link the official course site). Counting stories
+    matters: some famous courses (MIT 6.S191, 6.851) are mostly shared as
+    links with few comments naming them.
 Order: newest first-offered date first. Output: pipeline/selected.json.
 """
 import json
@@ -60,6 +64,32 @@ def hn_hits(alias, cache):
     return n
 
 
+def story_points(query, cache, url=False):
+    """Points of the 5 best HN stories whose title (or, with url=True, link) matches."""
+    key = f"stories:{'url' if url else 'title'}:{query}"
+    if key in cache:
+        return cache[key]
+    params = {"query": query if url else f'"{query}"', "tags": "story", "hitsPerPage": 20,
+              "restrictSearchableAttributes": "url" if url else "title"}
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"{API}?{urllib.parse.urlencode(params)}", headers={"User-Agent": "HackerCanvas"}), timeout=30) as r:
+            hits = json.load(r).get("hits", [])
+        n = sum(sorted((h.get("points") or 0 for h in hits), reverse=True)[:5])
+    except Exception:
+        n = 0
+    cache[key] = n
+    time.sleep(0.2)
+    return n
+
+
+def site_key(url):
+    """'https://www.cs.cmu.edu/~213/schedule.html' -> 'cs.cmu.edu/~213': host plus up to two path parts, no term folders."""
+    u = re.sub(r"^https?://(www\.)?", "", url or "").split("?")[0].split("#")[0]
+    host, *path = [x for x in u.split("/") if x]
+    path = [x for x in path if not re.search(r"(?i)\.(s?html?|php|aspx?|jsp)$", x) and not re.fullmatch(r"(?i)(fall|spring|winter|summer|autumn|sp|fa|wi|su|[fsw])?[-_]?\d{2,4}", x)]
+    return "/".join([host] + path[:2])
+
+
 def usable_alias(a):
     # Very short or purely numeric aliases ("6.006", "CS 50") match unrelated text; skip them for ranking.
     a = a.strip()
@@ -90,20 +120,24 @@ def main():
     for c in pool.values():
         aliases = [a for a in (c.get("hnAliases") or []) if usable_alias(a)] or [c["code"]]
         c["hnHits"] = max(hn_hits(a, cache) for a in aliases[:4])
+        named = max(story_points(a, cache) for a in aliases[:4])
+        linked = story_points(site_key(c.get("latestUrl") or c.get("url") or ""), cache, url=True) if (c.get("latestUrl") or c.get("url")) else 0
+        c["hnStoryPoints"] = max(named, linked)
+        c["hnSignal"] = c["hnHits"] + c["hnStoryPoints"] / 10
     CACHE.write_text(json.dumps(cache, indent=1), "utf-8")
 
     new = [c for c in pool.values() if (c.get("firstOfferedYear") or 0) >= 2024]
-    old = sorted((c for c in pool.values() if (c.get("firstOfferedYear") or 0) < 2024), key=lambda c: -c["hnHits"])
+    old = sorted((c for c in pool.values() if (c.get("firstOfferedYear") or 0) < 2024), key=lambda c: -c["hnSignal"])
     chosen = new + old[: max(0, target - len(new))]
-    chosen.sort(key=lambda c: (-(c.get("firstOfferedYear") or 0), -(c.get("firstOfferedMonth") or 0), -c["hnHits"]))
+    chosen.sort(key=lambda c: (-(c.get("firstOfferedYear") or 0), -(c.get("firstOfferedMonth") or 0), -c["hnSignal"]))
     for i, c in enumerate(chosen):
         c["order"] = i + 1
         c["wave"] = i // 20 + 1
     out = ROOT / "pipeline" / "selected.json"
     out.write_text(json.dumps(chosen, ensure_ascii=False, indent=1), "utf-8")
-    print(f"pool {len(pool)} → selected {len(chosen)} ({len(new)} new since 2024, {len(chosen) - len(new)} established by HN hits)")
+    print(f"pool {len(pool)} → selected {len(chosen)} ({len(new)} new since 2024, {len(chosen) - len(new)} established by HN signal)")
     for c in chosen:
-        print(f"{c['order']:3d} w{c['wave']} {c['id']:24s} {str(c.get('firstOffered'))[:22]:22s} hn={c['hnHits']:<5d} {c['name'][:48]}")
+        print(f"{c['order']:3d} w{c['wave']} {c['id']:24s} {str(c.get('firstOffered'))[:22]:22s} hn={c['hnHits']:<5d} stories={c['hnStoryPoints']:<5d} {c['name'][:48]}")
 
 
 if __name__ == "__main__":

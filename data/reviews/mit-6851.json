@@ -1,0 +1,455 @@
+{
+ "course": "mit-6851",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 20,
+  "mentionPeople": 20,
+  "mentionMonths": 19,
+  "labeled": 20,
+  "people": 15,
+  "reviewMonths": 14,
+  "strong_rec": 1,
+  "rec": 14,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 5
+ },
+ "hnScore": 14.5,
+ "recMonths": 14,
+ "strongMonths": 1,
+ "score": 0.9412,
+ "grade": "A",
+ "liked": [
+  {
+   "phrase": "cache-oblivious structures",
+   "count": 3
+  },
+  {
+   "phrase": "thorough coverage",
+   "count": 3
+  },
+  {
+   "phrase": "time-travel data structures",
+   "count": 2
+  },
+  {
+   "phrase": "succinct data structures",
+   "count": 2
+  },
+  {
+   "phrase": "fascinating topics",
+   "count": 1
+  },
+  {
+   "phrase": "good video quality",
+   "count": 1
+  },
+  {
+   "phrase": "persistent data structures",
+   "count": 1
+  },
+  {
+   "phrase": "unique course",
+   "count": 1
+  },
+  {
+   "phrase": "integer data structures",
+   "count": 1
+  },
+  {
+   "phrase": "readable scribe notes",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2012": 1,
+  "2014": 2,
+  "2016": 1,
+  "2017": 2,
+  "2018": 3,
+  "2019": 3,
+  "2020": 2,
+  "2022": 2,
+  "2023": 1,
+  "2024": 2,
+  "2025": 1
+ },
+ "reviews": [
+  {
+   "id": "43284228",
+   "author": "sujayakar",
+   "date": "2025-03-06",
+   "story": "Succinct data structures",
+   "storyId": 43282995,
+   "url": "https://news.ycombinator.com/item?id=43284228",
+   "text": "I really love this space: Navarro's book is an excellent survey.\n\nErik Demaine has a few great lectures on succinct data structures too: L17 and L18 on https://courses.csail.mit.edu/6.851/spring12/lectures/",
+   "ownChars": 151,
+   "stance": "rec",
+   "why": "Calls Demaine's succinct data structure lectures great.",
+   "liked": [
+    "succinct data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine has a few great lectures on succinct data structures too"
+  },
+  {
+   "id": "41047045",
+   "author": "alex5207",
+   "date": "2024-07-23",
+   "story": "Ask HN: Fast data structures for disjoint intervals?",
+   "storyId": 41000844,
+   "url": "https://news.ycombinator.com/item?id=41047045",
+   "text": "His explanations are great and just wanted to +1 on the idea of range trees.\nAdding a reference here to a very lightweight read on range trees:\n\nhttps://courses.csail.mit.edu/6.851/spring10/scribe/lec03.pd...",
+   "ownChars": 143,
+   "stance": "rec",
+   "why": "Points to the 6.851 scribe notes as a light read on range trees.",
+   "liked": [
+    "readable scribe notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Adding a reference here to a very lightweight read on range trees"
+  },
+  {
+   "id": "40738981",
+   "author": "refset",
+   "date": "2024-06-20",
+   "story": "Tetris Font (2020)",
+   "storyId": 40737294,
+   "url": "https://news.ycombinator.com/item?id=40738981",
+   "text": "The Advanced Data Structures course lectures are great, including his very own research on \"Retroactive Data Structures\" https://courses.csail.mit.edu/6.851/spring21/lectures/L01.ht...",
+   "ownChars": 120,
+   "stance": "rec",
+   "why": "Calls the course lectures great, including retroactive data structures.",
+   "liked": [
+    "time-travel data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Advanced Data Structures course lectures are great"
+  },
+  {
+   "id": "37973657",
+   "author": "crdrost",
+   "date": "2023-10-22",
+   "story": "Transactions Are Not Locks (2022)",
+   "storyId": 37970308,
+   "url": "https://news.ycombinator.com/item?id=37973657",
+   "text": "I think you are objecting to a poorly chosen example and that is okay. It _is_ a poorly chosen example.\n\nThe exact pedantry that you are making is kind of poorly chosen, in double-entry bookkeeping you would say that you record the transaction proper either once or n + 1 times, depending on how pedantic you are being. (Double-entry bookkeeping discovered the feature that in  filesystems is called “journaling,” you always write first to the transaction log, which is the “1” if you answer 1, then you update the n account ledger pages involved in the transaction with their individual deltas plus the transaction log ID.) A real bank also allows accounts to go negative all the time, which is another criticism.\n\nThe “event sourcing” is actually just the transaction log, which is not double entry, which is why I say that the pedantry is poorly chosen. The ledger, in combination with “closing the books for the year,” actually instantiates a generic construction for persisting data structures, see lectures at [1], where you take periodic snapshots of a value to limit your worst-case reconstruction time while storing a tractable buffer of deltas. The point of the ledger thus is to denormalize the data to make it efficient to answer the question, “how did this client's balance change over time?” without seeking over the whole transaction log.\n\n[1] https://courses.csail.mit.edu/6.851/spring21/lectures/",
+   "ownChars": 1358,
+   "stance": "reference",
+   "why": "Cites the Spring 2021 lectures for a persistence construction.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32789749",
+   "author": "polygamous_bat",
+   "date": "2022-09-10",
+   "story": "CS 168: The Modern Algorithmic Toolbox",
+   "storyId": 32788475,
+   "url": "https://news.ycombinator.com/item?id=32789749",
+   "text": "This Advanced Data Structure course [1] which, while not accounting for any particular hardware, had some interesting \"cache-oblivious\" algorithms (i.e. designed to make the best use of your cache no matter the cache sizes.) Is that the type of work you are thinking about?\n\n[1] https://courses.csail.mit.edu/6.851/fall17/lectures/",
+   "ownChars": 278,
+   "stance": "rec",
+   "why": "Points to the course's interesting cache-oblivious algorithms.",
+   "liked": [
+    "cache-oblivious structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "had some interesting \"cache-oblivious\" algorithms"
+  },
+  {
+   "id": "32187267",
+   "author": "loxias",
+   "date": "2022-07-22",
+   "story": "Ask HN: What are some cool but obscure data structures you know about?",
+   "storyId": 32186203,
+   "url": "https://news.ycombinator.com/item?id=32187267",
+   "text": "(Fantastic post idea OP.  One of the best I've ever seen :D)\n\nRelated to bloom filters, xor filters are faster and more memory efficient, but immutable.\n\nHyperLogLog is an efficient way to estimate cardinality.\n\nCoolest thing I've learned recently was Y-fast trie.  If your dataset M is bounded integers (say, the set of all 128 bit numbers), you get membership, predecessor, or successor queries in log log time, not log, like in a normal tree.\n\nsee: https://www.youtube.com/playlist?list=PLUl4u3cNGP61hsJNdULdu... (6.851 Advanced Data Structures, Erik Demaine)\n\nWould love to learn more \"stupidly fast at the cost of conceptual complexity\" things.\n\nedit:\n\n(adding)  \nI don't know a name for it, because it's not one thing but a combination, but once can:\n\nUse the first N bits from a very quick hash of a key from an unknown distribution (say a file path, or a variable name, or an address, or a binary blob,..) as a way to \"shard\" this key across M other fast data structures (like a tree) for search/add/remove.  By changing M, you can tune the size of the terms in the O(1)+O(log) equation for running time.\n\nTrees getting too deep for fast search?  Every increase of N moves the computation from the log search of the tree to the space tradeoff of having more trees.\n\nAdded benefit is you can scale to multiple threads easily.  Instead of locking the whole tree, you lock a tiny sub-tree.\n\nVery clever. (I first saw in the Aerospike key value store)",
+   "ownChars": 1392,
+   "stance": "rec",
+   "why": "Points to the 6.851 playlist for y-fast tries and fast integer structures.",
+   "liked": [
+    "integer data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Coolest thing I've learned recently was Y-fast trie."
+  },
+  {
+   "id": "23922158",
+   "author": "bollu",
+   "date": "2020-07-22",
+   "story": "Consider getting a “DIY” degree online instead of a traditional CS major",
+   "storyId": 23919579,
+   "url": "https://news.ycombinator.com/item?id=23922158",
+   "text": "So I actually went ahead and decided to build  \"curriculum\" that I would be happy to study, instead of trying to take potshots at the idea. For reference, I'm a to-graduate-undergrad who's studied a pretty theory CS-heavy course curriculum. I work [in terms of research] in compilers, formal verification, and dabble with some NLP on the side. I personally find knowing pure math, theory CS, and algorithms/data structures (the ones that are derided often here on HN as \"leetcode\") to be an _insane_ force multiplier.\n\nIf I had to recommend online courses, here are the ones I would recommend. Unfortunately, one does not get access to exercises and folks who are willing to verify your work. Math.stackexchange is unfortunately far more active than cstheory.stackexchange. I don't really know of an effective way to \"bootstrap\" this, except for implementing a lot of the things that show up in computer science.\n\nI'm collecting links of courses that have videos, lecture notes, and exercises, which I would be happy to learn from [or have learnt from in the past].\n\nTheory courses that are must-know:\n\n- Linear algebra: https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra...\n\n- Basic Combinatorics: https://www.coursera.org/learn/combinatorics#syllabus\n\n- Introduction to Algorithms by Erik Demaine: http://courses.csail.mit.edu/6.006/fall11/\n\n- OR, Introduction to Algorithms by Robert Sedgewick: https://www.extension.harvard.edu/open-learning-initiative/a...\n\n- Complexity theory/theory ",
+   "ownChars": 2013,
+   "stance": "reference",
+   "why": "Lists the course among advanced self-study courses beyond the shown text.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "undergrad in theory CS",
+   "quote": null
+  },
+  {
+   "id": "22057447",
+   "author": "aalhour",
+   "date": "2020-01-15",
+   "story": "Ask HN: Are there any online courses to learn Advanced Computer Science?",
+   "storyId": 22033456,
+   "url": "https://news.ycombinator.com/item?id=22057447",
+   "text": "I loved Ryan O'Donnell's \"Great Ideas in Theoretical Computer Science\" series, you can find it on YouTube:\n\nhttps://www.youtube.com/playlist?list=PLm3J0oaFux3aafQm568bl...\n\nMIT OCW has a course on Advanced Data Structures which is just great! You can find the Fall-2017 version of it here:\n\nhttps://courses.csail.mit.edu/6.851/fall17/\n\nI also started reading the \"Streaming Systems\" book which is a great reading on distributed data-intensive systems, I recommend it:\n\nhttps://www.amazon.de/dp/1491983876\n\nAlso, you might be interested in checking out the Apache Beam, Flink, Spark and Storm projects, a lot of things happening on the front of designing data-intensive distributed systems, hacking a side project in any of these might be a fun learning activity.\n\nBest of luck!",
+   "ownChars": 636,
+   "stance": "strong_rec",
+   "why": "Calls MIT's Advanced Data Structures course just great.",
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT OCW has a course on Advanced Data Structures which is just great!"
+  },
+  {
+   "id": "21153489",
+   "author": "rvz",
+   "date": "2019-10-03",
+   "story": "Ask HN: Senior Positions Interview Prep Resources?",
+   "storyId": 21153175,
+   "url": "https://news.ycombinator.com/item?id=21153489",
+   "text": "You are on the right track in terms of preparing for a FAANMG-level interview. But it pains me to say that this just only meets the bare-minimum that they are looking for as in to prove that you can 'program' as the other thousands more candidates will be applying too.\n\nWhat you need to differentiate yourself is to learn the undocumented dark arts for whiteboard interviews that the FAANMG are really looking for in a technical interview.\n\nFirstly, [0] explains where these data structures are used in Computer Science and should be a start on implementing them and understanding their complexities and use-cases. The rest from [1 - 4] goes straight into the advanced details of areas like competitive-programming which will give you explanations and clever solutions which are better than the typical DS and algorithm answers that even the interviewers will suggest.\n\nSome of these resources might even give a walkthrough of a proof of these complexities if you really need to convince the interviewer who wants to rigorously test your understanding.\n\n[0] - https://cstheory.stackexchange.com/questions/19759/core-algo...\n\n[1] - http://courses.csail.mit.edu/6.851/\n\n[2] - http://jeffe.cs.illinois.edu/teaching/algorithms/\n\n[3] - http://cp-algorithms.com/\n\n[4] - https://concatenative.org/wiki/view/Exotic%20Data%20Structur...\n\nIf you really don't know where to start, you can search and pick a specific topic here to study it in depth:\nhttps://github.com/jwasham/coding-interview-university\n\nPerso",
+   "ownChars": 1408,
+   "stance": "rec",
+   "why": "Points interview candidates to the 6.851 site for advanced material.",
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The rest from [1 - 4] goes straight into the advanced details"
+  },
+  {
+   "id": "20771160",
+   "author": "barefoot",
+   "date": "2019-08-22",
+   "story": "Productivity and the Workweek (2000)",
+   "storyId": 20766443,
+   "url": "https://news.ycombinator.com/item?id=20771160",
+   "text": "I would argue that I'm current on the machine learning and practical software development side and minimally current on the others and improving.\n\nTo offer some background, on the machine learning side I've built and deployed over one hundred models using nearly every major machine learning technique available today. To stay sharp I actively compete in Kaggle and other competitions (and have won a few small competitions) and have attended over six large ML conferences over the past two years. I actively read through every major published book on machine learning and nearly an entire bookshelf dedicated to the practice. These books, as well as MOOCs contribute to the majority of my reinvestment time on this side. I turn around and directly apply this information to competitions and paid projects to help it stick. I also read through as many ML papers as I can budget time for. Arxiv Sanity Preserver is a great resource here (http://www.arxiv-sanity.com/).\n\nOn the software development side I've built and deployed over a hundred websites products and services in half a dozen languages over the last twenty years for clients or my own business. I subscribe to a litany of aggregators over python, c#, and javascript news and use that information to identify trends to focus on for the practical side. Outside of side projects to gain practice these skills I also use pluralsight, developer conferences, and (less frequently now) books to stay current on this side - which contribute to ti",
+   "ownChars": 3442,
+   "stance": "reference",
+   "why": "Lists self-study resources; the course mention is past the shown text.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20045350",
+   "author": "jolmg",
+   "date": "2019-05-29",
+   "story": "Advanced Data Structures (2017)",
+   "storyId": 20044876,
+   "url": "https://news.ycombinator.com/item?id=20045350",
+   "text": "Got confused by the broken link too. Those aren't separate links. It's a single link, and given the name of the file is \"poster-design.pdf\", I don't think the PDF is very important. It's just an image that gives examples of what is probably covered. The real content is described below as the video lectures and notes of the class[1] and the github account[2]. There are also problem sets[3], and it recommends a couple of books[4][5], both of which are apparently free.\n\n[1] https://courses.csail.mit.edu/6.851/fall17/lectures/\n\n[2] https://github.com/6851-2017\n\n[3] https://courses.csail.mit.edu/6.851/fall17/psets/\n\n[4] http://epubs.siam.org/doi/book/10.1137/1.9781611970265\n\n[5] http://opendatastructures.org/",
+   "ownChars": 499,
+   "stance": "reference",
+   "why": "Describes the Fall 2017 page: lectures, notes, problem sets and books.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18761939",
+   "author": "mehrdadn",
+   "date": "2018-12-26",
+   "story": "Erik Demaine's Folding and Unfolding Page (2010)",
+   "storyId": 18761692,
+   "url": "https://news.ycombinator.com/item?id=18761939",
+   "text": "Worth noting: he teaches (or taught) advanced data structures at MIT. It's probably worth looking into... I didn't manage to find an equivalent to his course anywhere when I was looking around a few years ago.",
+   "ownChars": 209,
+   "stance": "rec",
+   "why": "Says Demaine's course is worth a look and has no equivalent elsewhere.",
+   "liked": [
+    "unique course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I didn't manage to find an equivalent to his course anywhere when I was looking around a few years ago."
+  },
+  {
+   "id": "18208110",
+   "author": "espeed",
+   "date": "2018-10-13",
+   "story": "SDSL – Succinct Data Structure Library 2.0",
+   "storyId": 18204432,
+   "url": "https://news.ycombinator.com/item?id=18208110",
+   "text": "Erik Demaine [1] gave two good lectures on succinct data structures [2] in the 2012 MIT 6.851 Advanced Data Structures course, and Rajeev Raman [3] just gave a tutorial on succinct data structures [4] at SIGMOD 2018.\n\nNB: SDSL Cheatsheet http://simongog.github.io/assets/data/sdsl-cheatsheet.pdf\n\n[1] http://erikdemaine.org/\n\n[2] MIT 6.851 Succinct Structures I https://www.youtube.com/watch?v=3Y2weLDiUWw II https://www.youtube.com/watch?v=ABX-Hvn8ymE\n\n[3] https://www.cs.le.ac.uk/people/rraman/\n\n[4] SIGMOD 2018 Tutorial: In-memory Representations of Databases via Succinct Data Structures https://www.youtube.com/watch?v=_3q7T_5JaTI",
+   "ownChars": 387,
+   "stance": "rec",
+   "why": "Calls Demaine's two succinct data structure lectures good.",
+   "liked": [
+    "succinct data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine [1] gave two good lectures on succinct data structures [2] in the 2012 MIT 6.851 Advanced Data Structures course"
+  },
+  {
+   "id": "16319246",
+   "author": "SlySherZ",
+   "date": "2018-02-06",
+   "story": "An Introduction to Cache-Oblivious Data Structures",
+   "storyId": 16317613,
+   "url": "https://news.ycombinator.com/item?id=16319246",
+   "text": "For everyone interested in this, I would like to recommend the MIT Advanced Data Structures course, by prof. Erik Demaine (mentioned in the article). The part of the course about cache oblivious data structures starts on this lecture:\n\nhttps://www.youtube.com/watch?v=V3omVLzI0WE",
+   "ownChars": 234,
+   "stance": "rec",
+   "why": "Recommends Demaine's course, starting at the cache-oblivious lecture.",
+   "liked": [
+    "cache-oblivious structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would like to recommend the MIT Advanced Data Structures course, by prof. Erik Demaine"
+  },
+  {
+   "id": "14743624",
+   "author": "_asummers",
+   "date": "2017-07-11",
+   "story": "Exotic Data Structures (2011)",
+   "storyId": 14742534,
+   "url": "https://news.ycombinator.com/item?id=14743624",
+   "text": "The MIT OCW Advanced Data Structures course goes over these in pretty good detail. Definitely worth a watch.",
+   "ownChars": 108,
+   "stance": "rec",
+   "why": "Says the OCW course covers exotic structures in good detail; worth watching.",
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The MIT OCW Advanced Data Structures course goes over these in pretty good detail. Definitely worth a watch."
+  },
+  {
+   "id": "14732481",
+   "author": "valarauca1",
+   "date": "2017-07-10",
+   "story": "Using chip memory more efficiently",
+   "storyId": 14731089,
+   "url": "https://news.ycombinator.com/item?id=14732481",
+   "text": "For those interested MIT 6.851 Advanced Data Structures covers Cache-Oblivious algorithms if your interested in the general CS/Coding techniques to maximize cache usage\n\nOpenCourseWare https://www.youtube.com/watch?v=bY8f4DSkQ6M",
+   "ownChars": 184,
+   "stance": "rec",
+   "why": "Points readers to 6.851's lectures on cache-oblivious algorithms.",
+   "liked": [
+    "cache-oblivious structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For those interested MIT 6.851 Advanced Data Structures covers Cache-Oblivious algorithms"
+  },
+  {
+   "id": "10926949",
+   "author": "drostie",
+   "date": "2016-01-18",
+   "story": "Ask HN: Which people and groups are researching new approaches to programming?",
+   "storyId": 10926038,
+   "url": "https://news.ycombinator.com/item?id=10926949",
+   "text": "Viewpoints Research Institute, see e.g. http://vpri.org/html/writings.php which has papers like \t\"Checks and Balances - Constraint Solving without Surprises in Object-Constraint Programming Languages\" and Alessandro Warth's \"Experimenting With Programming Languages\" (which led to OMeta/JS, which is I think on GitHub), as well as a ton of Alan Kay talks on fundamental new computing technologies http://vpri.org/html/words_links/links_ifnct.htm .\n\nThe way that Datomic uses Datalog is really interesting from a perspective of \"new approach to programming\" (databases).\n\nErik Demaine's course on advanced data structures gives some interesting ideas for time-travel-based games: https://courses.csail.mit.edu/6.851/spring14/ . His work also has application to other fields like creating an efficient in-app version control system http://www.cs.utexas.edu/~ecprice/papers/confluent_swat.pdf .\n\nLots of cool stuff on HaskellWiki; for example https://wiki.haskell.org/Functional_Reactive_Programming .\n\nIf you really want to jump into the deep end there's a whole blog called Lambda: the Ultimate about new approaches to programming: http://lambda-the-ultimate.org/",
+   "ownChars": 889,
+   "stance": "rec",
+   "why": "Says Demaine's course offers interesting time-travel data structure ideas.",
+   "liked": [
+    "time-travel data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine's course on advanced data structures gives some interesting ideas for time-travel-based games"
+  },
+  {
+   "id": "8506705",
+   "author": "jbapple",
+   "date": "2014-10-25",
+   "story": "Understanding Clojure's Persistent Vectors, Pt. 3",
+   "storyId": 8503912,
+   "url": "https://news.ycombinator.com/item?id=8506705",
+   "text": "Good question. The answer is no. Here's something I wrote elsewhere and have copied here:\n\nImmutability [in purely functional data structures] is an implementation technique. Among other things, it provides persistence, which is an interface. The persistence API is something like:\n\n`version update(operation o, version v)` performs operation `o` on version `v`, returning a new version. If the data structure is immutable, the new version is a new structure (that may share immutable parts of the old structure). If the data structure isn't immutable, the returned version might just be a version number. The version `v` remains a valid version, and it shouldn't change in any `observe`-able way because of this update - the update is only visible in the returned version, not in `v`.\n\n`data observe(query q, version v)` observes a data structure at version `v` without changing it or creating a new version.\n\nFor more about these differences, see:\n\n* The chapter \"Persistent data structures\" by Haim Kaplan in Handbook on Data Structures and Applications: http://www.math.tau.ac.il/~haimk/papers/persistent-survey.ps\n\n* \"Making Data Structures Persistent\" by Driscoll et al.: http://www.cs.cmu.edu/~sleator/papers/Persistence.htm\n\n* The first lecture of the Spring 2012 incarnation of MIT's 6.851: Advanced Data Structures: http://courses.csail.mit.edu/6.851/spring12/lectures/L01.htm...",
+   "ownChars": 1212,
+   "stance": "reference",
+   "why": "Cites the Spring 2012 first lecture as a reference on persistence.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8344359",
+   "author": "Tinned_Tuna",
+   "date": "2014-09-20",
+   "story": "Ask HN: Key-Value Store Database with Historical Lookup?",
+   "storyId": 8344115,
+   "url": "https://news.ycombinator.com/item?id=8344359",
+   "text": "If you can't find a product below that suits you below, MIT OCW has a course on advanced data structures which covers this, they're know as persistent data structures, and the lectures on them are very informative.\n\nEdit: The lectures: http://ocw.mit.edu/courses/electrical-engineering-and-comput...",
+   "ownChars": 235,
+   "stance": "rec",
+   "why": "Points to the OCW persistence lectures as very informative.",
+   "liked": [
+    "persistent data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the lectures on them are very informative"
+  },
+  {
+   "id": "4182268",
+   "author": "agumonkey",
+   "date": "2012-06-30",
+   "story": "Introduction to Algorithms",
+   "storyId": 4181522,
+   "url": "https://news.ycombinator.com/item?id=4182268",
+   "text": "Check out E.Demaine's other classes. Video footage is fresher and of higher res. Subjects are awesome too.\n\nhttp://erikdemaine.org/classes/  --  http://courses.csail.mit.edu/6.851/spring12/  -- http://courses.csail.mit.edu/6.849/fall10/",
+   "ownChars": 118,
+   "stance": "rec",
+   "why": "Recommends Demaine's 6.851 videos as fresher and higher-res, with awesome subjects.",
+   "liked": [
+    "good video quality",
+    "fascinating topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Video footage is fresher and of higher res. Subjects are awesome too."
+  }
+ ]
+}

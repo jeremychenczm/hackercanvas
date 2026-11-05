@@ -1,0 +1,48 @@
+{
+ "course": "stanford-cs149",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "8098268",
+   "stance": "reference",
+   "why": "Explains CS149 is a performance-programming class needing real hardware.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "course staff",
+   "quote": null
+  },
+  {
+   "id": "43052946",
+   "stance": "reference",
+   "why": "Notes CS149 has a whole lecture on parallel scan.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44218080",
+   "stance": "rec",
+   "why": "Points CUDA learners to CS149's data-parallel lecture.",
+   "liked": [
+    "data-parallel thinking"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I am not a CUDA programmer but when looking at this, I think I can see the parallels to Spark and SQL"
+  },
+  {
+   "id": "44516630",
+   "stance": "reference",
+   "why": "Links CS149 GPU architecture slides as a reference.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

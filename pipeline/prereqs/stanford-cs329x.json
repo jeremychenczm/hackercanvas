@@ -1,0 +1,24 @@
+{
+ "course": "stanford-cs329x",
+ "prereqs": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "CS224N or CS229 (strongly preferred), or equivalent background in natural language processing or machine learning.",
+   "source": "https://web.stanford.edu/class/cs329x/index.html",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "recommended",
+   "quote": "CS224N or CS229 (strongly preferred), or equivalent background in natural language processing or machine learning.",
+   "source": "https://web.stanford.edu/class/cs329x/index.html",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "Fall 2026 course page. 'Strongly preferred'; equivalent NLP or ML background also accepted."
+}

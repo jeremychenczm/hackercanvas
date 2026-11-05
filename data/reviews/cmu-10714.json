@@ -1,0 +1,150 @@
+{
+ "course": "cmu-10714",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 4,
+  "mentionPeople": 4,
+  "mentionMonths": 3,
+  "labeled": 4,
+  "people": 4,
+  "reviewMonths": 3,
+  "strong_rec": 1,
+  "rec": 3,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 3.5,
+ "recMonths": 3,
+ "strongMonths": 1,
+ "score": 0.8333,
+ "grade": "B-",
+ "liked": [
+  {
+   "phrase": "build your own PyTorch",
+   "count": 2
+  },
+  {
+   "phrase": "deep dive into framework internals",
+   "count": 1
+  },
+  {
+   "phrase": "free online",
+   "count": 1
+  },
+  {
+   "phrase": "well-designed assignments",
+   "count": 1
+  },
+  {
+   "phrase": "free YouTube lectures",
+   "count": 1
+  },
+  {
+   "phrase": "strong ML systems fundamentals",
+   "count": 1
+  },
+  {
+   "phrase": "covers hardware acceleration",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "not general software performance",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2023": 2,
+  "2024": 2
+ },
+ "reviews": [
+  {
+   "id": "39060567",
+   "author": "sva_",
+   "date": "2024-01-19",
+   "story": "Calculus on Computational Graphs: Backpropagation (2015)",
+   "storyId": 39057461,
+   "url": "https://news.ycombinator.com/item?id=39060567",
+   "text": "You'll probably need some hardware acceleration. There's a good course that builds something like micrograd in the beginning and extends on it: https://dlsyscourse.org/lectures/",
+   "ownChars": 143,
+   "stance": "rec",
+   "why": "Points to it as a good course that builds a micrograd-like library and extends it.",
+   "liked": [
+    "build your own PyTorch",
+    "covers hardware acceleration"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There's a good course that builds something like micrograd in the beginning and extends on it"
+  },
+  {
+   "id": "38956190",
+   "author": "dwrodri",
+   "date": "2024-01-11",
+   "story": "Free MIT Course: Performance Engineering of Software Systems",
+   "storyId": 38942206,
+   "url": "https://news.ycombinator.com/item?id=38956190",
+   "text": "I am currently trying to prep for SWE roles where my focus would be performance /  scalability, so this course is extra topical for me. Thank you for sharing.\n\nHere are some other resources for people interested in improving their understanding of performance:\n\n- \"Computer Architecture: A Quantitative Approach\" by Hennessy and Patterson. The \"Computer Organization\" book by the same authors is also good. Both of these \nresources were extra useful when building deeper intuitions about GPU performance for ML models at work and in graduate school.\n\n- CMU's \"Deep Learning Systems\" Course is hosted online and has YouTube lectures online. While not generally relevant to software performance, it is especially useful for engineers interested in building strong fundamentals that will serve them well when taking ML models into production environments: https://dlsyscourse.org/\n\n- Compiler Explorer is a tool that allows you easily input some code in and check how the assembly output maps to the source. I think this is exceptionally useful for beginner/intermediate programmers who are familiar with one compiled high-level language and have not been exposed to reading lots of assembly. It is also great for testing how different compiler flags affect assembly output. Many people used to coding in C and C++ probably know about this, but I still run into people who haven't so I share it whenever performance comes up: https://godbolt.org/",
+   "ownChars": 1398,
+   "stance": "rec",
+   "why": "Recommends its online lectures for strong fundamentals in production ML performance.",
+   "liked": [
+    "free YouTube lectures",
+    "strong ML systems fundamentals"
+   ],
+   "caveats": [
+    "not general software performance"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it is especially useful for engineers interested in building strong fundamentals that will serve them well when taking ML models into production environments"
+  },
+  {
+   "id": "38199702",
+   "author": "osti",
+   "date": "2023-11-09",
+   "story": "Operating systems with Rust – video lectures (2014)",
+   "storyId": 38195053,
+   "url": "https://news.ycombinator.com/item?id=38199702",
+   "text": "By saying computer science, I'm excluding stuff that are theory oriented, and I also dislike most programming language courses, even though this one does try to teach you Rust.. So that pretty much leaves us with systems courses. Waterloo has a real-time OS course that makes you write a program that controls some toy trains moving on rails, that course must be pretty high on my list as well. But the Rust OS course teaches you more fundamental stuff like virtual memory, multi core, file system etc. So I think the train course is a good runner up.\n\nA good course for me must have a super cool and well designed project. For example, for machine learning, I really like this one, https://dlsyscourse.org/assignments/, the assignments make you write your own mini version of PyTorch and use it to train models, how cool is that!",
+   "ownChars": 793,
+   "stance": "strong_rec",
+   "why": "Favorite ML course for its project: building a mini PyTorch and training models.",
+   "liked": [
+    "build your own PyTorch",
+    "well-designed assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the assignments make you write your own mini version of PyTorch and use it to train models, how cool is that!"
+  },
+  {
+   "id": "36443328",
+   "author": "optbuild",
+   "date": "2023-06-23",
+   "story": "Ask HN: Materials to learn machine learning and deep learning in 2023?",
+   "storyId": 36442904,
+   "url": "https://news.ycombinator.com/item?id=36443328",
+   "text": "CMU has two open courses on deep learning which are very good.\n\n1. Deep Learning - https://deeplearning.cs.cmu.edu/F23/index.html\n\n2. Deep Learning Systems - https://dlsyscourse.org/\n\nThe second course dives much deeper into the internals of the libraries and all.",
+   "ownChars": 194,
+   "stance": "rec",
+   "why": "Calls it a very good open CMU course that goes deep into library internals.",
+   "liked": [
+    "deep dive into framework internals",
+    "free online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The second course dives much deeper into the internals of the libraries and all."
+  }
+ ]
+}

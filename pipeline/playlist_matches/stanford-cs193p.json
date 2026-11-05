@@ -1,0 +1,61 @@
+{
+ "course": "stanford-cs193p",
+ "mode": "replace",
+ "note": "All 16 Spring 2025 lectures are on Stanford Online's official YouTube playlist, which the course site links lecture by lecture; matched by lecture number.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rPHblRXKsJCQs8TLGpiCTrG",
+   "term": "Spring 2025",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7
+    ],
+    "l08": [
+     8
+    ],
+    "l09": [
+     9
+    ],
+    "l10": [
+     10
+    ],
+    "l11": [
+     11
+    ],
+    "l12": [
+     12
+    ],
+    "l13": [
+     13
+    ],
+    "l14": [
+     14
+    ],
+    "l15": [
+     15
+    ],
+    "l16": [
+     16
+    ]
+   }
+  }
+ ]
+}

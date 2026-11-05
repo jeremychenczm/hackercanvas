@@ -1,0 +1,37 @@
+{
+ "course": "cmu-17445",
+ "mode": "replace",
+ "note": "Fall 2026 lectures are not posted yet; every lecture has the Spring 2026 recording of the same lecture, from the official playlist that the course pages link (the Spring 2026 schedule embeds each video). Matched by title.",
+ "sources": [
+  {
+   "playlist": "PLDS2JMJnJzdmubSKnanmIwzr08cionWm_",
+   "term": "Spring 2026",
+   "lectures": {
+    "l01": [24],
+    "l02": [23],
+    "l03": [22],
+    "l04": [21],
+    "l05": [20],
+    "l06": [18],
+    "l07": [19],
+    "l08": [15],
+    "l09": [16],
+    "l10": [17],
+    "l11": [14],
+    "l12": [13],
+    "l13": [12],
+    "l14": [11],
+    "l15": [10],
+    "l16": [9],
+    "l17": [8],
+    "l18": [7],
+    "l19": [6],
+    "l20": [5],
+    "l21": [4],
+    "l22": [3],
+    "l23": [2],
+    "l24": [1]
+   }
+  }
+ ]
+}

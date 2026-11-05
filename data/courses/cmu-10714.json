@@ -1,0 +1,784 @@
+{
+ "id": "cmu-10714",
+ "code": "10-414/714",
+ "name": "Deep Learning Systems: Algorithms and Implementation",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "ML Systems",
+ "term": "Fall 2026",
+ "termStart": "2026-08-25",
+ "firstOffered": "Fall 2020",
+ "firstOfferedYear": 2020,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Tianqi Chen",
+  "Tim Dettmers"
+ ],
+ "language": "Python, C++, CUDA",
+ "prerequisites": "15-213, linear algebra (21-240 or 21-241), 21-127 or 15-151, Python and C++, prior machine learning",
+ "formerly": null,
+ "officialUrl": "https://dlsyscourse.org/",
+ "sourceUrl": "https://dlsyscourse.org/lectures/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "The full stack of deep learning frameworks, from automatic differentiation and neural network library abstractions to CPU and GPU acceleration of linear algebra, convolutions, RNNs and Transformers, and training and deploying large models. Over five homeworks students build Needle, their own PyTorch-like library with NDArray backends in C++ and CUDA, then extend it in a group final project.",
+ "hnAliases": [
+  "10-714",
+  "10-414",
+  "dlsyscourse",
+  "Deep Learning Systems course",
+  "CMU DLSys",
+  "needle deep learning library"
+ ],
+ "hnMatch": "(?<![\\d.\\-/])\\b10-[47]14\\b|dlsyscourse|\\bdlsys\\b|deep learning systems.{0,40}(\\bcmu\\b|carnegie|kolter|tianqi|dettmers|needle)|(\\bcmu\\b|carnegie|kolter|tianqi|dettmers).{0,40}deep learning systems",
+ "video": {
+  "status": "older",
+  "term": "Fall 2022",
+  "playlist": null,
+  "note": "Fall 2026 lectures are recorded for enrolled students only. The lecture schedule links the 2022 public online course recording for each lecture (Zico Kolter and Tianqi Chen); 2022 has no recording for lectures 22 and 25."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0",
+     "url": "https://github.com/dlsyscourse/hw0"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1",
+     "url": "https://github.com/dlsyscourse/hw1"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2",
+     "url": "https://github.com/dlsyscourse/hw2"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3",
+     "url": "https://github.com/dlsyscourse/hw3"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class - Fall Break"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4",
+     "url": "https://github.com/dlsyscourse/hw4"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4 Extra (714 only)",
+     "url": "https://github.com/dlsyscourse/hw4_extra"
+    },
+    {
+     "type": "assignment",
+     "title": "Final project: proposal",
+     "url": "https://dlsyscourse.org/project"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class - Democracy Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "No class - Thanksgiving"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "event",
+     "title": "Student project presentations"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Overflow student project presentations"
+    },
+    {
+     "type": "assignment",
+     "title": "Final project: final report",
+     "url": "https://dlsyscourse.org/project"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction / Logistics",
+   "date": "2026-08-25",
+   "lecturer": "Tim Dettmers",
+   "youtube": "ftP5HeOvsI0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "ML Refresher / Softmax Regression",
+   "date": "2026-08-27",
+   "lecturer": "Tim Dettmers",
+   "youtube": "MlivXhZFbNA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/2-softmax_regression.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Manual Neural Networks / Backprop",
+   "date": "2026-09-01",
+   "lecturer": "Tim Dettmers",
+   "youtube": "OyrqSYJs7NQ",
+   "videoParts": [
+    "JLg1HkzDsKI"
+   ],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/manual_neural_nets.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Automatic Differentiation",
+   "date": "2026-09-03",
+   "lecturer": "Tianqi Chen",
+   "youtube": "56WUlMEeAuA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/4-automatic-differentiation.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Automatic Differentiation Implementation",
+   "date": "2026-09-08",
+   "lecturer": "Tianqi Chen",
+   "youtube": "cNADlHfHQHg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/lecture5/blob/main/5_automatic_differentiation_implementation.ipynb",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Optimization",
+   "date": "2026-09-10",
+   "lecturer": "Tim Dettmers",
+   "youtube": "CukpVt-1PA4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/fc_init_opt.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Neural Network Library Abstractions",
+   "date": "2026-09-15",
+   "lecturer": "Tianqi Chen",
+   "youtube": "fzKNkS_5E6U",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/7-nn-framework.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "Normalization, Dropout, + Implementation",
+   "date": "2026-09-17",
+   "lecturer": "Tim Dettmers",
+   "youtube": "ky7qiKyZmnE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/norm_reg.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "NN Library Implementation",
+   "date": "2026-09-22",
+   "lecturer": "Tianqi Chen",
+   "youtube": "uB81vGRrH0c",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/lecture8/blob/main/8_nn_library_implementation.ipynb",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Hardware Acceleration for Linear Algebra",
+   "date": "2026-09-24",
+   "lecturer": "Tianqi Chen",
+   "youtube": "es6s6T1bTtI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/11-hardware-acceleration.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Convolutional Networks",
+   "date": "2026-09-29",
+   "lecturer": "Tim Dettmers",
+   "youtube": "-5RPPjn0hPg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/ConvNets.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l12": {
+   "num": 12,
+   "title": "Hardware Acceleration + GPUs",
+   "date": "2026-10-01",
+   "lecturer": "Tianqi Chen",
+   "youtube": "jYCxVirq4d0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/12-gpu-acceleration.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l13": {
+   "num": 13,
+   "title": "Hardware Acceleration Implementation",
+   "date": "2026-10-06",
+   "lecturer": "Tianqi Chen",
+   "youtube": "XdhUZRXA7fg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/lecture13/blob/main/14_hardware_acceleration_architecture_overview.ipynb",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l14": {
+   "num": 14,
+   "title": "Convoluations Network Implementation",
+   "date": "2026-10-08",
+   "lecturer": "Tim Dettmers",
+   "youtube": "7kclgMIcMq0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/public_notebooks/blob/main/convolution_implementation.ipynb",
+     "kind": "code"
+    },
+    {
+     "title": "Script",
+     "url": "https://github.com/dlsyscourse/public_notebooks/blob/main/conv.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l15": {
+   "num": 15,
+   "title": "Sequence Modeling + RNNs",
+   "date": "2026-10-20",
+   "lecturer": "Tim Dettmers",
+   "youtube": "aI47BqLYahc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/rnns.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l16": {
+   "num": 16,
+   "title": "Sequence Modeling Implementation",
+   "date": "2026-10-22",
+   "lecturer": "Tim Dettmers",
+   "youtube": "q12VPh-bK7k",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/public_notebooks/blob/main/rnn_implementation.ipynb",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l17": {
+   "num": 17,
+   "title": "Transformers and Autoregressive Models",
+   "date": "2026-10-27",
+   "lecturer": "Tim Dettmers",
+   "youtube": "IFKRf-BAqZo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/transformers.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l18": {
+   "num": 18,
+   "title": "Transformers Implementation",
+   "date": "2026-10-29",
+   "lecturer": "Tim Dettmers",
+   "youtube": "OzFmKdAHJn0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": "https://dlsyscourse.org/slides/transformer_implementation.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/public_notebooks/blob/main/transformer_implementation.ipynb",
+     "kind": "code"
+    },
+    {
+     "title": "Script",
+     "url": "https://dlsyscourse.org/lectures/scripts/transformers.py",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l19": {
+   "num": 19,
+   "title": "Training Large Models",
+   "date": "2026-11-05",
+   "lecturer": "Tianqi Chen",
+   "youtube": "HSzVogM5IPo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l20": {
+   "num": 20,
+   "title": "Generative Models",
+   "date": "2026-11-10",
+   "lecturer": "Tianqi Chen",
+   "youtube": "iIx_8_pxzhs",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l21": {
+   "num": 21,
+   "title": "Generative Models Implementation",
+   "date": "2026-11-12",
+   "lecturer": "Tianqi Chen",
+   "youtube": "DmBw8SEeAc0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Notebook",
+     "url": "https://github.com/dlsyscourse/public_notebooks/blob/main/21_generative_adversarial_networks_implementation.ipynb",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l22": {
+   "num": 22,
+   "title": "Customize Pretrained Models",
+   "date": "2026-11-17",
+   "lecturer": "Tianqi Chen",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Model Deployment",
+   "date": "2026-11-19",
+   "lecturer": "Tianqi Chen",
+   "youtube": "jCBrUisBQ0A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2022",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l24": {
+   "num": 25,
+   "title": "Future Directions / Q&A",
+   "date": "2026-11-24",
+   "lecturer": "Tim Dettmers, Tianqi Chen",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 0",
+   "url": "https://github.com/dlsyscourse/hw0",
+   "assigned": "2026-08-27",
+   "due": "2026-09-10"
+  },
+  {
+   "title": "Homework 1",
+   "url": "https://github.com/dlsyscourse/hw1",
+   "assigned": "2026-09-08",
+   "due": "2026-09-22"
+  },
+  {
+   "title": "Homework 2",
+   "url": "https://github.com/dlsyscourse/hw2",
+   "assigned": "2026-09-22",
+   "due": "2026-10-08"
+  },
+  {
+   "title": "Homework 3",
+   "url": "https://github.com/dlsyscourse/hw3",
+   "assigned": "2026-10-08",
+   "due": "2026-10-29"
+  },
+  {
+   "title": "Homework 4",
+   "url": "https://github.com/dlsyscourse/hw4",
+   "assigned": "2026-10-29",
+   "due": "2026-11-19"
+  },
+  {
+   "title": "Homework 4 Extra (714 only)",
+   "url": "https://github.com/dlsyscourse/hw4_extra",
+   "assigned": "2026-10-29",
+   "due": "2026-11-19"
+  },
+  {
+   "title": "Final project: proposal",
+   "url": "https://dlsyscourse.org/project",
+   "assigned": null,
+   "due": "2026-11-01"
+  },
+  {
+   "title": "Final project: final report",
+   "url": "https://dlsyscourse.org/project",
+   "assigned": null,
+   "due": "2026-12-07"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Reviewers praise the assignments that have you build your own mini PyTorch (Needle) and train models with it, plus free online lectures that go deep into framework internals and hardware acceleration.",
+  "level": "Advanced",
+  "workload": "Heavy: five library-building homeworks, group final project",
+  "bestFor": "engineers who want to understand PyTorch internals",
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ]
+ },
+ "color": "#943126",
+ "stats": {
+  "lectures": 24,
+  "videos": 22,
+  "olderVideos": 22,
+  "slides": 13,
+  "assignments": 8
+ }
+}

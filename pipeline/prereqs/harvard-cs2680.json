@@ -1,0 +1,14 @@
+{
+ "course": "harvard-cs2680",
+ "prereqs": [
+  {
+   "code": "CS 61",
+   "school": "Harvard",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS61, and at least one graduate-level course in computer systems.",
+   "source": "https://cs2680.com/"
+  }
+ ],
+ "notes": "The home page also requires at least one graduate-level computer systems course (none named) and assumes comfort with Python and PyTorch. The policy page (https://cs2680.com/policy.html#background) lists the systems terms students should know. CS 61 is not in the catalog."
+}

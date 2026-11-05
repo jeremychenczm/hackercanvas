@@ -1,0 +1,669 @@
+{
+ "course": "princeton-cos226",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "2262864",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4255830",
+   "stance": "reference",
+   "why": "Cites the Coursera version's terms on sharing student data with recruiters.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4569621",
+   "stance": "reference",
+   "why": "Took the Coursera course; notes forum users gaming the autograder.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4640928",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4785908",
+   "stance": "reference",
+   "why": "Asks whether the Sedgewick material suits a second course after intro CS.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5026912",
+   "stance": "reference",
+   "why": "Reading an intro Java book to prepare for the Coursera course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5331566",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5655523",
+   "stance": "rec",
+   "why": "Recommends Coursera; just finished both Sedgewick courses and recommends his book.",
+   "liked": [
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Coursera, no doubt."
+  },
+  {
+   "id": "5847047",
+   "stance": "reference",
+   "why": "Took Algorithms Part II on Coursera; old course videos are now locked.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6274170",
+   "stance": "reference",
+   "why": "Says the Coursera course closely mirrors Princeton's COS 226 with Kevin Wayne.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6274471",
+   "stance": "strong_rec",
+   "why": "Princeton alum calls COS 226 a favorite class with great lecture slides.",
+   "liked": [
+    "great lecture slides",
+    "straightforward material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Princeton student",
+   "quote": "It was easily one of my favorite classes. It's very straightforward and the lecture slides are great."
+  },
+  {
+   "id": "6274423",
+   "stance": "reference",
+   "why": "Explains the Coursera course's Java setup and required JAR files.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6275187",
+   "stance": "strong_rec",
+   "why": "Calls the course damn excellent and approachable despite Sedgewick's sleepy monotone.",
+   "liked": [
+    "approachable fundamentals",
+    "clear lectures"
+   ],
+   "caveats": [
+    "slow monotone lectures"
+   ],
+   "hours": null,
+   "background": "attended Sedgewick's lectures",
+   "quote": "his course is damn excellent, and I know of no other teachers that have done better at making a course that actually teaches comp sci fundamentals in an approachable way"
+  },
+  {
+   "id": "6332862",
+   "stance": "rec",
+   "why": "Suggests Sedgewick's course as an engaging way to learn data structures.",
+   "liked": [
+    "engaging video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you have enough time, the Robert Sedgewick's course[1] could be the answer you're looking for."
+  },
+  {
+   "id": "6540746",
+   "stance": "reference",
+   "why": "Praises the Sedgewick book and notes a Coursera class uses it.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6922502",
+   "stance": "rec",
+   "why": "Burrows-Wheeler compression assignment was a favorite from the Coursera course.",
+   "liked": [
+    "great programming assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This was one of my favorite assignments from my algorithms class on coursera."
+  },
+  {
+   "id": "7019547",
+   "stance": "rec",
+   "why": "Points to a COS 226 lecture as a nice introduction to max-flow reductions.",
+   "liked": [
+    "great lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here's a nice little introduction I found with some reductions on the first couple slides"
+  },
+  {
+   "id": "7384823",
+   "stance": "reference",
+   "why": "Mentions Sedgewick's Coursera courses in passing while discussing a CS degree.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8138587",
+   "stance": "reference",
+   "why": "Lists the Coursera course link among data structures resources.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8445279",
+   "stance": "rec",
+   "why": "Recommends the Coursera course for its excellent videos and elegant working code.",
+   "liked": [
+    "excellent video lectures",
+    "elegant working code"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For algorithms, Robert Sedgewick's algorithms course on Coursera has excellent videos."
+  },
+  {
+   "id": "9161403",
+   "stance": "reference",
+   "why": "Links the elementary sorts lecture slides for a shuffling algorithm.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9329294",
+   "stance": "rec",
+   "why": "Calls the Coursera course pretty good for learning or refreshing basic algorithms.",
+   "liked": [
+    "good refresher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Sedgewick's course on Algorithms, through Coursera, is pretty good, for anyone who wants to learn more about basic algorithms"
+  },
+  {
+   "id": "9703990",
+   "stance": "reference",
+   "why": "Lists Algorithms Part I among upcoming Coursera courses.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10604701",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11387221",
+   "stance": "rec",
+   "why": "Names Sedgewick's algorithms lectures among worthwhile MOOCs.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "also Sedgewick lectures on algorithms and data structures"
+  },
+  {
+   "id": "11948224",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12671714",
+   "stance": "rec",
+   "why": "Calls Sedgewick's book and course a great starting point for algorithms.",
+   "liked": [
+    "great starting point"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A great starting point is Sedgewick's book/course, Algorithms [1]."
+  },
+  {
+   "id": "13083689",
+   "stance": "rec",
+   "why": "Suggests working through the Coursera course for a stronger algorithms foundation.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You can work through Sedgewick's Algorithms course on Coursera to get a stronger foundation for the more technical aspects of compiler writing."
+  },
+  {
+   "id": "13410477",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13654122",
+   "stance": "strong_rec",
+   "why": "Calls Sedgewick's Coursera algorithms courses fantastic.",
+   "liked": [
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Robert Sedgewick also has fantastic algorithms courses on Coursera."
+  },
+  {
+   "id": "13687945",
+   "stance": "rec",
+   "why": "Points to the course and booksite for a good union-find overview.",
+   "liked": [
+    "good union-find coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Robert Sedgewick's course [1] and associated book/booksite [2] have a good overview of Union-Find problem and various algorithms to solve it."
+  },
+  {
+   "id": "14576283",
+   "stance": "reference",
+   "why": "Learned Java through Sedgewick's Algorithms class.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15940188",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16428949",
+   "stance": "reference",
+   "why": "Lists the two Princeton Coursera courses in a thread on algorithms courses.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16747979",
+   "stance": "strong_rec",
+   "why": "Loved both courses; precise, challenging assignments taking 3-4+ hours each.",
+   "liked": [
+    "comprehensive assignment specs",
+    "challenging assignments"
+   ],
+   "caveats": [
+    "assignments take hours"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I absolutely enjoyed his courses and finished both of them with all the assignments."
+  },
+  {
+   "id": "17200854",
+   "stance": "reference",
+   "why": "Says the Sedgewick book and online course cover union-find optimizations.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17333993",
+   "stance": "rec",
+   "why": "Recommends the Princeton course before interviews as great and easy to follow.",
+   "liked": [
+    "good interview prep",
+    "easy to follow"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The princeton sedgewick one is great and easy to grokk."
+  },
+  {
+   "id": "18295213",
+   "stance": "reference",
+   "why": "Links a COS 226 lecture that mentions sleep sort.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18522825",
+   "stance": "rec",
+   "why": "Calls the Sedgewick book and Coursera courses the best, if more challenging.",
+   "liked": [],
+   "caveats": [
+    "less hand-holding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "if you are up for it, why not go with the best?"
+  },
+  {
+   "id": "18806385",
+   "stance": "rec",
+   "why": "Calls the booksite, with its online lectures and animations, an excellent resource.",
+   "liked": [
+    "excellent booksite resources"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's an excellent resource for those who want to learn algorithms."
+  },
+  {
+   "id": "20287793",
+   "stance": "strong_rec",
+   "why": "Highly recommends the Coursera course; seam carving is one of its assignments.",
+   "liked": [
+    "great programming assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also highly recommend Princeton's Algorithms course on Coursera."
+  },
+  {
+   "id": "21224122",
+   "stance": "reference",
+   "why": "Notes the course has a seam carving assignment.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21920900",
+   "stance": "strong_rec",
+   "why": "Loved the Coursera intro course and book; recommends it for a decent challenge.",
+   "liked": [
+    "challenging but rewarding"
+   ],
+   "caveats": [
+    "dense textbook"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I did the intro course from the sedgewick and wayne from coursera along with their book and loved it."
+  },
+  {
+   "id": "23724019",
+   "stance": "strong_rec",
+   "why": "One of the best Coursera courses taken; solving its assignments was very satisfying.",
+   "liked": [
+    "great programming assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "One of the best courses i had taken on Coursera was the Algorithms series by Robert Sedgewick."
+  },
+  {
+   "id": "25247955",
+   "stance": "strong_rec",
+   "why": "Calls Algorithms I and II great: easy to understand yet deep.",
+   "liked": [
+    "clear lectures",
+    "deep and nuanced"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Super easy to understand and very deep/nuanced at the same time."
+  },
+  {
+   "id": "25806515",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26078968",
+   "stance": "strong_rec",
+   "why": "Remembers the Princeton Coursera class and its autograder as very, very good.",
+   "liked": [
+    "autograded assignments",
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There used to be a Coursera class from Princeton that relied on Sedgewick and Wayne algorithms book, and the class was very, very good."
+  },
+  {
+   "id": "27009253",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27006978",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27005566",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27008341",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "27208102",
+   "stance": "rec",
+   "why": "Recommends the Coursera course for lectures; presentation is extremely clear.",
+   "liked": [
+    "clear lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For lectures, i recommend the algorithms course by Robert Sedgewick on Coursera, his way of presenting the material is extremely clear."
+  },
+  {
+   "id": "29218148",
+   "stance": "rec",
+   "why": "Liked the Sedgewick material as an introduction and still refers to the Coursera course.",
+   "liked": [
+    "good introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked ALGS4 by Sedgewick as my introduction to Algorithms. I still refer to the Coursera course."
+  },
+  {
+   "id": "29501070",
+   "stance": "critical",
+   "why": "Hit a wall in the Coursera course; one assignment seemed badly explained.",
+   "liked": [],
+   "caveats": [
+    "poorly explained assignment"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it seemed like one of the assignments was just really badly explained."
+  },
+  {
+   "id": "30619719",
+   "stance": "rec",
+   "why": "Vouches for Sedgewick and Wayne's Coursera course as the algorithms MOOC.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For Algorithms course, I would recommend Sedgewick and Wayne's course on Coursera."
+  },
+  {
+   "id": "34480521",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36605488",
+   "stance": "rec",
+   "why": "Calls a COS 226 regular expressions lecture an excellent intro to regex engines.",
+   "liked": [
+    "great lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "are excellent introductions to implementing a (very) simplified regex engine"
+  },
+  {
+   "id": "37162147",
+   "stance": "reference",
+   "why": "Points to its elementary sorts slides for the online poker example.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39614455",
+   "stance": "rec",
+   "why": "Holds up Sedgewick's Coursera course as a quality benchmark newer MOOCs lack.",
+   "liked": [
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Think of Sedgewick's Algorithms course on Coursera. I don't see any new course of similar quality there."
+  },
+  {
+   "id": "45566953",
+   "stance": "other",
+   "why": null,
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

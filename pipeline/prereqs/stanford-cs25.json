@@ -1,0 +1,33 @@
+{
+ "course": "stanford-cs25",
+ "prereqs": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "source": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 231N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs231n",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "source": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 230",
+   "school": "Stanford",
+   "catalogId": "stanford-cs230",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "source": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "Stanford Bulletin entry for CS25 (Transformers United V6). Basic deep learning and Transformers knowledge is accepted instead of any of the three courses."
+}

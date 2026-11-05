@@ -1,0 +1,12 @@
+{
+ "course": "stanford-cs149",
+ "whyHN": null,
+ "level": "Advanced",
+ "workload": "Heavy: five parallel programming assignments",
+ "bestFor": "programmers learning CPU and GPU performance",
+ "topics": [
+  "Architecture",
+  "Systems & OS",
+  "ML Systems"
+ ]
+}

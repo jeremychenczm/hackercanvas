@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs25",
+ "whyHN": null,
+ "level": "Advanced",
+ "workload": "Light: weekly talks, attendance only",
+ "bestFor": "ML practitioners following transformer research",
+ "topics": [
+  "NLP & LLMs",
+  "Deep Learning"
+ ]
+}

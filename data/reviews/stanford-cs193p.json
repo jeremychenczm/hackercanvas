@@ -1,0 +1,1258 @@
+{
+ "course": "stanford-cs193p",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 105,
+  "mentionPeople": 93,
+  "mentionMonths": 64,
+  "labeled": 60,
+  "people": 49,
+  "reviewMonths": 37,
+  "strong_rec": 13,
+  "rec": 35,
+  "mixed": 1,
+  "critical": 0,
+  "joke": 1,
+  "reference": 10
+ },
+ "hnScore": 41.5,
+ "recMonths": 36,
+ "strongMonths": 11,
+ "score": 0.9706,
+ "grade": "A",
+ "liked": [
+  {
+   "phrase": "free lecture videos",
+   "count": 10
+  },
+  {
+   "phrase": "great assignments",
+   "count": 6
+  },
+  {
+   "phrase": "great lecturer",
+   "count": 5
+  },
+  {
+   "phrase": "explains Objective-C well",
+   "count": 3
+  },
+  {
+   "phrase": "beginner friendly",
+   "count": 3
+  },
+  {
+   "phrase": "great teacher",
+   "count": 3
+  },
+  {
+   "phrase": "High-quality material",
+   "count": 2
+  },
+  {
+   "phrase": "clear explanations",
+   "count": 2
+  },
+  {
+   "phrase": "excellent course",
+   "count": 2
+  },
+  {
+   "phrase": "kept up to date",
+   "count": 2
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "hard to find online",
+   "count": 2
+  },
+  {
+   "phrase": "homework hard to find",
+   "count": 1
+  },
+  {
+   "phrase": "needs OOP experience",
+   "count": 1
+  },
+  {
+   "phrase": "no game development",
+   "count": 1
+  },
+  {
+   "phrase": "may be outdated",
+   "count": 1
+  },
+  {
+   "phrase": "lags newest iOS release",
+   "count": 1
+  },
+  {
+   "phrase": "mostly an SDK tour",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2008": 3,
+  "2009": 6,
+  "2010": 4,
+  "2011": 14,
+  "2012": 13,
+  "2013": 12,
+  "2014": 7,
+  "2015": 7,
+  "2016": 5,
+  "2017": 4,
+  "2019": 3,
+  "2020": 4,
+  "2021": 11,
+  "2022": 2,
+  "2023": 6,
+  "2024": 1,
+  "2025": 3
+ },
+ "reviews": [
+  {
+   "id": "46097940",
+   "author": "big_toast",
+   "date": "2025-11-30",
+   "story": "Paul Hegarty's updated CS193p SwiftUI course released by Stanford",
+   "storyId": 46051422,
+   "url": "https://news.ycombinator.com/item?id=46097940",
+   "text": "If you were a student in 2025, is CS193P (looks swiftUI rendering heavy) still the hands-on foundation for the next-big-tinkerer or would it look more like building around affordances of AI? (or something else).",
+   "ownChars": 211,
+   "stance": "reference",
+   "why": "Asks if the course is still the right foundation with AI tools.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39337748",
+   "author": "calebjosue",
+   "date": "2024-02-11",
+   "story": "Ask HN: Learning Swift as an Existing Programmer?",
+   "storyId": 39337511,
+   "url": "https://news.ycombinator.com/item?id=39337748",
+   "text": "If you can afford the time, this resource is a good one (Free).\nhttps://cs193p.sites.stanford.edu/2023\n(The videos are available on YouTube in their official channel).\nYou can skip through the basics (The ones related with printing 'Hello World', etc).\n\nThere's also this course on Udacity (https://www.udacity.com/course/ios-developer-nanodegree--nd0...), in which you are exposed to some APIs (To use them) almost to the end (Since you have mentioned being interested in the networking capabilities available).\n\nHope that helps!",
+   "ownChars": 427,
+   "stance": "rec",
+   "why": "A good free resource for programmers learning Swift.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you can afford the time, this resource is a good one (Free)."
+  },
+  {
+   "id": "37293639",
+   "author": "liampronan",
+   "date": "2023-08-28",
+   "story": "Ask HN: Flutter vs. React Native vs. Swift/Kotlin",
+   "storyId": 37282097,
+   "url": "https://news.ycombinator.com/item?id=37293639",
+   "text": "Some thoughts:\n\n- RN is a good place to start if you have React experience. The instant feedback via hot-reloading for UI is quite nice and makes learning fun. Maintenance can be an issue but it's gotten better over the years. Expo is a really great platform, and using Expo helps avoid many maintenance issues as well as helps you stay in JS land (including avoiding Xcode). RN will give you cross-platform out-of-the-box while also increasing exposure to platform-specific issues. In my experience, RN works well a lot of the time but then sometimes you need to deep dive on some tricky issue, which may require native code or a hack.\n\n- Swift is a nice language that'll be most performant + provide the most-true-to-platform iOS UX and there's a lot of nice online resources for learning native iOS. It's a bit tricky right now because there are two native iOS UI frameworks (UIKit, SwiftUI). SwiftUI is the newer approach to iOS dev but you still need to use/interface with UIKit for some things. I'm finding SwiftUI pretty great these days, especially because it allows for Live Previews of UI (similar to RN's live reload); again, this live code<->preview link helps make learning fun. Xcode is a bit of a beast but it's not so bad imo especially for if you aren't on a huge dev team/project.\n\n- I haven't used Flutter much so skipping discussion of that.\n\n- RN vs native can be a divisive issue for a variety of reasons. Both have pros/cons and you can learn a lot from them.\n\n- The best way t",
+   "ownChars": 1845,
+   "stance": "rec",
+   "why": "Lists the Stanford iOS course among resources for native iOS.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's a lot of nice online resources for learning native iOS"
+  },
+  {
+   "id": "34684228",
+   "author": "cjk",
+   "date": "2023-02-06",
+   "story": "Ask HN: Resources to Learn macOS Development?",
+   "storyId": 34680345,
+   "url": "https://news.ycombinator.com/item?id=34684228",
+   "text": "I can't vouch for any of the more recent versions of CS193P, but the original incarnation on iTunes U in ~2008 was my introduction to Objective-C and C, and I found it invaluable. I remember Loren Brichter's guest lecture on the development of Tweetie being really insightful.\n\nPersonally, I'd skip Swift / SwiftUI until you have a decent understanding of the Objective-C frameworks underpinning the vast majority of the macOS/iOS SDKs.",
+   "ownChars": 436,
+   "stance": "rec",
+   "why": "The 2008 edition was an invaluable Objective-C introduction.",
+   "liked": [
+    "insightful guest lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the original incarnation on iTunes U in ~2008 was my introduction to Objective-C and C, and I found it invaluable."
+  },
+  {
+   "id": "34682112",
+   "author": "mysticllama",
+   "date": "2023-02-06",
+   "story": "Ask HN: Resources to Learn macOS Development?",
+   "storyId": 34680345,
+   "url": "https://news.ycombinator.com/item?id=34682112",
+   "text": "\"I am looking for explanations that will help me build a conceptual understanding of macos UI development.\"\n\nit depends on your learning style of course, but if you like lecture / course-style learning, i highly recommend paul hegarty's CS193P, it will definitely give you the in-depth, conceptual explanations you're describing.\n\nwhile it is an iOS dev course (taught at stanford, lectures are freely offered online), the newest lectures are using swiftUI for UI, so pretty much all of it will translate to doing macOS dev.\n\npaul is a cs prof at stanford and worked at NeXT and then on the objc lang many, many years ago, so he's been doing this a while and knows a thing or two :)\n\nhttps://cs193p.sites.stanford.edu/",
+   "ownChars": 682,
+   "stance": "strong_rec",
+   "why": "Highly recommends it for in-depth conceptual explanations.",
+   "liked": [
+    "in-depth conceptual explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "i highly recommend paul hegarty's CS193P, it will definitely give you the in-depth, conceptual explanations you're describing."
+  },
+  {
+   "id": "31169877",
+   "author": "emehex",
+   "date": "2022-04-26",
+   "story": "Show HN: BreadBuddy, an open-source SwiftUI/MVVM recipe scheduler for iOS",
+   "storyId": 31169633,
+   "url": "https://news.ycombinator.com/item?id=31169877",
+   "text": "Hi HN,\n\nBreadBuddy is a recipe scheduler and, more importantly, the reference that I wish I had when I was first learning how to build apps with Swift/SwiftUI.\n\nWhile CS193p [1], HackingWithSwift [2], and raywenderlich [3] were instrumental in my learning iOS development and the MVVM architecture, I wish there were more open source examples of how to fit everything together... so I built such an example!\n\nHope you find it useful for your baking or your making (your own apps!)\n\n[1] https://cs193p.sites.stanford.edu\n[2] https://www.hackingwithswift.com\n[3] https://www.raywenderlich.com/",
+   "ownChars": 495,
+   "stance": "rec",
+   "why": "Instrumental for learning iOS development and MVVM.",
+   "liked": [
+    "teaches MVVM"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "were instrumental in my learning iOS development and the MVVM architecture"
+  },
+  {
+   "id": "29943120",
+   "author": "nexuist",
+   "date": "2022-01-15",
+   "story": "Teaching how to code is broken",
+   "storyId": 29903202,
+   "url": "https://news.ycombinator.com/item?id=29943120",
+   "text": "This is also the exact approach Stanford's CS193p used as an introduction to iOS development!\n\nhttps://cs193p.sites.stanford.edu/\n\nYou start with a static card on the screen and slowly add more robust features until you have a fully working card game.\n\nI was able to follow this course in 2014 as a freshmen in high school and it certainly influenced my trajectory to being a professional mobile and web developer today. The greatest nugget I took away from this is that programming is not about actually knowing anything about the computer: it's about declaring \"this is what I want\" in a computer-friendly way and then following through with \"how the hell do I get you to get out of my way?\" aimed at the compiler. Although work experience has taught me that you also sometimes need to port this approach to managers and coworkers.\n\nI also think this is why generic questions like \"how do I learn programming?\" put you in the wrong direction. You don't care about programming, you want to build an app, or a website, or a business, or a game. The first step is admitting what you actually want and then you accidentally end up learning programming along the way.",
+   "ownChars": 1130,
+   "stance": "rec",
+   "why": "Building one app step by step shaped their career.",
+   "liked": [
+    "builds app incrementally",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "high school freshman at the time",
+   "quote": "I was able to follow this course in 2014 as a freshmen in high school and it certainly influenced my trajectory to being a professional mobile and web developer today."
+  },
+  {
+   "id": "28458079",
+   "author": "mettamage",
+   "date": "2021-09-08",
+   "story": "Ask HN: How did you become a software engineer?",
+   "storyId": 28457499,
+   "url": "https://news.ycombinator.com/item?id=28458079",
+   "text": "Did a bachelor into the little brother of CS: information science. Then went on to do a master in computer science. There I had a course that was about \"learn anything you want\", so I took Paul Hegarty's course on iOS development. That course landed me a job as an iOS dev at the uni for a year. I didn't like the stressful manager, so I got back to my studies again.\n\nI hated my thesis and went to a coding bootcamp to apply as a student. They noticed I could explain things well and understood every slide instantly (thanks to my CS education). They asked me to immediately become an instructor provided I could build a NodeJS app within a month to prove my skills. I've built 4 NodeJS apps within that timeframe [1]. Then I freelanced for a bit.\n\nAfter graduating I applied to FAANG companies and didn't hear back from any of them and got really disheartened. I always wanted to work at FAANG and they didn't care about my resume or the fact that I completed a master in computer science! That part of my life took 2 years. Don't apply to FAANG when you just finished your CS master and expect them to call back [2]. Now I work at a small company.\n\nIf I could do it all over again:\n\nSkip bachelor and master [3]. Why? All I needed was some guidance in the beginning. I knew I wanted to create web apps and websites. Back when I started coding bootcamps weren't a thing, but that's what I needed. What good coding bootcamps allow you to do is teach you how to self-teach yourself whatever you need ",
+   "ownChars": 2843,
+   "stance": "rec",
+   "why": "Taking Hegarty's course led to an iOS developer job.",
+   "liked": [
+    "led to a job"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "CS master's student",
+   "quote": "so I took Paul Hegarty's course on iOS development. That course landed me a job as an iOS dev at the uni for a year."
+  },
+  {
+   "id": "27262331",
+   "author": "danappelxx",
+   "date": "2021-05-24",
+   "story": "Useful iOS Things GitHub Repository",
+   "storyId": 27260591,
+   "url": "https://news.ycombinator.com/item?id=27262331",
+   "text": "Sure. Hacking with Swift [0] is great, CS193P [1] is very good (previous years were UIKit, now it's SwiftUI). Ray Wenderlich [2] and Swift by Sundell [3] are also good resources. The OG was NSHipster [4], but they haven't published much recently (some articles may be a bit outdated). For SwiftUI specifically, Swift with Majid [5] is a godsend and has amazing content. Finally, for learning good Swift language practices, the Swift book [6] is very friendly.\n\nEdit: forgot https://www.objc.io, definitely one of the best\n\n[0]: https://www.hackingwithswift.com\n\n[1]: https://cs193p.sites.stanford.edu\n\n[2]: https://www.raywenderlich.com\n\n[3]: https://www.swiftbysundell.com\n\n[4]: https://nshipster.com\n\n[5]: https://swiftwithmajid.com\n\n[6]: https://docs.swift.org/swift-book/",
+   "ownChars": 549,
+   "stance": "rec",
+   "why": "CS193P is very good and now uses SwiftUI.",
+   "liked": [
+    "covers SwiftUI"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS193P [1] is very good (previous years were UIKit, now it's SwiftUI)."
+  },
+  {
+   "id": "26095771",
+   "author": "steve_taylor",
+   "date": "2021-02-10",
+   "story": "CS193p: Developing Apps for iOS",
+   "storyId": 26091085,
+   "url": "https://news.ycombinator.com/item?id=26095771",
+   "text": "Paul Hegarty does a great job of refreshing this course every year so students are taught Apple’s latest tech even when the old stuff isn’t deprecated. I’ve been coming back to CS193p lectures for years and they’re always up to date.",
+   "ownChars": 233,
+   "stance": "strong_rec",
+   "why": "Refreshed every year; keeps coming back to the lectures.",
+   "liked": [
+    "kept up to date",
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "been coming back to CS193p lectures for years and they’re always up to date."
+  },
+  {
+   "id": "26093161",
+   "author": "dfabulich",
+   "date": "2021-02-10",
+   "story": "CS193p: Developing Apps for iOS",
+   "storyId": 26091085,
+   "url": "https://news.ycombinator.com/item?id=26093161",
+   "text": "The submitted title of this page (\"Stanford Makes iPhone Development Course Free\") is misleading, and should just be the title of the page, \"Stanford CS193p - Developing Apps for iOS.\"\n\nStanford's iPhone development course has been free online for more than 10 years.",
+   "ownChars": 267,
+   "stance": "reference",
+   "why": "Notes the course has been free online for over a decade.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26092418",
+   "author": "guilhermetk",
+   "date": "2021-02-10",
+   "story": "CS193p: Developing Apps for iOS",
+   "storyId": 26091085,
+   "url": "https://news.ycombinator.com/item?id=26092418",
+   "text": "A big shout out to Paul Hegarty, one of the best teachers I've ever had, even though I've only attended his online classes.",
+   "ownChars": 123,
+   "stance": "strong_rec",
+   "why": "Hegarty is one of the best teachers they've had.",
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A big shout out to Paul Hegarty, one of the best teachers I've ever had, even though I've only attended his online classes."
+  },
+  {
+   "id": "25241655",
+   "author": "iMario",
+   "date": "2020-11-28",
+   "story": "MIT 6.004 L14: Implementing RISC-V Processor in Hardware",
+   "storyId": 25238126,
+   "url": "https://news.ycombinator.com/item?id=25241655",
+   "text": "Is there any website to get duly updated on this super awesome courses? The OCW MIT site is not even reflecting that this edition of the course was released.\n\nSimilar example to this one... latest publishing of CS193P (iOS Development) was released a few months back, its awesome, but no traces of it on iTunes or other sites, found it on Twitter, so I have the feeling I am missing many of these..",
+   "ownChars": 398,
+   "stance": "rec",
+   "why": "The new edition is awesome but hard to discover.",
+   "liked": [
+    "excellent course"
+   ],
+   "caveats": [
+    "hard to find online"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "latest publishing of CS193P (iOS Development) was released a few months back, its awesome"
+  },
+  {
+   "id": "23922230",
+   "author": "elliekelly",
+   "date": "2020-07-22",
+   "story": "Consider getting a “DIY” degree online instead of a traditional CS major",
+   "storyId": 23919579,
+   "url": "https://news.ycombinator.com/item?id=23922230",
+   "text": "In a few weeks I'll have completed every MIT course required to earn an undergrad EECS degree minus the physical education credits. It took me about two years. Some of the courses on their OpenCourseware[1] were a bit out of date and I supplemented the MIT courses with a few additional courses from Harvard (I'd read on HN that CS50[2] was worthwhile and was not disappointed) and Stanford[3]. I did not spend even one penny. Then again, I also won't get that very expensive piece of paper we call a \"degree\" so it's definitely a tradeoff. I'd already paid for several expensive pieces of paper so it didn't seem necessary to me but I can definitely appreciate that having at least one matters. MOOCs give you the same knowledge but they really don't at all give you the same credentials. It's silly but it's reality.\n\nMost of the more popular courses have discord or slack where you can work with other participants. A lot of the CS courses have automated the grading of problem sets. CS50 uses GitHub to submit and grade assignments, for example. There were a lot of frustrating moments for sure but I definitely spent a lot more time with the material and learned a lot more than I would have if I had been given more \"support\" like you get in a typical classroom. There's definitely a tradeoff. It worked great for me but I had a genuine interest in the topics. I'm also 32. I don't think for a second I could have managed to get as much out of MOOCs as an 18-22 year old.\n\nA minor complaint giv",
+   "ownChars": 2399,
+   "stance": "rec",
+   "why": "Praises Hegarty's free iOS course within a DIY CS degree.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [
+    "hard to find online"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I supplemented the MIT courses with a few additional courses from Harvard (I'd read on HN that CS50[2] was worthwhile and was not disappointed) and Stanford[3]."
+  },
+  {
+   "id": "23199752",
+   "author": "rudedogg",
+   "date": "2020-05-16",
+   "story": "Swift 5.3 Will Be Supported on Windows and Additional Linux Distributions",
+   "storyId": 23198914,
+   "url": "https://news.ycombinator.com/item?id=23199752",
+   "text": "I don't think you can beat:\nhttps://books.apple.com/us/book/the-swift-programming-langua...\n\nXcode Playgrounds (different from the iPad/macOS Playgrounds app) are really helpful for learning the language or testing things out.\n\nFor a complete course, see http://web.stanford.edu/class/cs193p/cgi-bin/drupal/.\n\nApple also has a series on creating iOS apps. It may be too beginner focused though. https://books.apple.com/book/id1118575552",
+   "ownChars": 278,
+   "stance": "rec",
+   "why": "Points Swift learners to it as a complete course.",
+   "liked": [
+    "complete course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For a complete course, see http://web.stanford.edu/class/cs193p/cgi-bin/drupal/."
+  },
+  {
+   "id": "19621915",
+   "author": "povertyworld",
+   "date": "2019-04-10",
+   "story": "Udacity restructures operations, lays off 20 percent of its workforce",
+   "storyId": 19620401,
+   "url": "https://news.ycombinator.com/item?id=19621915",
+   "text": "CS193P is a few lectures on Swift, a couple on MVC, and then the rest is just a different part of the iOS SDK every day. It's certainly good, and whenever they publish a new semester, I watch it, but it's not like there's some special Stanford magic there.",
+   "ownChars": 256,
+   "stance": "mixed",
+   "why": "Good and watched every edition, but mostly an SDK tour.",
+   "liked": [
+    "watches each new edition"
+   ],
+   "caveats": [
+    "mostly an SDK tour"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It's certainly good, and whenever they publish a new semester, I watch it, but it's not like there's some special Stanford magic there."
+  },
+  {
+   "id": "14874462",
+   "author": "wlesieutre",
+   "date": "2017-07-28",
+   "story": "A Closer Look at Swift Playgrounds for iPad",
+   "storyId": 14872101,
+   "url": "https://news.ycombinator.com/item?id=14874462",
+   "text": "Developing iOS 10 Apps with Swift. iTunes U recordings are from Winter 2016/2017 and are using Swift 3 so it's pretty up to date.\n\nhttps://itunes.apple.com/us/course/developing-ios-10-apps-wi...\n\nhttps://web.stanford.edu/class/cs193p/cgi-bin/drupal/\n\nSwift 4 and iOS 11 are coming soon, but I wouldn't wait for the course to get updated. Downside of it being a university lecture is that it'll be a while.",
+   "ownChars": 289,
+   "stance": "rec",
+   "why": "The iOS 10 edition is fairly current; don't wait for updates.",
+   "liked": [
+    "kept up to date"
+   ],
+   "caveats": [
+    "lags newest iOS release"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "iTunes U recordings are from Winter 2016/2017 and are using Swift 3 so it's pretty up to date."
+  },
+  {
+   "id": "14833085",
+   "author": "geekme",
+   "date": "2017-07-23",
+   "story": "How do I know if I'm good at programming?",
+   "storyId": 14831910,
+   "url": "https://news.ycombinator.com/item?id=14833085",
+   "text": "I would like to quote what Professor paul hegarty says in Stanford's lectures \"The most bug free code is the code that you never write\"",
+   "ownChars": 135,
+   "stance": "reference",
+   "why": "Quotes a programming maxim from Hegarty's lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "12774570",
+   "author": "delegate",
+   "date": "2016-10-23",
+   "story": "Why you should never use Upwork",
+   "storyId": 12773282,
+   "url": "https://news.ycombinator.com/item?id=12774570",
+   "text": "I once interviewed for Upwork pro. They sent me an Xcode project and I had to make some changes to it.\n\nHowever, the required changes referenced features and files which weren't in the project and made absolutely no sense.\n\nEven worse, the project they sent me was the \"Photomania\" project from  Stanford's CS193p class: http://web.stanford.edu/class/cs193p/cgi-bin/drupal/node/289\n\nBut the copyright information (Copyright by Stanford University) has been ripped off from all the files and replaced with \"Copyright (c) 2015 Upwork\". No reference to stanford CS or anything like that, just copy and paste.\n\nWhich is very wrong in my book.\n\nI wrote them a message and after some fruitless exchanges with 4 or 5 different support people, I've decided to just let it go.\n\nThe incompetence of the interview assignment, coupled with robotic support answers quickly convinced me not to waste any more time with this bunch.",
+   "ownChars": 856,
+   "stance": "reference",
+   "why": "Upwork's interview task was a copied CS193p demo project.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11898566",
+   "author": "ChicagoBoy11",
+   "date": "2016-06-13",
+   "story": "CS188 Intro to AI – Course Materials",
+   "storyId": 11897766,
+   "url": "https://news.ycombinator.com/item?id=11898566",
+   "text": "Paul Hegarty is such a fantastic instructor of that class... its is hands-down THE resource to get started with iOS dev.",
+   "ownChars": 120,
+   "stance": "strong_rec",
+   "why": "Hegarty is fantastic; THE resource to start iOS.",
+   "liked": [
+    "great lecturer",
+    "best starting resource"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Paul Hegarty is such a fantastic instructor of that class... its is hands-down THE resource to get started with iOS dev."
+  },
+  {
+   "id": "10095834",
+   "author": "drakenot",
+   "date": "2015-08-21",
+   "story": "Ask HN: Best way of learning mobile dev from a webdev background?",
+   "storyId": 10094237,
+   "url": "https://news.ycombinator.com/item?id=10095834",
+   "text": "I transitioned from web development to mobile development a little over 3 years ago.\n\nI did 3 things to prepare for the transition:\n\n1) I completed the Stanford iOS course, including most of the assignments\n\n2) I read the Big Nerd Ranch iOS book from cover to cover.\n\n3) I spent about 3 months recreating dozens of interesting features / visual elements from popular apps.\n\nI promise you, if you do these 3 things, you will be very well prepared to take a position in mobile dev.",
+   "ownChars": 479,
+   "stance": "rec",
+   "why": "Completing it helped a move from web to mobile dev.",
+   "liked": [
+    "job-ready skills"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "web developer turned mobile developer",
+   "quote": "1) I completed the Stanford iOS course, including most of the assignments"
+  },
+  {
+   "id": "9687038",
+   "author": "tjl",
+   "date": "2015-06-09",
+   "story": "Show HN: Learn Swift",
+   "storyId": 9685255,
+   "url": "https://news.ycombinator.com/item?id=9687038",
+   "text": "I love the Lynda.com videos on Swift and iOS. The latest Stanford iOS course uses Swift and is excellent.",
+   "ownChars": 105,
+   "stance": "rec",
+   "why": "The Swift edition of the course is excellent.",
+   "liked": [
+    "excellent course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The latest Stanford iOS course uses Swift and is excellent."
+  },
+  {
+   "id": "9586546",
+   "author": "mmrasheed",
+   "date": "2015-05-22",
+   "story": "Ask HN: What should I learn over the summer? (computer science student)",
+   "storyId": 9586307,
+   "url": "https://news.ycombinator.com/item?id=9586546",
+   "text": "If I were you, I would learn something practical, fun to do, and have visible accomplishment. One such example is mobile device (android/iOS) programming. It will not only give you an edge over your classmates, but also you may earn extra bucks as well. If you own macbook+iphone/ipad, swift [https://developer.apple.com/swift/] is a fun language to learn. And Professor Paul Hegarty has made iOS programming much more fun to learn over the years [https://itunes.apple.com/us/course/developing-ios-8-apps-swi...] [http://cs193p.stanford.edu/]. For android programming, you can start from learning java and then jump in to Google's android course [https://www.udacity.com/course/developing-android-apps--ud85...].\n\nYou may experiment with arduino or any other embedded systems. You will learn a lot about electronics, and basic computer structure. Embedded systems are integral parts of IoT.",
+   "ownChars": 697,
+   "stance": "rec",
+   "why": "Hegarty makes iOS programming fun to learn.",
+   "liked": [
+    "fun and engaging"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Professor Paul Hegarty has made iOS programming much more fun to learn over the years"
+  },
+  {
+   "id": "8948059",
+   "author": "olifante",
+   "date": "2015-01-26",
+   "story": "Developing iOS 8 Apps with Swift",
+   "storyId": 8942208,
+   "url": "https://news.ycombinator.com/item?id=8948059",
+   "text": "Of course it's too early to know for sure, but judging from the superb quality of Paul Hegarty's previous iOS programming courses, this course will probably become the best learning resource for wannabe iOS developers.",
+   "ownChars": 218,
+   "stance": "strong_rec",
+   "why": "Expects the Swift edition to be the best iOS resource.",
+   "liked": [
+    "superb quality",
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "judging from the superb quality of Paul Hegarty's previous iOS programming courses, this course will probably become the best learning resource for wannabe iOS developers."
+  },
+  {
+   "id": "8503480",
+   "author": "Vomzor",
+   "date": "2014-10-24",
+   "story": "Learning iOS development Swift or Obj-C?",
+   "storyId": 8502336,
+   "url": "https://news.ycombinator.com/item?id=8503480",
+   "text": "I think the best argument against swift is the plethora of knowledge, tutorials, stackoverflow answers there is for objective-c. When I started learning Unity in 2009, I wanted to use C#. Yet 90 % of all the tutorials, docs, etc.. was in javascript at the time. As I was fairly new to programming then,  translating from javascript to C# slowed me down. In hindsight, if I just used javascript I would've progressed much quicker than I did. I think the situation within a year will be different, the iOS community is producing swift tutorials en masse. But I would advice you to start with objective-c.\n\nThe best iOS material is:\n- Objective-C programming book from big nerd ranch or Programming in Objective-C from Stephen G. Kochan (more in-depth) \n- cs193p from Stanford (iTunesU) iOS 7 course is objective-c. iOS 8 course (starting in 2015) will be swift.\n\nAfter cs193p you should know enough to make apps. \nIf you want to be a great iOS developer, you should also learn:\n- ios / cocoa design patterns \n- cocoapods | git \n- visit http://nshipster.com \n- visit http://objc.io\n- Learn from other apps source code: http://maniacdev.com/2010/06/35-open-source-iphone-app-store...\n\nHandy links:\nObj-C online reference: http://rypress.com/tutorials/objective-c/\nObj-C cheat sheet: http://cdn1.raywenderlich.com/downloads/RW-Objective-C-Cheat...\niOS tutorials: http://nscookbook.com/recipes/ | http://www.appcoda.com | http://www.raywenderlich.com ! | http://nsscreencast.com/",
+   "ownChars": 1167,
+   "stance": "rec",
+   "why": "Lists it as top iOS material; enough to build apps.",
+   "liked": [
+    "enough to build apps"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "After cs193p you should know enough to make apps."
+  },
+  {
+   "id": "7627956",
+   "author": "joshdance",
+   "date": "2014-04-22",
+   "story": "How to start building mobile apps?",
+   "storyId": 7625494,
+   "url": "https://news.ycombinator.com/item?id=7627956",
+   "text": "Go do 3 tutorials on http://www.raywenderlich.com/\n\nNow pick a super super simple idea (hit a button make an image appear type simple) and try to do it on your own.\n\nThen do 3 more tutorials on http://www.raywenderlich.com/\n\nTry to do your super simple idea better, or with one extra feature.\n\nGet the Stanford iOS course or Treehouse and follow that all the way thru.\n\nDo you super simple idea again but with another extra feature.\n\nYou will be well on your way. Good luck.",
+   "ownChars": 416,
+   "stance": "rec",
+   "why": "Follow the Stanford iOS course all the way through.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Get the Stanford iOS course or Treehouse and follow that all the way thru."
+  },
+  {
+   "id": "7578037",
+   "author": "notajuggalo",
+   "date": "2014-04-12",
+   "story": "Help me surprise Catherine",
+   "storyId": 7577582,
+   "url": "https://news.ycombinator.com/item?id=7578037",
+   "text": "Easier access to education? $12k for 3 months is not easier access to education.  That's just silly.\n\nStart with Paul Hegarty's iOS class on iTunes U, it's free and it's terrific.  Do all the assignments (if you get stuck you can find other people who have done them and see what they did but I really recommend doing it yourself.)  Sign up for NSScreencast.com and watch 1 or 2 a day, taking notes. Go read as much Ray Wenderlich stuff as you can that's not dated (some of the stuff on his site's kinda old, but no matter.) Then build an app and put it in the app store, it can be lame but you have built so many practice ones it's good to actually get something in the App Store.  Go read some stuff at objc.io, some stack overflow, whatever.\n\nYou are now an entry-level iOS developer.  I just saved you $12,000 and you don't have to beg strangers on the internet for donations.  Seriously, $12,000?  I guess it's true: the best way to get rich in a gold rush/bubble is selling pickaxes.  There are enough great resources out there that you  are silly if you do this.",
+   "ownChars": 1069,
+   "stance": "strong_rec",
+   "why": "Free, terrific starting point; do all the assignments.",
+   "liked": [
+    "free lecture videos",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Start with Paul Hegarty's iOS class on iTunes U, it's free and it's terrific."
+  },
+  {
+   "id": "6887419",
+   "author": "tostitos1979",
+   "date": "2013-12-11",
+   "story": "Ask HN: What is the most efficient way to learn mobile app development?",
+   "storyId": 6854678,
+   "url": "https://news.ycombinator.com/item?id=6887419",
+   "text": "For Android, I suggest going to YouTube and watching videos from the Android Bootcamp (by Marakana). I'm relearning Android and I think this is pretty efficient.\n\nFor iOS, the Stanford iOS course was pretty decent. iOS may have changed a bit from when I watched those videos. Not sure if they are current anymore.\n\nP.S. I don't recommend the coursera course on Android dev. I started watching it but it seemed to be going super slow.",
+   "ownChars": 433,
+   "stance": "rec",
+   "why": "Pretty decent for iOS, though possibly dated.",
+   "liked": [],
+   "caveats": [
+    "may be outdated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "For iOS, the Stanford iOS course was pretty decent."
+  },
+  {
+   "id": "6055915",
+   "author": "mattquiros",
+   "date": "2013-07-17",
+   "story": "Show HN: My 1st mobile app- A parasitic,anonymous,remixable img app for android",
+   "storyId": 6045111,
+   "url": "https://news.ycombinator.com/item?id=6055915",
+   "text": "Hi, I was developing for Android first and am now doing iOS. I do think that Android is a bigger challenge than iOS, primarily because you have to cater to many different screen sizes. Sure, you have the iPhone 5 which is taller than the other iPhones, but it's more about \"clipping\" the content for the smaller ones rather than \"scaling\" the UI up or down for a screen size and Android OS version. It's also heaven how you can have arrays and dictionaries (maps in Java) that contain different data types in Objective-C, even blocks of executable code!\n\nI used to do just Java and knew no C or C++. Below are the references that best helped me to understand the programming philosophy of Objective-C (it's easy to learn the syntax, but why code is being written a certain way is different).\n\nProgramming in Objective-C (5th Edition) by Stephen Kochan\nhttp://www.amazon.com/books/dp/032188728X\n\nCS193P: Developing Apps for iPhone and iPad (Stanford, via iTunes U)\nhttps://itunes.apple.com/us/course/coding-together-developin...",
+   "ownChars": 922,
+   "stance": "rec",
+   "why": "Among the resources that best explained Objective-C's philosophy.",
+   "liked": [
+    "explains Objective-C well"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Android developer moving to iOS",
+   "quote": "Below are the references that best helped me to understand the programming philosophy of Objective-C"
+  },
+  {
+   "id": "5598812",
+   "author": "zodester",
+   "date": "2013-04-24",
+   "story": "Ask HN: Resources for learning iOS development in 2013",
+   "storyId": 5597589,
+   "url": "https://news.ycombinator.com/item?id=5598812",
+   "text": "Third, I just took the class as well and the forums on piazza are also a great resource. They went live when the class started and the community was very helpful for a beginner. There are still some active people there so check it out.\n\nhttps://piazza.com/stanford/fall2012/cs193p/home\n\nEDIT: that was the old link https://piazza.com/stanford/winter2013/cs193p/home",
+   "ownChars": 266,
+   "stance": "rec",
+   "why": "Took the class; its Piazza forum was helpful too.",
+   "liked": [
+    "helpful community forum"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I just took the class as well and the forums on piazza are also a great resource."
+  },
+  {
+   "id": "5560153",
+   "author": "M4v3R",
+   "date": "2013-04-16",
+   "story": "Your First iOS App – 100% Programmatically",
+   "storyId": 5559216,
+   "url": "https://news.ycombinator.com/item?id=5560153",
+   "text": "Also a fun fact: Stanford University in their CS 193p classes teaches how to utilize Storyboards. And Auto Layout. And everything else that Apple provides for the devs.",
+   "ownChars": 168,
+   "stance": "reference",
+   "why": "Notes the course teaches Storyboards and Auto Layout.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5384815",
+   "author": "dan1234",
+   "date": "2013-03-16",
+   "story": "Your First iOS App",
+   "storyId": 5384334,
+   "url": "https://news.ycombinator.com/item?id=5384815",
+   "text": "Stanford University have been running a very good course for a few years now, and it's freely available on iTunes[1]\n\nI'd also recommend the free tutorials[2] and the more in depth ebooks[3] at Ray Wenderlich's site (the content is far better than the site's design would have you believe).\n\nWhatever you learn, make sure it covers iOS6 and is ARC based, the older tutorials are very dated and will only confuse.\n\nNow, if someone could point me in the direction of some really good Android tutorials…\n\n[1]http://www.stanford.edu/class/cs193p/cgi-bin/drupal/\n\n[2]http://www.raywenderlich.com/tutorials\n\n[3]http://www.raywenderlich.com/store",
+   "ownChars": 515,
+   "stance": "rec",
+   "why": "A very good course, free on iTunes for years.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford University have been running a very good course for a few years now, and it's freely available on iTunes"
+  },
+  {
+   "id": "5358693",
+   "author": "bennyjoseph",
+   "date": "2013-03-11",
+   "story": "Ask HN: Resources for learning IOS programming",
+   "storyId": 5357645,
+   "url": "https://news.ycombinator.com/item?id=5358693",
+   "text": "I learned by taking the free Stanford iPhone class. You can find details here: http://www.stanford.edu/class/cs193p/cgi-bin/drupal/\n\nThe lectures are on iTunesU and you can even do the assignments to get some practice.",
+   "ownChars": 166,
+   "stance": "rec",
+   "why": "Learned iOS from the free class and its assignments.",
+   "liked": [
+    "free lecture videos",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I learned by taking the free Stanford iPhone class."
+  },
+  {
+   "id": "5343753",
+   "author": "thetrumanshow",
+   "date": "2013-03-08",
+   "story": "Learning to code, with no Internet access.",
+   "storyId": 5343644,
+   "url": "https://news.ycombinator.com/item?id=5343753",
+   "text": "First: What an amazing opportunity! If he is working in near-isolation and he is very focused, he can come out of that experience with some serious skills.\n\nThe answer you seek is iTunesU, IMO.\n\nhttps://itunes.apple.com/us/itunes-u/hands-on-python-tutoria...\n\nI learned to build iOS apps from Standford's Paul Hegarty in iTunesU. Now, I'm going back through the material because he talks about some master-level things that I probably couldn't parse on the first go-round.",
+   "ownChars": 409,
+   "stance": "rec",
+   "why": "Learned iOS from Hegarty; rewatching for advanced material.",
+   "liked": [
+    "great lecturer",
+    "deep material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I learned to build iOS apps from Standford's Paul Hegarty in iTunesU."
+  },
+  {
+   "id": "4801890",
+   "author": "tagabek",
+   "date": "2012-11-18",
+   "story": "Ask HN: Best way to learn iOS development?",
+   "storyId": 4801585,
+   "url": "https://news.ycombinator.com/item?id=4801890",
+   "text": "I have very little experience. I went through 4 units of Udacity's Python \"Building a Search Engine\" class and loved it, but I stopped after that. I completed the first assignment for the Stanford CS193P class on iTunes U. I understand a lot of concepts, but I cannot implement them in Objective-C. Aside from some web design knowledge, that is all I possess.\n\nSo, realistically, I have barely any real experience, but I am not entirely new to the programming.",
+   "ownChars": 460,
+   "stance": "reference",
+   "why": "Did the first assignment while still new to Objective-C.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4486816",
+   "author": "zachwill",
+   "date": "2012-09-06",
+   "story": "The Ed-Tech Bubble",
+   "storyId": 4486577,
+   "url": "https://news.ycombinator.com/item?id=4486816",
+   "text": "Speaking from the point-of-view of someone who already has a bachelor's degree, I have found it hard completing free online classes — the majority of the time I just scan through the lecture notes and assignments. On the other hand, my dad (who has two master's) has worked through almost a dozen MIT courses — and normally reads through the accompanying textbooks.\n\nThe one course I found truly useful was Stanford's iOS course (it really is one of the best iTunes U courses available). Other than that, I'm much more likely to watch a single lecture (think TED or Stanford's lecture series on YouTube) than a whole course.",
+   "ownChars": 624,
+   "stance": "strong_rec",
+   "why": "The one online course they found truly useful.",
+   "liked": [
+    "truly useful",
+    "best iTunes U course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The one course I found truly useful was Stanford's iOS course (it really is one of the best iTunes U courses available)."
+  },
+  {
+   "id": "4259558",
+   "author": "vellum",
+   "date": "2012-07-18",
+   "story": "Ask HN: Finding a startup or tech job after college?",
+   "storyId": 4259444,
+   "url": "https://news.ycombinator.com/item?id=4259558",
+   "text": "1,3,4 & 6: Just fill out a Linkedin profile right now.  The recruiters will start calling.\n\n2. No, it's a seller's market now.\n\nGo to some meetups and meet with local developers.  If you're any good, you'll get lots offers for freelance work or jobs.\n\nSince you're still a student, you should take the time to learn mobile programming.  Pick ios or android. If you're going the ios route, look at the Stanford Fall 2011 video lectures on Itunes university by Paul Hegarty.  That will give you the basics.  The rest you can look up on stackoverflow or the Big Nerd Ranch book.  If you can make a non-ugly app or two, there will definitely be more recruiters calling.",
+   "ownChars": 665,
+   "stance": "rec",
+   "why": "Hegarty's Fall 2011 lectures give students the iOS basics.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "look at the Stanford Fall 2011 video lectures on Itunes university by Paul Hegarty."
+  },
+  {
+   "id": "4241683",
+   "author": "ssmc",
+   "date": "2012-07-13",
+   "story": "Ask HN: Writing my first iPhone app",
+   "storyId": 4228915,
+   "url": "https://news.ycombinator.com/item?id=4241683",
+   "text": "+! for Paul Hegarty's iOS course from Stanford found here:\nhttp://itunes.apple.com/itunes-u/ipad-iphone-application-dev...\n\nSeriously can't go wrong with it. He's ex-apple I believe and was something like the 10th employee or something. IE: One of the makers of Obj-C.\n\nGreat lectures packed with tons of demos to get you coding as he talks.\n\nHe doesn't do any Cocoas2D stuff though; so if you're looking for games I would go somewhere else.\n\nRay Wenderlich's site is also a really good resource here: http://www.raywenderlich.com/",
+   "ownChars": 438,
+   "stance": "strong_rec",
+   "why": "Can't go wrong with Hegarty's demo-packed lectures.",
+   "liked": [
+    "great lecturer",
+    "lots of live demos"
+   ],
+   "caveats": [
+    "no game development"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Great lectures packed with tons of demos to get you coding as he talks."
+  },
+  {
+   "id": "4052496",
+   "author": "freshfey",
+   "date": "2012-06-01",
+   "story": "Ask HN: Best way to learn ios dev?",
+   "storyId": 4050665,
+   "url": "https://news.ycombinator.com/item?id=4052496",
+   "text": "Awesome list, I'd add the iTunesU course CS193P (Fall 2011) and Treehouse - with these resources, you're more than set!\n\nAlso: +1 for the interest in the apps you released.",
+   "ownChars": 172,
+   "stance": "rec",
+   "why": "Adds CS193P Fall 2011 to a list of iOS resources.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd add the iTunesU course CS193P (Fall 2011) and Treehouse"
+  },
+  {
+   "id": "4007835",
+   "author": "runjake",
+   "date": "2012-05-22",
+   "story": "Ask HN: Best book to learn Objective C",
+   "storyId": 4007443,
+   "url": "https://news.ycombinator.com/item?id=4007835",
+   "text": "It sounds like you really want to learn Objective C and the iOS frameworks. For that, I suggest the Big Nerd Ranch books along with the Stanford iOS development class videos.\n\nIf you want an intensive study of Objective C itself, look at the Kochan book. It's the bible.\n\nhttp://www.stanford.edu/class/cs193p/cgi-bin/drupal/\n\nhttp://www.amazon.com/Programming-Objective-C-Edition-Develo...\n\nhttp://www.amazon.com/iOS-Programming-Ranch-Guide-Guides/dp/...",
+   "ownChars": 270,
+   "stance": "rec",
+   "why": "Pairs the class videos with Big Nerd Ranch books.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I suggest the Big Nerd Ranch books along with the Stanford iOS development class videos."
+  },
+  {
+   "id": "3881829",
+   "author": "xackpot",
+   "date": "2012-04-24",
+   "story": "Ask HN: Becoming an iPhone app Dev.",
+   "storyId": 3873031,
+   "url": "https://news.ycombinator.com/item?id=3881829",
+   "text": "I think the best place to start learning is going through the Stanford lectures notes at http://www.stanford.edu/class/cs193p/cgi-bin/drupal/download... and watching the videos at http://itunes.apple.com/itunes-u/ipad-iphone-application-dev.... The strategy should be to finish one lecture in a day or two without rushing to the next lecture. Finish up the assignments and if you get stuck somewhere, search, learn, repeat. This way you would have learned quite a bit on specific topic and would be comfortable on the next topic. By lecture 10 you would be itching to write your own app, but don't succumb to the temptation and keep on finishing up the lectures. May be after lecture 18 you can explore things on your own. HTH",
+   "ownChars": 599,
+   "stance": "strong_rec",
+   "why": "Best place to start: notes, videos and every assignment.",
+   "liked": [
+    "free lecture videos",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think the best place to start learning is going through the Stanford lectures notes"
+  },
+  {
+   "id": "3578747",
+   "author": "_pius",
+   "date": "2012-02-11",
+   "story": "What are good resources to learn about iOS app design?",
+   "storyId": 3578460,
+   "url": "https://news.ycombinator.com/item?id=3578747",
+   "text": "http://designthencode.com was good for helping me get it.\n\nAlso worthwhile to review the WWDC videos available at http://developer.apple.com and the Stanford iOS course at http://www.stanford.edu/class/cs193p/cgi-bin/drupal/",
+   "ownChars": 119,
+   "stance": "rec",
+   "why": "Suggests the Stanford iOS course for learning app design.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Also worthwhile to review the WWDC videos available at http://developer.apple.com and the Stanford iOS course"
+  },
+  {
+   "id": "3538869",
+   "author": "peterjs",
+   "date": "2012-02-01",
+   "story": "Free course on developing iPad applications from CMU's HCI institute",
+   "storyId": 3538093,
+   "url": "https://news.ycombinator.com/item?id=3538869",
+   "text": "It's the CS193P. The lecture videos are on iTunesU.\n\nhttp://www.stanford.edu/class/cs193p/cgi-bin/drupal/\n\nhttp://itunes.apple.com/itunes-u/ipad-iphone-application-dev...\n\nI'm \"taking\" it right now, so I should get back to work instead of reading HN :) I like it so far. If you have prior experience with object-oriented programming, it is a good resource. The basics are enough; understanding the concepts of classes, methods, etc.",
+   "ownChars": 317,
+   "stance": "rec",
+   "why": "Taking it now and likes it; needs OOP background.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [
+    "needs OOP experience"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I like it so far. If you have prior experience with object-oriented programming, it is a good resource."
+  },
+  {
+   "id": "3116938",
+   "author": "Luyt",
+   "date": "2011-10-16",
+   "story": "Show HN: Learn iPhone and iPad development in less than an hour",
+   "storyId": 3115086,
+   "url": "https://news.ycombinator.com/item?id=3116938",
+   "text": "Thanks for the mention of the Stanford courses: I just watched the first one, in which Paul Hegarty explains iOS' interpretation of the MVC pattern (including iOS-specific terms like 'outlet', 'delegate', 'target', 'action' etc., which are used in Interface Builder and XCode).\n\nHis slides are awesome too. He uses my favourite font: Comic Sans MS ;-)",
+   "ownChars": 351,
+   "stance": "rec",
+   "why": "Hegarty explains iOS MVC well; likes the slides.",
+   "liked": [
+    "clear explanations",
+    "great slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "His slides are awesome too."
+  },
+  {
+   "id": "2933909",
+   "author": "OWaz",
+   "date": "2011-08-28",
+   "story": "I've decided to dive in mobile dev. Which iOS book/s sites should I read?",
+   "storyId": 2930563,
+   "url": "https://news.ycombinator.com/item?id=2933909",
+   "text": "I recommend checking out Stanfords CS193p courses. Here's a link to their videos in iTunes. You'll need to search around to find the documents for homework. The lectures help a lot in understanding Objective-C. http://itunes.apple.com/us/podcast/cs193p-student-final-proj...\n\nAlso become familiar with Apple's iOS Dev Center. If you're going to do iOS development than you will need to know your way around this site. http://developer.apple.com/devcenter/ios/index.action\n\nFinally the Head First series of books are really good especially if you feel like you are a novice. They have a book for iPhone and iPad development. http://www.headfirstlabs.com/books/hfiphonedev/",
+   "ownChars": 507,
+   "stance": "rec",
+   "why": "Lectures help a lot in understanding Objective-C.",
+   "liked": [
+    "explains Objective-C well"
+   ],
+   "caveats": [
+    "homework hard to find"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The lectures help a lot in understanding Objective-C."
+  },
+  {
+   "id": "2464799",
+   "author": "danest",
+   "date": "2011-04-20",
+   "story": "Best Way To Learn iPhone Programming",
+   "storyId": 2464716,
+   "url": "https://news.ycombinator.com/item?id=2464799",
+   "text": "I suggest looking at Apples getting started guide for the very basics of Objective-C.\n\nI have also used CS-193P Stanford classes. These might be better if you are a visual learner.\n\nhttp://www.stanford.edu/class/cs193p/cgi-bin/drupal/\n\nAnother great resource has been this Design and Code website.\n\nhttp://designthencode.com/scratch/",
+   "ownChars": 245,
+   "stance": "rec",
+   "why": "Used the classes; good for visual learners.",
+   "liked": [
+    "good for visual learners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I have also used CS-193P Stanford classes. These might be better if you are a visual learner."
+  },
+  {
+   "id": "2458589",
+   "author": "Zsolt",
+   "date": "2011-04-18",
+   "story": "Where can I find great/new programming tech talks?",
+   "storyId": 2457928,
+   "url": "https://news.ycombinator.com/item?id=2458589",
+   "text": "If you're interested in iOS development you should definitely check out the \"Developing Apps for iOS\" Stanford classes. They're available for free.\n\nIt's really high quality learning material, I highly recommend it.\n\nhttp://itunes.apple.com/us/podcast/cs193p-student-final-proj...",
+   "ownChars": 215,
+   "stance": "strong_rec",
+   "why": "High-quality free iOS material, highly recommended.",
+   "liked": [
+    "High-quality material",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's really high quality learning material, I highly recommend it."
+  },
+  {
+   "id": "2366898",
+   "author": "issaco",
+   "date": "2011-03-25",
+   "story": "Aim Higher: Stop Building Photo Sharing Apps",
+   "storyId": 2366652,
+   "url": "https://news.ycombinator.com/item?id=2366898",
+   "text": "My theory as to why so many photo sharing apps:\n\n(2007-2008 CS193P)\nStanford Apple iPhone app project involves twitter api -> many twitter clients created.\n\n(2009-2010 CS193P)\nStanford Apple iPhone app project involves flickr api -> many photo sharing apps created.\n\nhttp://www.stanford.edu/class/cs193p/cgi-bin/drupal/system/f...\n\n\"By this point, your Paparazzi app looks up real users on Flickr, finds and lists their photos and lets you view them up close by zooming and panning. It also plots these photos on a map and lets you browser photos by location.\"",
+   "ownChars": 497,
+   "stance": "joke",
+   "why": "Jokes the course projects spawned many Twitter and photo apps.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2348677",
+   "author": "billpaetzke",
+   "date": "2011-03-21",
+   "story": "Khan Academy and the Effectiveness of Science Videos",
+   "storyId": 2348476,
+   "url": "https://news.ycombinator.com/item?id=2348677",
+   "text": "Khan Academy and other video teachers need to have lots of problems for each lesson for the students to solve. We learn best by doing.\n\nFor example, I remember my Calc II professor said that when he was in college, he'd do every single problem in the book for that lesson--even though only half of the problems were assigned (the ones w/o answers in the back). And look where he ended up: as an expert in calculus.\n\nAlso, I'm going through Stanford's CS193p (iOS dev) on iTunesU right now in my free time after work. Probably 80% of my learning happens by completing the assignments.",
+   "ownChars": 583,
+   "stance": "rec",
+   "why": "Doing it after work; most learning comes from assignments.",
+   "liked": [
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Probably 80% of my learning happens by completing the assignments."
+  },
+  {
+   "id": "2313987",
+   "author": "Timothee",
+   "date": "2011-03-11",
+   "story": "The Complete Guide for Starting iPhone and iOS Development",
+   "storyId": 2312696,
+   "url": "https://news.ycombinator.com/item?id=2313987",
+   "text": "Why is the one better than the other one?\n\nI've followed parts of CS193P twice (can't remember which one) and both were pretty good. If this one is really better, I wouldn't like to miss it… :)\n\nOh I can not say enough good things about that class. Great teachers, great material.",
+   "ownChars": 280,
+   "stance": "strong_rec",
+   "why": "Followed it twice; great teachers and material.",
+   "liked": [
+    "great teacher",
+    "High-quality material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Oh I can not say enough good things about that class. Great teachers, great material."
+  },
+  {
+   "id": "2312849",
+   "author": "stevederico",
+   "date": "2011-03-11",
+   "story": "The Complete Guide for Starting iPhone and iOS Development",
+   "storyId": 2312696,
+   "url": "https://news.ycombinator.com/item?id=2312849",
+   "text": "The Stanford iTunes U Courses should not be overlooked. They do a great job of taking you from crawling to running in no time. I enjoyed doing the homework too, it really increased my learning experience.\n\nWinter 2010- http://itunes.apple.com/us/itunes-u/iphone-application-devel...\n\nSpring 2009-http://itunes.apple.com/us/itunes-u/iphone-application-progr...\n\nSpring 2011 (Starting Soon)-http://www.stanford.edu/class/cs193p/cgi-bin/drupal/",
+   "ownChars": 263,
+   "stance": "rec",
+   "why": "Takes beginners from crawling to running; homework helps.",
+   "liked": [
+    "beginner friendly",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They do a great job of taking you from crawling to running in no time. I enjoyed doing the homework too, it really increased my learning experience."
+  },
+  {
+   "id": "2314292",
+   "author": "totalforge",
+   "date": "2011-03-11",
+   "story": "The Complete Guide for Starting iPhone and iOS Development",
+   "storyId": 2312696,
+   "url": "https://news.ycombinator.com/item?id=2314292",
+   "text": "Winter 2010, taught by Paul Hegarty, is the best introduction I've found.  I have some books, I've watched some Apple videos, but I was still confused.  Mr. Hegarty really explains things the right way.  Highly recommended.",
+   "ownChars": 223,
+   "stance": "strong_rec",
+   "why": "Hegarty's Winter 2010 class is the best introduction found.",
+   "liked": [
+    "great teacher",
+    "clear explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Winter 2010, taught by Paul Hegarty, is the best introduction I've found."
+  },
+  {
+   "id": "1927112",
+   "author": "shimonamit",
+   "date": "2010-11-21",
+   "story": "Iphone Application Development - Course from Stanford",
+   "storyId": 1924578,
+   "url": "https://news.ycombinator.com/item?id=1927112",
+   "text": "Stanford puts their courses on YouTube. Here is the first session:\n\nhttp://www.youtube.com/watch?v=xQzLHgls63E\n\nYou can also see the syllabus and paraphernalia (including source code) here:\n\nhttp://www.stanford.edu/class/cs193p/cgi-bin/drupal/",
+   "ownChars": 147,
+   "stance": "reference",
+   "why": "Links the first lecture video and the course materials.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1463844",
+   "author": "samratjp",
+   "date": "2010-06-26",
+   "story": "OS X/iOS Programming",
+   "storyId": 1463719,
+   "url": "https://news.ycombinator.com/item?id=1463844",
+   "text": "First go through this[1] for a quick intro to Objective-C:\n\nThen again, just checkout hw1[2] in Stanford - HelloWorld to iPhone SDK. This is the best hand-holding intro to Obj-c. If that doesn't suffice checkout the earlier class videos.\n\n[1]http://courses.csail.mit.edu/iphonedev/\n[2]http://www.stanford.edu/class/cs193p/cgi-bin/drupal/",
+   "ownChars": 246,
+   "stance": "strong_rec",
+   "why": "Calls the first homework the best hand-holding intro to Objective-C.",
+   "liked": [
+    "beginner friendly",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This is the best hand-holding intro to Obj-c."
+  },
+  {
+   "id": "931575",
+   "author": "sunkencity",
+   "date": "2009-11-09",
+   "story": "Ask YC: Best short text to learn Objective-C",
+   "storyId": 930297,
+   "url": "https://news.ycombinator.com/item?id=931575",
+   "text": "The apple docs are pretty good once up to speed. Watch the first screencasts from http://www.stanford.edu/class/cs193p/cgi-bin/index.php if you like the academic lesson format, that introductory one goes through most of the gotchas with objective-c.",
+   "ownChars": 195,
+   "stance": "rec",
+   "why": "First screencasts cover most Objective-C gotchas.",
+   "liked": [
+    "explains Objective-C well"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "if you like the academic lesson format, that introductory one goes through most of the gotchas with objective-c."
+  },
+  {
+   "id": "595331",
+   "author": "geeko",
+   "date": "2009-05-06",
+   "story": "Introductory course to iphone development",
+   "storyId": 595293,
+   "url": "https://news.ycombinator.com/item?id=595331",
+   "text": "Besides of this course from MIT and the one at Stanford (http://www.stanford.edu/class/cs193p/cgi-bin/index.php), what other sources are you using to get into iphone development?",
+   "ownChars": 122,
+   "stance": "reference",
+   "why": "Lists it among iPhone dev courses and asks for others.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "434661",
+   "author": "comatose_kid",
+   "date": "2009-01-15",
+   "story": "Ask HN: Beginning to Code on the Iphone?",
+   "storyId": 434636,
+   "url": "https://news.ycombinator.com/item?id=434661",
+   "text": "Seems reasonable - but you should also investigate Core Animation.\n\nLook at the Stanford course:  http://www.stanford.edu/class/cs193p/cgi-bin/index.php\n\nAlthough there aren't any books I can recommend, I have heard that Beginning iPhone Development is good for newer developers.\n\nGood luck!",
+   "ownChars": 237,
+   "stance": "rec",
+   "why": "Suggests the Stanford course for starting iPhone coding.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Look at the Stanford course:"
+  },
+  {
+   "id": "416192",
+   "author": "MikeW",
+   "date": "2009-01-01",
+   "story": "IPhone Developer's Cookbook review",
+   "storyId": 416052,
+   "url": "https://news.ycombinator.com/item?id=416192",
+   "text": "I was going to buy this book until I came across this very poor review of it on http://www.amazon.co.uk/review/R1BLJZBGOHH7F9/ref=cm_cr_pr_v...\n\nI figured http://www.stanford.edu/class/cs193p/cgi-bin/index.php might be a better alternative source to learn iPhone development from - or at least provide a learning environment thats more engaging than a book. It's free also.",
+   "ownChars": 256,
+   "stance": "rec",
+   "why": "Prefers the free Stanford course to a poorly reviewed book.",
+   "liked": [
+    "free and open",
+    "more engaging than books"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "provide a learning environment thats more engaging than a book. It's free also."
+  },
+  {
+   "id": "394971",
+   "author": "thomasswift",
+   "date": "2008-12-11",
+   "story": "Ask YC: Do you know how to cut down a .caf file?",
+   "storyId": 394710,
+   "url": "https://news.ycombinator.com/item?id=394971",
+   "text": "On the Stanford iPhone class they have some sample code for using AVAudioPlayer (it's in 2.2) and they are loading an mp3 from within the project.\n\nhttp://www.stanford.edu/class/cs193p/cgi-bin/index.php Lecture 20 - 20-AVWSamples.zip\n\nThis is an intersting area to me, so post any reasons you shy away from it. Cheers!",
+   "ownChars": 264,
+   "stance": "reference",
+   "why": "Points to course sample code for playing audio.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "349550",
+   "author": "Zev",
+   "date": "2008-10-31",
+   "story": "Follow Stanford’s iPhone Programming Class For Free",
+   "storyId": 349391,
+   "url": "https://news.ycombinator.com/item?id=349550",
+   "text": "From the FAQ in http://www.stanford.edu/class/cs193p/downloads/Handout-0-Ove... :\n\nQ: Will the class be televised?\nA: Yes.  This year’s class will be offered via SCPD and will be available online.  There is no broadcast on campus cable, it will only be available online.\n\nHowever it doesn't look like its posted yet, there's no videos on http://scpd.stanford.edu/search/publicCourseSearchDetails.do... - without knowing anything whatsoever about Stanford's policy on SCPD, I'd guess that they'll be posted once the course is over.",
+   "ownChars": 404,
+   "stance": "reference",
+   "why": "Quotes the course handout on whether lectures will be online.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

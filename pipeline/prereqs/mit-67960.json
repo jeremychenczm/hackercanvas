@@ -1,0 +1,41 @@
+{
+ "course": "mit-67960",
+ "prereqs": [
+  {
+   "code": "18.05",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/"
+  },
+  {
+   "code": "6.3720",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.3900",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.C01",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "Fall 2026 course page. 6.3720, 6.3900 and 6.C01 are an either-or; none of them is in the catalog."
+}

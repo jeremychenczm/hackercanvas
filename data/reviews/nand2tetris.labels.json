@@ -1,0 +1,679 @@
+{
+ "course": "nand2tetris",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "198771",
+   "stance": "rec",
+   "why": "Bought the book to fill gaps from not having a CS degree.",
+   "liked": [
+    "fills CS fundamentals gaps"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "developer without a degree",
+   "quote": "I have however bought myself two excellent books, which I'm hoping to fill the gaps with"
+  },
+  {
+   "id": "1477755",
+   "stance": "strong_rec",
+   "why": "Highly recommends the book's path from logic gates to a compiler.",
+   "liked": [
+    "gates to compiler path",
+    "hands-on exercises"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Highly recommended. There are exercises in every chapter that you must do to understand the next chapter."
+  },
+  {
+   "id": "1743800",
+   "stance": "strong_rec",
+   "why": "Calls TECS one of the most approachable under-the-hood books.",
+   "liked": [
+    "approachable explanations"
+   ],
+   "caveats": [
+    "big time investment"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "can't recommend them highly enough"
+  },
+  {
+   "id": "2262714",
+   "stance": "rec",
+   "why": "Suggests the book for broad coverage, though it is somewhat shallow.",
+   "liked": [
+    "broad coverage"
+   ],
+   "caveats": [
+    "somewhat shallow"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It is broad, it covers pretty much everything you mention wishing to know, but somewhat shallow"
+  },
+  {
+   "id": "3581336",
+   "stance": "reference",
+   "why": "Started self-studying it and plans to use real HDL instead.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4405872",
+   "stance": "rec",
+   "why": "Points to the course and text that build up from silicon.",
+   "liked": [
+    "gates to compiler path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "An interesting course and text is From NAND to Tetris"
+  },
+  {
+   "id": "5352400",
+   "stance": "strong_rec",
+   "why": "Highly recommends the book and course; chapters are free PDFs.",
+   "liked": [
+    "gates to compiler path",
+    "free materials"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I highly recommend the book, and the course"
+  },
+  {
+   "id": "6341431",
+   "stance": "rec",
+   "why": "Says the course has been great for understanding how CPUs are built.",
+   "liked": [
+    "understanding how CPUs work"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it's been great in helping me understand how CPU's are constructed"
+  },
+  {
+   "id": "7711569",
+   "stance": "strong_rec",
+   "why": "Calls the book absolutely superb.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "which is absolutely superb"
+  },
+  {
+   "id": "8737936",
+   "stance": "rec",
+   "why": "Says nand2tetris would make an amazing foundation for future programmers.",
+   "liked": [
+    "strong foundation"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "would make for an amazing foundation for future programmers"
+  },
+  {
+   "id": "9848380",
+   "stance": "reference",
+   "why": "Asks how the book compares with Project Oberon.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "11446677",
+   "stance": "rec",
+   "why": "Really liked building a computer, compiler, VM and OS in the book.",
+   "liked": [
+    "gates to compiler path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Really liked the book \"The Elements of Computing Systems\""
+  },
+  {
+   "id": "12988672",
+   "stance": "rec",
+   "why": "Gifted the book; fascinating but 100-200 hours of exercises.",
+   "liked": [
+    "hands-on exercises"
+   ],
+   "caveats": [
+    "big time investment"
+   ],
+   "hours": 150,
+   "background": null,
+   "quote": "Fascinating, but requires 100-200 hours to complete all the exercises."
+  },
+  {
+   "id": "13603684",
+   "stance": "reference",
+   "why": "Lists the book among books mentioned on Stack Overflow.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14509028",
+   "stance": "rec",
+   "why": "Recommends the book and Coursera course; language has just enough complexity.",
+   "liked": [
+    "right-sized complexity",
+    "modular projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the language presented in Nand2Tetris is specifically designed to have the necessary complexity to cover most of the details"
+  },
+  {
+   "id": "15400513",
+   "stance": "rec",
+   "why": "A favorite guided tutorial: foundations, a spec, freedom to build.",
+   "liked": [
+    "spec-driven projects"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "One of my favorites is The Elements Of Computing Systems"
+  },
+  {
+   "id": "16711520",
+   "stance": "strong_rec",
+   "why": "Calls the textbook a masterpiece with just-right difficulty.",
+   "liked": [
+    "well-designed computer",
+    "difficulty just right"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "no prior architecture background",
+   "quote": "The NAND to Tetris textbook is a masterpiece."
+  },
+  {
+   "id": "17424959",
+   "stance": "reference",
+   "why": "Calls the book introductory material in a career thread.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18657877",
+   "stance": "reference",
+   "why": "Notes a Tetris site does not mention the course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20103957",
+   "stance": "rec",
+   "why": "A TA finds its gates-to-Tetris progression more fun than usual hardware courses.",
+   "liked": [
+    "fun progression"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "TA for an intro programming class",
+   "quote": "I thought that seemed like a much more fun progression for computer hardware than the undergrad courses I took."
+  },
+  {
+   "id": "21442745",
+   "stance": "reference",
+   "why": "Lists a Nand to Tetris type survey class in an ideal curriculum.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21804066",
+   "stance": "reference",
+   "why": "Lists books to read in 2020; the mention is past the shown text.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22767098",
+   "stance": "strong_rec",
+   "why": "Would put the book at number 1 on a most-recommended list.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd have it at number 1"
+  },
+  {
+   "id": "24131837",
+   "stance": "rec",
+   "why": "Three chapters into the Coursera course and calls it great.",
+   "liked": [
+    "great Coursera course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's a great course."
+  },
+  {
+   "id": "24694528",
+   "stance": "rec",
+   "why": "The book connected transistors to assembly language for them.",
+   "liked": [
+    "understanding how CPUs work"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It helped me connect the dots between “I know how a transistor works” and “I know how assembly language works”"
+  },
+  {
+   "id": "25930707",
+   "stance": "reference",
+   "why": "Built a circuit simulator in a Nand to Tetris style project.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26988419",
+   "stance": "rec",
+   "why": "Recommends starting computer science from basics with Nand to Tetris.",
+   "liked": [
+    "first-principles approach"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you truly want to learn computer science from the basics, I would recommend starting with Nand to Tetris"
+  },
+  {
+   "id": "28777356",
+   "stance": "reference",
+   "why": "Mentions having done Nand2Tetris before an OS tutorial.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "29503394",
+   "stance": "strong_rec",
+   "why": "Sees no better return on investment for CS fundamentals.",
+   "liked": [
+    "big-picture fundamentals"
+   ],
+   "caveats": [
+    "no algorithms or data structures"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I don’t think you’ll find a better return on investment than working through The Elements of Computing Systems"
+  },
+  {
+   "id": "30399677",
+   "stance": "rec",
+   "why": "Suggests the book as a gentle intro to how software meets hardware.",
+   "liked": [
+    "gentle introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For a nice gentle intro, you can also read \"The Elements of Computing Systems\""
+  },
+  {
+   "id": "30879171",
+   "stance": "rec",
+   "why": "Recommends the book for low-level fundamentals that are easy to follow.",
+   "liked": [
+    "approachable explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "both books work on explaining computing fundamentals at a very low level, in a way that's generally easy to follow"
+  },
+  {
+   "id": "31125291",
+   "stance": "rec",
+   "why": "Recommends the book for relating the computing system hierarchy.",
+   "liked": [
+    "big-picture fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would also recommend Nisan and Schocken's Elements of Computing Systems."
+  },
+  {
+   "id": "31669665",
+   "stance": "rec",
+   "why": "Says the course teaches fundamentals better than Minecraft redstone.",
+   "liked": [
+    "first-principles approach"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The nand2tetris course is a better idea than doing it in redstone."
+  },
+  {
+   "id": "31839159",
+   "stance": "reference",
+   "why": "Lists the book among recommended titles.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "32378579",
+   "stance": "strong_rec",
+   "why": "The Coursera course started their passion for software.",
+   "liked": [
+    "sparked a passion"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I did the nand2tetris on Coursea, it's what started my passion for software"
+  },
+  {
+   "id": "33076125",
+   "stance": "rec",
+   "why": "Did the course, found it a lot of fun, plans to redo it.",
+   "liked": [
+    "fun progression"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I did the NAND2Tetris course and it was so much fun."
+  },
+  {
+   "id": "33791289",
+   "stance": "reference",
+   "why": "Compares nandgame with the more comprehensive nand2tetris simulator.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34307532",
+   "stance": "reference",
+   "why": "Compares the game MHRD to the first part of nand2tetris.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35613451",
+   "stance": "reference",
+   "why": "Asks for a nand2tetris-style course on building a database.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36553421",
+   "stance": "reference",
+   "why": "Uses nand2tetris as a benchmark of basic EE knowledge.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36801993",
+   "stance": "rec",
+   "why": "Prefers Nand2Tetris's charted project path over open project-based learning.",
+   "liked": [
+    "structured project path"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I prefer the Nand2Tetris approach."
+  },
+  {
+   "id": "37028676",
+   "stance": "reference",
+   "why": "Plans to start with Ben Eater's computer and Nand to Tetris.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "37969038",
+   "stance": "reference",
+   "why": "Has heard good things about Nand2Tetris but not tried it.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38480815",
+   "stance": "reference",
+   "why": "Plans to read the book next with a study group.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38738168",
+   "stance": "reference",
+   "why": "Suggests building the Nand to Tetris computer in real silicon.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "38937030",
+   "stance": "reference",
+   "why": "Notes the course is free on the site and auditable on Coursera.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "39821098",
+   "stance": "rec",
+   "why": "Points to Nand to Tetris for the principles of arcade hardware.",
+   "liked": [
+    "first-principles approach"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "From Nand to Tetris explains the principles."
+  },
+  {
+   "id": "40162604",
+   "stance": "reference",
+   "why": "Mentions taking the course while praising a NAND-gate build.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40983675",
+   "stance": "rec",
+   "why": "Recommends working through it, though its HDL and ISA are unrealistic.",
+   "liked": [
+    "fits one semester",
+    "gates to compiler path"
+   ],
+   "caveats": [
+    "unrealistic HDL and ISA"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "if you want to understand chip architectures, work through the elements of computing systems (aka nand to tetris)."
+  },
+  {
+   "id": "41356967",
+   "stance": "other",
+   "why": "Uses 'NAND to Tetris to React' as a phrase for a broad degree.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42012333",
+   "stance": "reference",
+   "why": "Says the game Turing Complete is very similar to the book.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42545992",
+   "stance": "reference",
+   "why": "Says the course seems great while praising a C emulator.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43087226",
+   "stance": "reference",
+   "why": "Compares Turing Complete to how the blog post describes Nand2Tetris.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "43235131",
+   "stance": "reference",
+   "why": "Bought the book in print though it is online.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44405277",
+   "stance": "reference",
+   "why": "Compares a project to a game version of nand2tetris.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "45421027",
+   "stance": "rec",
+   "why": "Suggests nand2tetris as user friendly for OS beginners.",
+   "liked": [
+    "approachable explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "take a look at nand2tetris as it's really \"user friendly\""
+  },
+  {
+   "id": "45960033",
+   "stance": "strong_rec",
+   "why": "Strongly recommends it as an accessible intro to how CPUs work.",
+   "liked": [
+    "understanding how CPUs work"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "wants a much more accessible intro to how CPUs work, I would strongly recommend \"NAND2TETRIS\""
+  },
+  {
+   "id": "47650567",
+   "stance": "reference",
+   "why": "Groups nand2tetris with other build-a-computer games.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "48106935",
+   "stance": "reference",
+   "why": "Lists Nand to Tetris part 1 among Coursera courses taken.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "49400661",
+   "stance": "reference",
+   "why": "Notes the final chapter has students build an OS.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

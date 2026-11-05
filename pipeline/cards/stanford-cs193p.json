@@ -1,0 +1,10 @@
+{
+ "course": "stanford-cs193p",
+ "whyHN": "Commenters have recommended it for learning iOS since 2008, praising Paul Hegarty's clear, demo-heavy lectures, the free videos and the hands-on assignments. Some warn that older editions date quickly, and one finds it mostly a tour of the SDK.",
+ "level": "Intermediate",
+ "workload": "Moderate: five programming assignments, final app",
+ "bestFor": "programmers learning iOS apps in SwiftUI",
+ "topics": [
+  "Programming & SWE"
+ ]
+}

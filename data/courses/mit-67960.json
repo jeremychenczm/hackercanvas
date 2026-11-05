@@ -1,0 +1,1070 @@
+{
+ "id": "mit-67960",
+ "code": "6.7960",
+ "name": "Deep Learning",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Deep Learning",
+ "term": "Fall 2026",
+ "termStart": "2026-09-10",
+ "firstOffered": "Fall 2021",
+ "firstOfferedYear": 2021,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Phillip Isola",
+  "Kaiming He"
+ ],
+ "language": "Python",
+ "prerequisites": "18.05 and one of 6.3720, 6.3900 or 6.C01",
+ "formerly": "6.S898",
+ "officialUrl": "https://deeplearning6-7960.github.io/",
+ "sourceUrl": "https://deeplearning6-7960.github.io/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "MIT's main graduate-level deep learning course, for advanced undergraduates and graduate students, covering both theory and practice: training and backpropagation, approximation and generalization theory, ConvNets, sequence models and transformers, representation learning, foundation-model pre-training, scaling laws and post-training, and generative models. Students do five problem sets with derivations, written answers and coding, plus a midterm and a final exam. Formerly 6.S898.",
+ "hnAliases": [
+  "6.7960",
+  "MIT 6.7960",
+  "6.S898",
+  "MIT 6.S898",
+  "deeplearning6-7960.github.io"
+ ],
+ "hnMatch": "(?<![\\w.$])6\\.?s898\\b|(?<![\\w.$])6\\.7960\\b(?!\\.\\d)|deeplearning6-7960\\.github\\.io|phillipi\\.github\\.io/6\\.(s898|7960)",
+ "video": {
+  "status": "older",
+  "term": "Fall 2024",
+  "playlist": "PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8",
+  "note": "Fall 2026 recordings are on Canvas behind an MIT login. Videos are from Fall 2024 (Isola, Beery, Bernstein), on MIT OpenCourseWare's official YouTube playlist; matched to Fall 2026 lectures by topic, the rest listed as older recordings. Fall 2025 has no public video."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "pset 1",
+     "url": "https://canvas.mit.edu/courses/40032/assignments/495346"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "PyTorch Tutorial: 6:00-7:00 PM, 34-101"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "event",
+     "title": "Agentic Coding Tutorial: 6:00-7:00 PM, 32-123"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "event",
+     "title": "Agentic Coding Tutorial: 6:00-7:00 PM, 32-123"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "pset 2",
+     "url": "https://canvas.mit.edu/courses/40032/assignments/496978"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "practice midterm",
+     "url": "https://canvas.mit.edu/courses/40032/assignments/497588"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class — Monday schedule"
+    },
+    {
+     "type": "assignment",
+     "title": "pset 3",
+     "url": "https://canvas.mit.edu/courses/40032/assignments/499601"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 26",
+   "items": [
+    {
+     "type": "event",
+     "title": "Practice Midterm Deadline"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "pset 4 out"
+    },
+    {
+     "type": "event",
+     "title": "Midterm: 1:05 - 2:25"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "pset 5 out"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "No class — Thanksgiving"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2024",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    },
+    {
+     "type": "lecture",
+     "id": "r09"
+    },
+    {
+     "type": "lecture",
+     "id": "r10"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course overview, introduction to deep learning",
+   "date": "2026-09-10",
+   "lecturer": "Kaiming He",
+   "youtube": "6FkRvTtUc-o",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/yp830sv2usqcl7rxwxbzg/lec1_intro_2026.pdf?rlkey=6k3jli23u9rnu8rm7zp3cbpdv&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Notation for this course",
+     "url": "https://visionbook.mit.edu/notations.html"
+    },
+    {
+     "title": "Optional: Neural Networks",
+     "url": "https://visionbook.mit.edu/neural_nets.html"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "How to train a neural net",
+   "date": "2026-09-15",
+   "lecturer": "Phillip Isola",
+   "youtube": "vidCX_dMCu0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/5c9oozgif09t0kgc86un7/2_backprop_2026.pdf?rlkey=bzwhf4gx7vjn08seh16koetui&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Gradient-Based Learning",
+     "url": "https://visionbook.mit.edu/gradient_descent.html"
+    },
+    {
+     "title": "Backprop",
+     "url": "https://visionbook.mit.edu/backpropagation.html"
+    },
+    {
+     "title": "Optional: Old Optimizer, New Norm: An Anthology",
+     "url": "https://arxiv.org/abs/2409.20325"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Approximation theory",
+   "date": "2026-09-17",
+   "lecturer": "Phillip Isola",
+   "youtube": "ySaoWrv3T_Q",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/6uxq0ddqs81ezbxtoihrb/3_approximation_PI.pdf?rlkey=an9ifv4dn2p7aj16dcpcohpvd&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Deep learning theory notes, sections 2 and 5",
+     "url": "https://mjt.cs.illinois.edu/dlt/index.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Interactive Demo",
+     "url": "https://deeplearning6-7960.github.io/materials/demos/approximation/index.html",
+     "kind": "demo"
+    },
+    {
+     "title": "PyTorch Tutorial Colab",
+     "url": "https://drive.google.com/file/d/1-qDf2aq7Ut2rbcqTrU1CTUCI7O5vguw4/view?usp=sharing",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Architectures: ConvNets",
+   "date": "2026-09-22",
+   "lecturer": "Kaiming He",
+   "youtube": "bxVkZ4M-hIE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/nx26snzhymgwe0xiar2k1/lec4_convnet.pdf?rlkey=6v72nuhxqd42pxo7kh1780zji&st=a513bopq&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CNNs",
+     "url": "https://visionbook.mit.edu/convolutional_neural_nets.html"
+    },
+    {
+     "title": "Optional: CS231n: Convolutional Neural Networks",
+     "url": "https://cs231n.github.io/convolutional-networks/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Agentic Coding Tutorial (GitHub)",
+     "url": "https://github.com/anakhag07/deep-learning-agentic-coding-tutorial",
+     "kind": "code"
+    },
+    {
+     "title": "Agentic Coding Tutorial slides",
+     "url": "https://deeplearning6-7960.github.io/materials/tutorials/6_7960_Agentic_Coding_Tutorial.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Architectures: Sequence Modeling",
+   "date": "2026-09-24",
+   "lecturer": "Kaiming He",
+   "youtube": "IiHknRHA-Gk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/wx2dm6u91tsrv5odz5dzq/lec5_seq.pdf?rlkey=dr50tv5k47j7274mb79g6xq1d&st=onrb3kos&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Understanding LSTM Networks",
+     "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/"
+    },
+    {
+     "title": "Optional: The Unreasonable Effectiveness of Recurrent Neural Networks",
+     "url": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Architectures: Transformers",
+   "date": "2026-09-29",
+   "lecturer": "Phillip Isola",
+   "youtube": "Q1HOKrNeh2M",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/5ysub5qnicurgds48bj8k/6_transformers_2026.pdf?rlkey=w8pjhwwvxn2kojll96m0vqiz7&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Transformers",
+     "url": "https://visionbook.mit.edu/transformers.html"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Generalization Theory",
+   "date": "2026-10-01",
+   "lecturer": "Phillip Isola",
+   "youtube": "EiO8BBa-xdc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/ic2jl6ccpt7z383bk37l8/7_generalization_2026.pdf?rlkey=cb4sz8rqub3uajk7ofsd6n9g9&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Deep learning requires rethinking generalization",
+     "url": "https://arxiv.org/abs/1611.03530"
+    },
+    {
+     "title": "Optional: Deep learning not so mysterious or different",
+     "url": "https://arxiv.org/abs/2503.02113"
+    },
+    {
+     "title": "Optional: Double descent",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.1903070116"
+    }
+   ],
+   "links": [
+    {
+     "title": "Interactive Demo",
+     "url": "https://deeplearning6-7960.github.io/materials/demos/generalization/double-descent.html",
+     "kind": "demo"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "Going Deep with Neural Networks",
+   "date": "2026-10-06",
+   "lecturer": "Kaiming He",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/jmas7bs66a6nkbruehz0w/lec8_going_deep.pdf?rlkey=d3nhs1a439l0txxl4lve2yesi&st=45ck06ov&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Efficient BackProp",
+     "url": "https://cseweb.ucsd.edu/classes/wi08/cse253/Handouts/lecun-98b.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Representation Learning: Introduction & Methods",
+   "date": "2026-10-08",
+   "lecturer": "Kaiming He",
+   "youtube": "QxOzQRtd440",
+   "videoParts": [
+    "yUh1fEGGdl4"
+   ],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/r7t009muqfr0z4pg7aul6/lec9_representation.pdf?rlkey=6w88twr320p0j7su94i8po5nw&st=ouvsmh14&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Representation Learning: A Review and New Perspectives",
+     "url": "https://arxiv.org/abs/1206.5538"
+    },
+    {
+     "title": "Optional: A Path Towards Autonomous Machine Intelligence",
+     "url": "https://openreview.net/pdf?id=BZ5a1r-kVsf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Representation Learning: Geometry of Embeddings and Weights",
+   "date": "2026-10-15",
+   "lecturer": "Phillip Isola",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/o8j8ap2zdr9z9tbizk15j/lec10_weight_space_geometry.pdf?rlkey=t1bitxn84arla5gk3yrezv2lw&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Representation learning book chapter",
+     "url": "https://visionbook.mit.edu/representation_learning.html"
+    },
+    {
+     "title": "Optional: Platonic representation hypothesis",
+     "url": "https://arxiv.org/abs/2405.07987"
+    },
+    {
+     "title": "Optional: Neural thickets",
+     "url": "https://arxiv.org/abs/2603.12228"
+    },
+    {
+     "title": "Optional: Flat minima",
+     "url": "https://direct.mit.edu/neco/article/9/1/1/6027/Flat-Minima"
+    }
+   ],
+   "links": [
+    {
+     "title": "Keynote slides (for animations)",
+     "url": "https://www.dropbox.com/scl/fi/sxj7zcrabauydex92exaa/lec10_weight_space_geometry.key?rlkey=sm3esdrum7eleg215otr0fpl7&dl=0",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Representation Learning: Information Theory",
+   "date": "2026-10-20",
+   "lecturer": "Kaiming He",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/ciryfnito90rak713ov5y/lec11_representation_info.pdf?rlkey=jnpb838tno7we7nw249ln2qvh&st=frr4ivxv&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Visual Information Theory",
+     "url": "https://colah.github.io/posts/2015-09-Visual-Information/"
+    },
+    {
+     "title": "Optional: Estimating the Rate-Distortion Function of Real-World Data, Part 1",
+     "url": "https://yiboyang.com/posts/estimating-the-rate-distortion-function-of-real-world-data-part-1/"
+    },
+    {
+     "title": "Optional: Learned Data Compression (TensorFlow Tutorial)",
+     "url": "https://www.tensorflow.org/tutorials/generative/data_compression"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Foundation models: pre-training",
+   "date": "2026-10-22",
+   "lecturer": "Phillip Isola",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.dropbox.com/scl/fi/2vkhkp73n6ho12zume060/lec12_pretraining_2026.pdf?rlkey=vkjcsdikvgurnvzvy6ce5u2d6&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Language Models are Few-Shot Learners",
+     "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+     "title": "Optional: GPT-1",
+     "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    },
+    {
+     "title": "Optional: SmolLM3",
+     "url": "https://huggingface.co/blog/smollm3"
+    },
+    {
+     "title": "Optional: OLMo 2",
+     "url": "https://arxiv.org/abs/2501.00656"
+    },
+    {
+     "title": "Optional: Marin 8B",
+     "url": "https://marin.readthedocs.io/en/latest/reports/marin-8b-retro/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Foundation Models: Scaling Laws",
+   "date": "2026-10-27",
+   "lecturer": "Phillip Isola",
+   "youtube": "7hbf4klU3ks",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/lgfx1nr8d0s7h8s4uemf1/lec_13_scaling_2026.pdf?rlkey=kaklqi8y1n19rdrd4433w5p94&dl=0",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Optional: Scaling Laws for Neural Language Models",
+     "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+     "title": "Optional: Emergent Abilities of Large Language Models",
+     "url": "https://arxiv.org/abs/2206.07682"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l14": {
+   "num": 14,
+   "title": "Generative models: basics",
+   "date": "2026-11-03",
+   "lecturer": "Kaiming He",
+   "youtube": "hJlrAHqGOS8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://www.dropbox.com/scl/fi/txswssudq3tidq8vhrnee/lec14_gen_intro.pdf?rlkey=qsocew80v3yg507oxl8s6xpqz&st=yh5ubfvf&dl=0",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l15": {
+   "num": 15,
+   "title": "Generative models: VAE and GAN",
+   "date": "2026-11-05",
+   "lecturer": "Kaiming He",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Generative models: Diffusion and Flows",
+   "date": "2026-11-10",
+   "lecturer": "Kaiming He",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Generalization (OOD)",
+   "date": "2026-11-12",
+   "lecturer": "Phillip Isola",
+   "youtube": "tjD9LIzIIek",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l18": {
+   "num": 18,
+   "title": "Transfer learning: Models and Data",
+   "date": "2026-11-17",
+   "lecturer": "Phillip Isola",
+   "youtube": "tNfuZ9Imt3M",
+   "videoParts": [
+    "RUdQMHV-7KM"
+   ],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l19": {
+   "num": 19,
+   "title": "Foundation Models: Post-training",
+   "date": "2026-11-19",
+   "lecturer": "Phillip Isola",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Guest Lecture 1",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Evaluation",
+   "date": "2026-12-01",
+   "lecturer": "Phillip Isola",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Applying Deep Learning to Your Problems",
+   "date": "2026-12-03",
+   "lecturer": "Kaiming He",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Guest Lecture 2",
+   "date": "2026-12-08",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Guest Lecture 3",
+   "date": "2026-12-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Architectures: Graphs",
+   "date": null,
+   "lecturer": null,
+   "youtube": "0niIwb37nF0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r02": {
+   "num": 2,
+   "title": "Scaling Rules for Optimization",
+   "date": null,
+   "lecturer": null,
+   "youtube": "VcGPE4s_oNw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r03": {
+   "num": 3,
+   "title": "Hacker's Guide to Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "DC2Hw9DiLCg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r04": {
+   "num": 4,
+   "title": "Representation Learning: Theory",
+   "date": null,
+   "lecturer": null,
+   "youtube": "-eC0-5mXHQg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r05": {
+   "num": 5,
+   "title": "Generative Models: Representation Learning Meets Generative Modeling",
+   "date": null,
+   "lecturer": null,
+   "youtube": "8zzfcYIELdo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r06": {
+   "num": 6,
+   "title": "Generative Models: Conditional Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": "zaMcHuJwe1w",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r07": {
+   "num": 7,
+   "title": "Language Models",
+   "date": null,
+   "lecturer": null,
+   "youtube": "9GWd3SAWLbA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r08": {
+   "num": 8,
+   "title": "Metrized Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "zBvsoxC6tAo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r09": {
+   "num": 9,
+   "title": "Inference Methods for Deep Learning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "mbgFTqKxR7A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r10": {
+   "num": 10,
+   "title": "PyTorch Tutorial",
+   "date": null,
+   "lecturer": null,
+   "youtube": "o5gPABcGZwc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "pset 1",
+   "url": "https://canvas.mit.edu/courses/40032/assignments/495346",
+   "assigned": "2026-09-15",
+   "due": "2026-09-29"
+  },
+  {
+   "title": "pset 2",
+   "url": "https://canvas.mit.edu/courses/40032/assignments/496978",
+   "assigned": "2026-09-29",
+   "due": "2026-10-13"
+  },
+  {
+   "title": "practice midterm",
+   "url": "https://canvas.mit.edu/courses/40032/assignments/497588",
+   "assigned": "2026-10-06",
+   "due": "2026-10-26"
+  },
+  {
+   "title": "pset 3",
+   "url": "https://canvas.mit.edu/courses/40032/assignments/499601",
+   "assigned": "2026-10-13",
+   "due": "2026-10-27"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: five psets, midterm and final exam",
+  "bestFor": "students wanting deep learning theory and practice",
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ]
+ },
+ "color": "#7B241C",
+ "stats": {
+  "lectures": 34,
+  "videos": 22,
+  "olderVideos": 22,
+  "slides": 14,
+  "assignments": 4
+ }
+}

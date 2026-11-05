@@ -1,6 +1,6 @@
 # HackerCanvas data
 
-HackerCanvas lays out 94 public university CS courses from 20 schools lecture by lecture and adds Hacker News reviews. This file describes the data in `data/`, how it was built, and how to reuse it.
+HackerCanvas lays out 117 public university CS courses from 21 schools lecture by lecture and adds Hacker News reviews. This file describes the data in `data/`, how it was built, and how to reuse it.
 
 The review method follows Karpathy's HackerTube DATA.md:
 - scan the full HN archive;
@@ -13,14 +13,14 @@ Snapshot: 2026-11-04.
 
 | | |
 |---|---|
-| Courses | 94 from 20 schools; 28 first taught in 2024 or later |
-| Lectures | 2,229 |
-| Lectures with a video | 1,028; 407 of them come from an older offering of the same course |
-| Slide decks / assignments | 1,246 / 706 |
-| HN comments naming a course | 4,073 (100+ characters of own text) |
-| Labeled comments | 3,171 |
-| Reviewers | 933 people across courses; 51 courses have a letter grade |
-| Prerequisite links between catalog courses | 84 |
+| Courses | 117 from 21 schools; 36 first taught in 2024 or later |
+| Lectures | 2,734 |
+| Lectures with a video | 1,228; 569 of them come from an older offering of the same course |
+| Slide decks / assignments | 1,553 / 850 |
+| HN comments naming a course | 5,415 (100+ characters of own text) |
+| Labeled comments | 3,465 |
+| Reviewers | 1,106 people across courses; 59 courses have a letter grade |
+| Prerequisite links between catalog courses | 109 |
 
 ## How it was built
 
@@ -46,6 +46,7 @@ Snapshot: 2026-11-04.
 5. **Collect HN mentions** (`pipeline/download_hn_dump.py`, `pipeline/scan_hn_dump.py`):
    - Every comment in the open-index/hacker-news Parquet archive (to 2026-08) is checked against each course's `hnMatch` regex.
    - Later comments come from the HN Algolia API.
+   - The 23 courses added on 2026-11-05 came after the archive scan, so their comments come from Algolia for all years. Each review file's `method` says which source was used.
    - The story title for context is found by walking parent ids.
 6. **Sample and label** (`pipeline/sample_mentions.py`, `pipeline/LABELING_PROMPT.md`):
    - One comment per person, up to 60 per course, spread over time.
@@ -96,7 +97,7 @@ Lecture fields:
 - LLM labels are good but not perfect. Expect a few percent to be off. Every review links to its comment.
 - Matching by course number can still let in a stray comment, but those are labeled `other`. Comments that name a course only by nickname can be missed.
 - Videos from older offerings are matched by topic. A few matches are loose; they are listed in `pipeline/playlist_matches/`.
-- 42 courses have no public recordings. Their videos need a campus login.
+- 54 courses have no public recordings. For most, the videos need a campus login; a few are not recorded.
 - CMU 15-213 plays its Fall 2015 recordings, because every offering after Spring 2016 needs a login. Fall 2026's four "Machine Programming" lectures are named only by number, so they are matched by order.
 
 ## Reuse

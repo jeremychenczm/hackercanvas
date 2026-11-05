@@ -1,0 +1,566 @@
+{
+ "id": "stanford-cs193p",
+ "code": "CS193p",
+ "name": "Developing Apps for iOS",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Programming & SWE",
+ "term": "Spring 2025",
+ "termStart": "2025-03-01",
+ "firstOffered": "Spring 2008",
+ "firstOfferedYear": 2008,
+ "firstOfferedMonth": 4,
+ "instructors": [
+  "Paul Hegarty"
+ ],
+ "language": "Swift",
+ "prerequisites": "CS106A and CS106B (or CS106X) and CS107, or equivalent; object-oriented or functional programming (e.g. CS108, CS43) recommended",
+ "formerly": null,
+ "officialUrl": "https://cs193p.stanford.edu/",
+ "sourceUrl": "https://cs193p.stanford.edu/",
+ "license": "CC BY-NC-SA 4.0, as the course site states. HackerCanvas links to the materials; it does not copy files.",
+ "summary": "Stanford's long-running course on building iPhone and iPad apps with Swift and SwiftUI. The Spring 2025 lectures build one app, the CodeBreaker game, step by step: views and layout, the Swift type system, data flow, animation, protocols, navigation, sheets, SwiftData persistence and a little multithreading. Students do five programming and four reading assignments, then a final project.",
+ "hnAliases": [
+  "CS193p",
+  "CS 193P",
+  "Stanford CS193p",
+  "Paul Hegarty",
+  "Stanford iOS course"
+ ],
+ "hnMatch": "(?<![\\w.])cs ?193p\\b|\\bpaul hegarty\\b|cs193p\\.stanford\\.edu|\\bstanford('s)? (ios|iphone|swiftui) (course|class|lectures)",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLoROMvodv4rPHblRXKsJCQs8TLGpiCTrG",
+  "note": "All 16 Spring 2025 lectures are on Stanford Online's official YouTube playlist, which the course site links lecture by lecture; matched by lecture number."
+ },
+ "modules": [
+  {
+   "title": "Lectures 1–4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Reading Assignment 1",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r1.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 1",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a1.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Reading Assignment 2",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r2.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 2",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 5–8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 3",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a3.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Reading Assignment 3",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r3.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 9–12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 4",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a4.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Reading Assignment 4",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r4_0.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Programming Assignment 5",
+     "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a5.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Getting Started with SwiftUI",
+   "date": null,
+   "lecturer": null,
+   "youtube": "kCjDulwChRQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Introduction to the course. The basics of Xcode and SwiftUI, especially Views.",
+   "embed": false
+  },
+  "l02": {
+   "num": 2,
+   "title": "More SwiftUI Basics",
+   "date": null,
+   "lecturer": null,
+   "youtube": "63UHypFKRRM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "More SwiftUI basics, including View modifiers. Start construction on this quarter's application: CodeBreaker.",
+   "embed": false
+  },
+  "l03": {
+   "num": 3,
+   "title": "Model and UI; Swift Type System",
+   "date": null,
+   "lecturer": null,
+   "youtube": "B42CuI0RO7Y",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Understanding the separation of Model (logic and data) from UI.  Introduction to some of the fundamentals of the Swift Type System.",
+   "embed": false
+  },
+  "l04": {
+   "num": 4,
+   "title": "Building CodeBreaker's Model",
+   "date": null,
+   "lecturer": null,
+   "youtube": "IvOF3Bmk-94",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Build CodeBreaker's Model and hook the UI up to it. Along the way, @State, Optionals, onTapGesture.  CodeBreaker is playable now!",
+   "embed": false
+  },
+  "l05": {
+   "num": 5,
+   "title": "Layout; Data Flow",
+   "date": null,
+   "lecturer": null,
+   "youtube": "u6cgk1W6EXE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "How SwiftUI lays out UI elements on screen. Also a discussion of how data flows through a SwiftUI application. Intro to functional programming.",
+   "embed": false
+  },
+  "l06": {
+   "num": 6,
+   "title": "Data Flow Demonstration",
+   "date": null,
+   "lecturer": null,
+   "youtube": "tvVj6MSBhBA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L6",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL6.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "A demonstration of how data flows through our SwiftUI application from the Model through one View and into another View.",
+   "embed": false
+  },
+  "l07": {
+   "num": 7,
+   "title": "Generics and Views; Animation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "RYemrq0e7KM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L7",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL7.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "How Views like VStack take a ViewBuilder as an argument. Handling the passing of an @Binding to the init of a View. Slides going over some of the basic ideas of Animation.",
+   "embed": false
+  },
+  "l08": {
+   "num": 8,
+   "title": "Animation Demonstration",
+   "date": null,
+   "lecturer": null,
+   "youtube": "OZK7_p1G8Pw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L8",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL8.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "Armed with a basic understanding of Animation, apply it to our CodeBreaker in various ways to see how Animation works in practice.",
+   "embed": false
+  },
+  "l09": {
+   "num": 9,
+   "title": "Elapsed Time; Protocols",
+   "date": null,
+   "lecturer": null,
+   "youtube": "o3D3rqh-IVA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L9",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL9.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "How to show elapsed time in our CodeBreaker. Discussion of protocols, an important aspect of the Swift Type system.",
+   "embed": false
+  },
+  "l10": {
+   "num": 10,
+   "title": "List and Navigation",
+   "date": null,
+   "lecturer": null,
+   "youtube": "NnJ91M9PRYo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L10",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL10.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "CodeBreaker gains complexity by adding a list of games to choose from and UI for navigating between games.  More about ForEach and more detail about Hashable, Identifiable and other protocol conformance.",
+   "embed": false
+  },
+  "l11": {
+   "num": 11,
+   "title": "iPad; Sheets",
+   "date": null,
+   "lecturer": null,
+   "youtube": "PXcl5cjVNT0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L11",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL11.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "CodeBreaker on iPad. Using a \"sheet\" to put up UI to edit the name and peg colors of a new CodeBreaker game.",
+   "embed": false
+  },
+  "l12": {
+   "num": 12,
+   "title": "CodeBreaker Editor",
+   "date": null,
+   "lecturer": null,
+   "youtube": "gNok5P7HLCw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L12",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL12.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "Extending our sheet to edit the name and pegs of existing CodeBreaker games.",
+   "embed": false
+  },
+  "l13": {
+   "num": 13,
+   "title": "SwiftData",
+   "date": null,
+   "lecturer": null,
+   "youtube": "k9wjAdgUY0A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L13",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL13.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "Making our CodeBreaker games persistable into a database!  @Model, @Relationship, ModelContainers and ModelContext, FetchDescriptor and #Predicate.",
+   "embed": false
+  },
+  "l14": {
+   "num": 14,
+   "title": "More SwiftData",
+   "date": null,
+   "lecturer": null,
+   "youtube": "1PDZl0LPryw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L14",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL14.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "Using our @Model-based CodeBreaker Model to make them persist between application launches and to search for games in the database. How to create a #Preview for a View that access SwiftData.",
+   "embed": false
+  },
+  "l15": {
+   "num": 15,
+   "title": "Yet More SwiftData; Multithreading",
+   "date": null,
+   "lecturer": null,
+   "youtube": "F0nefFT2Uik",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L15",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL15.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "Creating even more complex #Predicates for SwiftData. Reacting to database saves. Just the basics on multithreading.",
+   "embed": false
+  },
+  "l16": {
+   "num": 16,
+   "title": "Final Project Miscellany",
+   "date": null,
+   "lecturer": null,
+   "youtube": "skECWIKpBVY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "CodeBreaker L16",
+     "url": "https://web.stanford.edu/class/cs193p/Spring2025/CodeBreakerL16.zip",
+     "kind": "code"
+    }
+   ],
+   "description": "Some miscellaneous topics which might be useful for final projects: custom Shapes, using GeometryReader, handling multitouch gestures, alternatives to SwiftData when it comes to persistence.",
+   "embed": false
+  }
+ },
+ "assignments": [
+  {
+   "title": "Reading Assignment 1",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r1.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Programming Assignment 1",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a1.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Reading Assignment 2",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r2.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Programming Assignment 2",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a2.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Programming Assignment 3",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a3.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Reading Assignment 3",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r3.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Programming Assignment 4",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a4.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Reading Assignment 4",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025r4_0.pdf",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Programming Assignment 5",
+   "url": "https://cs193p.stanford.edu/sites/g/files/sbiybj16636/files/media/file/2025a5.pdf",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Commenters have recommended it for learning iOS since 2008, praising Paul Hegarty's clear, demo-heavy lectures, the free videos and the hands-on assignments. Some warn that older editions date quickly, and one finds it mostly a tour of the SDK.",
+  "level": "Intermediate",
+  "workload": "Moderate: five programming assignments, final app",
+  "bestFor": "programmers learning iOS apps in SwiftUI",
+  "topics": [
+   "Programming & SWE"
+  ]
+ },
+ "color": "#AF601A",
+ "stats": {
+  "lectures": 16,
+  "videos": 16,
+  "olderVideos": 0,
+  "slides": 0,
+  "assignments": 9
+ }
+}

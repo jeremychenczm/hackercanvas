@@ -1,0 +1,738 @@
+{
+ "id": "cmu-15779",
+ "code": "15-779",
+ "name": "Advanced Topics in Machine Learning Systems (LLM Edition)",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "ML Systems",
+ "term": "Fall 2025",
+ "termStart": "2025-08-29",
+ "firstOffered": "Fall 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 8,
+ "instructors": [
+  "Zhihao Jia"
+ ],
+ "language": null,
+ "prerequisites": "No strict prerequisite; an introductory machine learning class is helpful",
+ "formerly": null,
+ "officialUrl": "https://www.cs.cmu.edu/~zhihaoj2/15-779/",
+ "sourceUrl": "https://www.cs.cmu.edu/~zhihaoj2/15-779/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A CMU graduate course on how LLM workloads are turned into kernels and run across GPUs and other accelerators: GPU architecture and CUDA programming, warp specialization and megakernels, tile-based ML compilers and kernel auto-tuning, graph-level optimization and superoptimization, data, model and pipeline parallelism, automated parallelization, LLM serving with PagedAttention and speculative decoding, parameter-efficient fine-tuning and mixture-of-experts systems. Grading rests on paper reviews before each lecture, class participation and a research project in teams of one to three.",
+ "hnAliases": [
+  "15-779",
+  "CMU 15-779",
+  "CMU ML systems LLM edition",
+  "Zhihao Jia ML systems course"
+ ],
+ "hnMatch": "(?<![\\d.\\-/])\\b15-?779\\b(?![.\\-/]\\d)|zhihaoj2/15-779|advanced topics in machine learning systems",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The course site posts slides only; no lecture recordings are linked."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 29",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Project one-page proposal due (Oct 10)"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 13",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Fall Break (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 3",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Meetings to discuss project ideas"
+    },
+    {
+     "type": "event",
+     "title": "Project intermediate check-in (Nov 7)"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Working on course project"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 24",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving Break (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving Break (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 1",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class (no topic posted)"
+    },
+    {
+     "type": "event",
+     "title": "Class (no topic posted)"
+    }
+   ]
+  },
+  {
+   "title": "Week 17 · Dec 15",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final project presentation and report due (Dec 15)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course Introduction",
+   "date": "2025-08-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/01-course-introduction.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "How to Read a Paper",
+     "url": "https://cs.cmu.edu/~zhihaoj2/papers/HowtoReadPaper.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Introduction to ML Systems",
+   "date": "2025-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/02-MLSys-basics.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "TensorFlow: A System for Large-Scale Machine Learning",
+     "url": "https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf"
+    },
+    {
+     "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+     "url": "https://arxiv.org/abs/1912.01703"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "GPU Architecture and CUDA Programming (1)",
+   "date": "2025-09-05",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/03-CUDA-programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "GPU Architecture and CUDA Programming (2)",
+   "date": "2025-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/03-CUDA-programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Case Study: Transformers, Attention, FlashAttention",
+   "date": "2025-09-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/05-transformers-attention.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Transformer: Attention is All you Need",
+     "url": "https://papers.nips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html"
+    },
+    {
+     "title": "Fast and Memory-Efficient Exact Attention with IO-Awareness",
+     "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+     "title": "(Optional) Language Models are Unsupervised Multitask Learners",
+     "url": "https://d4mucfpksywv.cloudfront.net/better-language-models/language-models.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Advanced CUDA Programming: Warp Specialization",
+   "date": "2025-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/06-warp-specialization.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Advanced CUDA Programming: Mega Kernel",
+   "date": "2025-09-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/07-mega-kernel.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Designing a Low-Latency Megakernel for Llama-1B",
+     "url": "https://hazyresearch.stanford.edu/blog/2025-05-27-no-bubbles"
+    },
+    {
+     "title": "Compiling LLMs into a MegaKernel",
+     "url": "https://zhihaojia.medium.com/compiling-llms-into-a-megakernel-a-path-to-low-latency-inference-cf7840913c17"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "ML Compilers Part 1: Tile-based DSL",
+   "date": "2025-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/08-ML-compilers-part-1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations",
+     "url": "https://www.eecs.harvard.edu/~htk/publication/2019-mapl-tillet-kung-cox.pdf"
+    },
+    {
+     "title": "TVM: An Automated End-to-End Optimizing Compiler for Deep Learning",
+     "url": "https://www.usenix.org/conference/osdi18/presentation/chen"
+    },
+    {
+     "title": "(Optional) MLIR: A Compiler Infrastructure for the End of Moore's Law",
+     "url": "https://arxiv.org/abs/2002.11054"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "ML Compilation: Kernel Auto-tuning",
+   "date": "2025-09-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/09-ML-compilers-part-2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Learning to Optimize Tensor Programs",
+     "url": "https://arxiv.org/abs/1805.08166"
+    },
+    {
+     "title": "Ansor: Generating High-Performance Tensor Programs for Deep Learning",
+     "url": "https://arxiv.org/abs/2006.06762"
+    },
+    {
+     "title": "(Optional) Tensor Comprehensions: Framework-Agnostic High-Performance Machine Learning Abstractions",
+     "url": "https://arxiv.org/abs/1802.04730"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Advanced ML Compilation: Graph-Level Optimizations",
+   "date": "2025-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/10-graph-level-optimizations.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "TASO: Optimizing Deep Learning Computation with Automatic Generation of Graph Substitutions",
+     "url": "https://cs.stanford.edu/~zhihao/papers/sosp19.pdf"
+    },
+    {
+     "title": "PET: Optimizing Tensor Programs with Partially Equivalent Transformations and Automated Corrections",
+     "url": "https://www.usenix.org/conference/osdi21/presentation/wang"
+    },
+    {
+     "title": "(Optional) Equality Saturation for Tensor Graph Superoptimization",
+     "url": "https://arxiv.org/pdf/2101.01332.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Advanced ML Compilation: ML Superoptimization",
+   "date": "2025-10-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/11-kernel-superoptimization.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Mirage: A Multi-Level Superoptimizer for Tensor Programs",
+     "url": "https://arxiv.org/abs/2405.05751"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "ML Parallelization: Data Parallelism",
+   "date": "2025-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/12-ML-parallelization-part1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+     "url": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+     "title": "ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning",
+     "url": "https://arxiv.org/abs/2104.07857"
+    },
+    {
+     "title": "(Optional) ZeRO-Offload: Democratizing Billion-Scale Model Training",
+     "url": "https://arxiv.org/abs/2101.06840"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "ML Parallelization: Zero Redundancy and PyTorch Fully Sharded Data Parallelism",
+   "date": "2025-10-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/12-ML-parallelization-part1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+     "url": "https://arxiv.org/abs/1910.02054"
+    },
+    {
+     "title": "ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning",
+     "url": "https://arxiv.org/abs/2104.07857"
+    },
+    {
+     "title": "(Optional) ZeRO-Offload: Democratizing Billion-Scale Model Training",
+     "url": "https://arxiv.org/abs/2101.06840"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "ML Parallelization: Model and Pipeline Parallelism",
+   "date": "2025-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/13-ML-parallelization-part2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "PipeDream: Generalized Pipeline Parallelism for DNN Training",
+     "url": "https://www.microsoft.com/en-us/research/uploads/prod/2019/08/fiddle_pipedream_sosp19.pdf"
+    },
+    {
+     "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+     "url": "https://arxiv.org/abs/1909.08053"
+    },
+    {
+     "title": "(Optional) Memory-Efficient Pipeline-Parallel DNN Training",
+     "url": "http://proceedings.mlr.press/v139/narayanan21a/narayanan21a.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Advanced ML Parallelization: Automated ML Parallelization",
+   "date": "2025-10-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/14-auto-parallelization.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Beyond Data and Model Parallelism for Deep Neural Networks",
+     "url": "https://proceedings.mlsys.org/paper/2019/hash/c74d97b01eae257e44aa9d5bade97baf-Abstract.html"
+    },
+    {
+     "title": "Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning",
+     "url": "https://www.usenix.org/system/files/osdi22-zheng-lianmin.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "LLMs: Serving (Batching, PagedAttention, RadixAttention)",
+   "date": "2025-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/15-LLM-serving-part1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+     "url": "https://arxiv.org/pdf/2309.06180"
+    },
+    {
+     "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+     "url": "https://arxiv.org/pdf/2312.07104"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "LLMs: Serving (Speculative Decoding)",
+   "date": "2025-10-31",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/16-LLM-serving-part2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Fast Inference from Transformers via Speculative Decoding",
+     "url": "https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf"
+    },
+    {
+     "title": "Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification",
+     "url": "https://arxiv.org/abs/2305.09781"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "LLMs: Training (Parameter-Efficient Fine-Tuning)",
+   "date": "2025-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/17-LLM-finetuning.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "url": "https://arxiv.org/abs/2305.14314"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Guest Lecture: New Problems in LLM Post-training Systems",
+   "date": "2025-11-12",
+   "lecturer": "Banghua Zhu",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Guest Lecture: Advancing the Pareto Frontier of Training Open Language Models",
+   "date": "2025-11-14",
+   "lecturer": "Mengzhou Xia",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "LLMs: Mixture-of-Experts (Architectures, Kernels, Parallelism)",
+   "date": "2025-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~zhihaoj2/15-779/slides/18-mixture-of-experts.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: paper reviews and a research project",
+  "bestFor": "systems researchers optimizing LLM training and serving",
+  "topics": [
+   "ML Systems",
+   "Architecture"
+  ]
+ },
+ "color": "#C0392B",
+ "stats": {
+  "lectures": 21,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 19,
+  "assignments": 0
+ }
+}

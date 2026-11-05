@@ -1,0 +1,11 @@
+{
+ "course": "stanford-cs329x",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: three homeworks, team research project",
+ "bestFor": "researchers building human-centered LLM systems",
+ "topics": [
+  "NLP & LLMs",
+  "HCI"
+ ]
+}

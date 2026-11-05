@@ -1,0 +1,77 @@
+{
+ "course": "stanford-cs166",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "15485469",
+   "stance": "reference",
+   "why": "Points to the Spring 2016 CS166 slides and handouts on the class site.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "22644514",
+   "stance": "rec",
+   "why": "Finds the CS166 slides on suffix trees easy to digest.",
+   "liked": [
+    "clear, digestible slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I just started looking at the slides here and looks easily digestible"
+  },
+  {
+   "id": "22644289",
+   "stance": "strong_rec",
+   "why": "Strongly recommends Schwarz's CS166; slides and handouts are exceptional.",
+   "liked": [
+    "clear, digestible slides",
+    "exceptional handouts"
+   ],
+   "caveats": [
+    "no public videos"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I also strongly recommend Keith Schwartz's CS166. Unfortunately there are no public video recordings afaik, but slides and handouts are available, and also of exceptional quality"
+  },
+  {
+   "id": "32187329",
+   "stance": "rec",
+   "why": "Points to the CS166 suggested-topics handout as a list of obscure data structures.",
+   "liked": [
+    "obscure data structure topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here’s an interesting list of more obscure ones"
+  },
+  {
+   "id": "34538051",
+   "stance": "rec",
+   "why": "Says the CS166 suggested project topics inspire their blog posts.",
+   "liked": [
+    "obscure data structure topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford's CS166 Suggested Project Topics"
+  },
+  {
+   "id": "47489424",
+   "stance": "reference",
+   "why": "The instructor points readers to his two RMQ lectures in the course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "the course's instructor",
+   "quote": null
+  }
+ ]
+}

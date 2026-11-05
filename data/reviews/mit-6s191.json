@@ -1,0 +1,211 @@
+{
+ "course": "mit-6s191",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 9,
+  "mentionPeople": 8,
+  "mentionMonths": 5,
+  "labeled": 8,
+  "people": 5,
+  "reviewMonths": 3,
+  "strong_rec": 0,
+  "rec": 5,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 3
+ },
+ "hnScore": 3.0,
+ "recMonths": 3,
+ "strongMonths": 0,
+ "score": 0.8571,
+ "grade": "B",
+ "liked": [
+  {
+   "phrase": "transformers lecture",
+   "count": 2
+  },
+  {
+   "phrase": "free lecture videos",
+   "count": 1
+  },
+  {
+   "phrase": "good recent resource",
+   "count": 1
+  },
+  {
+   "phrase": "builds from the ground up",
+   "count": 1
+  },
+  {
+   "phrase": "good overview of the field",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "lecturers alternate each lecture",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2017": 1,
+  "2020": 1,
+  "2023": 6,
+  "2024": 1
+ },
+ "reviews": [
+  {
+   "id": "40607473",
+   "author": "triyambakam",
+   "date": "2024-06-07",
+   "story": "Generative AI Handbook: A Roadmap for Learning Resources",
+   "storyId": 40604093,
+   "url": "https://news.ycombinator.com/item?id=40607473",
+   "text": "I've been finding 6.S191 [1] a pretty good introduction to the landscape. I wish Alexander taught the entire course instead of switching off each lecture, but overall I'm enjoying it.\n\n[1] https://www.youtube.com/watch?v=ErnWZxJovaM",
+   "ownChars": 188,
+   "stance": "rec",
+   "why": "Finds it a good introduction to the landscape, despite alternating lecturers.",
+   "liked": [
+    "good overview of the field"
+   ],
+   "caveats": [
+    "lecturers alternate each lecture"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I've been finding 6.S191 [1] a pretty good introduction to the landscape. I wish Alexander taught the entire course instead of switching off each lecture, but overall I'm enjoying it."
+  },
+  {
+   "id": "35579124",
+   "author": "pankajdoharey",
+   "date": "2023-04-15",
+   "story": "What are transformer models and how do they work?",
+   "storyId": 35576918,
+   "url": "https://news.ycombinator.com/item?id=35579124",
+   "text": "I agree that Karpathy's YouTube video is an excellent resource for understanding Transformers from scratch. It provides a hands-on experience that can be particularly helpful for those who want to implement the models themselves. Here's the link to the video titled \"Let's build GPT: from scratch, in code, spelled out\": https://youtu.be/kCc8FmEb1nY\n\nAdditionally, for more comprehensive resources on Transformers, you may find these resources useful:\n\n* The Illustrated Transformer by Jay Alammar: http://jalammar.github.io/illustrated-transformer/\n\n* MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention: https://www.youtube.com/watch?v=ySEx_Bqxvvo\n\n* Karpathy's course, Deep Learning and Generative Models (Lecture 6 covers Transformers): https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThs......\n\nThese resources cover different aspects of Transformers and can help you grasp the underlying concepts and mechanisms better.",
+   "ownChars": 762,
+   "stance": "rec",
+   "why": "Lists the 6.S191 transformers lecture among resources for learning transformers.",
+   "liked": [
+    "transformers lecture"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention"
+  },
+  {
+   "id": "35578497",
+   "author": "detrites",
+   "date": "2023-04-15",
+   "story": "What are transformer models and how do they work?",
+   "storyId": 35576918,
+   "url": "https://news.ycombinator.com/item?id=35578497",
+   "text": "This hour-long MIT lecture is very good, it builds from the ground up until transformers. MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention: https://youtube.com/watch?v=ySEx_Bqxvvo",
+   "ownChars": 157,
+   "stance": "rec",
+   "why": "Calls the hour-long transformers lecture very good, building from the ground up.",
+   "liked": [
+    "builds from the ground up",
+    "transformers lecture"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This hour-long MIT lecture is very good, it builds from the ground up until transformers."
+  },
+  {
+   "id": "35463198",
+   "author": "mickael-kerjean",
+   "date": "2023-04-06",
+   "story": "Neural Networks: Zero to Hero",
+   "storyId": 35459031,
+   "url": "https://news.ycombinator.com/item?id=35463198",
+   "text": "Discovering this kind of ressources is a big reason I come on HN. Another recent and good one on the same topic is MIT 6.S191: https://www.youtube.com/watch?v=ySEx_Bqxvvo",
+   "ownChars": 126,
+   "stance": "rec",
+   "why": "Recommends the 6.S191 transformers lecture as a good recent resource.",
+   "liked": [
+    "good recent resource"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Another recent and good one on the same topic is MIT 6.S191"
+  },
+  {
+   "id": "35406691",
+   "author": "ramblerman",
+   "date": "2023-04-02",
+   "story": "MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention [video]",
+   "storyId": 35405338,
+   "url": "https://news.ycombinator.com/item?id=35406691",
+   "text": "Bit of a side tangent, but why does MIT upload (or allow the upload) of these videos under the staff member's youtube. Alexander Amini in this case.\n\nIt makes it hard to find and subscribe to. And also a bit weird from an ownership perspective.\n\nFor better or worse I think it's how Lex Fridman got his initial boost, I believe his personal youtube channel contained some popular MIT lectures of him at the start.",
+   "ownChars": 413,
+   "stance": "reference",
+   "why": "Asks why the lectures sit on an instructor's personal YouTube channel.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "35086535",
+   "author": "mdp2021",
+   "date": "2023-03-09",
+   "story": "MIT [Course: ] Introduction to Deep Learning – 6.S191 [2023 Edition]",
+   "storyId": 35086354,
+   "url": "https://news.ycombinator.com/item?id=35086535",
+   "text": "The whole channel of Alexander Amini (Postdoctoral Associate at the MIT) contains notable material:\n\n> MIT Introduction to Deep Learning | 6.S191 • MIT 6.S191: Uncertainty in Deep Learning • MIT 6.S191: AI for Science • MIT 6.S191: Automatic Speech Recognition • MIT 6.S191: LiDAR for Autonomous Driving • MIT 6.S191 (2022): Deep Learning New Frontiers • MIT 6.S191 (2022): Reinforcement Learning • MIT 6.S191 (2022): Deep Generative Modeling • MIT 6.S191 (2022): Convolutional Neural Networks • MIT 6.S191 (2022): Recurrent Neural Networks and Transformers • MIT Introduction to Deep Learning (2022) | 6.S191 • LiDAR-Based End-to-End Navigation | ICRA 2021 • MIT 6.S191: AI in Healthcare • MIT 6.S191: Towards AI for 3D Content Creation • MIT 6.S191: Taming Dataset Bias via Domain Adaptation • MIT 6.S191: Deep CPCFG for Information Extraction • MIT 6.S191: AI Bias and Fairness • Co-Learning of Task and Sensor Placement for Soft Robotics (Teaser) • MIT 6.S191: Evidential Deep Learning and Uncertainty • MIT 6.S191 (2021): Deep Learning New Frontiers • MIT 6.S191 (2021): Reinforcement Learning • MIT 6.S191 (2021): Deep Generative Modeling • MIT 6.S191 (2021): Convolutional Neural Networks • MIT 6.S191 (2021): Recurrent Neural Networks • MIT 6.S191 (2021): Introduction to Deep Learning • MIT Deep Learning 6.S191 Teaser • Learning Autonomous Driving in Simulation • Learning Robust Control Policies for End-to-End Driving in Simulation  |  RA-L/ICRA 2020 • MIT 6.S191 (2020): Machine Learning",
+   "ownChars": 3297,
+   "stance": "rec",
+   "why": "Points to Alexander Amini's channel of 6.S191 lectures as notable material.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The whole channel of Alexander Amini (Postdoctoral Associate at the MIT) contains notable material:"
+  },
+  {
+   "id": "23436222",
+   "author": "crazypython",
+   "date": "2020-06-06",
+   "story": "Ask HN: Which Coursera courses/specializations you recommend?",
+   "storyId": 23427186,
+   "url": "https://news.ycombinator.com/item?id=23436222",
+   "text": "Can anyone who's taken that and MIT's deep learning course (introtodeeplearning.com) compare them?\n\nHow much do the material overlap? Which one is better?",
+   "ownChars": 154,
+   "stance": "reference",
+   "why": "Asks how it compares with a Coursera deep learning specialization.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15149483",
+   "author": "nicklo",
+   "date": "2017-09-01",
+   "story": "Ask HN: Who's mentoring?",
+   "storyId": 15148619,
+   "url": "https://news.ycombinator.com/item?id=15149483",
+   "text": "Deep Learning | Boston | Nick L | njl@mit.edu | http://nicklocascio.com\n\nFounded + lectured MIT's deep learning course (6.S191), contributing writer to O'Reilly's Fundamentals of Deep Learning book, deep learning consultant for Fortune 500.\n\nDown to chat about and give advice about anything in the machine and deep learning space! Interested to hear what you're working on! :)",
+   "ownChars": 354,
+   "stance": "reference",
+   "why": "Mentor cites founding and lecturing 6.S191 as a credential.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "founded and lectured 6.S191",
+   "quote": null
+  }
+ ]
+}

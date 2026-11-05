@@ -1,0 +1,12 @@
+{
+ "course": "mit-6s191",
+ "whyHN": "Commenters point to the free YouTube lectures, especially the transformers lecture, as a good ground-up introduction to modern deep learning. One wishes the same lecturer taught every session instead of alternating.",
+ "level": "Intro",
+ "workload": "Light: one-week bootcamp, three Python software labs",
+ "bestFor": "beginners wanting a fast deep learning overview",
+ "topics": [
+  "Deep Learning",
+  "Computer Vision",
+  "NLP & LLMs"
+ ]
+}

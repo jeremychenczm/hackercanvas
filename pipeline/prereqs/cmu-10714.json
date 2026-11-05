@@ -1,0 +1,50 @@
+{
+ "course": "cmu-10714",
+ "prereqs": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "Systems programming (15-213 or equivalent)",
+   "source": "https://dlsyscourse.org/"
+  },
+  {
+   "code": "21-240",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Linear algebra (21-240 or 21-241)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "21-241",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Linear algebra (21-240 or 21-241)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "21-127",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Mathematical background including calculus, probability, and basic proofs (21-127 or 15-151)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "b"
+  },
+  {
+   "code": "15-151",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Mathematical background including calculus, probability, and basic proofs (21-127 or 15-151)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "b"
+  }
+ ],
+ "notes": "Under 'Students must be proficient in:' the Fall 2026 site also lists 'Python and C++ programming' and 'Basic machine learning concepts (prior experience required)', and says Homework 0 is a diagnostic of prerequisite knowledge. No specific ML course is named."
+}

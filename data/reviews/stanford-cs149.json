@@ -1,0 +1,109 @@
+{
+ "course": "stanford-cs149",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 4,
+  "mentionPeople": 4,
+  "mentionMonths": 4,
+  "labeled": 4,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 3
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
+ "score": 0.6667,
+ "grade": null,
+ "liked": [
+  {
+   "phrase": "data-parallel thinking",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2014": 1,
+  "2025": 3
+ },
+ "reviews": [
+  {
+   "id": "44516630",
+   "author": "grg0",
+   "date": "2025-07-10",
+   "story": "Understand CPU Branch Instructions Better",
+   "storyId": 44481627,
+   "url": "https://news.ycombinator.com/item?id=44516630",
+   "text": "Unfortunately this is a topic that isn't open enough, and architectures change rather quickly so you're always chasing the rabbit. That being said:\n\nRDNA architecture (a few gens old) slides has some breadcrumbs: https://gpuopen.com/download/RDNA_Architecture_public.pdf\n\nAMD also publishes its ISAs, but I don't think you'll be able to extract much from a reference-style document: https://gpuopen.com/amd-gpu-architecture-programming-documen...\n\nBooks on CUDA/HIP also go into some detail of the underlying architecture. Some slides from NV:\n\nhttps://gfxcourses.stanford.edu/cs149/fall21content/media/gp...\n\nEdit: I should say that Apple also publishes decent stuff. See the link here and the stuff linked at the bottom of the page. But note that now you're in UMA/TBDR territory; discrete GPUs work considerably differently: https://developer.apple.com/videos/play/wwdc2020/10602/\n\nIf anyone has more suggestions, please share.",
+   "ownChars": 692,
+   "stance": "reference",
+   "why": "Links CS149 GPU architecture slides as a reference.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44218080",
+   "author": "fifilura",
+   "date": "2025-06-08",
+   "story": "Ask HN: How to learn CUDA to professional level",
+   "storyId": 44216123,
+   "url": "https://news.ycombinator.com/item?id=44218080",
+   "text": "I am not a CUDA programmer but when looking at this, I think I can see the parallels to Spark and SQL\n\nhttps://gfxcourses.stanford.edu/cs149/fall24/lecture/datapar...\n\nSo - start getting used to programming without using for loops, would be my tip.",
+   "ownChars": 185,
+   "stance": "rec",
+   "why": "Points CUDA learners to CS149's data-parallel lecture.",
+   "liked": [
+    "data-parallel thinking"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I am not a CUDA programmer but when looking at this, I think I can see the parallels to Spark and SQL"
+  },
+  {
+   "id": "43052946",
+   "author": "czhu12",
+   "date": "2025-02-14",
+   "story": "Ask HN: Is anybody building an alternative transformer?",
+   "storyId": 43052427,
+   "url": "https://news.ycombinator.com/item?id=43052946",
+   "text": "The MAMBA [1] model gained some traction as a potential successor. It's basically an RNN without the non linearity applied across hidden states, which makes it logarithmic time (instead of linear time) inference with a parallelizable scan [2].\n\nIt promises much faster inference with much lower compute costs, and I think up to 7B params, performs on par with transformers. I've yet to see a 40B+ model trained.\n\nThe researches of MAMBA went on to start a company called Cartesia [3], which is MAMBA applied to voice models\n\n[1] https://jackcook.com/2024/02/23/mamba.html\n\n[2] https://www.csd.uwo.ca/~mmorenom/HPC-Slides/Parallel_prefix_... <- Pulled up a random example from google, but Stanford CS149 has an entire lecture devoted to parallel scan.\n\n[3] https://cartesia.ai/",
+   "ownChars": 650,
+   "stance": "reference",
+   "why": "Notes CS149 has a whole lecture on parallel scan.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8098268",
+   "author": "eslaught",
+   "date": "2014-07-28",
+   "story": "Show HN: AWS Infrastructure for Stanford Course in Parallel Programming",
+   "storyId": 8089115,
+   "url": "https://news.ycombinator.com/item?id=8098268",
+   "text": "Parallelism, as opposed to concurrency, is purely a performance consideration. With concurrency, you can actually write programs you couldn't write before. That is never the case with parallelism. The only reason to write parallel code is to make your code run faster. Given how much of a burden parallel programming is, if you're not seeing measurable performance benefit, you should just drop it and go back to your original serial code.\n\nAs a result, CS149 is a class in performance programming. Sure, if you only wanted to teach how to program in each programming model, then you could virtualize everything and run locally. But if you want meaningful, predictable performance, you had better provide hardware where it is possible to achieve the performance you're asking for.\n\nEven the larger AWS node sizes can be suboptimal for our purposes. The networks on AWS, for example, would be too high latency, low bandwidth, and unpredictable for use with typical MPI applications. Even their dedicated cluster instances still go through 10 Gbps Ethernet, with performance that continually lags behind the specialized networks used in modern supercomputers. So if we gave students an MPI assignment, we wouldn't be teaching them what the actual state of the art in the field is today.",
+   "ownChars": 1284,
+   "stance": "reference",
+   "why": "Explains CS149 is a performance-programming class needing real hardware.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "course staff",
+   "quote": null
+  }
+ ]
+}

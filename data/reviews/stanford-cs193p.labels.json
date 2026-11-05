@@ -1,0 +1,725 @@
+{
+ "course": "stanford-cs193p",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "349550",
+   "stance": "reference",
+   "why": "Quotes the course handout on whether lectures will be online.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "394971",
+   "stance": "reference",
+   "why": "Points to course sample code for playing audio.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "416192",
+   "stance": "rec",
+   "why": "Prefers the free Stanford course to a poorly reviewed book.",
+   "liked": [
+    "free and open",
+    "more engaging than books"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "provide a learning environment thats more engaging than a book. It's free also."
+  },
+  {
+   "id": "434661",
+   "stance": "rec",
+   "why": "Suggests the Stanford course for starting iPhone coding.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Look at the Stanford course:"
+  },
+  {
+   "id": "595331",
+   "stance": "reference",
+   "why": "Lists it among iPhone dev courses and asks for others.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "931575",
+   "stance": "rec",
+   "why": "First screencasts cover most Objective-C gotchas.",
+   "liked": [
+    "explains Objective-C well"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "if you like the academic lesson format, that introductory one goes through most of the gotchas with objective-c."
+  },
+  {
+   "id": "1463844",
+   "stance": "strong_rec",
+   "why": "Calls the first homework the best hand-holding intro to Objective-C.",
+   "liked": [
+    "beginner friendly",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This is the best hand-holding intro to Obj-c."
+  },
+  {
+   "id": "1927112",
+   "stance": "reference",
+   "why": "Links the first lecture video and the course materials.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2313987",
+   "stance": "strong_rec",
+   "why": "Followed it twice; great teachers and material.",
+   "liked": [
+    "great teacher",
+    "High-quality material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Oh I can not say enough good things about that class. Great teachers, great material."
+  },
+  {
+   "id": "2312849",
+   "stance": "rec",
+   "why": "Takes beginners from crawling to running; homework helps.",
+   "liked": [
+    "beginner friendly",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They do a great job of taking you from crawling to running in no time. I enjoyed doing the homework too, it really increased my learning experience."
+  },
+  {
+   "id": "2314292",
+   "stance": "strong_rec",
+   "why": "Hegarty's Winter 2010 class is the best introduction found.",
+   "liked": [
+    "great teacher",
+    "clear explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Winter 2010, taught by Paul Hegarty, is the best introduction I've found."
+  },
+  {
+   "id": "2348677",
+   "stance": "rec",
+   "why": "Doing it after work; most learning comes from assignments.",
+   "liked": [
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Probably 80% of my learning happens by completing the assignments."
+  },
+  {
+   "id": "2366898",
+   "stance": "joke",
+   "why": "Jokes the course projects spawned many Twitter and photo apps.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2458589",
+   "stance": "strong_rec",
+   "why": "High-quality free iOS material, highly recommended.",
+   "liked": [
+    "High-quality material",
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's really high quality learning material, I highly recommend it."
+  },
+  {
+   "id": "2464799",
+   "stance": "rec",
+   "why": "Used the classes; good for visual learners.",
+   "liked": [
+    "good for visual learners"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I have also used CS-193P Stanford classes. These might be better if you are a visual learner."
+  },
+  {
+   "id": "2933909",
+   "stance": "rec",
+   "why": "Lectures help a lot in understanding Objective-C.",
+   "liked": [
+    "explains Objective-C well"
+   ],
+   "caveats": [
+    "homework hard to find"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "The lectures help a lot in understanding Objective-C."
+  },
+  {
+   "id": "3116938",
+   "stance": "rec",
+   "why": "Hegarty explains iOS MVC well; likes the slides.",
+   "liked": [
+    "clear explanations",
+    "great slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "His slides are awesome too."
+  },
+  {
+   "id": "3538869",
+   "stance": "rec",
+   "why": "Taking it now and likes it; needs OOP background.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [
+    "needs OOP experience"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I like it so far. If you have prior experience with object-oriented programming, it is a good resource."
+  },
+  {
+   "id": "3578747",
+   "stance": "rec",
+   "why": "Suggests the Stanford iOS course for learning app design.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Also worthwhile to review the WWDC videos available at http://developer.apple.com and the Stanford iOS course"
+  },
+  {
+   "id": "3881829",
+   "stance": "strong_rec",
+   "why": "Best place to start: notes, videos and every assignment.",
+   "liked": [
+    "free lecture videos",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I think the best place to start learning is going through the Stanford lectures notes"
+  },
+  {
+   "id": "4007835",
+   "stance": "rec",
+   "why": "Pairs the class videos with Big Nerd Ranch books.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I suggest the Big Nerd Ranch books along with the Stanford iOS development class videos."
+  },
+  {
+   "id": "4052496",
+   "stance": "rec",
+   "why": "Adds CS193P Fall 2011 to a list of iOS resources.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I'd add the iTunesU course CS193P (Fall 2011) and Treehouse"
+  },
+  {
+   "id": "4241683",
+   "stance": "strong_rec",
+   "why": "Can't go wrong with Hegarty's demo-packed lectures.",
+   "liked": [
+    "great lecturer",
+    "lots of live demos"
+   ],
+   "caveats": [
+    "no game development"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Great lectures packed with tons of demos to get you coding as he talks."
+  },
+  {
+   "id": "4259558",
+   "stance": "rec",
+   "why": "Hegarty's Fall 2011 lectures give students the iOS basics.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "look at the Stanford Fall 2011 video lectures on Itunes university by Paul Hegarty."
+  },
+  {
+   "id": "4486816",
+   "stance": "strong_rec",
+   "why": "The one online course they found truly useful.",
+   "liked": [
+    "truly useful",
+    "best iTunes U course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The one course I found truly useful was Stanford's iOS course (it really is one of the best iTunes U courses available)."
+  },
+  {
+   "id": "4801890",
+   "stance": "reference",
+   "why": "Did the first assignment while still new to Objective-C.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5343753",
+   "stance": "rec",
+   "why": "Learned iOS from Hegarty; rewatching for advanced material.",
+   "liked": [
+    "great lecturer",
+    "deep material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I learned to build iOS apps from Standford's Paul Hegarty in iTunesU."
+  },
+  {
+   "id": "5358693",
+   "stance": "rec",
+   "why": "Learned iOS from the free class and its assignments.",
+   "liked": [
+    "free lecture videos",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I learned by taking the free Stanford iPhone class."
+  },
+  {
+   "id": "5384815",
+   "stance": "rec",
+   "why": "A very good course, free on iTunes for years.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford University have been running a very good course for a few years now, and it's freely available on iTunes"
+  },
+  {
+   "id": "5560153",
+   "stance": "reference",
+   "why": "Notes the course teaches Storyboards and Auto Layout.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5598812",
+   "stance": "rec",
+   "why": "Took the class; its Piazza forum was helpful too.",
+   "liked": [
+    "helpful community forum"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I just took the class as well and the forums on piazza are also a great resource."
+  },
+  {
+   "id": "6055915",
+   "stance": "rec",
+   "why": "Among the resources that best explained Objective-C's philosophy.",
+   "liked": [
+    "explains Objective-C well"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Android developer moving to iOS",
+   "quote": "Below are the references that best helped me to understand the programming philosophy of Objective-C"
+  },
+  {
+   "id": "6887419",
+   "stance": "rec",
+   "why": "Pretty decent for iOS, though possibly dated.",
+   "liked": [],
+   "caveats": [
+    "may be outdated"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "For iOS, the Stanford iOS course was pretty decent."
+  },
+  {
+   "id": "7578037",
+   "stance": "strong_rec",
+   "why": "Free, terrific starting point; do all the assignments.",
+   "liked": [
+    "free lecture videos",
+    "great assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Start with Paul Hegarty's iOS class on iTunes U, it's free and it's terrific."
+  },
+  {
+   "id": "7627956",
+   "stance": "rec",
+   "why": "Follow the Stanford iOS course all the way through.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Get the Stanford iOS course or Treehouse and follow that all the way thru."
+  },
+  {
+   "id": "8503480",
+   "stance": "rec",
+   "why": "Lists it as top iOS material; enough to build apps.",
+   "liked": [
+    "enough to build apps"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "After cs193p you should know enough to make apps."
+  },
+  {
+   "id": "8948059",
+   "stance": "strong_rec",
+   "why": "Expects the Swift edition to be the best iOS resource.",
+   "liked": [
+    "superb quality",
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "judging from the superb quality of Paul Hegarty's previous iOS programming courses, this course will probably become the best learning resource for wannabe iOS developers."
+  },
+  {
+   "id": "9586546",
+   "stance": "rec",
+   "why": "Hegarty makes iOS programming fun to learn.",
+   "liked": [
+    "fun and engaging"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Professor Paul Hegarty has made iOS programming much more fun to learn over the years"
+  },
+  {
+   "id": "9687038",
+   "stance": "rec",
+   "why": "The Swift edition of the course is excellent.",
+   "liked": [
+    "excellent course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The latest Stanford iOS course uses Swift and is excellent."
+  },
+  {
+   "id": "10095834",
+   "stance": "rec",
+   "why": "Completing it helped a move from web to mobile dev.",
+   "liked": [
+    "job-ready skills"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "web developer turned mobile developer",
+   "quote": "1) I completed the Stanford iOS course, including most of the assignments"
+  },
+  {
+   "id": "11898566",
+   "stance": "strong_rec",
+   "why": "Hegarty is fantastic; THE resource to start iOS.",
+   "liked": [
+    "great lecturer",
+    "best starting resource"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Paul Hegarty is such a fantastic instructor of that class... its is hands-down THE resource to get started with iOS dev."
+  },
+  {
+   "id": "12774570",
+   "stance": "reference",
+   "why": "Upwork's interview task was a copied CS193p demo project.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14833085",
+   "stance": "reference",
+   "why": "Quotes a programming maxim from Hegarty's lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14874462",
+   "stance": "rec",
+   "why": "The iOS 10 edition is fairly current; don't wait for updates.",
+   "liked": [
+    "kept up to date"
+   ],
+   "caveats": [
+    "lags newest iOS release"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "iTunes U recordings are from Winter 2016/2017 and are using Swift 3 so it's pretty up to date."
+  },
+  {
+   "id": "19621915",
+   "stance": "mixed",
+   "why": "Good and watched every edition, but mostly an SDK tour.",
+   "liked": [
+    "watches each new edition"
+   ],
+   "caveats": [
+    "mostly an SDK tour"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "It's certainly good, and whenever they publish a new semester, I watch it, but it's not like there's some special Stanford magic there."
+  },
+  {
+   "id": "23199752",
+   "stance": "rec",
+   "why": "Points Swift learners to it as a complete course.",
+   "liked": [
+    "complete course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For a complete course, see http://web.stanford.edu/class/cs193p/cgi-bin/drupal/."
+  },
+  {
+   "id": "23922230",
+   "stance": "rec",
+   "why": "Praises Hegarty's free iOS course within a DIY CS degree.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [
+    "hard to find online"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I supplemented the MIT courses with a few additional courses from Harvard (I'd read on HN that CS50[2] was worthwhile and was not disappointed) and Stanford[3]."
+  },
+  {
+   "id": "25241655",
+   "stance": "rec",
+   "why": "The new edition is awesome but hard to discover.",
+   "liked": [
+    "excellent course"
+   ],
+   "caveats": [
+    "hard to find online"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "latest publishing of CS193P (iOS Development) was released a few months back, its awesome"
+  },
+  {
+   "id": "26095771",
+   "stance": "strong_rec",
+   "why": "Refreshed every year; keeps coming back to the lectures.",
+   "liked": [
+    "kept up to date",
+    "great lecturer"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "been coming back to CS193p lectures for years and they’re always up to date."
+  },
+  {
+   "id": "26093161",
+   "stance": "reference",
+   "why": "Notes the course has been free online for over a decade.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26092418",
+   "stance": "strong_rec",
+   "why": "Hegarty is one of the best teachers they've had.",
+   "liked": [
+    "great teacher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A big shout out to Paul Hegarty, one of the best teachers I've ever had, even though I've only attended his online classes."
+  },
+  {
+   "id": "27262331",
+   "stance": "rec",
+   "why": "CS193P is very good and now uses SwiftUI.",
+   "liked": [
+    "covers SwiftUI"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "CS193P [1] is very good (previous years were UIKit, now it's SwiftUI)."
+  },
+  {
+   "id": "28458079",
+   "stance": "rec",
+   "why": "Taking Hegarty's course led to an iOS developer job.",
+   "liked": [
+    "led to a job"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "CS master's student",
+   "quote": "so I took Paul Hegarty's course on iOS development. That course landed me a job as an iOS dev at the uni for a year."
+  },
+  {
+   "id": "29943120",
+   "stance": "rec",
+   "why": "Building one app step by step shaped their career.",
+   "liked": [
+    "builds app incrementally",
+    "beginner friendly"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "high school freshman at the time",
+   "quote": "I was able to follow this course in 2014 as a freshmen in high school and it certainly influenced my trajectory to being a professional mobile and web developer today."
+  },
+  {
+   "id": "31169877",
+   "stance": "rec",
+   "why": "Instrumental for learning iOS development and MVVM.",
+   "liked": [
+    "teaches MVVM"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "were instrumental in my learning iOS development and the MVVM architecture"
+  },
+  {
+   "id": "34684228",
+   "stance": "rec",
+   "why": "The 2008 edition was an invaluable Objective-C introduction.",
+   "liked": [
+    "insightful guest lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the original incarnation on iTunes U in ~2008 was my introduction to Objective-C and C, and I found it invaluable."
+  },
+  {
+   "id": "34682112",
+   "stance": "strong_rec",
+   "why": "Highly recommends it for in-depth conceptual explanations.",
+   "liked": [
+    "in-depth conceptual explanations"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "i highly recommend paul hegarty's CS193P, it will definitely give you the in-depth, conceptual explanations you're describing."
+  },
+  {
+   "id": "37293639",
+   "stance": "rec",
+   "why": "Lists the Stanford iOS course among resources for native iOS.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's a lot of nice online resources for learning native iOS"
+  },
+  {
+   "id": "39337748",
+   "stance": "rec",
+   "why": "A good free resource for programmers learning Swift.",
+   "liked": [
+    "free lecture videos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you can afford the time, this resource is a good one (Free)."
+  },
+  {
+   "id": "46097940",
+   "stance": "reference",
+   "why": "Asks if the course is still the right foundation with AI tools.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

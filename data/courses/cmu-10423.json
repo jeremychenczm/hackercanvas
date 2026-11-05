@@ -1,0 +1,1003 @@
+{
+ "id": "cmu-10423",
+ "code": "10-423/623/723",
+ "name": "Generative AI",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Deep Learning",
+ "term": "Spring 2026",
+ "termStart": "2026-01-12",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Matt Gormley",
+  "Aran Nayebi"
+ ],
+ "language": "Python",
+ "prerequisites": "One of 10-301, 10-315, 10-601, 10-701, 10-715, 11-485, 11-685 or 11-785",
+ "formerly": null,
+ "officialUrl": "https://www.cs.cmu.edu/~mgormley/courses/10423/",
+ "sourceUrl": "https://www.cs.cmu.edu/~mgormley/courses/10423/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "CMU's Machine Learning Department course on the models behind generative AI: RNN and transformer language models, GANs, diffusion models and VAEs, parameter-efficient fine-tuning, in-context learning, RLHF and DPO, text-to-image and vision-language models, scaling laws, mixture of experts, distributed training, efficient inference, long context, reasoning, state space models, code agents, audio and video generation. Students implement core models from scratch in five Python homeworks that are done first without AI and then with AI help, and finish with a team project and poster.",
+ "hnAliases": [
+  "10-423",
+  "10-623",
+  "CMU 10-423",
+  "CMU Generative AI course",
+  "Gormley generative AI"
+ ],
+ "hnMatch": "(?<![\\d.\\-/])\\b10-?[467]23\\b(?![.\\-/]\\d)|mgormley/courses/10423|\\b(cmu|carnegie mellon|gormley)\\b.{0,30}\\bgenerative ai (course|class)\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Lectures are recorded to CMU Panopto, but the Spring 2026 folder and the folders of the four earlier offerings (Spring 2024 to Fall 2025) list no public sessions."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 0: PyTorch Primer",
+     "url": "https://drive.google.com/file/d/1EYQ2i93LEhNMjU0jjovjzOGlNDyDZiV0/view?usp=sharing"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW0"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "MLK Day (no class)"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Large Language Models",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw1.zip"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1 (in-class, L1-L4)"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW1"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2: Image Generation",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw2.zip"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW2"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2 (in-class, L5-L9)"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Course project",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/project.pdf"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW3"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3: Applying and Adapting LLMs",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw3.zip"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Programming Test HW1/HW2"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3 (in-class, L9-L12)"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring Break (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Spring Break (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Spring Break (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 4: Multimodal Foundation Models",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw4.zip"
+    },
+    {
+     "type": "event",
+     "title": "Recitation: HW4"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 4 (in-class, L12-L15)"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 623 (10-623 and 10-723 only)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/HW623.pdf"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "event",
+     "title": "Programing Test HW3/HW4"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Exam (evening)"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "event",
+     "title": "Project proposal due"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 5 (in-class, L16-L20)"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Spring Carnival (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Spring Carnival (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Project midway report due"
+    },
+    {
+     "type": "lecture",
+     "id": "l25"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l26"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 6 (in-class, L21-L24)"
+    },
+    {
+     "type": "event",
+     "title": "No lecture"
+    },
+    {
+     "type": "event",
+     "title": "Project poster due"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Apr 27",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Final Presentations 5:30pm - 8:30pm GHC 6121 + GHC 6115"
+    },
+    {
+     "type": "event",
+     "title": "Project final report due"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "RNN LMs / Autodiff",
+   "date": "2026-01-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture1-overview.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Sequence Modeling: Recurrent and Recursive Nets",
+     "url": "http://www.deeplearningbook.org/contents/rnn.html"
+    },
+    {
+     "title": "A Framework for the Cooperation of Learning Algorithms",
+     "url": "https://papers.nips.cc/paper/1990/file/a8c88a0055f636e4a163a5e3d16adab7-Paper.pdf"
+    },
+    {
+     "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+     "url": "https://proceedings.neurips.cc/paper/2019/file/bdbca288fee7f92f2bfa9f7012727740-Paper.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture1-overview-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Transformer LMs",
+   "date": "2026-01-14",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture2-transformer.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Long Short-Term Memory and Other GatedRNNs",
+     "url": "http://www.deeplearningbook.org/contents/rnn.html"
+    },
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "The Illustrated Transformer",
+     "url": "https://jalammar.github.io/illustrated-transformer/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Learning LLMs / Decoding",
+   "date": "2026-01-21",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture3-llms.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Generating Sequences With Recurrent Neural Networks",
+     "url": "https://arxiv.org/pdf/1308.0850.pdf"
+    },
+    {
+     "title": "Recurrent neural network based language model",
+     "url": "https://pdfs.semanticscholar.org/bba8/a2c9b9121e7c78e91ea2a68630e77c0ad20f.pdf"
+    },
+    {
+     "title": "Improving Language Understanding by Generative Pre-Training",
+     "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    },
+    {
+     "title": "Language Models are Unsupervised Multitask Learners",
+     "url": "https://d4mucfpksywv.cloudfront.net/better-language-models/language-models.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture3-llms-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Pre-training, fine-tuning / Modern Transformers",
+   "date": "2026-01-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture4-rope-gqa.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+     "url": "https://arxiv.org/pdf/2305.13245.pdf"
+    },
+    {
+     "title": "Longformer: The Long-Document Transformer",
+     "url": "https://arxiv.org/pdf/2004.05150.pdf"
+    },
+    {
+     "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+     "url": "https://arxiv.org/pdf/2104.09864.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture4-rope-gqa-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Computer Vision: CNNs / Encoder-only Transformers / Vision Transformers",
+   "date": "2026-01-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture5-cnn-vit.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Convolutional Networks",
+     "url": "http://www.deeplearningbook.org/contents/convnets.html"
+    },
+    {
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "url": "https://arxiv.org/pdf/1810.04805.pdf"
+    },
+    {
+     "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+     "url": "https://arxiv.org/pdf/2010.11929.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture5-cnn-vit-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Generative Adversarial Networks (GANs) / PGM",
+   "date": "2026-02-02",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture6-gans.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Generative Adversarial Nets",
+     "url": "https://arxiv.org/pdf/1406.2661.pdf"
+    },
+    {
+     "title": "NuerIPS 2016 Tutorial: Generative Adversarial Networks",
+     "url": "https://arxiv.org/pdf/1701.00160.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Diffusion models (Part I)",
+   "date": "2026-02-04",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture7-diffusion.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
+     "url": "https://arxiv.org/pdf/1503.03585.pdf"
+    },
+    {
+     "title": "Denoising Diffusion Probabilistic Models",
+     "url": "https://proceedings.neurips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Diffusion models (Part II)",
+   "date": "2026-02-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture8-diffusion-vae.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Variational Inference: A Review for Statisticians",
+     "url": "https://arxiv.org/pdf/1601.00670.pdf"
+    },
+    {
+     "title": "High-Level Explanation of Variational Inference",
+     "url": "https://www.cs.jhu.edu/~jason/tutorials/variational.html"
+    },
+    {
+     "title": "Tutorial on Variational Autoencoders",
+     "url": "https://arxiv.org/pdf/1606.05908.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Variational Autoencoders (VAEs)",
+   "date": "2026-02-11",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture9-vae-icl.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture9-vae-icl-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Parameter-efficient fine tuning",
+   "date": "2026-02-16",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture10-peft.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "In-Context Learning / Prompt Engineering / Instruction Fine-tuning / Reinforcement learning with human feedback (RLHF)",
+   "date": "2026-02-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture11-ift-rlhf.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Direct Preference Optimization (DPO) / Text-to-image generation / Latent diffusion model",
+   "date": "2026-02-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture12-dpo-text2img.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture12-dpo-text2img-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Vision-language models",
+   "date": "2026-02-27",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture13-vlm.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture13-vlm-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Cross-Attention / Diffusion Transformer / Prompt-to-Prompt",
+   "date": "2026-03-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture14-ldm-dit-p2p.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture14-ldm-dit-p2p-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Querying Transformer / Scaling Laws",
+   "date": "2026-03-11",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture15-querying-scaling.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Mixture of Experts",
+   "date": "2026-03-16",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture16-moe.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture16-moe-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Distributed training",
+   "date": "2026-03-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture17-distributed.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture17-distributed-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Flash Attention / Efficient decoding strategies",
+   "date": "2026-03-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture18-efficient.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Long Context in LLM",
+   "date": "2026-03-25",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture19-long.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture19-long-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Reasoning Models",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture20-reasoning.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "State Space Models / Hybrid Models",
+   "date": "2026-04-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture21-ssm.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Real-world Issues and Considerations / What can go wrong?",
+   "date": "2026-04-06",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture22-practical-considerations.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Code Generation / Autonomous Agents",
+   "date": "2026-04-08",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture23-code.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture23-code-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Audio understanding and synthesis",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture24-audio.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (inked)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture24-audio-ink.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l25": {
+   "num": 25,
+   "title": "Generative Models for Videos",
+   "date": "2026-04-15",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture25-video.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l26": {
+   "num": 26,
+   "title": "Interactive World Models + Science of Alignment",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture26-world-models.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides (part 2)",
+     "url": "https://www.cs.cmu.edu/~mgormley/courses/10423//slides/lecture26-alignment.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 0: PyTorch Primer",
+   "url": "https://drive.google.com/file/d/1EYQ2i93LEhNMjU0jjovjzOGlNDyDZiV0/view?usp=sharing",
+   "assigned": "2026-01-14",
+   "due": "2026-01-26"
+  },
+  {
+   "title": "Homework 1: Large Language Models",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw1.zip",
+   "assigned": "2026-01-26",
+   "due": "2026-02-09"
+  },
+  {
+   "title": "Homework 2: Image Generation",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw2.zip",
+   "assigned": "2026-02-09",
+   "due": "2026-02-21"
+  },
+  {
+   "title": "Homework 3: Applying and Adapting LLMs",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw3.zip",
+   "assigned": "2026-02-21",
+   "due": "2026-03-12"
+  },
+  {
+   "title": "Homework 4: Multimodal Foundation Models",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/hw4.zip",
+   "assigned": "2026-03-12",
+   "due": "2026-03-23"
+  },
+  {
+   "title": "Homework 623 (10-623 and 10-723 only)",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/HW623.pdf",
+   "assigned": "2026-03-23",
+   "due": "2026-04-20"
+  },
+  {
+   "title": "Course project",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/homework/project.pdf",
+   "assigned": "2026-02-18",
+   "due": "2026-04-30"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Advanced",
+  "workload": "Heavy: five programming homeworks plus team project",
+  "bestFor": "students past intro ML building generative models",
+  "topics": [
+   "Deep Learning",
+   "NLP & LLMs",
+   "Computer Vision"
+  ]
+ },
+ "color": "#AF601A",
+ "stats": {
+  "lectures": 26,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 26,
+  "assignments": 7
+ }
+}

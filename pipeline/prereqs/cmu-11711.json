@@ -1,0 +1,5 @@
+{
+ "course": "cmu-11711",
+ "prereqs": [],
+ "notes": "Only skills stated, no courses: 'While there are no hard course pre-requisites, programming experience in Python and knowledge of probability and linear algebra are expected. In practice, prior experience with deep learning is highly recommended.' (https://cmu-l3.github.io/anlp-spring2026/#details)"
+}

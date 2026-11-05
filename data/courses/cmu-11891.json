@@ -1,0 +1,1037 @@
+{
+ "id": "cmu-11891",
+ "code": "11-891",
+ "name": "Neural Code Generation",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "NLP & LLMs",
+ "term": "Fall 2025",
+ "termStart": "2025-08-26",
+ "firstOffered": "Spring 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Daniel Fried"
+ ],
+ "language": null,
+ "prerequisites": "Intended for 2nd-year (or higher) graduate students; familiarity with neural language models recommended",
+ "formerly": null,
+ "officialUrl": "https://cmu-codegen.github.io/f2025/",
+ "sourceUrl": "https://cmu-codegen.github.io/f2025/#schedule",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A graduate seminar from CMU's Language Technologies Institute on modeling and generating programs with neural language models. Instructor lectures cover code pretraining, fine-tuning, data, evaluation, inference-time algorithms, learning from execution feedback, issue-solving agents, long context and theorem proving, and they alternate with student-led discussions of recent papers. Students taking the 12-unit version also do a team research project with two reports, a final presentation and a workshop-style paper.",
+ "hnAliases": [
+  "11-891",
+  "CMU 11-891",
+  "CMU Neural Code Generation",
+  "cmu-codegen"
+ ],
+ "hnMatch": "(?<![\\d.\\-/])\\b11-?891\\b(?![.\\-/]\\d)|cmu-codegen|neural code generation.{0,40}\\b(cmu|carnegie|fried)\\b|\\b(cmu|carnegie|fried)\\b.{0,40}neural code generation",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No lecture recordings are public for Fall 2025 or Spring 2024."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 8",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 29",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project hours I"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Project Report 1 due (Fri Oct 10)"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 13",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall break (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Fall break (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 3",
+   "items": [
+    {
+     "type": "event",
+     "title": "Vote if you can!"
+    },
+    {
+     "type": "event",
+     "title": "Project Hours 2"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "event",
+     "title": "Project Report 2 due (Tue Nov 11)"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 17",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving (No class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 1",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final project presentations"
+    },
+    {
+     "type": "event",
+     "title": "Final project presentations"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 8",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final project report due (Mon Dec 8)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course overview",
+   "date": "2025-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_1_overview.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Program Synthesis with Large Language Models",
+     "url": "https://arxiv.org/abs/2108.07732"
+    },
+    {
+     "title": "Evaluating Large Language Models Trained on Code",
+     "url": "https://arxiv.org/abs/2107.03374"
+    },
+    {
+     "title": "On the Naturalness of Software",
+     "url": "https://people.inf.ethz.ch/suz/publications/natural.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Foundations: pretraining, scaling laws",
+   "date": "2025-08-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_2_scalinglaws.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Scaling Laws for Neural Language Models",
+     "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+     "title": "Training Compute-Optimal Large Language Models",
+     "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+     "title": "Scaling Data-Constrained Language Models",
+     "url": "https://arxiv.org/abs/2305.16264"
+    },
+    {
+     "title": "Scaling Laws for Transfer",
+     "url": "https://arxiv.org/abs/2102.01293"
+    },
+    {
+     "title": "Go smol or go home",
+     "url": "https://www.harmdevries.com/post/model-size-vs-compute-overhead/"
+    },
+    {
+     "title": "Llemma: An Open Language Model for Mathematics",
+     "url": "https://arxiv.org/abs/2310.10631"
+    },
+    {
+     "title": "The Llama 3 Herd of Models",
+     "url": "https://ai.meta.com/research/publications/the-llama-3-herd-of-models/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Code pretraining objectives",
+   "date": "2025-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_3_pretraining.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Evaluating Large Language Models Trained on Code",
+     "url": "https://arxiv.org/abs/2108.07732"
+    },
+    {
+     "title": "InCoder: A Generative Model for Code Infilling and Synthesis",
+     "url": "https://arxiv.org/abs/2204.05999"
+    },
+    {
+     "title": "Code Llama: Open Foundation Models for Code",
+     "url": "https://arxiv.org/abs/2308.12950"
+    },
+    {
+     "title": "Qwen2.5-Coder Technical Report",
+     "url": "https://arxiv.org/abs/2409.12186"
+    },
+    {
+     "title": "CodeT5+: Open Code Large Language Models for Code Understanding and Generation",
+     "url": "https://arxiv.org/abs/2305.07922"
+    },
+    {
+     "title": "Efficient Training of Language Models to Fill in the Middle",
+     "url": "https://arxiv.org/abs/2207.14255"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Discussion: Finetuning for code",
+   "date": "2025-09-04",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "OctoPack: Instruction Tuning Code Large Language Models",
+     "url": "https://arxiv.org/abs/2308.07124"
+    },
+    {
+     "title": "Code Llama: Open Foundation Models for Code (Secs 2.5, 3.4, and 4)",
+     "url": "https://arxiv.org/abs/2308.12950"
+    },
+    {
+     "title": "MagiCoder: Empowering Code Generation with OSS-Instruct",
+     "url": "https://arxiv.org/abs/2312.02120"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Evaluation metrics and benchmarks",
+   "date": "2025-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_5_evaluation.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Evaluating Large Language Models Trained on Code",
+     "url": "https://arxiv.org/pdf/2107.03374.pdf"
+    },
+    {
+     "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+     "url": "https://arxiv.org/abs/2305.01210"
+    },
+    {
+     "title": "LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code",
+     "url": "https://arxiv.org/abs/2403.07974"
+    },
+    {
+     "title": "Aligning Offline Metrics and Human Judgments of Value for Code Generation Models",
+     "url": "https://arxiv.org/abs/2210.16494"
+    },
+    {
+     "title": "Measuring Coding Challenge Competence With APPS",
+     "url": "https://arxiv.org/abs/2105.09938"
+    },
+    {
+     "title": "DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation",
+     "url": "https://arxiv.org/abs/2211.11501"
+    },
+    {
+     "title": "Execution-Based Evaluation for Open-Domain Code Generation",
+     "url": "https://code-eval.github.io/"
+    },
+    {
+     "title": "Natural Language to Code Generation in Interactive Data Science Notebooks",
+     "url": "https://arxiv.org/abs/2212.09248"
+    },
+    {
+     "title": "CodeBERTScore: Evaluating Code Generation with Pretrained Models of Code",
+     "url": "https://arxiv.org/abs/2302.05527"
+    },
+    {
+     "title": "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions",
+     "url": "https://arxiv.org/abs/2406.15877"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Discussion: Evaluation beyond correctness",
+   "date": "2025-09-11",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "NoFunEval",
+     "url": "https://arxiv.org/abs/2401.15963"
+    },
+    {
+     "title": "RACE",
+     "url": "https://arxiv.org/pdf/2407.11470v2"
+    },
+    {
+     "title": "ECCO",
+     "url": "https://arxiv.org/abs/2407.14044"
+    },
+    {
+     "title": "CyberSecEval3",
+     "url": "https://arxiv.org/abs/2408.01605"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Data",
+   "date": "2025-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_8_data.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "StarCoder 2 and The Stack v2: The Next Generation",
+     "url": "https://arxiv.org/abs/2402.19173"
+    },
+    {
+     "title": "Llemma: An Open Language Model For Mathematics",
+     "url": "https://arxiv.org/abs/2310.10631"
+    },
+    {
+     "title": "Seed-Coder: Let the Code Model Curate Data for Itself",
+     "url": "https://arxiv.org/abs/2506.03524"
+    },
+    {
+     "title": "DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence",
+     "url": "https://arxiv.org/abs/2401.14196"
+    },
+    {
+     "title": "The Stack: 3 TB of permissively licensed source code",
+     "url": "https://arxiv.org/abs/2211.15533"
+    },
+    {
+     "title": "StarCoder: May the source be with you",
+     "url": "https://arxiv.org/abs/2305.06161"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Discussion: Synthetic data",
+   "date": "2025-09-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models Can Teach Themselves to Program Better",
+     "url": "https://arxiv.org/abs/2207.14502"
+    },
+    {
+     "title": "Learning to Solve and Verify: A Self-Play Framework for Code and Test Generation",
+     "url": "https://arxiv.org/abs/2502.14948"
+    },
+    {
+     "title": "WizardLM: Empowering large pre-trained language models to follow complex instructions",
+     "url": "https://arxiv.org/abs/2304.12244"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Inference-time algorithms for code",
+   "date": "2025-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_9_inference.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "AlphaCode",
+     "url": "https://arxiv.org/abs/2203.07814"
+    },
+    {
+     "title": "Natural Language to Code Translation with Execution",
+     "url": "https://arxiv.org/abs/2204.11454"
+    },
+    {
+     "title": "CodeT: Code Generation with Generated Tests",
+     "url": "https://arxiv.org/abs/2207.10397"
+    },
+    {
+     "title": "LEVER: Learning to Verify Language-to-Code Generation with Execution",
+     "url": "https://arxiv.org/abs/2207.10397"
+    },
+    {
+     "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+     "url": "https://arxiv.org/abs/2407.21787"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Learning from code-related feedback",
+   "date": "2025-09-25",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_10_feedback.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+     "title": "LEVER: Learning to Verify Language-to-Code Generation with Execution",
+     "url": "https://arxiv.org/abs/2207.10397"
+    },
+    {
+     "title": "Execution-based Code Generation using Deep Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2301.13816"
+    },
+    {
+     "title": "STaR: Bootstrapping Reasoning With Reasoning",
+     "url": "https://arxiv.org/abs/2203.14465"
+    },
+    {
+     "title": "Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models",
+     "url": "https://arxiv.org/abs/2312.06585"
+    },
+    {
+     "title": "Improving Code Generation by Training with Natural Language Feedback",
+     "url": "https://arxiv.org/abs/2303.16749"
+    },
+    {
+     "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+     "url": "https://arxiv.org/abs/2502.18449"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Discussion: Responding to execution feedback",
+   "date": "2025-10-02",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Teaching Large Language Models to Self-Debug",
+     "url": "https://arxiv.org/abs/2304.05128"
+    },
+    {
+     "title": "InterCode: Standardizing and Benchmarking Interactive Coding with Execution Feedback",
+     "url": "https://arxiv.org/abs/2306.14898"
+    },
+    {
+     "title": "RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2410.02089"
+    },
+    {
+     "title": "Is Self-Repair a Silver Bullet for Code Generation?",
+     "url": "https://arxiv.org/abs/2306.09896"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Software engineering (guest lecture)",
+   "date": "2025-10-07",
+   "lecturer": "Atharva Naik",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_14_software_engineering.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CRScore: Grounding Automated Evaluation of Code Review Comments in Code Claims and Smells",
+     "url": "https://arxiv.org/abs/2409.19801"
+    },
+    {
+     "title": "AI-Assisted Assessment of Coding Practices in Modern Code Review",
+     "url": "https://arxiv.org/abs/2405.13565"
+    },
+    {
+     "title": "MetaLint: Generalizable Idiomatic Code Quality Analysis through Instruction-Following and Easy-to-Hard Generalization",
+     "url": "https://arxiv.org/abs/2507.11687"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Discussion: Test generation",
+   "date": "2025-10-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "CAT-LM: Training Language Models on Aligned Code And Tests",
+     "url": "https://ieeexplore.ieee.org/abstract/document/10298372"
+    },
+    {
+     "title": "TestGenEval: A Real World Unit Test Generation and Test Comprehension Benchmark",
+     "url": "https://arxiv.org/abs/2410.00752"
+    },
+    {
+     "title": "SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents",
+     "url": "https://arxiv.org/abs/2406.12952"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Agents for issue solving",
+   "date": "2025-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_17_agents.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+     "url": "https://arxiv.org/abs/2310.06770"
+    },
+    {
+     "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+     "url": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+     "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+     "url": "https://arxiv.org/abs/2412.21139"
+    },
+    {
+     "title": "Agentless: Demystifying LLM-based Software Engineering Agents",
+     "url": "https://arxiv.org/abs/2407.01489"
+    },
+    {
+     "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+     "url": "https://arxiv.org/abs/2502.18449"
+    },
+    {
+     "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+     "url": "https://arxiv.org/abs/2407.16741"
+    },
+    {
+     "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+     "url": "https://ai.meta.com/research/publications/cwm-an-open-weights-llm-for-research-on-code-generation-with-world-models/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Discussion: Agents beyond issue solving",
+   "date": "2025-10-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Commit0: Library Generation from Scratch",
+     "url": "https://arxiv.org/abs/2412.01769"
+    },
+    {
+     "title": "MLGym: A New Framework and Benchmark for Advancing AI Research Agents",
+     "url": "https://arxiv.org/abs/2502.14499"
+    },
+    {
+     "title": "Interactive Agents to Overcome Ambiguity in Software Engineering",
+     "url": "https://arxiv.org/abs/2502.13069"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Long context and retrieval in code",
+   "date": "2025-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_19_long_context.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Self-attention Does Not Need O(n2) Memory",
+     "url": "https://arxiv.org/abs/2112.05682"
+    },
+    {
+     "title": "Effective Long-Context Scaling of Foundation Models",
+     "url": "https://arxiv.org/abs/2309.16039"
+    },
+    {
+     "title": "DocPrompting: Generating Code by Retrieving the Docs",
+     "url": "https://arxiv.org/abs/2207.05987"
+    },
+    {
+     "title": "CrossCodeEval: A Diverse and Multilingual Benchmark for Cross-File Code Completion",
+     "url": "https://arxiv.org/abs/2310.11248"
+    },
+    {
+     "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+     "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+     "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
+     "url": "https://arxiv.org/abs/2310.01889"
+    },
+    {
+     "title": "Repository-Level Prompt Generation for Large Language Models of Code",
+     "url": "https://arxiv.org/abs/2206.12839"
+    },
+    {
+     "title": "ACL 2023 Tutorial: Retrieval-based Language Models and Applications",
+     "url": "https://acl2023-retrieval-lm.github.io/"
+    },
+    {
+     "title": "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context",
+     "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Discussion: Adaptability",
+   "date": "2025-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "EVOR: Evolving Retrieval for Code Generation",
+     "url": "https://arxiv.org/abs/2402.12317"
+    },
+    {
+     "title": "Repoformer: Selective Retrieval for Repository-Level Code Completion",
+     "url": "https://arxiv.org/abs/2403.10059"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Agentive data (guest lecture)",
+   "date": "2025-11-11",
+   "lecturer": "Yiqing Xie",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_xie.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "RepoST: Scalable Repository-Level Coding Environment Construction with Sandbox Testing",
+     "url": "https://arxiv.org/abs/2503.07358"
+    },
+    {
+     "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+     "url": "https://arxiv.org/pdf/2504.07164"
+    },
+    {
+     "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+     "url": "https://arxiv.org/abs/2504.21798"
+    },
+    {
+     "title": "Training Software Engineering Agents and Verifiers with SWE-Gym",
+     "url": "https://arxiv.org/abs/2412.21139"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Human interaction (guest lecture)",
+   "date": "2025-11-13",
+   "lecturer": "Valerie Chen",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_chen.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The RealHumanEval: Evaluating Large Language Models' Abilities to Support Programmers",
+     "url": "https://openreview.net/pdf?id=hGaWq5Buj7"
+    },
+    {
+     "title": "Copilot Arena: A Platform for Code LLM Evaluation in the Wild",
+     "url": "https://openreview.net/pdf?id=9bYOqwtAud"
+    },
+    {
+     "title": "How can we assess human-agent interactions? Case studies in software agent design",
+     "url": "https://arxiv.org/abs/2510.09801"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Discussion: What is it like to program with AI?",
+   "date": "2025-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "StudentEval: A Benchmark of Student-Written Prompts for Large Language Models of Code, Arxiv 2023",
+     "url": "https://arxiv.org/abs/2306.04556"
+    },
+    {
+     "title": "How Beginning Programmers and Code LLMs (Mis)read Each Other",
+     "url": "https://www.khoury.northeastern.edu/~arjunguha/main/papers/2024-charlie.html"
+    },
+    {
+     "title": "The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering",
+     "url": "https://arxiv.org/abs/2507.15003"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Discussion: Code as a tool",
+   "date": "2025-11-20",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "PAL: Program-aided Language Models",
+     "url": "https://arxiv.org/abs/2211.10435"
+    },
+    {
+     "title": "Code as Policies: Language Model Programs for Embodied Control",
+     "url": "https://arxiv.org/abs/2209.07753"
+    },
+    {
+     "title": "ViperGPT: Visual Inference via Python Execution for Reasoning",
+     "url": "https://viper.cs.columbia.edu"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Neural theorem proving",
+   "date": "2025-11-25",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-codegen.github.io/f2025/static_files/codegen_f2025_formal_mathematics.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Generative Language Modeling for Automated Theorem Proving",
+     "url": "https://arxiv.org/abs/2009.03393"
+    },
+    {
+     "title": "Draft, Sketch, and Prove",
+     "url": "https://arxiv.org/abs/2210.12283"
+    },
+    {
+     "title": "Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving",
+     "url": "https://arxiv.org/abs/2502.07640"
+    },
+    {
+     "title": "Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving",
+     "url": "https://arxiv.org/abs/2507.23726"
+    },
+    {
+     "title": "A tutorial on neural theorem proving",
+     "url": "https://github.com/wellecks/ntptutorial"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: paper summaries, presentation, optional project",
+  "bestFor": "grad researchers working on code LLMs",
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents",
+   "Programming & SWE"
+  ]
+ },
+ "color": "#5B2C6F",
+ "stats": {
+  "lectures": 22,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 13,
+  "assignments": 0
+ }
+}

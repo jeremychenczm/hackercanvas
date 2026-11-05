@@ -1,0 +1,5 @@
+{
+ "course": "mit-6s191",
+ "prereqs": [],
+ "notes": "Only topic-level background, no courses named: 'Prerequisites assume calculus (i.e. taking derivatives) and linear algebra (i.e. matrix multiplication), we'll try to explain everything else along the way! Experience in Python is helpful but not necessary.' (https://introtodeeplearning.com/)"
+}

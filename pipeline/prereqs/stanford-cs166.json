@@ -1,0 +1,38 @@
+{
+ "course": "stanford-cs166",
+ "prereqs": [
+  {
+   "code": "CS161",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for CS166 are CS161 and CS107.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/syllabus"
+  },
+  {
+   "code": "CS107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "The prerequisites for CS166 are CS161 and CS107.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/syllabus"
+  },
+  {
+   "code": "CS103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "This first assignment is designed as a refresher of the concepts that you’ve seen in the prerequisite courses leading into CS166 (namely, CS103, CS107, CS109, and CS161).",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/"
+  },
+  {
+   "code": "CS109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "This first assignment is designed as a refresher of the concepts that you’ve seen in the prerequisite courses leading into CS166 (namely, CS103, CS107, CS109, and CS161).",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/"
+  }
+ ],
+ "notes": "Spring 2026 syllabus names CS161 and CS107; it adds that the CS161 prerequisite by transitivity assumes CS103 and CS109, and Problem Set 0 lists all four as prerequisite courses. CS161 is not in the catalog, so it has no catalogId."
+}

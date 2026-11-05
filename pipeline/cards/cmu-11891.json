@@ -1,0 +1,12 @@
+{
+ "course": "cmu-11891",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: paper summaries, presentation, optional project",
+ "bestFor": "grad researchers working on code LLMs",
+ "topics": [
+  "NLP & LLMs",
+  "AI Agents",
+  "Programming & SWE"
+ ]
+}

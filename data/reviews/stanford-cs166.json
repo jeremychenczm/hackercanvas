@@ -1,0 +1,168 @@
+{
+ "course": "stanford-cs166",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 7,
+  "mentionPeople": 6,
+  "mentionMonths": 6,
+  "labeled": 6,
+  "people": 4,
+  "reviewMonths": 3,
+  "strong_rec": 1,
+  "rec": 3,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 2
+ },
+ "hnScore": 3.5,
+ "recMonths": 3,
+ "strongMonths": 1,
+ "score": 0.8333,
+ "grade": "B-",
+ "liked": [
+  {
+   "phrase": "clear, digestible slides",
+   "count": 2
+  },
+  {
+   "phrase": "obscure data structure topics",
+   "count": 2
+  },
+  {
+   "phrase": "exceptional handouts",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "no public videos",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2017": 1,
+  "2020": 3,
+  "2022": 1,
+  "2023": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "47489424",
+   "author": "htiek",
+   "date": "2026-03-23",
+   "story": "The LCA problem revisited [pdf]",
+   "storyId": 47419900,
+   "url": "https://news.ycombinator.com/item?id=47489424",
+   "text": "The range minimum query problem (RMQ) used to solve LCA is a really fun one. I spend two lectures on it in my advanced data structures course. The approach covered in the slides linked here is perhaps the best-known way to solve LCA via RMQ, but I personally prefer one developed by Fischer and Heun in 2006. Check the first two lectures of my course (https://web.stanford.edu/class/archive/cs/cs166/cs166.1256/) for details.",
+   "ownChars": 365,
+   "stance": "reference",
+   "why": "The instructor points readers to his two RMQ lectures in the course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "the course's instructor",
+   "quote": null
+  },
+  {
+   "id": "34538051",
+   "author": "pncnmnp",
+   "date": "2023-01-26",
+   "story": "Ask HN: What have you created that deserves a second chance on HN?",
+   "storyId": 34531989,
+   "url": "https://news.ycombinator.com/item?id=34538051",
+   "text": "I enjoy reading and writing about unusual data structures.\n\nRecently, I wrote a blog post on KHyperLogLog (https://pncnmnp.github.io/blogs/khyperloglog.html), which is a data structure that estimates the privacy risks of very large databases.\n\nIf you're interested in this topic, I have also written about:\n\n* Approximate Distance Oracles (https://pncnmnp.github.io/blogs/distance-oracles.html), and\n\n* Spectral Bloom Filters (https://pncnmnp.github.io/blogs/spectral-bloom-filters.html)\n\nI am currently working on more blog posts. Stanford's CS166 Suggested Project Topics (https://web.stanford.edu/class/cs166/handouts/090%20Suggeste...) are a huge inspiration.",
+   "ownChars": 433,
+   "stance": "rec",
+   "why": "Says the CS166 suggested project topics inspire their blog posts.",
+   "liked": [
+    "obscure data structure topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford's CS166 Suggested Project Topics"
+  },
+  {
+   "id": "32187329",
+   "author": "silverlake",
+   "date": "2022-07-22",
+   "story": "Ask HN: What are some cool but obscure data structures you know about?",
+   "storyId": 32186203,
+   "url": "https://news.ycombinator.com/item?id=32187329",
+   "text": "Most of the data structures posted here are taught in CS classes. Here’s an interesting list of more obscure ones: https://web.stanford.edu/class/cs166/handouts/090%20Suggeste...",
+   "ownChars": 114,
+   "stance": "rec",
+   "why": "Points to the CS166 suggested-topics handout as a list of obscure data structures.",
+   "liked": [
+    "obscure data structure topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here’s an interesting list of more obscure ones"
+  },
+  {
+   "id": "22644514",
+   "author": "excerionsforte",
+   "date": "2020-03-21",
+   "story": "6.851: Advanced Data Structures (2017)",
+   "storyId": 22642375,
+   "url": "https://news.ycombinator.com/item?id=22644514",
+   "text": "Nice link. I've been learning more about string processing for search via research papers, but began with Suffix Trees. I just started looking at the slides here and looks easily digestible: http://web.stanford.edu/class/archive/cs/cs166/cs166.1196/le...",
+   "ownChars": 190,
+   "stance": "rec",
+   "why": "Finds the CS166 slides on suffix trees easy to digest.",
+   "liked": [
+    "clear, digestible slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I just started looking at the slides here and looks easily digestible"
+  },
+  {
+   "id": "22644289",
+   "author": "ludwigschubert",
+   "date": "2020-03-21",
+   "story": "6.851: Advanced Data Structures (2017)",
+   "storyId": 22642375,
+   "url": "https://news.ycombinator.com/item?id=22644289",
+   "text": "If you're interested in Data Structures classes, I also strongly recommend Keith Schwartz's CS166. Unfortunately there are no public video recordings afaik, but slides and handouts are available, and also of exceptional quality: http://web.stanford.edu/class/archive/cs/cs166/cs166.1196/",
+   "ownChars": 228,
+   "stance": "strong_rec",
+   "why": "Strongly recommends Schwarz's CS166; slides and handouts are exceptional.",
+   "liked": [
+    "clear, digestible slides",
+    "exceptional handouts"
+   ],
+   "caveats": [
+    "no public videos"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I also strongly recommend Keith Schwartz's CS166. Unfortunately there are no public video recordings afaik, but slides and handouts are available, and also of exceptional quality"
+  },
+  {
+   "id": "15485469",
+   "author": "kbenson",
+   "date": "2017-10-16",
+   "story": "Suggested Topics on Data Structures (2016) [pdf]",
+   "storyId": 15483613,
+   "url": "https://news.ycombinator.com/item?id=15485469",
+   "text": "I assume you mean the slides for the Spring 2016 class, which can be found on the class website, along with handouts and other supplemental information for each week. [1]\n\n1: http://web.stanford.edu/class/archive/cs/cs166/cs166.1166/",
+   "ownChars": 174,
+   "stance": "reference",
+   "why": "Points to the Spring 2016 CS166 slides and handouts on the class site.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

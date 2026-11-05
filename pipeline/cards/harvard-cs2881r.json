@@ -1,0 +1,11 @@
+{
+ "course": "harvard-cs2881r",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: weekly readings, group experiment, final project",
+ "bestFor": "ML students wanting a broad AI safety survey",
+ "topics": [
+  "NLP & LLMs",
+  "Machine Learning"
+ ]
+}

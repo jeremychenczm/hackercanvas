@@ -1,0 +1,28 @@
+{
+ "course": "stanford-cs146s",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "46290786",
+   "stance": "reference",
+   "why": "The instructor shares his course on using AI across the software lifecycle.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "course instructor",
+   "quote": null
+  },
+  {
+   "id": "48414307",
+   "stance": "rec",
+   "why": "Suggests the Fall 2025 course to people setting up AI dev workflows.",
+   "liked": [
+    "AI coding workflows"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford University offered the course \"CS146S: The Modern Software Developer\" in Fall 2025. Check it out if interested."
+  }
+ ]
+}

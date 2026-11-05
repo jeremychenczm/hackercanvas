@@ -1,0 +1,49 @@
+{
+ "course": "cmu-15418",
+ "prereqs": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "15-213 (Introduction to Computer Systems) is a strict prerequisite.",
+   "source": "https://www.cs.cmu.edu/~418/"
+  },
+  {
+   "code": "18-447",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "18-447 (Introduction to Computer Architecture) is helpful, but not required.",
+   "source": "https://www.cs.cmu.edu/~418/"
+  },
+  {
+   "code": "15-410",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "a"
+  },
+  {
+   "code": "15-440",
+   "school": "CMU",
+   "catalogId": "cmu-15440",
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "a"
+  },
+  {
+   "code": "15-411",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "The Fall 2026 home page also says students are expected to be strong C/C++ programmers. Waitlisted students get in through their Assignment 1 performance."
+}

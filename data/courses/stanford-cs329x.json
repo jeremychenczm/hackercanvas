@@ -1,0 +1,662 @@
+{
+ "id": "stanford-cs329x",
+ "code": "CS329X",
+ "name": "Human-Centered LLMs",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "NLP & LLMs",
+ "term": "Fall 2026",
+ "termStart": "2026-09-23",
+ "firstOffered": "Spring 2023",
+ "firstOfferedYear": 2023,
+ "firstOfferedMonth": 4,
+ "instructors": [
+  "Diyi Yang"
+ ],
+ "language": "Python",
+ "prerequisites": "CS224N or CS229 (strongly preferred), or equivalent NLP or ML background",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs329x/",
+ "sourceUrl": "https://web.stanford.edu/class/cs329x/index.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A Stanford graduate course by Diyi Yang on building LLMs and LLM systems around people: learning from human preferences, training data, designing and evaluating human-AI interaction, human-agent collaboration, generative interfaces, the future of work, AI companions, and safety, privacy and sycophancy, with several guest lectures. Students do three homeworks, make a paper video and carry out a team research project. It began in Spring 2023 as Human-Centered NLP.",
+ "hnAliases": [
+  "CS329X",
+  "CS 329X",
+  "Stanford CS329X",
+  "Human-Centered LLMs",
+  "Human-Centered NLP"
+ ],
+ "hnMatch": "(?<![\\w.])cs ?329x\\b|\\bhuman[- ]centered (llms|nlp|large language models)\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public recordings: the course site links no videos for Fall 2026 or any earlier offering."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "event",
+     "title": "No Class"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1",
+     "url": "https://drive.google.com/file/d/1wS1OgqX7bTpNGETkjz-KyJ361bBerFVY/view?usp=sharing"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 2",
+     "url": "https://github.com/SALT-NLP/cs329x_hw2"
+    },
+    {
+     "type": "assignment",
+     "title": "Project Proposal",
+     "url": "https://web.stanford.edu/class/cs329x/project.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "event",
+     "title": "Midway Project Showcase"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 3",
+     "url": "https://github.com/SALT-NLP/cs329x_hw3"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Midway Report",
+     "url": "https://web.stanford.edu/class/cs329x/project.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving Holiday - No Class"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving Holiday - No Class"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "event",
+     "title": "Final Presentations"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Dec 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Final Report",
+     "url": "https://web.stanford.edu/class/cs329x/project.html"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction to Human Centered LLMs",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture1_intro.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Reflections and New Directions for Human-Centered Large Language Models",
+     "url": "https://arxiv.org/abs/2605.06901"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "The Ultimate Crash into LLMs",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture2_llms_prompting.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Dspy: Compiling declarative language model calls into self-improving pipelines",
+     "url": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+     "title": "The Prompt Report: A Systematic Survey of Prompting Techniques",
+     "url": "https://arxiv.org/abs/2406.06608"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Learning from Human Preferences",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture3_human_preferences.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training language models to follow instructions with human feedback",
+     "url": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+     "title": "Direct preference optimization: Your language model is secretly a reward model",
+     "url": "https://arxiv.org/pdf/2305.18290"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Guest Lecture: Will Held (Open Athena) and Rafal Wojdyla (Open Athena): Data, Data, and Data",
+   "date": "2026-10-05",
+   "lecturer": "Will Held and Rafal Wojdyla",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture4_data_data.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Lima: Less is more for alignment",
+     "url": "https://arxiv.org/abs/2305.11206"
+    },
+    {
+     "title": "The fineweb datasets: Decanting the web for the finest text data at scale",
+     "url": "https://arxiv.org/pdf/2406.17557"
+    },
+    {
+     "title": "Data Authenticity, Consent, and Provenance for AI Are All Broken: What Will It Take to Fix Them?",
+     "url": "https://arxiv.org/abs/2404.12691"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Human-AI Interaction",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture5_enable_HAI.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Rehearsal: Simulating conflict to teach conflict resolution",
+     "url": "https://arxiv.org/abs/2309.12309"
+    },
+    {
+     "title": "CollabLLM: From Passive Responders to Active Collaborators",
+     "url": "https://openreview.net/forum?id=DmH4HHVb3y"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Evaluating Human-AI interaction",
+   "date": "2026-10-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture6_evaluate_HAI.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Not Just Novelty: A Longitudinal Study on Utility and Customization of AI Workflows",
+     "url": "https://arxiv.org/abs/2402.09894"
+    },
+    {
+     "title": "Evaluating Human-Language Model Interaction",
+     "url": "https://arxiv.org/abs/2212.09746"
+    },
+    {
+     "title": "CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks",
+     "url": "https://arxiv.org/abs/2606.09833"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Human-Agent Collaboration",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture7_human_agent_collaboration.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration",
+     "url": "https://arxiv.org/abs/2412.15701"
+    },
+    {
+     "title": "Scaling Collaborative Effort with Agents",
+     "url": "https://aclanthology.org/2026.findings-acl.595/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Building Full-Stack HAI Systems",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture8_building_full_stack_hai_systems.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "MemGPT: Towards LLMs as Operating Systems",
+     "url": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+     "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+     "url": "https://arxiv.org/abs/2308.08155"
+    },
+    {
+     "title": "Into the Unknown Unknowns: Engaged Human Learning through Participation in Language Model Agent Conversations",
+     "url": "https://arxiv.org/abs/2408.15232"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "New Frontiers in Generative Interaction",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture9_design_thinking.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Generative and Malleable User Interfaces with Generative and Evolving Task-Driven Data Model",
+     "url": "https://arxiv.org/abs/2503.04084"
+    },
+    {
+     "title": "Generative Interfaces for Language Models",
+     "url": "https://arxiv.org/abs/2508.19227"
+    },
+    {
+     "title": "SpecifyUI: Supporting Iterative UI Design Intent Expression through Structured Specifications and Generative AI",
+     "url": "https://arxiv.org/abs/2509.07334"
+    },
+    {
+     "title": "Just-In-Time Objectives: A General Approach for Specialized AI Interactions",
+     "url": "https://dl.acm.org/doi/full/10.1145/3772318.3790713"
+    },
+    {
+     "title": "Elicitive User Interfaces: Designing How Users Shape Generative Interfaces",
+     "url": "https://arxiv.org/abs/2609.23642"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "LLMs and the Future of Work",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture10_future_of_work_v1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the US Workforce",
+     "url": "https://arxiv.org/abs/2506.06576"
+    },
+    {
+     "title": "Working with AI: Measuring the Occupational Implications of Generative AI",
+     "url": "https://arxiv.org/abs/2507.07935"
+    },
+    {
+     "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
+     "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report"
+    },
+    {
+     "title": "How do AI agents do human work? Comparing AI and human workflows across diverse occupations",
+     "url": "https://arxiv.org/abs/2510.22780"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Guest Lecture: Valerie Chen (Stanford) and Weiyan Shi (Northeastern): Emerging Topics in Human-AI Interaction",
+   "date": "2026-11-02",
+   "lecturer": "Valerie Chen and Weiyan Shi",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Guest Lecture: Emma Pierson (UC Berkeley)",
+   "date": "2026-11-04",
+   "lecturer": "Emma Pierson",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "The Rise of AI Companions",
+   "date": "2026-11-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Rise of AI Companions: How Human-Chatbot Relationships Influence Well-Being",
+     "url": "https://arxiv.org/abs/2506.12605"
+    },
+    {
+     "title": "My Boyfriend Is AI: A Computational Analysis of Human-AI Companionship in Reddit's AI Community",
+     "url": "https://arxiv.org/abs/2509.11391"
+    },
+    {
+     "title": "INTIMA: A Benchmark for Human-AI Companionship Behavior",
+     "url": "https://arxiv.org/abs/2508.09998"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Guest Lecture: Kunal Handa (Anthropic)",
+   "date": "2026-11-11",
+   "lecturer": "Kunal Handa",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Safety and Privacy in LLM Use",
+   "date": "2026-11-16",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Guest Lecture: Vishakh Padmakumar (Stanford) and Myra Cheng (Stanford): Overreliance and Sycophancy",
+   "date": "2026-11-18",
+   "lecturer": "Vishakh Padmakumar and Myra Cheng",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Latest Human-Centered LLM Topics in Late 2026",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 1",
+   "url": "https://drive.google.com/file/d/1wS1OgqX7bTpNGETkjz-KyJ361bBerFVY/view?usp=sharing",
+   "assigned": "2026-09-28",
+   "due": "2026-10-12"
+  },
+  {
+   "title": "Homework 2",
+   "url": "https://github.com/SALT-NLP/cs329x_hw2",
+   "assigned": "2026-10-12",
+   "due": "2026-10-28"
+  },
+  {
+   "title": "Homework 3",
+   "url": "https://github.com/SALT-NLP/cs329x_hw3",
+   "assigned": "2026-10-28",
+   "due": "2026-11-11"
+  },
+  {
+   "title": "Project Proposal",
+   "url": "https://web.stanford.edu/class/cs329x/project.html",
+   "assigned": null,
+   "due": "2026-10-14"
+  },
+  {
+   "title": "Midway Report",
+   "url": "https://web.stanford.edu/class/cs329x/project.html",
+   "assigned": null,
+   "due": "2026-11-04"
+  },
+  {
+   "title": "Final Report",
+   "url": "https://web.stanford.edu/class/cs329x/project.html",
+   "assigned": null,
+   "due": "2026-12-09"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: three homeworks, team research project",
+  "bestFor": "researchers building human-centered LLM systems",
+  "topics": [
+   "NLP & LLMs",
+   "HCI"
+  ]
+ },
+ "color": "#922B21",
+ "stats": {
+  "lectures": 17,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 10,
+  "assignments": 6
+ }
+}

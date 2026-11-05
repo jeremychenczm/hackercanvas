@@ -1,0 +1,371 @@
+{
+ "id": "mit-6s978",
+ "code": "6.S978",
+ "name": "Engineering AI Systems and Agents (AI Engineering)",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "AI Agents",
+ "term": "Fall 2026",
+ "termStart": "2026-09-09",
+ "firstOffered": "Fall 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Omar Khattab"
+ ],
+ "language": null,
+ "prerequisites": "6.3900 and one of 6.1020, 6.1800 or 6.1810, or permission of instructor; 6.1210 or equivalent algorithmic maturity recommended",
+ "formerly": null,
+ "officialUrl": "https://ai-eng.oasys-lab.org/",
+ "sourceUrl": "https://ai-eng.oasys-lab.org/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A new MIT graduate special subject, taught by Omar Khattab, on building reliable, efficient and maintainable software systems around language models: eliciting stakeholder requirements, declarative AI programming, agent design, retrieval over large contexts, evaluation, and learning from downstream feedback both in prompts and programs and in model weights. Students build open-ended, competitive systems in two individual homeworks (sensitive-data redaction for a simulated client, and a paper recommender that learns from user feedback) and a team project, with short in-class quizzes.",
+ "hnAliases": [
+  "6.S978",
+  "MIT 6.S978",
+  "MIT AI Engineering",
+  "Engineering AI Systems and Agents",
+  "ai-eng.oasys-lab.org"
+ ],
+ "hnMatch": "ai-eng\\.oasys-lab\\.org|engineering ai systems and agents|\\bmit'?s? ai engineering (course|class)|\\bkhattab'?s? (new )?(mit )?(course|class)\\b|(?<![\\w.])6\\.?s978\\b.{0,100}\\b(khattab|ai engineering|engineering ai|dspy)|\\b(khattab|ai engineering|engineering ai|dspy)\\b.{0,100}(?<![\\w.])6\\.?s978\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 is the first offering; its recordings are on MIT Panopto behind an MIT login, so there is no public video."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Homework 1: Sensitive data redaction at the last mile",
+     "url": "https://ai-eng.oasys-lab.org/materials/hw1-public-overview.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 2"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 3"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 26",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project and Course Consultations"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class: Veterans Day"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Presentations I"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 30",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Presentations II"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Presentations III"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Language Models as a Computational Primitive",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-01.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "For the first time in computing, it's possible to embed arbitrary intelligent functions inside software programs, by providing natural language specifications to language models."
+  },
+  "l02": {
+   "num": 2,
+   "title": "Requirements for Situated AI Systems",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-02.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "HW1 public overview (PDF)",
+     "url": "https://ai-eng.oasys-lab.org/materials/hw1-public-overview.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": "Language models supply broad capabilities, but each system we build will have specific stakeholders with elaborate requirements. Thus, as AI engineers, we must elicit these requirements and express each in the shape that fits it."
+  },
+  "l03": {
+   "num": 3,
+   "title": "Declarative AI Programming",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-03.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Quiz 1 (PDF)",
+     "url": "https://ai-eng.oasys-lab.org/materials/quiz1-questions.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": "The language model we use changes every month. How can we write a durable AI program that keeps meeting its requirements despite that?"
+  },
+  "l04": {
+   "num": 4,
+   "title": "Agent Design",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-04.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "We will build on the previous lecture by defining the semantics of a declarative AI program. We will then study agents: AI programs that loop and assign the model consistent goals and the flexible control across many calls required to pursue them."
+  },
+  "l05": {
+   "num": 5,
+   "title": "Learning from HW1 Systems",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Quiz 2 (PDF)",
+     "url": "https://ai-eng.oasys-lab.org/materials/quiz2-questions.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Retrieval and Reasoning over Massive Contexts",
+   "date": "2026-10-14",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-06.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Some tasks require our models to deeply reason about evidence spread across an entire collection of documents. We will consider the difficult trade-offs this poses and discuss the retrieval and long-context processing paradigms developed to tackle it."
+  },
+  "l07": {
+   "num": 7,
+   "title": "Evaluating AI Systems",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-07.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Quiz 3 (PDF)",
+     "url": "https://ai-eng.oasys-lab.org/materials/quiz3-questions.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": "Having built many systems and agents by this point, how do we know whether they work? We will start from qualitative coding and then discuss when a formal eval is required."
+  },
+  "l08": {
+   "num": 8,
+   "title": "Downstream Learning for AI Systems",
+   "date": "2026-11-04",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://ai-eng.oasys-lab.org/materials/lecture-08.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Engineers often improve an AI system by hand-crafting better prompts and programs. We will study learning algorithms that search over instructions, demonstrations, and the program structure itself from downstream rewards and even from qualitative feedback."
+  },
+  "l09": {
+   "num": 9,
+   "title": "Downstream Learning in Weights",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "There are cases where a situated AI system strikes its best trade-offs only by updating the model weights from downstream feedback. We will compare methods for supervised fine-tuning, reinforcement learning, and distillation."
+  }
+ },
+ "assignments": [
+  {
+   "title": "Homework 1: Sensitive data redaction at the last mile",
+   "url": "https://ai-eng.oasys-lab.org/materials/hw1-public-overview.pdf",
+   "assigned": "2026-09-16",
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: two open-ended homeworks, quizzes, team project",
+  "bestFor": "engineers building reliable LLM systems and agents",
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs",
+   "Programming & SWE"
+  ]
+ },
+ "color": "#A93226",
+ "stats": {
+  "lectures": 9,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 7,
+  "assignments": 1
+ }
+}

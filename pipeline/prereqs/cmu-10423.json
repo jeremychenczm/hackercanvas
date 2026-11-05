@@ -1,0 +1,78 @@
+{
+ "course": "cmu-10423",
+ "prereqs": [
+  {
+   "code": "10-301",
+   "school": "CMU",
+   "catalogId": "cmu-10601",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-315",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-601",
+   "school": "CMU",
+   "catalogId": "cmu-10601",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-701",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-715",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-485",
+   "school": "CMU",
+   "catalogId": "cmu-11785",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-685",
+   "school": "CMU",
+   "catalogId": "cmu-11785",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-785",
+   "school": "CMU",
+   "catalogId": "cmu-11785",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "Any one of the eight intro ML / deep learning courses. 11-485, 11-685 and 11-785 are the undergraduate, master's and PhD versions of the same Introduction to Deep Learning course (cmu-11785); 10-301 and 10-601 are the two versions of cmu-10601. 10-315, 10-701 and 10-715 are not in the catalog. The syllabus says the prerequisites must be strictly followed."
+}

@@ -1,0 +1,11 @@
+{
+ "course": "cmu-10714",
+ "whyHN": "Reviewers praise the assignments that have you build your own mini PyTorch (Needle) and train models with it, plus free online lectures that go deep into framework internals and hardware acceleration.",
+ "level": "Advanced",
+ "workload": "Heavy: five library-building homeworks, group final project",
+ "bestFor": "engineers who want to understand PyTorch internals",
+ "topics": [
+  "ML Systems",
+  "Deep Learning"
+ ]
+}

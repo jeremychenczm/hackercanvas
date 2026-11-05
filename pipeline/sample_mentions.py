@@ -1,10 +1,11 @@
 """Pick which HN comments get labeled, following HackerTube's rules.
 
-    python -I pipeline/sample_mentions.py [--cap 60]
+    python -I pipeline/sample_mentions.py [<course-id> ...] [--cap 60]   # no ids = every course
 
 Inputs: pipeline/cache/hn_dump/<id>.json (full-archive scan, up to the last monthly
-file) plus pipeline/cache/hn/<id>.json (HN Algolia, used only for comments newer than
-the archive). Rules:
+file) plus pipeline/cache/hn/<id>.json (HN Algolia: only comments newer than the archive
+for courses the archive scan covered; every comment for courses added after the scan).
+Rules:
   * a comment counts only with 100+ characters of the commenter's own text;
   * one comment per commenter (an already-labeled one if there is one, else the longest);
   * at most --cap commenters per course, spread evenly over time.
@@ -30,16 +31,20 @@ def archive_end():
 
 def main():
     cap = int(sys.argv[sys.argv.index("--cap") + 1]) if "--cap" in sys.argv else 60
+    only = {a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--cap"}
     end = archive_end()
     todo_total = 0
     for p in sorted((ROOT / "data" / "courses").glob("*.json")):
+        if only and p.stem not in only:
+            continue
         c = json.loads(p.read_text("utf-8"))
         cid, rx = c["id"], re.compile(c.get("hnMatch") or r"(?!)", re.I)
-        found = {r["id"]: r for r in json.loads((DUMP / f"{cid}.json").read_text("utf-8"))} if (DUMP / f"{cid}.json").exists() else {}
+        scanned = (DUMP / f"{cid}.json").exists()
+        found = {r["id"]: r for r in json.loads((DUMP / f"{cid}.json").read_text("utf-8"))} if scanned else {}
         algolia = HN / f"{cid}.json"
-        if algolia.exists():  # only comments newer than the archive
+        if algolia.exists():  # after an archive scan, only comments newer than the archive; otherwise all of them
             for r in json.loads(algolia.read_text("utf-8")):
-                if r["date"] > end and r["id"] not in found and rx.search(r["text"]):
+                if (not scanned or r["date"] > end) and r["id"] not in found and rx.search(r["text"]):
                     own = re.sub(r"https?://\S+", "", r["text"])
                     found[r["id"]] = {**r, "text": r["text"][:1500], "ownChars": len(own.strip())}
         mentions = sorted((r for r in found.values() if r["ownChars"] >= MIN_OWN), key=lambda r: r["date"])

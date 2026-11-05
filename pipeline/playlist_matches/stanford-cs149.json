@@ -1,0 +1,81 @@
+{
+ "course": "stanford-cs149",
+ "mode": "replace",
+ "note": "Fall 2025 lectures were not released publicly; the course site links Stanford Online's official playlist of the Fall 2023 lectures, matched by topic. Fall 2025 lectures 11 and 12 (specialized-hardware programming, AI datacenters) have no 2023 counterpart; three 2023 lectures with no Fall 2025 match are under Older recordings.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp",
+   "term": "Fall 2023",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7
+    ],
+    "l08": [
+     8
+    ],
+    "l09": [
+     10
+    ],
+    "l10": [
+     18
+    ],
+    "l13": [
+     15
+    ],
+    "l14": [
+     11
+    ],
+    "l15": [
+     12
+    ],
+    "l16": [
+     13
+    ],
+    "l17": [
+     16
+    ],
+    "l18": [
+     17
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      9
+     ],
+     "title": "Distributed Data-Parallel Computing Using Spark"
+    },
+    {
+     "positions": [
+      14
+     ],
+     "title": "Midterm Review"
+    },
+    {
+     "positions": [
+      19
+     ],
+     "title": "Accessing Memory + Course Wrap Up"
+    }
+   ]
+  }
+ ]
+}

@@ -6,6 +6,10 @@ Files go to pipeline/cache/pages/<course-id>/<name>.html (or .xml for feeds).
 pipeline/cache/pages/<course-id>/_sources.json maps each file to its URL; the
 validator uses it to check that every link in the course data really appears
 on a fetched page. PDFs and other binaries are not saved.
+
+JavaScript-only sites (React/Vue apps whose HTML is an empty shell) keep their
+links inside the JS bundle: fetch the bundle URL named in the page's <script src>
+too, and it is saved as .js so the validator can read the links in it.
 """
 import datetime as dt
 import hashlib
@@ -21,14 +25,16 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "pipeline" / "cache" / "pages"
 UA = "Mozilla/5.0 (compatible; HackerCanvas course index; personal non-commercial project)"
 MAX_BYTES = 8 * 1024 * 1024
-TEXT_TYPES = ("text/html", "application/xhtml", "text/plain", "application/xml", "text/xml", "application/atom", "application/rss", "application/json")
+TEXT_TYPES = ("text/html", "application/xhtml", "text/plain", "application/xml", "text/xml", "application/atom", "application/rss", "application/json",
+              "javascript", "ecmascript")
 
 
 def file_name(url: str, ctype: str) -> str:
     slug = re.sub(r"^https?://", "", url)
     slug = re.sub(r"[^A-Za-z0-9]+", "-", slug).strip("-")[:70]
     h = hashlib.sha1(url.encode()).hexdigest()[:6]
-    ext = ".xml" if "xml" in ctype or "rss" in ctype or "atom" in ctype else ".json" if "json" in ctype else ".html"
+    ext = (".js" if "javascript" in ctype or "ecmascript" in ctype else ".xml" if "xml" in ctype or "rss" in ctype or "atom" in ctype
+           else ".json" if "json" in ctype else ".html")
     return f"{slug}-{h}{ext}"
 
 

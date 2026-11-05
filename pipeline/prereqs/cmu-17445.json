@@ -1,0 +1,33 @@
+{
+ "course": "cmu-17445",
+ "prereqs": [
+  {
+   "code": "10-301",
+   "school": "CMU",
+   "catalogId": "cmu-10601",
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "source": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-315",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "source": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "a"
+  },
+  {
+   "code": "05-434",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "source": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "The Fall 2026 syllabus states: 'The course does not have formal prerequisites.' It expects basic machine learning exposure and basic programming (Python, Unix shell, installing tools like Docker), and no software engineering experience. 10-301 is the undergraduate number of cmu-10601 (10-301/601)."
+}

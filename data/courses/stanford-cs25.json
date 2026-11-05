@@ -1,0 +1,313 @@
+{
+ "id": "stanford-cs25",
+ "code": "CS25",
+ "name": "Transformers United",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-04-02",
+ "firstOffered": "Fall 2021",
+ "firstOfferedYear": 2021,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Steven Feng",
+  "Karan Singh",
+  "Michael C. Frank",
+  "Christopher Manning"
+ ],
+ "language": null,
+ "prerequisites": "Basic deep learning and Transformers knowledge (attention), or CS224N, CS231N or CS230",
+ "formerly": null,
+ "officialUrl": "https://web.stanford.edu/class/cs25/",
+ "sourceUrl": "https://web.stanford.edu/class/cs25/",
+ "license": "Materials belong to the course staff and speakers. HackerCanvas links to them; it does not copy files.",
+ "summary": "Stanford's weekly seminar on Transformers, now in its sixth iteration (V6). After an overview lecture by the instructors, researchers from labs such as Anthropic, Google DeepMind, Hugging Face, Mistral and Thinking Machines talk about world models, state space models, large-scale training, pretraining, multimodal models and serving. It is a 1-unit pass/fail course with no homework beyond attending.",
+ "hnAliases": [
+  "CS25",
+  "CS 25",
+  "Stanford CS25",
+  "Transformers United"
+ ],
+ "hnMatch": "(?<![\\w.-])cs25\\b(?![.\\d-])|(?<![\\w.-])cs 25\\b(?=\\W{0,3}(transformers|stanford|lectures?|course|class|v\\d))|transformers united|web\\.stanford\\.edu/class/cs25(?!\\d)",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM",
+  "note": "All nine Spring 2026 (V6) talks are on Stanford Online's official CS25 playlist, which the course's Recordings page links; matched by title."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Overview of Transformers",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": "bHSDPgZYie0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/153Gu4BIfpnn6jj6WmXlsyD7kv702zcrB/view?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Feng et al., Baby Scale: Investigating Models Trained on Individual Children's Language Input (arXiv:2603.29522)",
+     "url": "https://arxiv.org/abs/2603.29522"
+    },
+    {
+     "title": "Zeng et al., Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models (arXiv:2603.29552)",
+     "url": "https://arxiv.org/abs/2603.29552"
+    },
+    {
+     "title": "Singh et al., To Memorize or to Retrieve: Scaling Laws for RAG-Considerate Pretraining (arXiv:2604.00715)",
+     "url": "https://arxiv.org/abs/2604.00715"
+    },
+    {
+     "title": "Singh et al., Curriculum-Guided Layer Scaling for Language Model Pretraining (arXiv:2506.11389)",
+     "url": "https://arxiv.org/abs/2506.11389"
+    },
+    {
+     "title": "Singh et al., Interpretable Cross-Network Attention for Resting-State fMRI Representation Learning (arXiv:2603.00786)",
+     "url": "https://arxiv.org/abs/2603.00786"
+    },
+    {
+     "title": "Liu et al., A Unified Definition of Hallucination: It's The World Model, Stupid! (arXiv:2512.21577)",
+     "url": "https://arxiv.org/abs/2512.21577"
+    }
+   ],
+   "links": [],
+   "description": "Brief intro and overview of the history of ML/NLP, Transformers and how they work, and their impact. Discussion about recent trends, breakthroughs, applications, and current challenges.",
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "From Representation Learning to World Modeling through Joint Embedding Predictive Architectures",
+   "date": "2026-04-09",
+   "lecturer": "Hazel Nam & Lucas Maes",
+   "youtube": "GBd7iuJkW08",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1bF5Yfzf-FG5iNIAgsXn2DwVD3l3ymvZW&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "World models are increasingly moving away from reconstruction and toward prediction in latent space. In this talk, we will present two recent JEPA-based approaches that illustrate this shift from complementary angles.",
+   "embed": false
+  },
+  "l03": {
+   "num": 3,
+   "title": "On the Tradeoffs of State Space Models and Transformers",
+   "date": "2026-04-16",
+   "lecturer": "Albert Gu",
+   "youtube": "OyimE74UMF8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "This talk will provide a high level overview of a recently popular subquadratic alternative to the Transformer, the state space model (SSM). We will discuss the core characteristics and design choices of SSMs and other related...",
+   "embed": false
+  },
+  "l04": {
+   "num": 4,
+   "title": "The Ultra-Scale Talk: Scaling Training to Thousands of GPUs",
+   "date": "2026-04-23",
+   "lecturer": "Nouamane Tazi",
+   "youtube": "I5BKi32IEa8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1dxdC76Rk_o6UEd5AqhHjp0rapsxYOR6j/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Training large language models demands more than raw compute, it requires a deep understanding of parallelism and architecture choices. This talk dives into the practicalities of ultra-scale training.",
+   "embed": false
+  },
+  "l05": {
+   "num": 5,
+   "title": "From Next-Token Prediction to Next-Generation Intelligence: The Future of Pretraining",
+   "date": "2026-04-30",
+   "lecturer": "Shrimai Prabhumoye",
+   "youtube": "e_H_tkpCAK4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1NXeTjVrvZdESyUbyh2ayrEVxhNatuFiN/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "This talk presents recent progress in pretraining algorithm design for large language models (LLMs), emphasizing the role of data ordering, reasoning-centric data integration, and reinforcement-based objectives in shaping model capability.",
+   "embed": false
+  },
+  "l06": {
+   "num": 6,
+   "title": "Distinct Modes of Generalization from Parameters and Context, and Paths to Bridge the Gap",
+   "date": "2026-05-07",
+   "lecturer": "Andrew Lampinen",
+   "youtube": "dJtHauhRasc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1-YIOa5Yal4RCjAsV-0tnW_NNDGbY1GTo/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Language models can be taught information through multiple routes: either updating their parameters by training on the information, or presenting it to the model in context.",
+   "embed": false
+  },
+  "l07": {
+   "num": 7,
+   "title": "Advancing Science and Medicine with Collaborative AI Agents",
+   "date": "2026-05-14",
+   "lecturer": "Vivek Natarajan",
+   "youtube": "jFdH7n6BAl0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "This talk introduces general-purpose AI systems from Google DeepMind designed to accelerate scientific discovery and democratize medical expertise.",
+   "embed": false
+  },
+  "l08": {
+   "num": 8,
+   "title": "From Language Models to Native Multimodal Intelligence",
+   "date": "2026-05-21",
+   "lecturer": "Victoria Lin",
+   "youtube": "NDdc39KYqDU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/10Doblrt3Le_FpbVQoMP0DbuCIO3rtWPW/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Large language models have demonstrated that next-token prediction at scale can induce remarkably general capabilities, including knowledge acquisition, instruction following, reasoning and planning.",
+   "embed": false
+  },
+  "l09": {
+   "num": 9,
+   "title": "Serving Transformers: Lessons from the Trenches of Production Inference",
+   "date": "2026-05-28",
+   "lecturer": "Charles Frye",
+   "youtube": "ZUdIsRZhWXI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1mwRSslwZUCph1Au-9tY3ZJPrjXTnbAxm&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": "Training is fun, but it's not the end of the story -- it's just the first step in building an intelligent application. In applications, the AI engineer must be concerned with inference -- forward passes without backwards passes, consumed by client humans or machines.",
+   "embed": false
+  }
+ },
+ "assignments": [],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Advanced",
+  "workload": "Light: weekly talks, attendance only",
+  "bestFor": "ML practitioners following transformer research",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ]
+ },
+ "color": "#2E4053",
+ "stats": {
+  "lectures": 9,
+  "videos": 9,
+  "olderVideos": 0,
+  "slides": 7,
+  "assignments": 0
+ }
+}

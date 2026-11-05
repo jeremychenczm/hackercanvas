@@ -1,0 +1,14 @@
+{
+ "course": "mit-6s191",
+ "scheme": "v2",
+ "labels": [
+  {"id": "15149483", "stance": "reference", "why": "Mentor cites founding and lecturing 6.S191 as a credential.", "liked": [], "caveats": [], "hours": null, "background": "founded and lectured 6.S191", "quote": null},
+  {"id": "23436222", "stance": "reference", "why": "Asks how it compares with a Coursera deep learning specialization.", "liked": [], "caveats": [], "hours": null, "background": null, "quote": null},
+  {"id": "35086535", "stance": "rec", "why": "Points to Alexander Amini's channel of 6.S191 lectures as notable material.", "liked": ["free lecture videos"], "caveats": [], "hours": null, "background": null, "quote": "The whole channel of Alexander Amini (Postdoctoral Associate at the MIT) contains notable material:"},
+  {"id": "35406691", "stance": "reference", "why": "Asks why the lectures sit on an instructor's personal YouTube channel.", "liked": [], "caveats": [], "hours": null, "background": null, "quote": null},
+  {"id": "35463198", "stance": "rec", "why": "Recommends the 6.S191 transformers lecture as a good recent resource.", "liked": ["good recent resource"], "caveats": [], "hours": null, "background": null, "quote": "Another recent and good one on the same topic is MIT 6.S191"},
+  {"id": "35579124", "stance": "rec", "why": "Lists the 6.S191 transformers lecture among resources for learning transformers.", "liked": ["transformers lecture"], "caveats": [], "hours": null, "background": null, "quote": "MIT 6.S191: Recurrent Neural Networks, Transformers, and Attention"},
+  {"id": "35578497", "stance": "rec", "why": "Calls the hour-long transformers lecture very good, building from the ground up.", "liked": ["builds from the ground up", "transformers lecture"], "caveats": [], "hours": null, "background": null, "quote": "This hour-long MIT lecture is very good, it builds from the ground up until transformers."},
+  {"id": "40607473", "stance": "rec", "why": "Finds it a good introduction to the landscape, despite alternating lecturers.", "liked": ["good overview of the field"], "caveats": ["lecturers alternate each lecture"], "hours": null, "background": null, "quote": "I've been finding 6.S191 [1] a pretty good introduction to the landscape. I wish Alexander taught the entire course instead of switching off each lecture, but overall I'm enjoying it."}
+ ]
+}

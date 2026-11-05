@@ -1,0 +1,686 @@
+{
+ "id": "cmu-15418",
+ "code": "15-418/618",
+ "name": "Parallel Computer Architecture and Programming",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "Architecture",
+ "term": "Fall 2026",
+ "termStart": "2026-08-24",
+ "firstOffered": "2009",
+ "firstOfferedYear": 2009,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Brian Railing",
+  "Dimitrios Skarlatos"
+ ],
+ "language": "C++",
+ "prerequisites": "15-213 (strict); strong C/C++; 18-447 helpful",
+ "formerly": null,
+ "officialUrl": "https://www.cs.cmu.edu/~418/",
+ "sourceUrl": "https://www.cs.cmu.edu/~418/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "How modern parallel machines work and how to program them: multicore CPUs and GPUs, parallel programming models, performance optimization, interconnects, cache coherence, synchronization and lock-free programming, transactional memory, memory consistency, hardware specialization and parallel deep learning. Students write CUDA, OpenMP and MPI programs in four assignments, then do a self-proposed parallel programming project.",
+ "hnAliases": [
+  "15-418",
+  "15-618",
+  "CMU 15-418",
+  "CMU parallel computer architecture",
+  "15418"
+ ],
+ "hnMatch": "(?<![\\d.\\-/])\\b15-?[46]18\\b(?![\\d.])|15418\\.courses|academic/class/15418-|\\b15418_spr|\\bcmu\\b.{0,30}parallel (computer architecture|programming) (course|class)",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "No public recordings. The Spring 2026 and earlier schedules (back to Fall 2020) link YouTube recordings that need an andrew.cmu.edu sign-in, and 2019-2021 terms link Panopto sessions that need a CMU login. The only YouTube playlist found is an unofficial 2016 re-upload, not used."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Exploring parallel computing",
+     "url": "https://www.cs.cmu.edu/~418/doc/asst1_handout.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Labor Day — no class"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: GPU programing in CUDA",
+     "url": "https://autolab.andrew.cmu.edu/courses/15418-f26/assessments/Assignment-2-A-Simple-CUDA-Renderer"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Exam 1"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Parallel VLSI Wire Routing via OpenMP",
+     "url": "https://autolab.andrew.cmu.edu/courses/15418-f26/assessments/Assignment-3-OpenMP"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Parallel VLSI Wire Routing via MPI",
+     "url": "https://autolab.andrew.cmu.edu/courses/15418-f26/assessments/Assignment-4-MPI"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall Break — no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Exam 2"
+    },
+    {
+     "type": "event",
+     "title": "Meetings to discuss project ideas"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Project proposal",
+     "url": "https://www.cs.cmu.edu/~418/projects.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Project milestone report",
+     "url": "https://www.cs.cmu.edu/~418/projects.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Project final report",
+     "url": "https://www.cs.cmu.edu/~418/projects.html"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Why Parallelism?",
+   "date": "2026-08-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/01_whyparallelism.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Out-of-order Processor & Pipeline",
+   "date": "2026-08-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/02_ilp.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "A Modern Multi-Core Processor",
+   "date": "2026-08-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/03_basicarch.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Parallel Programming Models",
+   "date": "2026-08-31",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/04_progmodels.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "GPU Architecture and CUDA Programming",
+   "date": "2026-09-02",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/05-CUDA-programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "GPU Architecture and CUDA Programming (continued)",
+   "date": "2026-09-04",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/05-CUDA-programming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Parallel Programming Basics",
+   "date": "2026-09-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/06_progbasics.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Performance Optimization I",
+   "date": "2026-09-11",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/07_progperf1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Performance Optimization II",
+   "date": "2026-09-14",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/08_progperf2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Interconnection Networks",
+   "date": "2026-09-16",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/15_interconnects.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Snooping-Based Cache Coherence",
+   "date": "2026-09-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/10_cachecoherence.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Directory-Based Cache Coherence",
+   "date": "2026-09-21",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/11_directorycoherence.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Snooping-Based Multiprocessor Design",
+   "date": "2026-09-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/12_snoopimpl.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Performance Analysis / Profiling",
+   "date": "2026-09-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/09_p_analysis.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Implementing Synchronization",
+   "date": "2026-09-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/16_synchronization.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Fine-Grained Synchronization, Lock-Free Programming",
+   "date": "2026-10-02",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/17_lockfree.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Transactional Memory",
+   "date": "2026-10-05",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/18_transactionalmem.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Virtual Memory",
+   "date": "2026-10-07",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/19_virtualmemory.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Heterogeneous Parallelism, Hardware Specialization",
+   "date": "2026-10-09",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/20_heterogeneity.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Memory Consistency",
+   "date": "2026-10-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/20_consistency.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Memory Consistency (continued)",
+   "date": "2026-10-21",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/20_consistency.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Parallel Deep Learning (data parallelism)",
+   "date": "2026-10-23",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/21-parallel_deep_learning_data_parallel.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Parallel Deep Learning (model and pipeline parallelism)",
+   "date": "2026-10-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.cmu.edu/~418/lectures/23-parallel_deep_learning_model_pipeline_parallel.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Guest Lecture",
+   "date": "2026-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Exploring parallel computing",
+   "url": "https://www.cs.cmu.edu/~418/doc/asst1_handout.pdf",
+   "assigned": "2026-08-28",
+   "due": "2026-09-09"
+  },
+  {
+   "title": "Assignment 2: GPU programing in CUDA",
+   "url": "https://autolab.andrew.cmu.edu/courses/15418-f26/assessments/Assignment-2-A-Simple-CUDA-Renderer",
+   "assigned": "2026-09-09",
+   "due": "2026-09-23"
+  },
+  {
+   "title": "Assignment 3: Parallel VLSI Wire Routing via OpenMP",
+   "url": "https://autolab.andrew.cmu.edu/courses/15418-f26/assessments/Assignment-3-OpenMP",
+   "assigned": "2026-09-23",
+   "due": "2026-10-07"
+  },
+  {
+   "title": "Assignment 4: Parallel VLSI Wire Routing via MPI",
+   "url": "https://autolab.andrew.cmu.edu/courses/15418-f26/assessments/Assignment-4-MPI",
+   "assigned": "2026-10-07",
+   "due": "2026-11-04"
+  },
+  {
+   "title": "Project proposal",
+   "url": "https://www.cs.cmu.edu/~418/projects.html",
+   "assigned": null,
+   "due": "2026-11-09"
+  },
+  {
+   "title": "Project milestone report",
+   "url": "https://www.cs.cmu.edu/~418/projects.html",
+   "assigned": null,
+   "due": "2026-11-23"
+  },
+  {
+   "title": "Project final report",
+   "url": "https://www.cs.cmu.edu/~418/projects.html",
+   "assigned": null,
+   "due": "2026-12-10"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Advanced",
+  "workload": "Heavy: four CUDA/OpenMP/MPI assignments, final project",
+  "bestFor": "systems programmers learning parallel hardware and GPUs",
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ]
+ },
+ "color": "#2874A6",
+ "stats": {
+  "lectures": 24,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 23,
+  "assignments": 7
+ }
+}

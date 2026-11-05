@@ -7,6 +7,10 @@
   {
    "id": "berkeley-cs61c",
    "shared": 2
+  },
+  {
+   "id": "mit-6001",
+   "shared": 2
   }
  ],
  "berkeley-cs61b": [
@@ -16,6 +20,12 @@
   }
  ],
  "berkeley-cs61c": [
+  {
+   "id": "berkeley-cs61a",
+   "shared": 2
+  }
+ ],
+ "mit-6001": [
   {
    "id": "berkeley-cs61a",
    "shared": 2
@@ -63,7 +73,27 @@
    "shared": 2
   }
  ],
+ "harvard-cs50x": [
+  {
+   "id": "princeton-cos226",
+   "shared": 2
+  }
+ ],
+ "princeton-cos226": [
+  {
+   "id": "harvard-cs50x",
+   "shared": 2
+  },
+  {
+   "id": "mit-1806",
+   "shared": 2
+  }
+ ],
  "mit-1806": [
+  {
+   "id": "princeton-cos226",
+   "shared": 2
+  },
   {
    "id": "stanford-cs231n",
    "shared": 2
@@ -133,6 +163,18 @@
   {
    "id": "mit-61810",
    "shared": 4
+  }
+ ],
+ "mit-missing": [
+  {
+   "id": "nand2tetris",
+   "shared": 2
+  }
+ ],
+ "nand2tetris": [
+  {
+   "id": "mit-missing",
+   "shared": 2
   }
  ],
  "oxford-ml2015": [

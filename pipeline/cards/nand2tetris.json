@@ -1,0 +1,12 @@
+{
+ "course": "nand2tetris",
+ "whyHN": "Commenters call it the most approachable hands-on way to see how a computer really works, building from Nand gates up to a CPU, assembler, compiler and OS; the caveats are the time it takes and its simplified, unrealistic hardware.",
+ "level": "Intro",
+ "workload": "Heavy: 12 projects, about 100-200 hours",
+ "bestFor": "self-taught programmers curious how computers work",
+ "topics": [
+  "Architecture",
+  "PL & Compilers",
+  "Systems & OS"
+ ]
+}

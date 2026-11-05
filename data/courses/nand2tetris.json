@@ -1,0 +1,675 @@
+{
+ "id": "nand2tetris",
+ "code": "Nand2Tetris",
+ "name": "From Nand to Tetris: Building a Modern Computer From First Principles",
+ "school": "Hebrew University of Jerusalem",
+ "schoolShort": "HUJI",
+ "topic": "Architecture",
+ "term": "Self-paced",
+ "termStart": null,
+ "firstOffered": "2005",
+ "firstOfferedYear": 2005,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Noam Nisan",
+  "Shimon Schocken"
+ ],
+ "language": "HDL, Hack assembly, Jack",
+ "prerequisites": "None: no previous computer science or engineering knowledge assumed",
+ "formerly": null,
+ "officialUrl": "https://www.nand2tetris.org/",
+ "sourceUrl": "https://www.nand2tetris.org/course",
+ "license": "The authors publish all Nand to Tetris materials and tools under CC BY-NC-SA 3.0 and ask that project solutions not be posted publicly. HackerCanvas links to them; it does not copy files.",
+ "summary": "Noam Nisan and Shimon Schocken's project course, taught at the Hebrew University, Reichman University and hundreds of other schools, in which students build a complete computer from the ground up. Part I goes from Nand gates through Boolean arithmetic, memory and machine language to the Hack CPU and an assembler; Part II builds a virtual machine, a compiler for the object-based Jack language, and a small operating system. Each of the 12 units pairs lecture slides with a project, done in supplied simulators.",
+ "hnAliases": [
+  "nand2tetris",
+  "Nand to Tetris",
+  "From Nand to Tetris",
+  "Elements of Computing Systems",
+  "nand 2 tetris"
+ ],
+ "hnMatch": "(?<![/\\w.-])nand ?2 ?tetris|\\bnand to tetris\\b|\\belements of computing systems\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The official lecture videos are in the paid Coursera courses (Part I is linked from nand2tetris.org), so they are linked, not embedded. Short official tool demos from nand2tetris.org are linked on the matching units."
+ },
+ "modules": [
+  {
+   "title": "Part I: Hardware",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 1: Boolean Logic",
+     "url": "https://drive.google.com/open?id=17Rt3z7_OvpoQNlM6xtmC67Rn3blgM4W5&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 2: Boolean Arithmetic",
+     "url": "https://drive.google.com/open?id=17SzlbKXl0kc5BHsKsKMrOlx-EEpWvq7g&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 3: Memory",
+     "url": "https://drive.google.com/open?id=1ArUW8mkh4Kax-2TXGRpjPWuHf70u6_TJ&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 4: Machine Language",
+     "url": "https://drive.google.com/file/d/1orGwC3o74vGv_rk-FDwoJGVvTxWGuQOC/view?usp=drive_link"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 5: Computer Architecture",
+     "url": "https://drive.google.com/open?id=1CJ1ymH6xdC5Z-Da8G0tqowaoOXq1cdbU&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 6: Assembler",
+     "url": "https://drive.google.com/open?id=1CITliwTJzq19ibBF5EeuNBZ3MJ01dKoI&authuser=schocken%40gmail.com&usp=drive_fs"
+    }
+   ]
+  },
+  {
+   "title": "Part II: Software",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 7: VM I: Stack Arithmetic",
+     "url": "https://drive.google.com/open?id=1DN5Gpjw6uJZuSvGBdXzwm-SHcBEn0PE-&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 8: VM II: Program Control",
+     "url": "https://drive.google.com/open?id=1F2cYb2cIPFG0B_GybMcnNUPtc5mq8mHY&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 9: High-Level Language",
+     "url": "https://drive.google.com/open?id=1O0lZ3oXHhcMrKJJ_byCfz-6Wjgtf7n6q&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 10: Compiler I: Parsing",
+     "url": "https://drive.google.com/open?id=1O1nTS24VM2kp_ilTZCrBZOryhTK1e0qN&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 11: Compiler II: Code Generation",
+     "url": "https://drive.google.com/open?id=1O-129lGOVNQ8XU7J4z0SGgbp7gPUv0sj&authuser=schocken%40gmail.com&usp=drive_fs"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Project 12: Operating System",
+     "url": "https://drive.google.com/open?id=1Qeuor0zqUAR0Q6xGPCuwdfYDAQILjbEm&usp=drive_fs"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Boolean Logic",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1MY1buFHo_Wx5DPrKhCNSA2cm5ltwFJzM&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book: Part I introduction",
+     "url": "https://drive.google.com/open?id=1CuvVy2-58iMzs47xEwxkH8npcORnqj5Y&usp=drive_fs"
+    },
+    {
+     "title": "Book chapter 1 (1st edition): Boolean Logic",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_f2c9e41f0b204a34ab78be0ae4953128.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Part I introduction slides",
+     "url": "https://drive.google.com/open?id=1UOh_Mbcxucob4Pb1fOKpG2qnSxndBBJV&usp=drive_fs",
+     "kind": "slides"
+    },
+    {
+     "title": "Project 1 guidelines",
+     "url": "https://drive.google.com/open?id=17Rt3z7_OvpoQNlM6xtmC67Rn3blgM4W5&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Part I)",
+     "url": "https://www.coursera.org/learn/build-a-computer",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Hardware Simulator: First Look",
+     "url": "https://www.youtube.com/watch?v=FW6Z_Xp2v-c&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: HDL-Based Chip Simulation",
+     "url": "https://www.youtube.com/watch?v=iSNfqzJUWW4&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=2",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Script-Based Chip Simulation",
+     "url": "https://www.youtube.com/watch?v=d0X0dMMUt1U&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=3",
+     "kind": "video"
+    },
+    {
+     "title": "Hardware Simulator tutorial (PDF)",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_bfd91435260748439493a60a8044ade6.pdf",
+     "kind": "link"
+    },
+    {
+     "title": "Nand to Tetris Online IDE",
+     "url": "https://nand2tetris.github.io/web-ide/chip/",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Boolean Arithmetic",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1ie9s3GjM2TrvL7PrEZJ00gEwezgNLOBm&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 2 (1st edition): Boolean Arithmetic",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_f0eaab042ba042dcb58f3e08b46bb4d7.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Project 2 guidelines",
+     "url": "https://drive.google.com/open?id=17SzlbKXl0kc5BHsKsKMrOlx-EEpWvq7g&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Part I)",
+     "url": "https://www.coursera.org/learn/build-a-computer",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Memory",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1boFooygPrxMX-AxzogFYIZ-8QsZiDz96&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 3 (1st edition): Memory",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_862828b3a3464a809cda6f44d9ad2ec9.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Project 3 guidelines",
+     "url": "https://drive.google.com/open?id=1ArUW8mkh4Kax-2TXGRpjPWuHf70u6_TJ&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Part I)",
+     "url": "https://www.coursera.org/learn/build-a-computer",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Clock",
+     "url": "https://www.youtube.com/watch?v=VFXPGIw_Odo&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=4",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Register",
+     "url": "https://www.youtube.com/watch?v=URds-xtD5A0&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=5",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Program Counter",
+     "url": "https://www.youtube.com/watch?v=PECRzxWh1Ho&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=6",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: RAM",
+     "url": "https://www.youtube.com/watch?v=-99WGl31dcA&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=7",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Machine Language",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1HxjPmIZkFHl-BVW3qoz8eD9dqEuEyuBI&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 4 (1st edition): Machine Language",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_7ef1c00a714c46768f08c459a6cab45a.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Project 4 guidelines",
+     "url": "https://drive.google.com/file/d/1orGwC3o74vGv_rk-FDwoJGVvTxWGuQOC/view?usp=drive_link",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Part I)",
+     "url": "https://www.coursera.org/learn/build-a-computer",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: CPU Emulator",
+     "url": "https://www.youtube.com/watch?v=8XieZhHNFVY",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: CPU Emulator, executing a simple graphics program",
+     "url": "https://www.youtube.com/watch?v=20CHjI8M2gU&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=9",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: CPU Emulator, executing Pong",
+     "url": "https://www.youtube.com/watch?v=NMG-7e7d_jE&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=10",
+     "kind": "video"
+    },
+    {
+     "title": "CPU Emulator tutorial (PDF)",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_f63aba2611944e82974c9c5d5a3821fe.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Computer Architecture",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1Z_fxYmmRNXTkAzmZ6YMoX9NXZIRVCKiw&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 5 (1st edition): Computer Architecture",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_b2cad2eea33847869b86c541683551a7.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Project 5 guidelines",
+     "url": "https://drive.google.com/open?id=1CJ1ymH6xdC5Z-Da8G0tqowaoOXq1cdbU&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Part I)",
+     "url": "https://www.coursera.org/learn/build-a-computer",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Screen chip",
+     "url": "https://www.youtube.com/watch?v=Z-Wl9MEeChk&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=11",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: Keyboard chip",
+     "url": "https://www.youtube.com/watch?v=XLH2wRjtiHA&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=12",
+     "kind": "video"
+    },
+    {
+     "title": "Demo: ROM",
+     "url": "https://www.youtube.com/watch?v=7rXFuyiCHi8&list=PLYM3zllSC3SVdjWQUfedxssewHRS7EHuA&index=13",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Assembler",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1uKGRMnL-gqk9DsgeN50z0EpHoSMWe6F5&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 6 (1st edition): Assembler",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_89a8e226476741a3b7c5204575b8a0b2.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Project 6 guidelines",
+     "url": "https://drive.google.com/open?id=1CITliwTJzq19ibBF5EeuNBZ3MJ01dKoI&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Part I)",
+     "url": "https://www.coursera.org/learn/build-a-computer",
+     "kind": "video"
+    },
+    {
+     "title": "Assembler tutorial (PDF)",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_759f4f811ad14e12ac45bc60dd679fa3.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "VM I: Stack Arithmetic",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1BPmhMLu_4QTcte0I5bK4QBHI8SACnQSt&usp=drive_fs",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book: Part II introduction",
+     "url": "https://drive.google.com/open?id=1iU7BfNmEBU6qOk622vvuwstqdH0IU6Od&usp=drive_fs"
+    }
+   ],
+   "links": [
+    {
+     "title": "Part II introduction slides",
+     "url": "https://drive.google.com/open?id=1WSb9gzty3DSiKfP3H9DZ3pDu78ADaBUG&usp=drive_fs",
+     "kind": "slides"
+    },
+    {
+     "title": "Project 7 guidelines",
+     "url": "https://drive.google.com/open?id=1DN5Gpjw6uJZuSvGBdXzwm-SHcBEn0PE-&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    },
+    {
+     "title": "VM Emulator tutorial (PDF)",
+     "url": "https://www.nand2tetris.org/_files/ugd/44046b_b74d071ee4b74279b211acede232ced9.pdf",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "VM II: Program Control",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1BexrNmdqYhKPkqD_Y81qNAUeyfzl-ZtO&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project 8 guidelines",
+     "url": "https://drive.google.com/open?id=1F2cYb2cIPFG0B_GybMcnNUPtc5mq8mHY&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "High-Level Language",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1CAGF8d3pDIOgqX8NZGzU34PPEzvfTYrk&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project 9 guidelines",
+     "url": "https://drive.google.com/open?id=1O0lZ3oXHhcMrKJJ_byCfz-6Wjgtf7n6q&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Compiler I: Parsing",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1CM_w6cxQpYnYHcP-OhNkNU6oD5rMnjzv&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project 10 guidelines",
+     "url": "https://drive.google.com/open?id=1O1nTS24VM2kp_ilTZCrBZOryhTK1e0qN&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Compiler II: Code Generation",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=1CYOcXKxfAwRHaOERvoyuNKSwdlxMo_e3&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project 11 guidelines",
+     "url": "https://drive.google.com/open?id=1O-129lGOVNQ8XU7J4z0SGgbp7gPUv0sj&authuser=schocken%40gmail.com&usp=drive_fs",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Operating System",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/open?id=137PiYjt4CAZ3ROWiD0DJ8XMUbMM0_VHR&usp=drive_fs",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Project 12 guidelines",
+     "url": "https://drive.google.com/open?id=1Qeuor0zqUAR0Q6xGPCuwdfYDAQILjbEm&usp=drive_fs",
+     "kind": "link"
+    }
+   ],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Project 1: Boolean Logic",
+   "url": "https://drive.google.com/open?id=17Rt3z7_OvpoQNlM6xtmC67Rn3blgM4W5&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 2: Boolean Arithmetic",
+   "url": "https://drive.google.com/open?id=17SzlbKXl0kc5BHsKsKMrOlx-EEpWvq7g&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 3: Memory",
+   "url": "https://drive.google.com/open?id=1ArUW8mkh4Kax-2TXGRpjPWuHf70u6_TJ&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 4: Machine Language",
+   "url": "https://drive.google.com/file/d/1orGwC3o74vGv_rk-FDwoJGVvTxWGuQOC/view?usp=drive_link",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 5: Computer Architecture",
+   "url": "https://drive.google.com/open?id=1CJ1ymH6xdC5Z-Da8G0tqowaoOXq1cdbU&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 6: Assembler",
+   "url": "https://drive.google.com/open?id=1CITliwTJzq19ibBF5EeuNBZ3MJ01dKoI&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 7: VM I: Stack Arithmetic",
+   "url": "https://drive.google.com/open?id=1DN5Gpjw6uJZuSvGBdXzwm-SHcBEn0PE-&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 8: VM II: Program Control",
+   "url": "https://drive.google.com/open?id=1F2cYb2cIPFG0B_GybMcnNUPtc5mq8mHY&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 9: High-Level Language",
+   "url": "https://drive.google.com/open?id=1O0lZ3oXHhcMrKJJ_byCfz-6Wjgtf7n6q&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 10: Compiler I: Parsing",
+   "url": "https://drive.google.com/open?id=1O1nTS24VM2kp_ilTZCrBZOryhTK1e0qN&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 11: Compiler II: Code Generation",
+   "url": "https://drive.google.com/open?id=1O-129lGOVNQ8XU7J4z0SGgbp7gPUv0sj&authuser=schocken%40gmail.com&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Project 12: Operating System",
+   "url": "https://drive.google.com/open?id=1Qeuor0zqUAR0Q6xGPCuwdfYDAQILjbEm&usp=drive_fs",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Commenters call it the most approachable hands-on way to see how a computer really works, building from Nand gates up to a CPU, assembler, compiler and OS; the caveats are the time it takes and its simplified, unrealistic hardware.",
+  "level": "Intro",
+  "workload": "Heavy: 12 projects, about 100-200 hours",
+  "bestFor": "self-taught programmers curious how computers work",
+  "topics": [
+   "Architecture",
+   "PL & Compilers",
+   "Systems & OS"
+  ]
+ },
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 12,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 12,
+  "assignments": 12
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "course": "stanford-cs146s",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 2,
+  "mentionPeople": 2,
+  "mentionMonths": 2,
+  "labeled": 2,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 1
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
+ "score": 0.6667,
+ "grade": null,
+ "liked": [
+  {
+   "phrase": "AI coding workflows",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2025": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "48414307",
+   "author": "pss314",
+   "date": "2026-06-05",
+   "story": "Ask HN: What is your (AI) dev tech stack / workflow?",
+   "storyId": 48413629,
+   "url": "https://news.ycombinator.com/item?id=48414307",
+   "text": "Stanford University offered the course \"CS146S: The Modern Software Developer\" in Fall 2025. Check it out if interested. https://themodernsoftware.dev/",
+   "ownChars": 120,
+   "stance": "rec",
+   "why": "Suggests the Fall 2025 course to people setting up AI dev workflows.",
+   "liked": [
+    "AI coding workflows"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Stanford University offered the course \"CS146S: The Modern Software Developer\" in Fall 2025. Check it out if interested."
+  },
+  {
+   "id": "46290786",
+   "author": "nutellalover",
+   "date": "2025-12-16",
+   "story": "Ask HN: How can I get better at using AI for programming?",
+   "storyId": 46255285,
+   "url": "https://news.ycombinator.com/item?id=46290786",
+   "text": "Hey, I teach a class at Stanford covering among other things how to effectively use AI across the full SDLC. Hope it's helpful! https://themodernsoftware.dev/",
+   "ownChars": 127,
+   "stance": "reference",
+   "why": "The instructor shares his course on using AI across the software lifecycle.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "course instructor",
+   "quote": null
+  }
+ ]
+}

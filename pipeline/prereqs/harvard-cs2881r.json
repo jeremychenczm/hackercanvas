@@ -1,0 +1,24 @@
+{
+ "course": "harvard-cs2881r",
+ "prereqs": [
+  {
+   "code": "CS 181",
+   "school": "Harvard",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We require mathematical maturity and proficiency with proofs, probability, and information theory, along with the foundations of machine learning at the level of an undergraduate course such as Harvard CS 181 or MIT 6.036.",
+   "source": "https://boazbk.github.io/mltheoryseminar/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.036",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We require mathematical maturity and proficiency with proofs, probability, and information theory, along with the foundations of machine learning at the level of an undergraduate course such as Harvard CS 181 or MIT 6.036.",
+   "source": "https://boazbk.github.io/mltheoryseminar/",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "Undergraduate ML is required at the level of CS 181 or MIT 6.036 (examples, so alternatives). The page also requires mathematical maturity (proofs, probability, information theory) and being comfortable programming in Python and training a basic neural network. Admission also needs Homework Zero. Neither course is in the catalog."
+}

@@ -1,0 +1,814 @@
+{
+ "id": "harvard-cs2680",
+ "code": "CS2680",
+ "name": "Modern AI Systems: Agents and System Optimizations",
+ "school": "Harvard University",
+ "schoolShort": "Harvard",
+ "topic": "ML Systems",
+ "term": "Fall 2026",
+ "termStart": "2026-09-02",
+ "firstOffered": "Fall 2026",
+ "firstOfferedYear": 2026,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Juncheng Yang"
+ ],
+ "language": "Python",
+ "prerequisites": "CS61 and at least one graduate-level computer systems course; Python and PyTorch",
+ "formerly": null,
+ "officialUrl": "https://cs2680.com/",
+ "sourceUrl": "https://cs2680.com/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A new graduate systems course that follows one agentic system from the agent loop down through the serving stack. Part I covers using and designing LLM agents with Claude Code: context and tool design, multi-agent architectures, memory, evaluation and cost; Part II covers LLM serving on GPUs: batching and paging, speculative decoding, KV-cache optimization, quantization, prefix caching and routing. Students build one system across five assignments, from a web UI for Claude Code to a self-served, fully optimized agent stack, then do a final project.",
+ "hnAliases": [
+  "CS2680",
+  "CS 2680",
+  "cs2680.com",
+  "Harvard Modern AI Systems"
+ ],
+ "hnMatch": "(?<![\\d.])\\b(cs|compsci) ?-?2680\\b|cs2680\\.(com|seas)|modern ai systems: agents and system optimi[sz]ations|harvard.{0,20}\\bmodern ai systems\\b",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The course policy page states that lectures are not recorded."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1 · Mads-Lens: Watch the agent work",
+     "url": "https://cs2680.com/assignments/assignment1.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class — Labor Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2 · Mads-Loop: Build the loop",
+     "url": "https://cs2680.com/assignments/assignment2.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3 · Mads-Opt: Make every token count",
+     "url": "https://cs2680.com/assignments/assignment3.html"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class — Indigenous Peoples’ Day"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4 · Mads-Serve: Own the serving engine",
+     "url": "https://cs2680.com/assignments/assignment4.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "event",
+     "title": "Project proposal due"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 5 · Mads-Stack: Optimize the full stack",
+     "url": "https://cs2680.com/assignments/index.html#assignment-5"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "No class — Thanksgiving recess"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "lecture",
+     "id": "l24"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final project poster and demo"
+    },
+    {
+     "type": "assignment",
+     "title": "Final project",
+     "url": "https://cs2680.com/project.html"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course overview and logistics",
+   "date": "2026-09-02",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/1_intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Agents use I: How Claude Code Works",
+   "date": "2026-09-09",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/2_agent_use_1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "How I use LLMs",
+     "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw"
+    },
+    {
+     "title": "Best practices for Claude Code",
+     "url": "https://code.claude.com/docs/en/best-practices"
+    },
+    {
+     "title": "Agentic Engineering Patterns",
+     "url": "https://simonwillison.net/guides/agentic-engineering-patterns/"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/sep-09.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Agents use II: 100x Engineer with Multi-agents",
+   "date": "2026-09-14",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/3_agent_use_2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Claude Code agent teams",
+     "url": "https://code.claude.com/docs/en/agent-teams"
+    },
+    {
+     "title": "Software is changing (again)",
+     "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ"
+    },
+    {
+     "title": "Research acceleration: The view inside OpenAI",
+     "url": "https://openai.com/index/research-acceleration-view-inside-openai/"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/sep-14.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Agents design I: context management and tool design",
+   "date": "2026-09-16",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/4_agent_design_1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "ReAct",
+     "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+     "title": "A practical guide to building agents",
+     "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents"
+    },
+    {
+     "title": "LLM Powered Autonomous Agents",
+     "url": "https://lilianweng.github.io/posts/2023-06-23-agent"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/sep-16.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Student sharing I: Learning from Assignment 1",
+   "date": "2026-09-21",
+   "lecturer": "Students",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Agents design II: multi-agent architecture, coordination, and communication",
+   "date": "2026-09-23",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/5_agent_design_2.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Multi-agent research system",
+     "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+    },
+    {
+     "title": "Scaling agent systems",
+     "url": "https://arxiv.org/pdf/2512.08296"
+    },
+    {
+     "title": "Don't build multi-agents",
+     "url": "https://cognition.com/blog/dont-build-multi-agents"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/sep-23.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Agents design III: agent memory and reliability",
+   "date": "2026-09-28",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/6_agent_design_3.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Where agents fail",
+     "url": "https://arxiv.org/abs/2509.25370"
+    },
+    {
+     "title": "MemGPT",
+     "url": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/sep-28.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Agent design IV: agent evaluation",
+   "date": "2026-09-30",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/7_agent_design_4.pdf",
+   "notes": "https://cs2680.com/notes/agent-evaluation.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Guest lecture: Developing and Evaluating Agents in Enterprise Setting",
+   "date": "2026-10-05",
+   "lecturer": "Harsh Nilesh Pathak (Snowflake)",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Advanced agent design I: Cost and performance",
+   "date": "2026-10-07",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/8_agent_design_5.pdf",
+   "notes": "https://cs2680.com/notes/cost-effective-agents.html",
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Advanced agent design II: agent safety, self-evolving harness",
+   "date": "2026-10-14",
+   "lecturer": "Students",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "OWASP agentic top 10",
+     "url": "https://genai.owasp.org/download/52117/?tmstv=1765059207"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/oct-14.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Efficient LLM serving basics I: intro to LLMs",
+   "date": "2026-10-19",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/9_llm_serving_basics_1.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Transformer",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "Llama 3",
+     "url": "https://arxiv.org/abs/2407.21783"
+    },
+    {
+     "title": "Mixtral",
+     "url": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/oct-19.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Efficient LLM serving basics II: intro to GPUs",
+   "date": "2026-10-21",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/10_llm_serving_basics_2a.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "CUDA programming guide",
+     "url": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/oct-21.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Student sharing II: Harness optimization",
+   "date": "2026-10-26",
+   "lecturer": "Students",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/assignment3_sharing_protected.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Assignment 3 feedback",
+   "date": "2026-10-28",
+   "lecturer": "Yunjia Zheng and Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/assignment3_feedback_protected.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Assignments feedback and agent pitfalls, GPU programming (cont.)",
+   "date": "2026-11-02",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cs2680.com/slides/feedback_assignment.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Slides: GPU programming (cont.)",
+     "url": "https://cs2680.com/slides/10_llm_serving_basics_2b.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Efficient LLM serving basics III: Batching, paging, and parallelism",
+   "date": "2026-11-04",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Orca",
+     "url": "https://www.usenix.org/conference/osdi22/presentation/yu"
+    },
+    {
+     "title": "vLLM",
+     "url": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+     "title": "More reading",
+     "url": "https://cs2680.com/readings/nov-04.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest lecture: Why Infrastructure sets the pace of AI",
+   "date": "2026-11-09",
+   "lecturer": "Xianzheng Dou and Haythem Memmi (Meta)",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Efficient LLM serving: speculative decoding",
+   "date": "2026-11-11",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Efficient LLM serving: KV-cache optimization and model architectures",
+   "date": "2026-11-16",
+   "lecturer": "Students",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Efficient LLM serving: pruning and quantization",
+   "date": "2026-11-18",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Efficient agentic systems: scheduling and prefix caching",
+   "date": "2026-11-23",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Efficient agentic systems: routing and load balancing",
+   "date": "2026-11-30",
+   "lecturer": "Juncheng Yang",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Student sharing III: Showcase your full stack optimizations (Assignment 5)",
+   "date": "2026-12-02",
+   "lecturer": "Students",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1 · Mads-Lens: Watch the agent work",
+   "url": "https://cs2680.com/assignments/assignment1.html",
+   "assigned": "2026-09-02",
+   "due": "2026-09-20"
+  },
+  {
+   "title": "Assignment 2 · Mads-Loop: Build the loop",
+   "url": "https://cs2680.com/assignments/assignment2.html",
+   "assigned": "2026-09-21",
+   "due": "2026-10-04"
+  },
+  {
+   "title": "Assignment 3 · Mads-Opt: Make every token count",
+   "url": "https://cs2680.com/assignments/assignment3.html",
+   "assigned": "2026-10-05",
+   "due": "2026-10-20"
+  },
+  {
+   "title": "Assignment 4 · Mads-Serve: Own the serving engine",
+   "url": "https://cs2680.com/assignments/assignment4.html",
+   "assigned": "2026-10-21",
+   "due": "2026-11-10"
+  },
+  {
+   "title": "Assignment 5 · Mads-Stack: Optimize the full stack",
+   "url": "https://cs2680.com/assignments/index.html#assignment-5",
+   "assigned": "2026-11-11",
+   "due": "2026-11-24"
+  },
+  {
+   "title": "Final project",
+   "url": "https://cs2680.com/project.html",
+   "assigned": null,
+   "due": "2026-12-08"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Heavy: five agent and serving builds, plus project",
+  "bestFor": "systems students building and serving LLM agents",
+  "topics": [
+   "ML Systems",
+   "AI Agents",
+   "Systems & OS"
+  ]
+ },
+ "color": "#AF601A",
+ "stats": {
+  "lectures": 24,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 13,
+  "assignments": 6
+ }
+}

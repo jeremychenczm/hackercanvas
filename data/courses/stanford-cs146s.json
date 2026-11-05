@@ -1,0 +1,1348 @@
+{
+ "id": "stanford-cs146s",
+ "code": "CS146S",
+ "name": "The Modern Software Developer",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Programming & SWE",
+ "term": "Fall 2026",
+ "termStart": "2026-09-22",
+ "firstOffered": "Fall 2025",
+ "firstOfferedYear": 2025,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Mihail Eric"
+ ],
+ "language": "Python, JavaScript",
+ "prerequisites": "CS111/CS161 equivalent programming experience; CS221/229 recommended",
+ "formerly": null,
+ "officialUrl": "https://themodernsoftware.dev/",
+ "sourceUrl": "https://themodernsoftware.dev/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A Stanford course on software development with AI coding agents: how agents work inside, context engineering and MCP, agent skills, customizing agents and repositories, agent-ready codebases, AI code review, security, background agents and the 'software factory'. About half the sessions are talks by people who build developer tools. Students do weekly hands-on assignments, such as writing an MCP server or an agent skill, and a final project.",
+ "hnAliases": [
+  "CS146S",
+  "CS 146S",
+  "Stanford CS146S",
+  "The Modern Software Developer",
+  "themodernsoftware.dev"
+ ],
+ "hnMatch": "(?<![\\w.])cs ?146s\\b|themodernsoftware\\.dev|modern-software-dev-assignments",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "The course is not recorded. Fall 2026 slides sit behind the site's email-subscription form, so they are not linked; the Fall 2025 slides and assignments are public and kept in their own module."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 1: Trace Dissection of a Real Claude Code Session",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week1/assignment.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 2: Build an MCP Server for a Third-Party API",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week2/assignment.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 3: Author a Skill",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week3/assignment.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 4: Make a Messy Repo Agent-Ready",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week4/assignment.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 5: Agent-Readiness Report",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week5/assignment.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class - University holiday"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Fall 2025 · public slides and assignments",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "f01"
+    },
+    {
+     "type": "lecture",
+     "id": "f02"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 1: LLM Prompting Playground (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week1"
+    },
+    {
+     "type": "lecture",
+     "id": "f03"
+    },
+    {
+     "type": "lecture",
+     "id": "f04"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 2: First Steps in the AI IDE (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week2"
+    },
+    {
+     "type": "lecture",
+     "id": "f05"
+    },
+    {
+     "type": "lecture",
+     "id": "f06"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 3: Build a Custom MCP Server (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week3"
+    },
+    {
+     "type": "lecture",
+     "id": "f07"
+    },
+    {
+     "type": "lecture",
+     "id": "f08"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 4: Coding with Claude Code (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week4"
+    },
+    {
+     "type": "lecture",
+     "id": "f09"
+    },
+    {
+     "type": "lecture",
+     "id": "f10"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 5: Agentic Development with Warp (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week5"
+    },
+    {
+     "type": "lecture",
+     "id": "f11"
+    },
+    {
+     "type": "lecture",
+     "id": "f12"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 6: Writing Secure AI Code (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week6"
+    },
+    {
+     "type": "lecture",
+     "id": "f13"
+    },
+    {
+     "type": "lecture",
+     "id": "f14"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 7: Code Review Reps (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week7"
+    },
+    {
+     "type": "lecture",
+     "id": "f15"
+    },
+    {
+     "type": "lecture",
+     "id": "f16"
+    },
+    {
+     "type": "assignment",
+     "title": "Week 8: Multi-stack Web App Builds (Fall 2025)",
+     "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week8"
+    },
+    {
+     "type": "lecture",
+     "id": "f17"
+    },
+    {
+     "type": "lecture",
+     "id": "f18"
+    },
+    {
+     "type": "lecture",
+     "id": "f19"
+    },
+    {
+     "type": "lecture",
+     "id": "f20"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Course intro + build Claude Code in 200 lines",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Building a Coding Agent",
+     "url": "https://youtube.com/watch?v=s7ZzkdvCMDY"
+    },
+    {
+     "title": "Lessons from Building Claude Code",
+     "url": "https://x.com/trq212/status/2027463795355095314?s=20"
+    },
+    {
+     "title": "Dive into Claude Code",
+     "url": "https://arxiv.org/pdf/2604.14228"
+    }
+   ],
+   "links": [
+    {
+     "title": "Completed code",
+     "url": "https://drive.google.com/file/d/1DxKa_autBOu9s8DvItodgUAwH_pBg7aR/view?usp=drive_link",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "How state-of-the-art coding agents are designed: deep dive into the system prompts that define the agent",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Prompts",
+     "url": "https://drive.google.com/drive/folders/1c6_atVW0RrqEBWsNIscG2KNwCiuPxWQG?usp=drive_link",
+     "kind": "link"
+    },
+    {
+     "title": "Transcript",
+     "url": "https://themodernsoftware.dev/materials/9-24-26-transcript.txt",
+     "kind": "notes"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Advanced prompting + agentic dev frameworks (RePPIT, spec-driven development)",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Context Tax: When to Compact",
+     "url": "https://langwatch.ai/blog/context-tax-when-to-compact"
+    },
+    {
+     "title": "OpenSpec",
+     "url": "https://openspec.dev"
+    },
+    {
+     "title": "Superpowers",
+     "url": "https://github.com/obra/superpowers"
+    },
+    {
+     "title": "Enterprise MCP (Cloudflare)",
+     "url": "https://blog.cloudflare.com/enterprise-mcp"
+    }
+   ],
+   "links": [
+    {
+     "title": "Transcript",
+     "url": "https://themodernsoftware.dev/materials/9-29-26-transcript.txt",
+     "kind": "notes"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Full introduction to MCP and tool-calling (theory, setup, and advanced tool design)",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Skills",
+     "url": "https://drive.google.com/drive/folders/1aEHCXzZKkokuA4AYjD_2i6OrcM5iQosW?usp=drive_link",
+     "kind": "code"
+    },
+    {
+     "title": "Transcript",
+     "url": "https://themodernsoftware.dev/materials/10-1-26-transcript.txt",
+     "kind": "notes"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "All about agent skills (including web skills)",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "pstack",
+     "url": "https://github.com/cursor/plugins/tree/main/pstack"
+    },
+    {
+     "title": "Matt Pocock's Skills",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "browse.sh",
+     "url": "https://browse.sh"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Guest: Lee Robinson (Model Behavior @ SpaceX)",
+   "date": "2026-10-08",
+   "lecturer": "Lee Robinson",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Customizing your agentic setup (CLAUDE.md, AGENTS.md, hooks)",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "I Still Prefer MCP Over Skills",
+     "url": "https://david.coffee/i-still-prefer-mcp-over-skills"
+    },
+    {
+     "title": "AGENTS.md (Factory Docs)",
+     "url": "https://docs.factory.com/harness/agents-md"
+    },
+    {
+     "title": "Steering Claude Code: Skills, Hooks, Rules, Subagents, and More",
+     "url": "https://claude.com/resources/articles/steering-claude-code-skills-hooks-rules-subagents-and-more"
+    },
+    {
+     "title": "Writing a Good CLAUDE.md",
+     "url": "https://hlyr.dev/blog/writing-a-good-claude-md"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Guest: Boris Cherny (Creator of Claude Code @ Anthropic)",
+   "date": "2026-10-15",
+   "lecturer": "Boris Cherny",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Agent readiness in your repos (structure, docs, and checks that make repos agent-friendly)",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Making Codebases Agent Ready",
+     "url": "https://www.youtube.com/watch?v=ShuJ_CN6zr4"
+    },
+    {
+     "title": "Making Ergonomic Repositories",
+     "url": "https://x.com/trybasis/status/2056881705269580023"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Guest: Eno Reyes (CTO @ Factory)",
+   "date": "2026-10-22",
+   "lecturer": "Eno Reyes",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Agentic code review: best practices and architectures",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Layered Code Review and Risk-Based Human Oversight",
+     "url": "https://x.com/addyosmani/status/2114604912520921136"
+    },
+    {
+     "title": "Coordinating Specialist Review Agents at Scale",
+     "url": "https://blog.cloudflare.com/ai-code-review"
+    },
+    {
+     "title": "Beyond the Diff: Context, Testing, and Model Selection",
+     "url": "https://greptile.com/blog/how-to-build-a-code-review-agent"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Guest: Silas Alberti (Chief Research Officer @ Cognition)",
+   "date": "2026-10-29",
+   "lecturer": "Silas Alberti",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Guest: Isaac Evans (CEO @ Semgrep)",
+   "date": "2026-11-05",
+   "lecturer": "Isaac Evans",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Background agents: launching tasks asynchronously",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Guest: Rajesh Bhatia (Senior Director @ Cloudflare)",
+   "date": "2026-11-12",
+   "lecturer": "Rajesh Bhatia",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Guest: Elad Gil (Investor @ Gil Capital)",
+   "date": "2026-11-17",
+   "lecturer": "Elad Gil",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Guest: Amjad Masad (CEO @ Replit)",
+   "date": "2026-11-19",
+   "lecturer": "Amjad Masad",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Coding agents in big teams (MCP portals, LLM gateways, org patterns, cost optimization, and model routing)",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "The Software Factory: self-running, self-improving software systems",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "f01": {
+   "num": 1,
+   "title": "Introduction and how an LLM is made",
+   "date": "2025-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1zT2Ofy88cajLTLkd7TcuSM4BCELvF9qQdHmlz33i4t0/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep Dive into LLMs",
+     "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+    },
+    {
+     "title": "Prompt Engineering Overview",
+     "url": "https://cloud.google.com/discover/what-is-prompt-engineering"
+    },
+    {
+     "title": "Prompt Engineering Guide",
+     "url": "https://www.promptingguide.ai/techniques"
+    },
+    {
+     "title": "AI Prompt Engineering: A Deep Dive",
+     "url": "https://www.youtube.com/watch?v=T9aRN5JkmL8"
+    },
+    {
+     "title": "How OpenAI Uses Codex",
+     "url": "https://cdn.openai.com/pdf/6a2631dc-783e-479b-b1a4-af0cfbd38630/how-openai-uses-codex.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f02": {
+   "num": 2,
+   "title": "Power prompting for LLMs",
+   "date": "2025-09-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1MIhw8p6TLGdbQ9TcxhXSs5BaPf5d_h77QY70RHNfeGs/edit?usp=drive_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f03": {
+   "num": 3,
+   "title": "Building a coding agent from scratch",
+   "date": "2025-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/11CP26VhsjnZOmi9YFgLlonzdib9BLyAlgc4cEvC5Fps/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "MCP Introduction",
+     "url": "https://stytch.com/blog/model-context-protocol-introduction/"
+    },
+    {
+     "title": "Sample MCP Server Implementations",
+     "url": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+     "title": "MCP Server Authentication",
+     "url": "https://developers.cloudflare.com/agents/guides/remote-mcp-server/#add-authentication"
+    },
+    {
+     "title": "MCP Server SDK",
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/tree/main?tab=readme-ov-file#server"
+    },
+    {
+     "title": "MCP Registry",
+     "url": "https://blog.modelcontextprotocol.io/posts/2025-09-08-mcp-registry-preview/"
+    },
+    {
+     "title": "MCP Food-for-Thought",
+     "url": "https://www.reillywood.com/blog/apis-dont-make-good-mcp-tools/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Completed Exercise",
+     "url": "https://drive.google.com/file/d/1YtpKFVG13DHyQ2i3HOtwyVJOV90nWeL2/view?usp=drive_link",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f04": {
+   "num": 4,
+   "title": "Building a custom MCP server",
+   "date": "2025-10-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1zSC2ra77XOUrJeyS85houg1DU7z9hq5Y4ebagTch-5o/edit?usp=drive_link",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Completed Exercise",
+     "url": "https://drive.google.com/file/d/1J6lgZWcxPzpCpjujJSnW1aAkCYF6Yxv3/view?usp=drive_link",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f05": {
+   "num": 5,
+   "title": "From first prompt to optimal IDE setup",
+   "date": "2025-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/11pQNCde_mmRnImBat0Zymnp8TCS_cT_1up7zbcj6Sjg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Specs Are the New Source Code",
+     "url": "https://blog.ravi-mehta.com/p/specs-are-the-new-source-code"
+    },
+    {
+     "title": "How Long Contexts Fail",
+     "url": "https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html"
+    },
+    {
+     "title": "Devin: Coding Agents 101",
+     "url": "https://devin.ai/agents101#introduction"
+    },
+    {
+     "title": "Getting AI to Work In Complex Codebases",
+     "url": "https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/ace-fca.md"
+    },
+    {
+     "title": "How FAANG Vibe Codes",
+     "url": "https://x.com/rohanpaul_ai/status/1959414096589422619"
+    },
+    {
+     "title": "Writing Effective Tools for Agents",
+     "url": "https://www.anthropic.com/engineering/writing-tools-for-agents"
+    }
+   ],
+   "links": [
+    {
+     "title": "Design Doc Template",
+     "url": "https://drive.google.com/file/d/1MZ0Qx68Vzw4x5x_XcV8XiPLp7fFDe1LJ/view?usp=drive_link",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f06": {
+   "num": 6,
+   "title": "Silas Alberti, Head of Research Cognition",
+   "date": "2025-10-10",
+   "lecturer": "Silas Alberti",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1i0pRttHf72lgz8C-n7DSegcLBgncYZe_ppU7dB9zhUA/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f07": {
+   "num": 7,
+   "title": "How to be an agent manager",
+   "date": "2025-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/19mgkwAnJDc7JuJy0zhhoY0ZC15DiNpxL8kchPDnRkRQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "How Anthropic Uses Claude Code",
+     "url": "https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf"
+    },
+    {
+     "title": "Claude Best Practices",
+     "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+    },
+    {
+     "title": "Awesome Claude Agents",
+     "url": "https://github.com/vijaythecoder/awesome-claude-agents"
+    },
+    {
+     "title": "Super Claude",
+     "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework"
+    },
+    {
+     "title": "Good Context Good Code",
+     "url": "https://blog.stockapp.com/good-context-good-code/"
+    },
+    {
+     "title": "Peeking Under the Hood of Claude Code",
+     "url": "https://medium.com/@outsightai/peeking-under-the-hood-of-claude-code-70f5a94a9a62"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f08": {
+   "num": 8,
+   "title": "Boris Cherney, Creator of Claude Code",
+   "date": "2025-10-17",
+   "lecturer": "Boris Cherny",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1bv7Zozn6z45CAh-IyX99dMPMyXCHC7zj95UfwErBYQ8/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f09": {
+   "num": 9,
+   "title": "How to Build a Breakout AI Developer Product",
+   "date": "2025-10-20",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Djd4eBLBbRkma8rFnJAWMT0ptct_UGB8hipmoqFVkxQ/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Warp University",
+     "url": "https://www.warp.dev/university?slug=university"
+    },
+    {
+     "title": "Warp vs Claude Code",
+     "url": "https://www.warp.dev/university/getting-started/warp-vs-claude-code"
+    },
+    {
+     "title": "How Warp Uses Warp to Build Warp",
+     "url": "https://notion.warp.dev/How-Warp-uses-Warp-to-build-Warp-21643263616d81a6b9e3e63fd8a7380c"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f10": {
+   "num": 10,
+   "title": "Zach Lloyd, CEO Warp",
+   "date": "2025-10-24",
+   "lecturer": "Zach Lloyd",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.figma.com/slides/kwbcmtqTFQMfUhiMH8BiEx/Warp---Stanford--Copy-?node-id=9-116&t=oBWBCk8mjg2l2NR5-1",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f11": {
+   "num": 11,
+   "title": "AI QA, SAST, DAST, and Beyond",
+   "date": "2025-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1C05bCLasMDigBbkwdWbiz4WrXibzi6ua4hQQbTod_8c/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "SAST vs DAST",
+     "url": "https://www.splunk.com/en_us/blog/learn/sast-vs-dast.html"
+    },
+    {
+     "title": "Copilot Remote Code Execution via Prompt Injection",
+     "url": "https://embracethered.com/blog/posts/2025/github-copilot-remote-code-execution-via-prompt-injection/"
+    },
+    {
+     "title": "Finding Vulnerabilities in Modern Web Apps Using Claude Code and OpenAI Codex",
+     "url": "https://semgrep.dev/blog/2025/finding-vulnerabilities-in-modern-web-apps-using-claude-code-and-openai-codex/"
+    },
+    {
+     "title": "Agentic AI Threats: Identity Spoofing and Impersonation Risks",
+     "url": "https://unit42.paloaltonetworks.com/agentic-ai-threats/"
+    },
+    {
+     "title": "OWASP Top Ten: The Leading Web Application Security Risks",
+     "url": "https://owasp.org/www-project-top-ten/"
+    },
+    {
+     "title": "Context Rot: Understanding Degradation in AI Context Windows",
+     "url": "https://research.trychroma.com/context-rot"
+    },
+    {
+     "title": "Vulnerability Prompt Analysis with O3",
+     "url": "https://github.com/SeanHeelan/o3_finds_cve-2025-37899/blob/master/system_prompt_uafs.prompt"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f12": {
+   "num": 12,
+   "title": "Isaac Evans, CEO Semgrep",
+   "date": "2025-10-31",
+   "lecturer": "Isaac Evans",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f13": {
+   "num": 13,
+   "title": "AI code review",
+   "date": "2025-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1NkPzpuSQt6Esbnr2-EnxM9007TL6ebSPFwITyVY-QxU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Code Reviews: Just Do It",
+     "url": "https://blog.codinghorror.com/code-reviews-just-do-it/"
+    },
+    {
+     "title": "How to Review Code Effectively",
+     "url": "https://github.blog/developer-skills/github/how-to-review-code-effectively-a-github-staff-engineers-philosophy/"
+    },
+    {
+     "title": "AI-Assisted Assessment of Coding Practices in Modern Code Review",
+     "url": "https://arxiv.org/pdf/2405.13565"
+    },
+    {
+     "title": "AI Code Review Implementation Best Practices",
+     "url": "https://graphite.dev/guides/ai-code-review-implementation-best-practices"
+    },
+    {
+     "title": "Code Review Essentials for Software Teams",
+     "url": "https://blakesmith.me/2015/02/09/code-review-essentials-for-software-teams.html"
+    },
+    {
+     "title": "Lessons from millions of AI code reviews",
+     "url": "https://www.youtube.com/watch?v=TswQeKftnaw"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f14": {
+   "num": 14,
+   "title": "Tomas Reimers, CPO Graphite",
+   "date": "2025-11-07",
+   "lecturer": "Tomas Reimers",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/1hwF-RIkOJ_OFy17BKhzFyCtxSS7Pcf7p/view?usp=drive_link",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f15": {
+   "num": 15,
+   "title": "End-to-end apps with a single prompt",
+   "date": "2025-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1GrVLsfMFIXMiGjIW9D7EJIyLYh_-3ReHHNd_vRfZUoo/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f16": {
+   "num": 16,
+   "title": "Gaspar Garcia, Head of AI Research Vercel",
+   "date": "2025-11-14",
+   "lecturer": "Gaspar Garcia",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Jf2aN5zIChd5tT86rZWWqY-iDWbxgR-uynKJxBR7E9E/edit?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f17": {
+   "num": 17,
+   "title": "Incident response and DevOps",
+   "date": "2025-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://docs.google.com/presentation/d/1Mfe-auWAsg9URCujneKnHr0AbO8O-_U4QXBVOlO4qp0/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Introduction to Site Reliability Engineering",
+     "url": "https://sre.google/sre-book/introduction/"
+    },
+    {
+     "title": "Observability Basics You Should Know",
+     "url": "https://last9.io/blog/traces-spans-observability-basics/"
+    },
+    {
+     "title": "Kubernetes Troubleshooting with AI",
+     "url": "https://resolve.ai/blog/kubernetes-troubleshooting-in-resolve-ai"
+    },
+    {
+     "title": "Your New Autonomous Teammate",
+     "url": "https://resolve.ai/blog/product-deep-dive"
+    },
+    {
+     "title": "Role of Multi Agent Systems in Making Software Engineers AI-native",
+     "url": "https://resolve.ai/blog/role-of-multi-agent-systems-AI-native-engineering"
+    },
+    {
+     "title": "Benefits of Agentic AI in On-call Engineering",
+     "url": "https://resolve.ai/blog/Top-5-Benefits"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f18": {
+   "num": 18,
+   "title": "Mayank Agarwal, CTO Resolve, and Milind Ganjoo, Technical Staff Resolve",
+   "date": "2025-11-21",
+   "lecturer": "Mayank Agarwal, Milind Ganjoo",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://drive.google.com/file/d/11WnEbMGc9kny_WBpMN10I8oP8XsiQOnM/view?usp=sharing",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f19": {
+   "num": 19,
+   "title": "Software development in 10 years",
+   "date": "2025-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  },
+  "f20": {
+   "num": 20,
+   "title": "Martin Casado, General Partner a16z",
+   "date": "2025-12-05",
+   "lecturer": "Martin Casado",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "materialsTerm": "Fall 2025"
+  }
+ },
+ "assignments": [
+  {
+   "title": "Week 1: Trace Dissection of a Real Claude Code Session",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week1/assignment.md",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 2: Build an MCP Server for a Third-Party API",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week2/assignment.md",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 3: Author a Skill",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week3/assignment.md",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 4: Make a Messy Repo Agent-Ready",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week4/assignment.md",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 5: Agent-Readiness Report",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/blob/master/week5/assignment.md",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 1: LLM Prompting Playground (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week1",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 2: First Steps in the AI IDE (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week2",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 3: Build a Custom MCP Server (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week3",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 4: Coding with Claude Code (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week4",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 5: Agentic Development with Warp (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week5",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 6: Writing Secure AI Code (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week6",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 7: Code Review Reps (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week7",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Week 8: Multi-stack Web App Builds (Fall 2025)",
+   "url": "https://github.com/mihail911/modern-software-dev-assignments/tree/fall2025/week8",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Moderate: weekly agent assignments, final project",
+  "bestFor": "developers adopting AI coding agents",
+  "topics": [
+   "Programming & SWE",
+   "AI Agents",
+   "Tools"
+  ]
+ },
+ "color": "#148F77",
+ "stats": {
+  "lectures": 39,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 17,
+  "assignments": 13
+ }
+}

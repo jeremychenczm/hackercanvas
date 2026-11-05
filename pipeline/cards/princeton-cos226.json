@@ -1,0 +1,11 @@
+{
+ "course": "princeton-cos226",
+ "whyHN": "Reviewers, mostly from the free Coursera version (Algorithms Part I and II), praise Sedgewick and Wayne's clear lectures and slides and the precisely specified, challenging Java assignments; a few warn that assignments take hours and the textbook is dense.",
+ "level": "Intermediate",
+ "workload": "Moderate: seven Java assignments, weekly quizzes, two exams",
+ "bestFor": "programmers learning classic algorithms in Java",
+ "topics": [
+  "Algorithms & Theory",
+  "Programming & SWE"
+ ]
+}

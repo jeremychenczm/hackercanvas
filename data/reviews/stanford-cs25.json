@@ -1,0 +1,75 @@
+{
+ "course": "stanford-cs25",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 2,
+  "mentionPeople": 2,
+  "mentionMonths": 2,
+  "labeled": 2,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 1
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
+ "score": 0.6667,
+ "grade": null,
+ "liked": [
+  {
+   "phrase": "keeps knowledge current",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2024": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "49089605",
+   "author": "storus",
+   "date": "2026-07-28",
+   "story": "Kimi Linear: An Expressive, Efficient Attention Architecture (2025)",
+   "storyId": 49082022,
+   "url": "https://news.ycombinator.com/item?id=49089605",
+   "text": "There was a presentation at CS 25 Transformers United about some phenomena like chain-of-thought emerging only after training LLMs with at least 1T tokens and only in LLMs of certain size.\n\nhttps://youtu.be/tVtOevLrt5U?t=923",
+   "ownChars": 188,
+   "stance": "reference",
+   "why": "Cites a CS25 talk on chain-of-thought emerging at scale.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40800137",
+   "author": "treprinum",
+   "date": "2024-06-26",
+   "story": "Ask HN: How to pivot to a Machine Learning engineer?",
+   "storyId": 40797858,
+   "url": "https://news.ycombinator.com/item?id=40800137",
+   "text": "No, but add ~5 years to master it if you are a decent academic performer, then additional few years to learn how to scale it up. Some folks could master it faster but most would likely fail due to the lack of commitment. There is also a bunch of folks that still live in RNN days and cast evil eyes at anyone who uses transformers (hello Jürgen!), so one has to consistently update their knowledge to be relevant (CS25 could help there).",
+   "ownChars": 437,
+   "stance": "rec",
+   "why": "Suggests CS25 for keeping transformer knowledge current.",
+   "liked": [
+    "keeps knowledge current"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "so one has to consistently update their knowledge to be relevant (CS25 could help there)"
+  }
+ ]
+}

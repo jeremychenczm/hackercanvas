@@ -1,6 +1,6 @@
 """Build data/reviews/<id>.json from HN mentions and their labels (HackerTube-style).
 
-    python -I pipeline/build_reviews.py
+    python -I pipeline/build_reviews.py [<course-id> ...]   # no ids = every course
 
 Inputs: pipeline/cache/hn/<id>.mentions.json (every qualifying comment, from
 sample_mentions.py) and data/reviews/<id>.labels.json (stances, see LABELING_PROMPT.md).
@@ -16,11 +16,13 @@ Numbers:
 import datetime as dt
 import json
 import statistics
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HN = ROOT / "pipeline" / "cache" / "hn"
+DUMP = ROOT / "pipeline" / "cache" / "hn_dump"  # courses covered by the full-archive scan
 REVIEWS = ROOT / "data" / "reviews"
 PRIOR = 2
 REC = ("strong_rec", "rec")
@@ -60,8 +62,10 @@ def build(cid):
     out = {
         "course": cid,
         "generated": dt.date.today().isoformat(),
-        "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; "
-                  "comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+        "method": ("Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule, plus HN Algolia for newer comments; "
+                   if (DUMP / f"{cid}.json").exists() else
+                   "HN Algolia search (all years) for the course's names, filtered by its match rule; ")
+                  + "comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
         "counts": {
             "mentions": len(mentions), "mentionPeople": len({m["author"] for m in mentions}),
             "mentionMonths": len({m["date"][:7] for m in mentions}), "labeled": len(labeled),
@@ -85,9 +89,12 @@ def build(cid):
 
 
 def main():
+    only = set(sys.argv[1:])  # course ids; none = every course
     rows = []
     for p in sorted(HN.glob("*.mentions.json")):
         cid = p.name[: -len(".mentions.json")]
+        if only and cid not in only:
+            continue
         r = build(cid)
         if r["counts"]["mentions"]:
             rows.append((cid, r))

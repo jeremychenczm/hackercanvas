@@ -1,0 +1,11 @@
+{
+ "course": "mit-6001",
+ "whyHN": "Reviewers call Abelson and Sussman's 1986 lectures charming and mind-opening, a companion to the SICP book that builds deep programming fundamentals; a few find them hard going and the delivery terse.",
+ "level": "Intro",
+ "workload": "Heavy: six Scheme projects, very challenging material",
+ "bestFor": "programmers wanting deep foundations in abstraction",
+ "topics": [
+  "Intro CS",
+  "PL & Compilers"
+ ]
+}

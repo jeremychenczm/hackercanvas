@@ -1,0 +1,987 @@
+{
+ "id": "mit-6s978-dgm",
+ "code": "6.S978",
+ "name": "Deep Generative Models",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Deep Learning",
+ "term": "Fall 2024",
+ "termStart": "2024-09-05",
+ "firstOffered": "Fall 2024",
+ "firstOfferedYear": 2024,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Kaiming He"
+ ],
+ "language": null,
+ "prerequisites": "6.S898 (now 6.7960) or equivalent, and 6.8300/6.8301 or 6.8610/6.8611",
+ "formerly": null,
+ "officialUrl": "https://mit-6s978.github.io/",
+ "sourceUrl": "https://mit-6s978.github.io/schedule.html",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Kaiming He's graduate seminar on deep generative models, mainly for computer vision with applications in robotics, biology and materials science: variational autoencoders, normalizing flows, autoregressive models and tokenizers, GANs, energy-based models, diffusion and flow matching. Instructor lectures alternate with student paper-reading seminars; students also do bi-weekly problem sets, present one paper, and write a final project as a blog post. MIT reused the number 6.S978 for a different course in Fall 2026.",
+ "hnAliases": [
+  "MIT 6.S978 Deep Generative Models",
+  "Kaiming He Deep Generative Models",
+  "mit-6s978.github.io",
+  "6.S978 Kaiming He"
+ ],
+ "hnMatch": "mit-6s978\\.github\\.io|(?<![\\w.])6\\.?s978\\b.{0,100}\\b(kaiming|generative)|\\b(kaiming|generative)\\b.{0,100}(?<![\\w.])6\\.?s978\\b|kaiming he'?s? (mit )?(deep )?generative models? (course|class|lectures?)",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2024 was the only offering. The course site links no lecture recordings, so there is no public video."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #1",
+     "url": "https://drive.google.com/drive/folders/18ApUM-i2h5AVDQu7zYmMvKlZH5I3vy1I?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #2",
+     "url": "https://drive.google.com/drive/folders/1a7nFsrYK-VlA3NwecXjN2Fp2OU-E4nJw?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #3",
+     "url": "https://drive.google.com/drive/folders/18dWKJYv2vXQ5VKV8kMqTwDJBWIe6O7PU?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "No class (student holiday)"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #4",
+     "url": "https://drive.google.com/drive/folders/1eY4KrD4Q5f4CIAUWWDbo_Zp1Qrv3Dfea?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #5",
+     "url": "https://drive.google.com/drive/folders/1naBf_tYfl4X_9kNL2qK9srT8tVlEq19R?usp=drive_link"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment #6",
+     "url": "https://drive.google.com/drive/folders/1diX47OdTMAFfP1BuEJSjQDRwDeWsRzKn?usp=sharing"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "No class (Thanksgiving)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Dec 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Final Presentation 1"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Presentation 2"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Lecture: Introduction",
+   "date": "2024-09-05",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/lec1_intro.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l02": {
+   "num": 2,
+   "title": "Reading: Modeling Image Prior",
+   "date": "2024-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Zoran & Weiss, From Learning Models of Natural Image Patches to Whole Image Restoration (ICCV 2011)",
+     "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6126278"
+    },
+    {
+     "title": "Zoran & Weiss, Natural Images, Gaussian Mixtures and Dead Leaves (NeurIPS 2012)",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/e97ee2054defb209c35fe4dc94599061-Paper.pdf"
+    },
+    {
+     "title": "Ulyanov et al., Deep Image Prior (CVPR 2018)",
+     "url": "https://openaccess.thecvf.com/content_cvpr_2018/papers/Ulyanov_Deep_Image_Prior_CVPR_2018_paper.pdf"
+    },
+    {
+     "title": "Optional: Efros & Leung, Texture Synthesis by Non-parametric Sampling (1999)",
+     "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=790383"
+    },
+    {
+     "title": "Optional: Barnes et al., PatchMatch (2009)",
+     "url": "https://3dvar.com/Barnes2009PatchMatch.pdf"
+    },
+    {
+     "title": "Optional: Freeman et al., Example-Based Super-Resolution (2002)",
+     "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=988747"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l03": {
+   "num": 3,
+   "title": "Lecture: Variational Autoencoder (VAE)",
+   "date": "2024-09-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/lec2_vae.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l04": {
+   "num": 4,
+   "title": "Reading: Normalizing Flows",
+   "date": "2024-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Rezende & Mohamed, Variational Inference with Normalizing Flows (ICML 2015)",
+     "url": "https://proceedings.mlr.press/v37/rezende15"
+    },
+    {
+     "title": "Kingma & Dhariwal, Glow: Generative Flow with Invertible 1x1 Convolutions (NeurIPS 2018)",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/d139db6a236200b21cc7f752979132d0-Abstract.html"
+    },
+    {
+     "title": "Behrmann et al., Invertible residual networks (ICML 2019)",
+     "url": "https://proceedings.mlr.press/v97/behrmann19a.html?ref=https://githubhelp.com"
+    },
+    {
+     "title": "Optional: Lilian Weng, Flow-based Deep Generative Models",
+     "url": "https://lilianweng.github.io/posts/2018-10-13-flow-models/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Lecture: Autoregressive (AR) Models",
+   "date": "2024-09-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/lec3_ar.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l06": {
+   "num": 6,
+   "title": "Reading: Autoregressive (AR) Models",
+   "date": "2024-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bengio & Bengio, Modeling High-Dimensional Discrete Data with Multi-Layer Neural Networks (NIPS 1999)",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/1999/file/e6384711491713d29bc63fc5eeb5ba4f-Paper.pdf"
+    },
+    {
+     "title": "Van Den Oord et al., Pixel Recurrent Neural Networks (ICML 2016)",
+     "url": "https://proceedings.mlr.press/v48/oord16.pdf"
+    },
+    {
+     "title": "Kingma et al., Improved Variational Inference with Inverse Autoregressive Flow (NIPS 2016)",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/ddeebdeefdb7e7e7a697e1c3e3d8ef54-Paper.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l07": {
+   "num": 7,
+   "title": "Reading: AR and tokenizers",
+   "date": "2024-09-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Yu et al., Language Model Beats Diffusion -- Tokenizer is Key to Visual Generation (ICLR 2024)",
+     "url": "https://arxiv.org/abs/2310.05737"
+    },
+    {
+     "title": "Tian et al., Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction",
+     "url": "https://arxiv.org/abs/2404.02905"
+    },
+    {
+     "title": "Yu et al., An Image is Worth 32 Tokens for Reconstruction and Generation",
+     "url": "https://arxiv.org/abs/2406.07550"
+    },
+    {
+     "title": "Optional: Chen et al., Generative Pretraining from Pixels (ICML 2020)",
+     "url": "https://proceedings.mlr.press/v119/chen20s/chen20s.pdf"
+    },
+    {
+     "title": "Optional: Ramesh et al., Zero-Shot Text-to-Image Generation (DALLE1, ICML 2021)",
+     "url": "https://arxiv.org/pdf/2102.12092"
+    },
+    {
+     "title": "Optional: Mentzer et al., Finite Scalar Quantization: VQ-VAE Made Simple",
+     "url": "https://arxiv.org/abs/2309.15505"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Reading: AR and Diffusion",
+   "date": "2024-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Li et al., Autoregressive Image Generation without Vector Quantization",
+     "url": "https://arxiv.org/abs/2406.11838"
+    },
+    {
+     "title": "Zhou et al., Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model",
+     "url": "https://www.arxiv.org/abs/2408.11039"
+    },
+    {
+     "title": "Xie et al., Show-o: One Single Transformer to Unify Multimodal Understanding and Generation",
+     "url": "https://arxiv.org/abs/2408.12528"
+    },
+    {
+     "title": "Optional: Hoogeboom et al., Autoregressive Diffusion Models (ICLR 2022)",
+     "url": "https://arxiv.org/abs/2110.02037"
+    },
+    {
+     "title": "Optional: Chen et al., Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+     "url": "https://arxiv.org/abs/2407.01392"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l09": {
+   "num": 9,
+   "title": "Lecture: Generative Adversarial Network (GAN)",
+   "date": "2024-10-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/lec4_gan.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l10": {
+   "num": 10,
+   "title": "Reading: GAN 1",
+   "date": "2024-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Sauer et al., StyleGAN-T (ICML 2023)",
+     "url": "https://arxiv.org/abs/2301.09515"
+    },
+    {
+     "title": "Kang et al., Scaling up GANs for Text-to-Image Synthesis (CVPR 2023)",
+     "url": "https://arxiv.org/abs/2303.05511"
+    },
+    {
+     "title": "Kang et al., Distilling Diffusion Models into Conditional GANs (ECCV 2024)",
+     "url": "https://arxiv.org/abs/2405.05967"
+    },
+    {
+     "title": "Optional: Tu, Learning Generative Models via Discriminative Approaches (CVPR 2007)",
+     "url": "https://ieeexplore.ieee.org/abstract/document/4270060"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l11": {
+   "num": 11,
+   "title": "Reading: GAN 2",
+   "date": "2024-10-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Huang et al., The GAN is dead; long live the GAN! A Modern GAN Baseline (ICML 2024)",
+     "url": "https://openreview.net/pdf/9197a4074900f763675c3c896d7c4ca3402a3c55.pdf"
+    },
+    {
+     "title": "Wang et al., Diffusion-GAN: Training GANs with Diffusion (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2206.02262"
+    },
+    {
+     "title": "Asokan et al., GANs Settle Scores!",
+     "url": "https://arxiv.org/abs/2306.01654"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l12": {
+   "num": 12,
+   "title": "Lecture: Energy-based Models, Score matching, Diffusion Models",
+   "date": "2024-10-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/lec5_diffusion.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Reading: Diffusion Models",
+   "date": "2024-10-22",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Ho & Salimans, Classifier-Free Diffusion Guidance (NeurIPS 2021)",
+     "url": "https://arxiv.org/abs/2207.12598"
+    },
+    {
+     "title": "Salimans & Ho, Progressive Distillation for Fast Sampling of Diffusion Models (ICLR 2022)",
+     "url": "https://arxiv.org/abs/2202.00512"
+    },
+    {
+     "title": "Hoogeboom et al., Simple diffusion: End-to-end diffusion for high resolution images (ICML 2023)",
+     "url": "https://arxiv.org/abs/2301.11093"
+    },
+    {
+     "title": "Optional: Rombach et al., High-Resolution Image Synthesis with Latent Diffusion Models (CVPR 2022)",
+     "url": "https://arxiv.org/abs/2112.10752"
+    },
+    {
+     "title": "Optional: Karras et al., Elucidating the Design Space of Diffusion-Based Generative Models (NeurIPS 2022)",
+     "url": "https://arxiv.org/abs/2206.00364"
+    },
+    {
+     "title": "Optional: Ramesh et al., Hierarchical Text-Conditional Image Generation with CLIP Latents",
+     "url": "https://arxiv.org/abs/2204.06125"
+    },
+    {
+     "title": "Optional: Chen, On the Importance of Noise Scheduling for Diffusion Models",
+     "url": "https://arxiv.org/pdf/2301.10972"
+    },
+    {
+     "title": "Optional: Sander Dieleman, Diffusion is spectral autoregression",
+     "url": "https://sander.ai/2024/09/02/spectral-autoregression.html"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Reading: Diffusion beyond Denoising",
+   "date": "2024-10-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bansal et al., Cold Diffusion: Inverting Arbitrary Image Transforms Without Noise",
+     "url": "https://arxiv.org/abs/2208.09392"
+    },
+    {
+     "title": "Rissanen et al., Generative Modelling With Inverse Heat Dissipation (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2206.13397"
+    },
+    {
+     "title": "Delbracio et al., Inversion by Direct Iteration (TMLR 2023)",
+     "url": "https://arxiv.org/abs/2303.11435"
+    },
+    {
+     "title": "Optional: Daras et al., Soft Diffusion: Score Matching for General Corruptions (TMLR 2023)",
+     "url": "https://arxiv.org/abs/2209.05442"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Reading: Discrete Diffusion",
+   "date": "2024-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Austin et al., Structured Denoising Diffusion Models in Discrete State-Spaces (NeurIPS 2021)",
+     "url": "https://arxiv.org/abs/2107.03006"
+    },
+    {
+     "title": "Gong et al., DiffuSeq: Sequence to Sequence Text Generation with Diffusion Models (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2210.08933"
+    },
+    {
+     "title": "Lou et al., Discrete Diffusion Modeling by Estimating the Ratios of the Data Distribution (ICML 2024)",
+     "url": "https://arxiv.org/abs/2310.16834"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Reading: Flow Matching 1",
+   "date": "2024-10-31",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Lipman et al., Flow Matching for Generative Modeling (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2210.02747"
+    },
+    {
+     "title": "Albergo et al., Building Normalizing Flows with Stochastic Interpolants (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2209.15571"
+    },
+    {
+     "title": "Liu et al., Flow Straight and Fast: Rectified Flow (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2209.03003"
+    },
+    {
+     "title": "Optional: Fjelde et al., An Introduction to Flow Matching",
+     "url": "https://mlg.eng.cam.ac.uk/blog/2024/01/20/flow-matching.html#figure-forward_samples-one-color-1"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Reading: Flow Matching 2",
+   "date": "2024-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Esser et al., Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (ICML 2024)",
+     "url": "https://arxiv.org/abs/2403.03206"
+    },
+    {
+     "title": "Ma et al., SiT: Scalable Interpolant Transformers (ECCV 2024)",
+     "url": "https://arxiv.org/abs/2401.08740"
+    },
+    {
+     "title": "Gat et al., Discrete Flow Matching",
+     "url": "https://arxiv.org/abs/2407.15595"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Guest Lecture: Ensuring Data Ownership in Generative Models",
+   "date": "2024-11-07",
+   "lecturer": "Jun-Yan Zhu",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/data_ownership_MIT_guest_lecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Reading: Application - Videos",
+   "date": "2024-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Bar-Tal et al., Lumiere: A Space-Time Diffusion Model for Video Generation",
+     "url": "https://arxiv.org/abs/2401.12945"
+    },
+    {
+     "title": "Bruce et al., Genie: Generative Interactive Environments",
+     "url": "https://arxiv.org/abs/2402.15391"
+    },
+    {
+     "title": "The Movie Gen team @ Meta, Movie Gen: A Cast of Media Foundation Models",
+     "url": "https://ai.meta.com/static-resource/movie-gen-research-paper"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Reading: Application - 3D and Geometry",
+   "date": "2024-11-14",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Poole et al., DreamFusion: Text-to-3D using 2D Diffusion (ICLR 2023)",
+     "url": "https://arxiv.org/abs/2209.14988"
+    },
+    {
+     "title": "Hong et al., LRM: Large Reconstruction Model for Single Image to 3D (ICLR 2024)",
+     "url": "https://arxiv.org/abs/2311.04400"
+    },
+    {
+     "title": "Siddiqui et al., MeshGPT (CVPR 2024)",
+     "url": "https://nihalsid.github.io/mesh-gpt/"
+    },
+    {
+     "title": "Optional: Zhang et al., CLAY (SIGGRAPH 2024)",
+     "url": "https://arxiv.org/abs/2406.13897"
+    },
+    {
+     "title": "Optional: Wei et al., MeshLRM",
+     "url": "https://sarahweiii.github.io/meshlrm/"
+    },
+    {
+     "title": "Optional: Shen et al., Flexible Isosurface Extraction for Gradient-Based Mesh Optimization (SIGGRAPH 2023)",
+     "url": "https://research.nvidia.com/labs/toronto-ai/flexicubes/"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Reading: Application - Robotics",
+   "date": "2024-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Janner et al., Planning with Diffusion for Flexible Behavior Synthesis (ICML 2022)",
+     "url": "https://arxiv.org/abs/2205.09991"
+    },
+    {
+     "title": "Chi et al., Diffusion Policy (RSS 2023)",
+     "url": "https://arxiv.org/abs/2303.04137"
+    },
+    {
+     "title": "Yang et al., UniSim: Learning Interactive Real-World Simulators (ICLR 2024)",
+     "url": "https://arxiv.org/abs/2310.06114"
+    },
+    {
+     "title": "Optional: Driess et al., PaLM-E: An Embodied Multimodal Language Model (ICML 2023)",
+     "url": "https://arxiv.org/abs/2303.03378"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 22,
+   "title": "Guest Lecture: Consistency Models",
+   "date": "2024-11-21",
+   "lecturer": "Yang Song",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://mit-6s978.github.io/assets/pdfs/CM_lecture.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l23": {
+   "num": 23,
+   "title": "Reading: Application - Material Science",
+   "date": "2024-11-26",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Jin et al., Junction Tree Variational Autoencoder for Molecular Graph Generation (ICML 2018)",
+     "url": "https://arxiv.org/pdf/1802.04364"
+    },
+    {
+     "title": "Hoogeboom et al., Equivariant Diffusion for Molecule Generation in 3D (ICML 2022)",
+     "url": "https://proceedings.mlr.press/v162/hoogeboom22a"
+    },
+    {
+     "title": "Zhou et al., Uni-Mol: A Universal 3D Molecular Representation Learning Framework (ICLR 2023)",
+     "url": "https://openreview.net/forum?id=6K2RM6wVqKu"
+    },
+    {
+     "title": "Optional: Xu et al., Geometric Latent Diffusion Models for 3D Molecule Generation (ICML 2023)",
+     "url": "https://arxiv.org/abs/2305.01140"
+    },
+    {
+     "title": "Optional: Arts et al., Two for One: Diffusion Models and Force Fields for Coarse-Grained Molecular Dynamics",
+     "url": "https://arxiv.org/abs/2302.00600"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l24": {
+   "num": 24,
+   "title": "Reading: Application - Protein and Biology",
+   "date": "2024-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Watson et al., De novo design of protein structure and function with RFdiffusion (Nature)",
+     "url": "https://www.nature.com/articles/s41586-023-06415-8"
+    },
+    {
+     "title": "Abramson et al., Accurate structure prediction of biomolecular interactions with AlphaFold 3 (Nature)",
+     "url": "https://www.nature.com/articles/s41586-024-07487-w"
+    },
+    {
+     "title": "Ingraham et al., Illuminating protein space with a programmable generative model (Nature)",
+     "url": "https://www.nature.com/articles/s41586-023-06728-8"
+    }
+   ],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment #1",
+   "url": "https://drive.google.com/drive/folders/18ApUM-i2h5AVDQu7zYmMvKlZH5I3vy1I?usp=sharing",
+   "assigned": "2024-09-10",
+   "due": "2024-09-24"
+  },
+  {
+   "title": "Assignment #2",
+   "url": "https://drive.google.com/drive/folders/1a7nFsrYK-VlA3NwecXjN2Fp2OU-E4nJw?usp=sharing",
+   "assigned": "2024-09-24",
+   "due": "2024-10-08"
+  },
+  {
+   "title": "Assignment #3",
+   "url": "https://drive.google.com/drive/folders/18dWKJYv2vXQ5VKV8kMqTwDJBWIe6O7PU?usp=sharing",
+   "assigned": "2024-10-08",
+   "due": "2024-10-22"
+  },
+  {
+   "title": "Assignment #4",
+   "url": "https://drive.google.com/drive/folders/1eY4KrD4Q5f4CIAUWWDbo_Zp1Qrv3Dfea?usp=sharing",
+   "assigned": "2024-10-22",
+   "due": "2024-11-05"
+  },
+  {
+   "title": "Assignment #5",
+   "url": "https://drive.google.com/drive/folders/1naBf_tYfl4X_9kNL2qK9srT8tVlEq19R?usp=drive_link",
+   "assigned": "2024-11-05",
+   "due": "2024-11-19"
+  },
+  {
+   "title": "Assignment #6",
+   "url": "https://drive.google.com/drive/folders/1diX47OdTMAFfP1BuEJSjQDRwDeWsRzKn?usp=sharing",
+   "assigned": "2024-11-19",
+   "due": "2024-12-03"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Moderate: six psets, paper talk, blog-post project",
+  "bestFor": "grad researchers working on generative models",
+  "topics": [
+   "Deep Learning",
+   "Computer Vision"
+  ]
+ },
+ "color": "#922B21",
+ "stats": {
+  "lectures": 24,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 7,
+  "assignments": 6
+ }
+}

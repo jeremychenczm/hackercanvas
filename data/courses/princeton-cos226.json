@@ -1,0 +1,996 @@
+{
+ "id": "princeton-cos226",
+ "code": "COS 226",
+ "name": "Algorithms and Data Structures",
+ "school": "Princeton University",
+ "schoolShort": "Princeton",
+ "topic": "Algorithms & Theory",
+ "term": "Fall 2026",
+ "termStart": "2026-09-03",
+ "firstOffered": "1992",
+ "firstOfferedYear": 1992,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Kevin Wayne",
+  "Marcel Dall'Agnol",
+  "Bob Tarjan"
+ ],
+ "language": "Java",
+ "prerequisites": "COS 126 or approval by the COS placement officer",
+ "formerly": null,
+ "officialUrl": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/",
+ "sourceUrl": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures.php",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Princeton's second programming course, built on Sedgewick and Wayne's Algorithms, 4th edition: union-find, analysis of algorithms, stacks and queues, sorting, priority queues, binary search trees, balanced trees, hash tables, graph search, minimum spanning trees, shortest paths, dynamic programming and intractability. Students implement the algorithms in seven Java assignments such as Percolation, Autocomplete, K-d trees, WordNet and Seam Carving.",
+ "hnAliases": [
+  "COS 226",
+  "COS226",
+  "algs4",
+  "Sedgewick",
+  "Algorithms Part I",
+  "Princeton algorithms course"
+ ],
+ "hnMatch": "(?<![\\w.])cos ?226\\b|\\balgs4\\b|sedgewick.{0,40}(coursera|mooc|course|class|lectures)|(coursera|mooc).{0,40}sedgewick|princeton.{0,40}algorithms,? (part|course|class|mooc)|algorithms,? part (i|1|ii|2)\\b.{0,40}(princeton|sedgewick|coursera)",
+ "video": {
+  "status": "none",
+  "term": null,
+  "playlist": null,
+  "note": "Fall 2026 lecture recordings are on Panopto inside Canvas (Princeton login). The booksite's studio lecture videos are by subscription (CUbits), and the same lectures are in the Coursera MOOCs Algorithms Part I and II, linked on the matching lectures."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 31",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 7",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 14",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Percolation",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/percolation/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "assignment",
+     "title": "Queues",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/queues/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 28",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "assignment",
+     "title": "Autocomplete",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/autocomplete/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "event",
+     "title": "Midterm exam (in class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 2",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "assignment",
+     "title": "K-d Trees",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/kdtree/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "WordNet",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/wordnet/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "Seam Carving",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/seam/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "No lecture"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Dec 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "Fraud Detection",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/fraud/specification.php"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 14",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final exam (Fri Dec 18, 8:30am)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 0,
+   "title": "Introduction / Percolation",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/00Introduction.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 1.1: Programming Model",
+     "url": "https://algs4.cs.princeton.edu/11model"
+    },
+    {
+     "title": "Algorithms 4/e, Section 1.2: Data Abstraction",
+     "url": "https://algs4.cs.princeton.edu/12oop"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: Percolation",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/Percolation.pdf",
+     "kind": "slides"
+    }
+   ],
+   "description": null
+  },
+  "l02": {
+   "num": 1,
+   "title": "Union–Find",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/15UnionFind.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 1.5: Case Study: Union-Find",
+     "url": "https://algs4.cs.princeton.edu/15uf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Quick-union",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/15DemoQuickUnion/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Weighted quick-union",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/15DemoWeightedQuickUnion/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l03": {
+   "num": 2,
+   "title": "Analysis of Algorithms",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/14AnalysisOfAlgorithms.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 1.4: Analysis of Algorithms",
+     "url": "https://algs4.cs.princeton.edu/14analysis"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l04": {
+   "num": 3,
+   "title": "Stacks and Queues I: Resizable Arrays",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/13StacksAndQueuesI.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 1.3: Stacks and Queues",
+     "url": "https://algs4.cs.princeton.edu/13stacks"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Function-call stack",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/13DemoFunctionCallStack/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Resizable-array queue",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/13DemoResizableArrayQueue/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 4,
+   "title": "Stacks and Queues II: Linked Lists",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/13StacksAndQueuesII.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 1.3: Stacks and Queues",
+     "url": "https://algs4.cs.princeton.edu/13stacks"
+    }
+   ],
+   "links": [
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l06": {
+   "num": 5,
+   "title": "Elementary Sorts",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/21ElementarySorts.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 2.1: Elementary Sorts",
+     "url": "https://algs4.cs.princeton.edu/21elementary"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Selection sort",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/21DemoSelectionSort/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Insertion sort",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/21DemoInsertionSort/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Binary search",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/14DemoBinarySearch/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l07": {
+   "num": 6,
+   "title": "Mergesort",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/22Mergesort.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 2.2: Mergesort",
+     "url": "https://algs4.cs.princeton.edu/22mergesort"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Merging",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/22DemoMerge/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 7,
+   "title": "Quicksort",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/23Quicksort.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 2.3: Quicksort",
+     "url": "https://algs4.cs.princeton.edu/23quicksort"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Quicksort",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/23DemoQuicksort/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: 2-way partitioning",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/23DemoSedgewickHoarePartitioning/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: 3-way partitioning",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/23DemoDijkstraPartitioning/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Quickselect",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/23DemoQuickselect/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l09": {
+   "num": 8,
+   "title": "Priority Queues",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/24PriorityQueues.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 2.4: Priority Queues",
+     "url": "https://algs4.cs.princeton.edu/24pq"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Heap operations",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/24DemoBinaryHeap/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l10": {
+   "num": 9,
+   "title": "Elementary Symbol Tables / BSTs",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/31ElementarySymbolTables.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 3.1: Symbol Tables",
+     "url": "https://algs4.cs.princeton.edu/31elementary"
+    },
+    {
+     "title": "Algorithms 4/e, Section 3.2: Binary Search Trees",
+     "url": "https://algs4.cs.princeton.edu/32bst"
+    }
+   ],
+   "links": [
+    {
+     "title": "Slides: BSTs",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/32BinarySearchTrees.pdf",
+     "kind": "slides"
+    },
+    {
+     "title": "Demo: BST operations",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/32DemoBinarySearchTree/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l11": {
+   "num": 10,
+   "title": "Balanced Search Trees",
+   "date": "2026-10-08",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/33BalancedSearchTrees.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 3.3: Balanced Search Trees",
+     "url": "https://algs4.cs.princeton.edu/33balanced"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: 2–3 trees",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/33Demo23Tree/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Red–black BSTs",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/33DemoRedBlackBST/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l12": {
+   "num": 11,
+   "title": "Hash Tables",
+   "date": "2026-10-13",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/34HashTables.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 3.4: Hash Tables",
+     "url": "https://algs4.cs.princeton.edu/34hash"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Linear probing",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/34DemoLinearProbingHashTable/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Geometric Applications of BSTs",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/99GeometricSearch.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Demo: Line segment intersection",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/99DemoLineSegmentIntersection/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: K-d trees",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/99DemoKdTree/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part I)",
+     "url": "https://www.coursera.org/learn/algorithms-part1",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Graphs and Digraphs I",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/40GraphsDigraphsI.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 4.1: Undirected Graphs",
+     "url": "https://algs4.cs.princeton.edu/41graph"
+    },
+    {
+     "title": "Algorithms 4/e, Section 4.2: Directed Graphs",
+     "url": "https://algs4.cs.princeton.edu/42digraph"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: DFS (directed graph)",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/42DemoDirectedPathsDFS/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: DFS (undirected graph)",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/41DemoDFS/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part II)",
+     "url": "https://www.coursera.org/learn/algorithms-part2",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l15": {
+   "num": 15,
+   "title": "Graphs and Digraphs II",
+   "date": "2026-11-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/40GraphsDigraphsII.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 4.1: Undirected Graphs",
+     "url": "https://algs4.cs.princeton.edu/41graph"
+    },
+    {
+     "title": "Algorithms 4/e, Section 4.2: Directed Graphs",
+     "url": "https://algs4.cs.princeton.edu/42digraph"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: BFS (directed graph)",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/42DemoDirectedBFS/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Topological sort",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/42DemoTopologicalSort/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part II)",
+     "url": "https://www.coursera.org/learn/algorithms-part2",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Minimum Spanning Trees",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/43MinimumSpanningTrees.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 4.3: Minimum Spanning Trees",
+     "url": "https://algs4.cs.princeton.edu/43mst"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Kruskal",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/43DemoKruskal/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Prim",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/43DemoPrim/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part II)",
+     "url": "https://www.coursera.org/learn/algorithms-part2",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l17": {
+   "num": 17,
+   "title": "Shortest Paths",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/44ShortestPaths.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Algorithms 4/e, Section 4.4: Shortest Paths",
+     "url": "https://algs4.cs.princeton.edu/44sp"
+    }
+   ],
+   "links": [
+    {
+     "title": "Demo: Bellman–Ford",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/44DemoBellmanFord/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Demo: Dijkstra",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/demos/44DemoDijkstra/index.html",
+     "kind": "link"
+    },
+    {
+     "title": "Video lectures (Coursera, Algorithms Part II)",
+     "url": "https://www.coursera.org/learn/algorithms-part2",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Dynamic Programming",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/DynamicProgramming.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Dynamic Programming readings",
+     "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/DynamicProgramming-IntroCS.pdf"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "l19": {
+   "num": 19,
+   "title": "Reductions",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Video lectures (Coursera, Algorithms Part II)",
+     "url": "https://www.coursera.org/learn/algorithms-part2",
+     "kind": "video"
+    }
+   ],
+   "description": null
+  },
+  "l20": {
+   "num": 20,
+   "title": "Intractability",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/Intractability.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l21": {
+   "num": 22,
+   "title": "Multiplicative Weights",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/99MultiplicativeWeights.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  },
+  "l22": {
+   "num": 23,
+   "title": "Algorithm Design",
+   "date": "2026-12-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/lectures/AlgorithmDesign.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null
+  }
+ },
+ "assignments": [
+  {
+   "title": "Percolation",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/percolation/specification.php",
+   "assigned": null,
+   "due": "2026-09-14"
+  },
+  {
+   "title": "Queues",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/queues/specification.php",
+   "assigned": null,
+   "due": "2026-09-21"
+  },
+  {
+   "title": "Autocomplete",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/autocomplete/specification.php",
+   "assigned": null,
+   "due": "2026-10-05"
+  },
+  {
+   "title": "K-d Trees",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/kdtree/specification.php",
+   "assigned": null,
+   "due": "2026-11-02"
+  },
+  {
+   "title": "WordNet",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/wordnet/specification.php",
+   "assigned": null,
+   "due": "2026-11-09"
+  },
+  {
+   "title": "Seam Carving",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/seam/specification.php",
+   "assigned": null,
+   "due": "2026-11-16"
+  },
+  {
+   "title": "Fraud Detection",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/assignments/fraud/specification.php",
+   "assigned": null,
+   "due": "2026-12-07"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Reviewers, mostly from the free Coursera version (Algorithms Part I and II), praise Sedgewick and Wayne's clear lectures and slides and the precisely specified, challenging Java assignments; a few warn that assignments take hours and the textbook is dense.",
+  "level": "Intermediate",
+  "workload": "Moderate: seven Java assignments, weekly quizzes, two exams",
+  "bestFor": "programmers learning classic algorithms in Java",
+  "topics": [
+   "Algorithms & Theory",
+   "Programming & SWE"
+  ]
+ },
+ "color": "#922B21",
+ "stats": {
+  "lectures": 22,
+  "videos": 0,
+  "olderVideos": 0,
+  "slides": 21,
+  "assignments": 7
+ }
+}

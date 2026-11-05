@@ -1,0 +1,955 @@
+{
+ "course": "princeton-cos226",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 143,
+  "mentionPeople": 118,
+  "mentionMonths": 75,
+  "labeled": 60,
+  "people": 28,
+  "reviewMonths": 26,
+  "strong_rec": 9,
+  "rec": 18,
+  "mixed": 0,
+  "critical": 1,
+  "joke": 0,
+  "reference": 18
+ },
+ "hnScore": 29.0,
+ "recMonths": 25,
+ "strongMonths": 8,
+ "score": 0.9333,
+ "grade": "A-",
+ "liked": [
+  {
+   "phrase": "high-quality MOOC",
+   "count": 4
+  },
+  {
+   "phrase": "great lecture slides",
+   "count": 3
+  },
+  {
+   "phrase": "clear lectures",
+   "count": 3
+  },
+  {
+   "phrase": "great programming assignments",
+   "count": 3
+  },
+  {
+   "phrase": "straightforward material",
+   "count": 1
+  },
+  {
+   "phrase": "approachable fundamentals",
+   "count": 1
+  },
+  {
+   "phrase": "engaging video lectures",
+   "count": 1
+  },
+  {
+   "phrase": "elegant working code",
+   "count": 1
+  },
+  {
+   "phrase": "excellent video lectures",
+   "count": 1
+  },
+  {
+   "phrase": "good refresher",
+   "count": 1
+  }
+ ],
+ "caveats": [
+  {
+   "phrase": "slow monotone lectures",
+   "count": 1
+  },
+  {
+   "phrase": "assignments take hours",
+   "count": 1
+  },
+  {
+   "phrase": "less hand-holding",
+   "count": 1
+  },
+  {
+   "phrase": "dense textbook",
+   "count": 1
+  },
+  {
+   "phrase": "poorly explained assignment",
+   "count": 1
+  }
+ ],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2011": 2,
+  "2012": 8,
+  "2013": 22,
+  "2014": 9,
+  "2015": 12,
+  "2016": 9,
+  "2017": 12,
+  "2018": 16,
+  "2019": 9,
+  "2020": 6,
+  "2021": 21,
+  "2022": 5,
+  "2023": 8,
+  "2024": 2,
+  "2025": 1,
+  "2026": 1
+ },
+ "reviews": [
+  {
+   "id": "39614455",
+   "author": "__rito__",
+   "date": "2024-03-06",
+   "story": "Accenture to Acquire Udacity",
+   "storyId": 39610931,
+   "url": "https://news.ycombinator.com/item?id=39614455",
+   "text": "A lot of people are wondering why MOOCs as a whole industry failed. I learned a lot from MOOCs, and can attribute much of my professional success to MOOCs. I can think of these reasons-\n\n1. There are so much great content available for free, it almost doesn't make sense to pay for stuff.\n\n2. Lots of universities, including MIT, NYU release their content for free along with handouts, assignments, problem sets, etc. And many great professors from other unis also release a lot of courses for free.\n\n3. Much of the focus was on certificates, and honestly employers don't value them a lot, and higher education institutes don't value them at all.\n\n4. Quality diminished in MOOCs. The early MOOCs from 2010s are of greater quality than the stuff that are released recently.\n\n5. To make it in life, you are far better off with a university degree rather than without. And, people can't solely rely on online education.\n\n6. MOOCs are expensive. Udacity nanodegrees were $1,000. My entire Master’s degree in CS was ~$1500 (in India).\n\n7. They started focusing more on online degrees which almost no one value. And they are obscenely expensive. And platforms focus more and more on them. Think of Sedgewick's Algorithms course on Coursera. I don't see any new course of similar quality there. Focus is entirely on the online \"degrees\".\n\n8. Good people left to do something cooler to them. The people who created Coursera,  Udacity, etc. now do something else. Most provably some AI startup. People not sim",
+   "ownChars": 2634,
+   "stance": "rec",
+   "why": "Holds up Sedgewick's Coursera course as a quality benchmark newer MOOCs lack.",
+   "liked": [
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Think of Sedgewick's Algorithms course on Coursera. I don't see any new course of similar quality there."
+  },
+  {
+   "id": "37162147",
+   "author": "microtonal",
+   "date": "2023-08-17",
+   "story": "Mastermind Solver",
+   "storyId": 37156842,
+   "url": "https://news.ycombinator.com/item?id=37162147",
+   "text": "Ah, yeah, the online poker example is in Sedgwick and Wayne’s books and/or slides.\n\nFound it:\n\nhttps://algs4.cs.princeton.edu/lectures/keynote/21Elementary...\n\nSlide 61-62, has some more references.",
+   "ownChars": 135,
+   "stance": "reference",
+   "why": "Points to its elementary sorts slides for the online poker example.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36605488",
+   "author": "btown",
+   "date": "2023-07-05",
+   "story": "Regex engine internals as a library",
+   "storyId": 36600263,
+   "url": "https://news.ycombinator.com/item?id=36605488",
+   "text": "https://www.cs.princeton.edu/courses/archive/fall19/cos226/l... and https://kean.blog/post/lets-build-regex are excellent introductions to implementing a (very) simplified regex engine: construct a nondetermistic finite state automaton for the regex, then perform a graph search on the resulting digraph; if the vertex corresponding to your end state is reachable, you have a match.\n\nI think this exercise is valuable for anyone writing regexes to not only understand that there's less magic than one might think, but also to visualize a bunch of balls bouncing along an NFA - that bug you inevitably hit in production due to catastrophic backtracking now takes on a physical meaning!\n\nSeparately re: the OP, https://github.com/rust-lang/regex/issues/822 (and specifically BurntSushi's comment at the very end of the issue) adds really useful context to the paragraph in the OP about niche APIs: https://blog.burntsushi.net/regex-internals/#problem-request... - searching with multiple regexes simultaneously against a text is both incredibly complex and incredibly useful, and I can't wait to see what the community comes up with for this pattern!",
+   "ownChars": 937,
+   "stance": "rec",
+   "why": "Calls a COS 226 regular expressions lecture an excellent intro to regex engines.",
+   "liked": [
+    "great lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "are excellent introductions to implementing a (very) simplified regex engine"
+  },
+  {
+   "id": "30619719",
+   "author": "rg111",
+   "date": "2022-03-09",
+   "story": "Ask HN: Which are the best computer science MOOCs?",
+   "storyId": 30618598,
+   "url": "https://news.ycombinator.com/item?id=30619719",
+   "text": "computer science is an extremely broad area. Narrow it down, maybe?\n\n1. Introduction to Computational Thinking at MIT was a great one.\n\n2. Robert Ghrist has the best set of SV Calculus courses on Coursera.\n\n3. Gilbert Strang's LA courses are the best.\n\n4. For Algorithms course, I would recommend Sedgewick and Wayne's course on Coursera.\n\n5. For PL course, go with the WashU course on Coursera.\n\n6. For Machine Learning, you should start with Andrew Ng's Machine Learning.\n\n7. Cryptography I, II by Dan Boneh is a great one.\n\n8. Introduction to Programming with Python at MIT on edX is a good course. And so is CS50 by David J. Malan.\n\n9. The nand2tetris course on Coursera.\n\nThese are some that I can vouch for. You did not mention your level or what topic you want to learn.\n\nThe best way is to do a google search for moocs, and try several of them out, and pick one with the teacher whose teaching style you like the most.\n\nIn MOOCs that are not mandated, the personality of the teacher matters a lot. In my opinion- it is the most important factor.\n\nYou should also look up courses where all materials are publicly available- tests, assignments, homework problems, etc. If some parts are not, you can always email a prof, and they will almost never turn you down.\n\nFollow discussions on Reddit. Engage in discussions, too.\n\nYou should look up https://teachyourselfcs.com and check out the recorded courses there. Do the ones that you would like.",
+   "ownChars": 1423,
+   "stance": "rec",
+   "why": "Vouches for Sedgewick and Wayne's Coursera course as the algorithms MOOC.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For Algorithms course, I would recommend Sedgewick and Wayne's course on Coursera."
+  },
+  {
+   "id": "29501070",
+   "author": "bennysomething",
+   "date": "2021-12-09",
+   "story": "Ask HN: I'm looking for a good book on the fundamentals of CS",
+   "storyId": 29498220,
+   "url": "https://news.ycombinator.com/item?id=29501070",
+   "text": "Interesting, I was working through sedgewick course on Coursera, I hit a bit of a wall, it seemed like one of the assignments was just really badly explained. However lots of other students were fine so it's probably me. I considered getting the grokking booking instead.\n\nWhat's the main difference between sedgewick and the grok algo book?",
+   "ownChars": 341,
+   "stance": "critical",
+   "why": "Hit a wall in the Coursera course; one assignment seemed badly explained.",
+   "liked": [],
+   "caveats": [
+    "poorly explained assignment"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it seemed like one of the assignments was just really badly explained."
+  },
+  {
+   "id": "29218148",
+   "author": "dhanna",
+   "date": "2021-11-14",
+   "story": "Ask HN: Looking for a book on algorithms and data structures",
+   "storyId": 29217252,
+   "url": "https://news.ycombinator.com/item?id=29218148",
+   "text": "Yes there’s lots of algorithm books! Too many to learn them all. I had an anxiety attack and bought most of the introductory algo books mentioned in CLRS chapter 1.\n\nI liked ALGS4 by Sedgewick as my introduction to Algorithms. I still refer to the Coursera course.  I actually started with CLRS and doubled back to ALGS4. I wish I did it in reverse order but it was still useful reading CLRS and refreshing my math skills.\n\nI would say grab a few and see which ones you like. CLRS, ALGS4, Algorithm Design Manual, and Algorithm Design by Kleinberg and Tardos are a good start. You can look in the bibliography of each books for more suggestions from the experts themselves.",
+   "ownChars": 673,
+   "stance": "rec",
+   "why": "Liked the Sedgewick material as an introduction and still refers to the Coursera course.",
+   "liked": [
+    "good introduction"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I liked ALGS4 by Sedgewick as my introduction to Algorithms. I still refer to the Coursera course."
+  },
+  {
+   "id": "27208102",
+   "author": "strikelaserclaw",
+   "date": "2021-05-19",
+   "story": "Ask HN: How do I learn Data Structures and Algorithms",
+   "storyId": 27206578,
+   "url": "https://news.ycombinator.com/item?id=27208102",
+   "text": "i keep CLRS as a reference book and i regularly read a chapter on something i find interesting, it's been a great book in my collection. For lectures, i recommend the algorithms course by Robert Sedgewick on Coursera, his way of presenting the material is extremely clear. Here are some key things i think you should know : 1)analyzing time + space complexity - omega (lower bound), theta, and big o notation 2) quick sort, merge sort (study quick sort more extensively because the partitioning idea is used in other algorithms), radix sort (what does it mean when a sort is stable? why is this idea important) - radix sort is used in some string sorting algorithms 2)binary search 3)Binary Search Trees, maybe a little bit about B-Trees (this is more for personal knowledge than interviews) 4)dictionary implementation 5)Graph representation (adj-list-matrix) and graph processing algorithms (mainly DFS and BFS and what properties do they have? can you detect a cycle in a graph?) You could also study minimum spanning tree algorithms and shortest path algorithms 6)Backtracking 7)Dynamic programming 8)Greedy algorithms\n\nfinally get a leetcode account. In many leetcode problems you don't need to know alot of these things i mentioned but studying those topics will allow you to learn different ways of thinking about problems solving.",
+   "ownChars": 1338,
+   "stance": "rec",
+   "why": "Recommends the Coursera course for lectures; presentation is extremely clear.",
+   "liked": [
+    "clear lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For lectures, i recommend the algorithms course by Robert Sedgewick on Coursera, his way of presenting the material is extremely clear."
+  },
+  {
+   "id": "26078968",
+   "author": "alanfranz",
+   "date": "2021-02-09",
+   "story": "Algorithms by Jeff Erickson",
+   "storyId": 26074289,
+   "url": "https://news.ycombinator.com/item?id=26078968",
+   "text": "I think the ideal would be something like an autograder, rather than a solution. There used to be a Coursera class from Princeton that relied on Sedgewick and Wayne algorithms book, and the class was very, very good.\n\nThen we must hope people don't publish solutions on github!",
+   "ownChars": 277,
+   "stance": "strong_rec",
+   "why": "Remembers the Princeton Coursera class and its autograder as very, very good.",
+   "liked": [
+    "autograded assignments",
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There used to be a Coursera class from Princeton that relied on Sedgewick and Wayne algorithms book, and the class was very, very good."
+  },
+  {
+   "id": "25247955",
+   "author": "hartem_",
+   "date": "2020-11-29",
+   "story": "Ask HN: Top Coursera Courses?",
+   "storyId": 25245125,
+   "url": "https://news.ycombinator.com/item?id=25247955",
+   "text": "- Algorithms I and II by R. Sedgewick are great (https://www.coursera.org/instructor/~250165). Super easy to understand and very deep/nuanced at the same time.\n\n- Automata Theory by J. Ullman is also really good. It used to be on Coursera but is now on EdX (https://www.edx.org/course/automata-theory)",
+   "ownChars": 213,
+   "stance": "strong_rec",
+   "why": "Calls Algorithms I and II great: easy to understand yet deep.",
+   "liked": [
+    "clear lectures",
+    "deep and nuanced"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Super easy to understand and very deep/nuanced at the same time."
+  },
+  {
+   "id": "23724019",
+   "author": "hackart",
+   "date": "2020-07-03",
+   "story": "Ask HN: Did you take any fresh MOOCs as of 2020?",
+   "storyId": 23722680,
+   "url": "https://news.ycombinator.com/item?id=23724019",
+   "text": "I agree.\n\nOne of the best courses i had taken on Coursera was the Algorithms series by Robert Sedgewick. Apart from going through the lectures, i had obtained a great satisfaction from solving the assignments.\nBut this year, i have taken up the lab assignments for the following:\nhttps://cs144.github.io/\nhttps://tc.gts3.org/cs3210/2020/spring/info.html\n\nBoth have been recommended earlier on HN.\n\nNext on my list is 6.824",
+   "ownChars": 350,
+   "stance": "strong_rec",
+   "why": "One of the best Coursera courses taken; solving its assignments was very satisfying.",
+   "liked": [
+    "great programming assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "One of the best courses i had taken on Coursera was the Algorithms series by Robert Sedgewick."
+  },
+  {
+   "id": "21920900",
+   "author": "8589934591",
+   "date": "2019-12-31",
+   "story": "Ask HN: How do I choose the right resource to learn CS fundamentals?",
+   "storyId": 21919465,
+   "url": "https://news.ycombinator.com/item?id=21920900",
+   "text": "I think I might go with this recommendation, maybe watch the CS61B videos as and when necessary.\n\nI did the intro course from the sedgewick and wayne from coursera along with their book and loved it. Would recommend it to anyone who likes a decent challenge while learning. The book is pretty dense.",
+   "ownChars": 299,
+   "stance": "strong_rec",
+   "why": "Loved the Coursera intro course and book; recommends it for a decent challenge.",
+   "liked": [
+    "challenging but rewarding"
+   ],
+   "caveats": [
+    "dense textbook"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I did the intro course from the sedgewick and wayne from coursera along with their book and loved it."
+  },
+  {
+   "id": "21224122",
+   "author": "Gunax",
+   "date": "2019-10-11",
+   "story": "Seam Carving",
+   "storyId": 21192868,
+   "url": "https://news.ycombinator.com/item?id=21224122",
+   "text": "Robert Sedgewick's algorithm's course, available on Coursera (or if you're a princeton student I guess) implements this for one of the class assignments.",
+   "ownChars": 153,
+   "stance": "reference",
+   "why": "Notes the course has a seam carving assignment.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20287793",
+   "author": "Chickenosaurus",
+   "date": "2019-06-26",
+   "story": "Real-world dynamic programming: seam carving",
+   "storyId": 20285242,
+   "url": "https://news.ycombinator.com/item?id=20287793",
+   "text": "Seam carving is the second assignment of Algorithms Part II. I also highly recommend Princeton's Algorithms course on Coursera.",
+   "ownChars": 127,
+   "stance": "strong_rec",
+   "why": "Highly recommends the Coursera course; seam carving is one of its assignments.",
+   "liked": [
+    "great programming assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I also highly recommend Princeton's Algorithms course on Coursera."
+  },
+  {
+   "id": "18806385",
+   "author": "porpoisely",
+   "date": "2019-01-02",
+   "story": "Algorithms, by Jeff Erickson",
+   "storyId": 18805624,
+   "url": "https://news.ycombinator.com/item?id=18806385",
+   "text": "The princeton algorithm site has solutions for some of their exercises. Also they have online lectures as well along with animations, visualizations, etc. It's an excellent resource for those who want to learn algorithms.\n\nhttps://algs4.cs.princeton.edu/home/",
+   "ownChars": 221,
+   "stance": "rec",
+   "why": "Calls the booksite, with its online lectures and animations, an excellent resource.",
+   "liked": [
+    "excellent booksite resources"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It's an excellent resource for those who want to learn algorithms."
+  },
+  {
+   "id": "18522825",
+   "author": "thanosnose",
+   "date": "2018-11-24",
+   "story": "From Nand to Tetris: Building a Modern Computer from First Principles",
+   "storyId": 18519883,
+   "url": "https://news.ycombinator.com/item?id=18522825",
+   "text": "> I wonder if there are similar courses on CS algorithms for people who didn't study CS in college.\n\nThis might be a bit more challenging and less hand holding than the nand2tetris course but if you are up for it, why not go with the best? Sedgewick Algorithm book has been one of the standard algorithm books in universities for a long time.\n\nhttps://algs4.cs.princeton.edu/home/\n\nhttps://www.coursera.org/learn/algorithms-part1\n\nhttps://www.coursera.org/learn/algorithms-part2",
+   "ownChars": 342,
+   "stance": "rec",
+   "why": "Calls the Sedgewick book and Coursera courses the best, if more challenging.",
+   "liked": [],
+   "caveats": [
+    "less hand-holding"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "if you are up for it, why not go with the best?"
+  },
+  {
+   "id": "18295213",
+   "author": "SilasX",
+   "date": "2018-10-24",
+   "story": "Nobody knows how to cite 4chan mathematicians who solved an interesting problem",
+   "storyId": 18292061,
+   "url": "https://news.ycombinator.com/item?id=18295213",
+   "text": "Also, didn't 4chan invent SleepSort?\n\nhttps://www.cs.princeton.edu/courses/archive/fall13/cos226/l...\n\ntl;dr: Iterate through each value v and spawn a process that waits v seconds before writing itself as output.\n\nEdit: Earliest HN discussion: https://news.ycombinator.com/item?id=2657277",
+   "ownChars": 180,
+   "stance": "reference",
+   "why": "Links a COS 226 lecture that mentions sleep sort.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17333993",
+   "author": "ninjakeyboard",
+   "date": "2018-06-17",
+   "story": "Ask HN: How to not fail on coding interview questions?",
+   "storyId": 17333697,
+   "url": "https://news.ycombinator.com/item?id=17333993",
+   "text": "Interviewing is its own skill!! To get into eg Google you have to go through the rites of passage of learning to interview. That's not true of all positions. I give take-away assignments now. I want to see you can turn in good code. That's all I really care about. How you get there doesn't matter, your decisions do.\n\nThe Golden Rule: When in doubt, use a hashmap. Almost all code challenges are about finding an algorithm or datastructure to fit the problem/solution. Many of them are solvable efficiently via a hashmap.\n\nPreparation\n\n- Practice on a whiteboard\n\n- Do mock interviews with the most skilled people you can find and get feedback! This is critical to glean any information about how you're actually doing! I could volunteer to do that for you remotely if you like. Send me your contact info. I'm a distributed systems guy but could walk you through some problems and tell you how you're doing with whatever you're using for tech very likely still. Drop a note on how to connect if you're comfortable.\n\n- Take an algorithms course before you interview. (The princeton sedgewick one is great and easy to grokk. see coursera: https://www.coursera.org/learn/algorithms-part1)\n\nDuring:\n\n- Write tests for your code during the interview to demonstrate production quality code.\n\nEspecially if interviewing for eg Google. They don't give super tricky problems in every interviews (eg during phone screen) - focus on writing good code that is tested and will compile and run after the interview",
+   "ownChars": 3172,
+   "stance": "rec",
+   "why": "Recommends the Princeton course before interviews as great and easy to follow.",
+   "liked": [
+    "good interview prep",
+    "easy to follow"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The princeton sedgewick one is great and easy to grokk."
+  },
+  {
+   "id": "17200854",
+   "author": "eximius",
+   "date": "2018-05-31",
+   "story": "Algorithms and Data Structures Explained and Implemented in JavaScript",
+   "storyId": 17134831,
+   "url": "https://news.ycombinator.com/item?id=17200854",
+   "text": "Really any algorithm book should cover these (excluding hash table optimizations). The Sedgewick book is often recommended as a good starter book, though I'm not sure how much of what I said is explicitly covered, it's been a while since I read it.\n\nThe array vs. linked list thing is sort of just knowledge you pick up, I suppose? Linked lists have their place, just fairly rarely. For a more in depth listing of the pros and cons, https://stackoverflow.com/questions/393556/when-to-use-a-lin... is a good discussion. I consider use cases for linked lists to be rather niche (if someone comes in and mentions the kernel - that is niche). a & b are both basically on embedded systems (real time or low memory), c is rare outside of, well, queues and stacks, which are better in arrays anyway, and d is reasonable but with a bad example (a heap-based priority queue is better - and your heap should be array backed). They're flexible and easy but rarely the best solution.\n\nThe union-find thing should be fairly standard. I mean, the optimizations are on the wiki page for union find. Pretty sure Sedgewick and online course cover those optimizations too. Adding those optimizations is equivalent from transforming a naive binary search tree into AVL or a Red-Black tree, which is a pretty huge improvement.\n\nThe hashtable stuff I learned mostly from lurking here on HN. ;)",
+   "ownChars": 1309,
+   "stance": "reference",
+   "why": "Says the Sedgewick book and online course cover union-find optimizations.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "16747979",
+   "author": "monster_group",
+   "date": "2018-04-03",
+   "story": "Ask HN: What are the best MOOCs you've taken?",
+   "storyId": 16745042,
+   "url": "https://news.ycombinator.com/item?id=16747979",
+   "text": "I did not run into any trouble with Sedgewick's course. His coding assignments are the most elegant and comprehensive I have seen which leave virtually no room for ambiguity. But they are challenging indeed.\n\n> \"he gave you a mostly finished program...\"\nWhat? He gives you an API with public methods and you have to do the implementation. How is this a mostly finished program?\n\n> \"The issue I had was that there was basically no feedback\"\n\nThe tests are your feedback. When a test fails you need to figure out why the test is failing and what's wrong with your code or if you understood the requirements incorrectly.\n\nI absolutely enjoyed his courses and finished both of them with all the assignments. His assignments are not something you can knock out in an hour. It usually took me at least 3-4 hours to complete any assignment sometimes even more than that.\n\nI also did Roughgarden's course and loved it. He is an awesome teacher. Both Sedgewick's and Roughgarden's courses are very good but they have different approaches. I found Roughgarden's coding assignment a lot easier than Sedgewick's.\n\nMake use of the course forum. If something is not clear ask questions on the forum. Though I found that Sedgewick's requirements specification are very comprehensive and unambiguous. In fact while doing the course I wished software requirements on the job were anywhere close to that comprehensive in real life.",
+   "ownChars": 1413,
+   "stance": "strong_rec",
+   "why": "Loved both courses; precise, challenging assignments taking 3-4+ hours each.",
+   "liked": [
+    "comprehensive assignment specs",
+    "challenging assignments"
+   ],
+   "caveats": [
+    "assignments take hours"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I absolutely enjoyed his courses and finished both of them with all the assignments."
+  },
+  {
+   "id": "16428949",
+   "author": "osoba",
+   "date": "2018-02-21",
+   "story": "Ask HN: What's the best algorithms and data structures online course?",
+   "storyId": 16428309,
+   "url": "https://news.ycombinator.com/item?id=16428949",
+   "text": "In addition to the Stanford courses mentioned in another comment, there are also two Princeton courses taught by Sedgewick https://www.coursera.org/instructor/~250165 and the MIT course taught by Demaine https://ocw.mit.edu/courses/electrical-engineering-and-compu...",
+   "ownChars": 160,
+   "stance": "reference",
+   "why": "Lists the two Princeton Coursera courses in a thread on algorithms courses.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "14576283",
+   "author": "banku_brougham",
+   "date": "2017-06-17",
+   "story": "Kotlin: It’s the little things",
+   "storyId": 14575717,
+   "url": "https://news.ycombinator.com/item?id=14576283",
+   "text": "This is nice. I don't work in Java but I've studied Java in Sedgewick's Algorithms class. The syntax seemed straightforward and it comes across as a powerful professional-use language.\n\nAfter reading just now I found that Kotlin is a JVM language and a project developed by JetBrains. For me the notable language feature is the null handling.\n\nWould I be helping or hurting my facility with Java by using Kotlin for personal projects instead of Java?",
+   "ownChars": 450,
+   "stance": "reference",
+   "why": "Learned Java through Sedgewick's Algorithms class.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "13687945",
+   "author": "MisterPC",
+   "date": "2017-02-20",
+   "story": "The Programming Interview from Hell",
+   "storyId": 13686793,
+   "url": "https://news.ycombinator.com/item?id=13687945",
+   "text": "Robert Sedgewick's course [1] and associated book/booksite [2] have a good overview of Union-Find problem and various algorithms to solve it.\n\n[1] https://www.coursera.org/learn/algorithms-part1\n\n[2] http://algs4.cs.princeton.edu/15uf/",
+   "ownChars": 152,
+   "stance": "rec",
+   "why": "Points to the course and booksite for a good union-find overview.",
+   "liked": [
+    "good union-find coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Robert Sedgewick's course [1] and associated book/booksite [2] have a good overview of Union-Find problem and various algorithms to solve it."
+  },
+  {
+   "id": "13654122",
+   "author": "rajathagasthya",
+   "date": "2017-02-15",
+   "story": "Algorithms",
+   "storyId": 13653669,
+   "url": "https://news.ycombinator.com/item?id=13654122",
+   "text": "Or the newer book with Java code.\n\nhttps://www.amazon.com/Algorithms-4th-Robert-Sedgewick/dp/03...\n\nRobert Sedgewick also has fantastic algorithms courses on Coursera.",
+   "ownChars": 104,
+   "stance": "strong_rec",
+   "why": "Calls Sedgewick's Coursera algorithms courses fantastic.",
+   "liked": [
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Robert Sedgewick also has fantastic algorithms courses on Coursera."
+  },
+  {
+   "id": "13083689",
+   "author": "sn9",
+   "date": "2016-12-01",
+   "story": "Why I wrote a book about interpreters",
+   "storyId": 13079611,
+   "url": "https://news.ycombinator.com/item?id=13083689",
+   "text": "You can read The Little Schemer and The Seasoned Schemer which are deceptively easy to work through but teach you concepts some CS grad students are ignorant of. Following it up with Structure and Interpretation of Computer Programs will make you a much stronger programmer.\n\nYou can work through Sedgewick's Algorithms course on Coursera to get a stronger foundation for the more technical aspects of compiler writing.\n\nYou can study Stanford's Compilers course online: https://lagunita.stanford.edu/courses/Engineering/Compilers/...",
+   "ownChars": 470,
+   "stance": "rec",
+   "why": "Suggests working through the Coursera course for a stronger algorithms foundation.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You can work through Sedgewick's Algorithms course on Coursera to get a stronger foundation for the more technical aspects of compiler writing."
+  },
+  {
+   "id": "12671714",
+   "author": "todd8",
+   "date": "2016-10-09",
+   "story": "Ask HN: Any recommendations on resources for learning one algorithm a day?",
+   "storyId": 12669054,
+   "url": "https://news.ycombinator.com/item?id=12671714",
+   "text": "Depending on your level of programming ability, one algorithm a day, IMHO, is completely doable. A number of comments and suggestions say that one per day is an unrealistic goal (yes, maybe it is) but the idea of setting a goal and working through a list of algorithms is very reasonable.\n\nIf you are just learning programming, plan on taking your time with the algorithms but practice coding every day. Find a fun project to attempt that is within your level of skill.\n\nIf you are a strong programmer in one language, find a book of algorithms using that language (some of the suggestions here in these comments are excellent). I list some of the books I like at the end of this comment.\n\nIf you are an experienced programmer, one algorithm per day is roughly doable. Especially so, because you are trying to learn one algorithm per day, not produce working, production level code for each algorithm each day.\n\nSome algorithms are really families of algorithms and can take more than a day of study, hash based look up tables come to mind. First there are the hash functions themselves. That would be day one. Next there are several alternatives for storing entries in the hash table, e.g. open addressing vs chaining, days two and three. Then there are methods for handling collisions, linear probing, secondary hashing, etc.; that's day four. Finally there are important variations, perfect hashing, cuckoo hashing, robin hood hashing, and so forth; maybe another 5 days. Some languages are less a",
+   "ownChars": 4688,
+   "stance": "rec",
+   "why": "Calls Sedgewick's book and course a great starting point for algorithms.",
+   "liked": [
+    "great starting point"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "A great starting point is Sedgewick's book/course, Algorithms [1]."
+  },
+  {
+   "id": "11387221",
+   "author": "kiloreux",
+   "date": "2016-03-30",
+   "story": "Ask HN: Are specializations at udacity, coursera etc worth it?",
+   "storyId": 11381083,
+   "url": "https://news.ycombinator.com/item?id=11387221",
+   "text": "Sure, there is of course the CS50 introduction to computer science (Best MOOC EVER), also Sedgewick lectures on algorithms and data structures, control of mobile robots on coursera and the software engineering interview on coursera, beside that most courses on Udacity are awesome.",
+   "ownChars": 281,
+   "stance": "rec",
+   "why": "Names Sedgewick's algorithms lectures among worthwhile MOOCs.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "also Sedgewick lectures on algorithms and data structures"
+  },
+  {
+   "id": "9703990",
+   "author": "trentmb",
+   "date": "2015-06-12",
+   "story": "Inverting Binary Trees Considered Harmful",
+   "storyId": 9703384,
+   "url": "https://news.ycombinator.com/item?id=9703990",
+   "text": "Coursera has a couple courses coming up:\n\nAlgorithms: Design and Analysis, Part 1: https://www.coursera.org/course/algo\n\nAlgorithms, Part I: https://www.coursera.org/course/algs4partI",
+   "ownChars": 104,
+   "stance": "reference",
+   "why": "Lists Algorithms Part I among upcoming Coursera courses.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9329294",
+   "author": "andyhnj",
+   "date": "2015-04-06",
+   "story": "Left-leaning Red-Black Trees (2008) [pdf]",
+   "storyId": 9328763,
+   "url": "https://news.ycombinator.com/item?id=9329294",
+   "text": "Sedgewick's course on Algorithms, through Coursera, is pretty good, for anyone who wants to learn more about basic algorithms, or (like me) needs a refresher.\n\nhttps://www.coursera.org/course/algs4partI",
+   "ownChars": 158,
+   "stance": "rec",
+   "why": "Calls the Coursera course pretty good for learning or refreshing basic algorithms.",
+   "liked": [
+    "good refresher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Sedgewick's course on Algorithms, through Coursera, is pretty good, for anyone who wants to learn more about basic algorithms"
+  },
+  {
+   "id": "9161403",
+   "author": "damian2000",
+   "date": "2015-03-07",
+   "story": "Algorithms Every Programmer Should Know: Reservoir Sampling",
+   "storyId": 9158222,
+   "url": "https://news.ycombinator.com/item?id=9161403",
+   "text": "This reminded me of the card shuffling algorithm from Sedgewick\n\nhttp://algs4.cs.princeton.edu/lectures/21ElementarySorts.pdf\n\nIn that he assigns a random number to each element. Sorts the elements based on the random number. Then takes the first N elements from the beginning.",
+   "ownChars": 217,
+   "stance": "reference",
+   "why": "Links the elementary sorts lecture slides for a shuffling algorithm.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8445279",
+   "author": "mailshanx",
+   "date": "2014-10-12",
+   "story": "The Open Source Data Science Masters",
+   "storyId": 8444272,
+   "url": "https://news.ycombinator.com/item?id=8445279",
+   "text": "Expanding on my previous comment (https://news.ycombinator.com/item?id=8444705), here are some excellent, tried-and-tested resources to help you learn the fundamentals.\n\n1. Probability and stats: For probability, work through John Tsitsiklis's MIT OCW course 6.041. There is also an archived version of the course available on EDX. Norman Matloff's book (http://heather.cs.ucdavis.edu/~matloff/132/PLN/ProbStatBook....) approaches stats from a CS practitioner's point of view (lots of sample simulation code in R), and has intuitive explanations of many different statistical concepts. For Hypothesis testing, checkout the courses Mathematical Biostatistics - 1 and 2 on Coursera.\n\n2. Linear Algebra: Gilbert Strang's OCW lectures / course notes is hands down the best resource. But depending on your mathematical background, the lectures can be a bit long-winded.\n\n3. Programming proficiency: For algorithms, Robert Sedgewick's algorithms course on Coursera has excellent videos. His textbook is very well written too. I really like his style of writing actual working code for each algorithm he describes (in contrast to say, CLRS): i find his code samples rather elegant and worthy of study. For learning object orientation and design patterns, the best way is to write large programs and read the book \"Head First Design Patterns\" as you do so.\n\nThe aim is to develop an ability to think with a statistical / algorithmic lens. Many real world phenomena are stochastic in nature. Modelling them by",
+   "ownChars": 2147,
+   "stance": "rec",
+   "why": "Recommends the Coursera course for its excellent videos and elegant working code.",
+   "liked": [
+    "excellent video lectures",
+    "elegant working code"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For algorithms, Robert Sedgewick's algorithms course on Coursera has excellent videos."
+  },
+  {
+   "id": "8138587",
+   "author": "stevenspasbo",
+   "date": "2014-08-05",
+   "story": "Ask HN: Best resource to understand data structures and algorithms?",
+   "storyId": 8129473,
+   "url": "https://news.ycombinator.com/item?id=8138587",
+   "text": "https://www.coursera.org/course/algs4partI\nhttps://www.coursera.org/course/aofa\n\nThe two books that helped me the most were:\n\nAlgorithms, 4th Edition by Robert Sedgewick. Material: http://algs4.cs.princeton.edu/home/\n\nand Data Structures and Algorithms in Java, 2nd Edition\nby Robert Lafore\n\nBoth are in java.",
+   "ownChars": 193,
+   "stance": "reference",
+   "why": "Lists the Coursera course link among data structures resources.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7384823",
+   "author": "brudgers",
+   "date": "2014-03-12",
+   "story": "Ask HN: Should I get an MS in CS?",
+   "storyId": 7384342,
+   "url": "https://news.ycombinator.com/item?id=7384823",
+   "text": "I've taken two Coursera courses taught by UW faculty- Wetherall's Networks and Grossman's Programming Languages. I am impressed with both as educators.\n\nAs far as if you should pursue a CS degree, well it seems to me that someone who studies literature is likely to have an inclination toward a scholarly approach to learning. If so, such a person might find pursuing a degree enjoyable and earning one to be rewarding in and of itself. Practical benefits would be gravy for someone who enjoys Sedgewick...who also has courses on Coursera.\n\nAnd when I mention Coursera, I'm talking about the free stuff not the new program with Georgia Tech. It might be a middle ground. In the end, an engineer is deemed good based on their design not what hangs on their vanity wall. Half are below average.\n\nGood luck.",
+   "ownChars": 804,
+   "stance": "reference",
+   "why": "Mentions Sedgewick's Coursera courses in passing while discussing a CS degree.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7019547",
+   "author": "tubbzor",
+   "date": "2014-01-07",
+   "story": "New algorithm can dramatically streamline solutions to the ‘max flow’ problem",
+   "storyId": 7018038,
+   "url": "https://news.ycombinator.com/item?id=7019547",
+   "text": "You are very correct. Max-flow/min-cut reduces to tons of other problems where this algorithm will be optimized.\n\nHere's a nice little introduction I found with some reductions on the first couple slides: http://www.cs.princeton.edu/courses/archive/spr04/cos226/lec...\n\nI just finished my algorithms undergrad class last semester; one of the questions on the final was 'you are a terrorist looking to cut off supplies to your enemy, which 3 nodes must you destroy to cut off the supply network?' And there was a complicated graph with probably 10 nodes and twice as many edges (very difficult to brute force in the allotted time), and we had to find the min-cut which would severe the flow. Some really cool problems reduce to max-flow.",
+   "ownChars": 673,
+   "stance": "rec",
+   "why": "Points to a COS 226 lecture as a nice introduction to max-flow reductions.",
+   "liked": [
+    "great lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here's a nice little introduction I found with some reductions on the first couple slides"
+  },
+  {
+   "id": "6922502",
+   "author": "conexions",
+   "date": "2013-12-17",
+   "story": "Dissecting the GZIP format (2011)",
+   "storyId": 6920822,
+   "url": "https://news.ycombinator.com/item?id=6922502",
+   "text": "Slightly related. This was one of my favorite assignments from my algorithms class on coursera. We implemented part of bzip compression and decompression.\nhttp://coursera.cs.princeton.edu/algs4/assignments/burrows.h...",
+   "ownChars": 154,
+   "stance": "rec",
+   "why": "Burrows-Wheeler compression assignment was a favorite from the Coursera course.",
+   "liked": [
+    "great programming assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "This was one of my favorite assignments from my algorithms class on coursera."
+  },
+  {
+   "id": "6540746",
+   "author": "wasd",
+   "date": "2013-10-12",
+   "story": "A list of free programming books",
+   "storyId": 6533997,
+   "url": "https://news.ycombinator.com/item?id=6540746",
+   "text": "I've used Algorithms by S. Dasgupta, C.H. Papadimitriou, and U.V. Vazirani for the course they teach at Berkeley and didn't like it at all. I'm a pretty big fan of Algorithms by Sedgewick. There is a class on Cousera is also taught by Sedgewick and uses the book. The first half of the book follows a traditional data structures course and the second half a traditional algorithms course.\n\nSome people might find it as a downside but the book was written with Java in mind. I personally didn't mind this at all.\n\nhttp://www.amazon.com/Algorithms-4th-Edition-Robert-Sedgewic...",
+   "ownChars": 511,
+   "stance": "reference",
+   "why": "Praises the Sedgewick book and notes a Coursera class uses it.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6332862",
+   "author": "vukmir",
+   "date": "2013-09-05",
+   "story": "Ask HN: Help... I just can't get excited about data structures.",
+   "storyId": 6332642,
+   "url": "https://news.ycombinator.com/item?id=6332862",
+   "text": "If you have enough time, the Robert Sedgewick's course[1] could be the answer you're looking for. It's much more engaging to watch video lectures and discuss the material with other students than it is to read articles on Wikipedia or some boring textbook.\n\n[1] https://www.coursera.org/course/algs4partI",
+   "ownChars": 261,
+   "stance": "rec",
+   "why": "Suggests Sedgewick's course as an engaging way to learn data structures.",
+   "liked": [
+    "engaging video lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "If you have enough time, the Robert Sedgewick's course[1] could be the answer you're looking for."
+  },
+  {
+   "id": "6274471",
+   "author": "temuze",
+   "date": "2013-08-26",
+   "story": "Algorithms, Part I: Kevin Wayne and Robert Sedgewick",
+   "storyId": 6273963,
+   "url": "https://news.ycombinator.com/item?id=6274471",
+   "text": "I took this class in Princeton - COS226 http://www.cs.princeton.edu/courses/archive/spring13/cos226/...\n\nIt was easily one of my favorite classes. It's very straightforward and the lecture slides are great. I highly recommend flipping through them.",
+   "ownChars": 185,
+   "stance": "strong_rec",
+   "why": "Princeton alum calls COS 226 a favorite class with great lecture slides.",
+   "liked": [
+    "great lecture slides",
+    "straightforward material"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Princeton student",
+   "quote": "It was easily one of my favorite classes. It's very straightforward and the lecture slides are great."
+  },
+  {
+   "id": "6274423",
+   "author": "packetslave",
+   "date": "2013-08-26",
+   "story": "Algorithms, Part I: Kevin Wayne and Robert Sedgewick",
+   "storyId": 6273963,
+   "url": "https://news.ycombinator.com/item?id=6274423",
+   "text": "There is no \"custom Java installation\" required, although they do offer one (called \"DrJava\") to get people up and running quickly and presumably to make support easier. I used IDEA and it worked just fine.\n\nThey do require one JAR file, stdlib.jar, to handle things like file I/O that are boring and take away from the algorithms themselves.\n\nThere is a second JAR, algs4.jar that contains all of the completed classes, which is useful if you want to implement one particular algorithm yourself, without going back and implementing the others that it relies on.",
+   "ownChars": 562,
+   "stance": "reference",
+   "why": "Explains the Coursera course's Java setup and required JAR files.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "6275187",
+   "author": "sirclueless",
+   "date": "2013-08-26",
+   "story": "Algorithms, Part I: Kevin Wayne and Robert Sedgewick",
+   "storyId": 6273963,
+   "url": "https://news.ycombinator.com/item?id=6275187",
+   "text": "Having actually been in Sedgewick's lectures, I can confirm that his soothing slow monotone is more effective than Nyquil for lulling students to sleep. That said, his course is damn excellent, and I know of no other teachers that have done better at making a course that actually teaches comp sci fundamentals in an approachable way. He's very understandable and clear even when played at 1.5x speed, which I recommend to anyone who isn't having trouble thinking through the concepts faster than he can lecture through them.",
+   "ownChars": 525,
+   "stance": "strong_rec",
+   "why": "Calls the course damn excellent and approachable despite Sedgewick's sleepy monotone.",
+   "liked": [
+    "approachable fundamentals",
+    "clear lectures"
+   ],
+   "caveats": [
+    "slow monotone lectures"
+   ],
+   "hours": null,
+   "background": "attended Sedgewick's lectures",
+   "quote": "his course is damn excellent, and I know of no other teachers that have done better at making a course that actually teaches comp sci fundamentals in an approachable way"
+  },
+  {
+   "id": "6274170",
+   "author": "s_q_b",
+   "date": "2013-08-25",
+   "story": "Algorithms, Part I: Kevin Wayne and Robert Sedgewick",
+   "storyId": 6273963,
+   "url": "https://news.ycombinator.com/item?id=6274170",
+   "text": "It look substantially similar to COS 226 at Princeton, also taught by Kevin Wayne, which uses this textbook: http://algs4.cs.princeton.edu/home/",
+   "ownChars": 108,
+   "stance": "reference",
+   "why": "Says the Coursera course closely mirrors Princeton's COS 226 with Kevin Wayne.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5847047",
+   "author": "dubya",
+   "date": "2013-06-09",
+   "story": "Was anyone enrolled in Algorithms, Part 1/2 on Coursera?",
+   "storyId": 5844683,
+   "url": "https://news.ycombinator.com/item?id=5847047",
+   "text": "This is different than Sedgewick's class but looks interesting.\n\nLocking the class isn't Coursera-wide.  I actually took the Algs part II class, but can't access the videos anymore, while other classes that have been over for much longer (e.g. the Scala course) are still available.\n\nAnd some courses have video downloading disabled altogether for some reason, e.g. High-performance scientific computing.",
+   "ownChars": 404,
+   "stance": "reference",
+   "why": "Took Algorithms Part II on Coursera; old course videos are now locked.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5655523",
+   "author": "jat850",
+   "date": "2013-05-04",
+   "story": "Big-O Algorithm Complexity Cheat Sheet",
+   "storyId": 5655075,
+   "url": "https://news.ycombinator.com/item?id=5655523",
+   "text": "Coursera, no doubt.  I took 2 courses with Tim Roughgarden; they were awesome.  And I just finished 2 more with Sedgewick.  If you can find the Sedgewick courses, I recommend picking up his book (actually, I recommend it anyway) - Algorithms, Sedgewick & Wayne, 3rd ed.",
+   "ownChars": 269,
+   "stance": "rec",
+   "why": "Recommends Coursera; just finished both Sedgewick courses and recommends his book.",
+   "liked": [
+    "high-quality MOOC"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Coursera, no doubt."
+  },
+  {
+   "id": "5026912",
+   "author": "douglasisshiny",
+   "date": "2013-01-08",
+   "story": "How I Read Programming Books",
+   "storyId": 5026363,
+   "url": "https://news.ycombinator.com/item?id=5026912",
+   "text": "As someone who has semi-recently started getting back into programming, this is a big deal for me. Starting with Ruby (reading The Well Grounded Rubyist) -- I read the book, felt like I understood a lot of it well except some of the more advanced stuff, but was stumped when considering my own practice problems and how to solve them.\n\nProviding small, challenging problems is a very valuable resource. I'm currently reading An Introduction to Programming in Java (as preparation for the Princeton Algorithms course on Coursera). While the book may not be the best Java book, each section has 40+ programming exercises. Sometimes the exercises are boring, but I do most of them anyway because they are in themselves a learning exercise.",
+   "ownChars": 736,
+   "stance": "reference",
+   "why": "Reading an intro Java book to prepare for the Coursera course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4785908",
+   "author": "intellegacy",
+   "date": "2012-11-14",
+   "story": "Algorithms [pdf]",
+   "storyId": 4783301,
+   "url": "https://news.ycombinator.com/item?id=4785908",
+   "text": "Thank you. I've seen that book actually, as Professor Sedgewick has a Coursera Algorithms course. Would you say it's appropriate for a second course (following Intro to CS)?",
+   "ownChars": 173,
+   "stance": "reference",
+   "why": "Asks whether the Sedgewick material suits a second course after intro CS.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4569621",
+   "author": "thebooktocome",
+   "date": "2012-09-25",
+   "story": "Coursera: Launching Mathematical Expressions Checking",
+   "storyId": 4569240,
+   "url": "https://news.ycombinator.com/item?id=4569621",
+   "text": "I recently took Sedgewick's course on algorithms, and you wouldn't believe how hard people on the forums worked to game the grader.",
+   "ownChars": 131,
+   "stance": "reference",
+   "why": "Took the Coursera course; notes forum users gaming the autograder.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4255830",
+   "author": "nl",
+   "date": "2012-07-17",
+   "story": "Online course from the creator of Scala, starting this September",
+   "storyId": 4254764,
+   "url": "https://news.ycombinator.com/item?id=4255830",
+   "text": "I believe companies are paying them for access to the best students of specific courses (for recruiting).\n\nFor example, the Princeton Algorithms course says:\n\n.. Coursera will maintain limited data regarding student progress and performance in this course and, with your permission, provide authorized third parties with access to such data.\n\nhttps://www.coursera.org/course/algs4partI\n\nGiven what recruiting fees are, I'd imagine this could work quite well. It is unclear how well it will scale, but if they can keep their costs low enough it may not need to.",
+   "ownChars": 518,
+   "stance": "reference",
+   "why": "Cites the Coursera version's terms on sharing student data with recruiters.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

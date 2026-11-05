@@ -1,0 +1,11 @@
+{
+ "course": "mit-6s978-dgm",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: six psets, paper talk, blog-post project",
+ "bestFor": "grad researchers working on generative models",
+ "topics": [
+  "Deep Learning",
+  "Computer Vision"
+ ]
+}

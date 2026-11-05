@@ -256,20 +256,20 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-01-agents.pdf",
    "notes": null,
    "readings": [
     {
      "title": "Toolformer",
-     "url": null
+     "url": "https://arxiv.org/abs/2302.04761"
     },
     {
      "title": "ReAct",
-     "url": null
+     "url": "https://arxiv.org/abs/2210.03629"
     },
     {
      "title": "Mini-SWE-Agent",
-     "url": null
+     "url": "https://github.com/swe-agent/mini-swe-agent"
     }
    ],
    "links": [],
@@ -285,24 +285,24 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-02-tool-use.pdf",
    "notes": null,
    "readings": [
     {
      "title": "What Are Tools Anyway?",
-     "url": null
+     "url": "https://arxiv.org/abs/2403.15452"
     },
     {
      "title": "CodeAct",
-     "url": null
+     "url": "https://arxiv.org/abs/2402.01030"
     },
     {
      "title": "Toolformer",
-     "url": null
+     "url": "https://arxiv.org/abs/2302.04761"
     },
     {
      "title": "XGrammar",
-     "url": null
+     "url": "https://arxiv.org/abs/2411.15100"
     }
    ],
    "links": [],
@@ -318,7 +318,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-03-long-context.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -334,32 +334,32 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-04-memory-and-skills.pdf",
    "notes": null,
    "readings": [
     {
      "title": "OpenHands: How to Create Effective Agent Skills",
-     "url": null
+     "url": "https://www.openhands.dev/blog/20260227-creating-effective-agent-skills"
     },
     {
      "title": "SkillsBench",
-     "url": null
+     "url": "https://arxiv.org/abs/2602.12670"
     },
     {
      "title": "MemGPT",
-     "url": null
+     "url": "https://arxiv.org/abs/2310.08560"
     },
     {
      "title": "Agent Workflow Memory (AWM)",
-     "url": null
+     "url": "https://arxiv.org/abs/2409.07429"
     },
     {
      "title": "Agent Skill Induction (ASI)",
-     "url": null
+     "url": "https://arxiv.org/abs/2504.06821"
     },
     {
      "title": "ReasoningBank",
-     "url": null
+     "url": "https://arxiv.org/abs/2509.25140"
     }
    ],
    "links": [],
@@ -375,48 +375,48 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-05-planning.pdf",
    "notes": null,
    "readings": [
     {
      "title": "Cursor: Introducing Plan Mode",
-     "url": null
+     "url": "https://cursor.com/blog/plan-mode"
     },
     {
      "title": "Least-to-Most Prompting",
-     "url": null
+     "url": "https://arxiv.org/abs/2205.10625"
     },
     {
      "title": "Decomposed Prompting",
-     "url": null
+     "url": "https://arxiv.org/abs/2210.02406"
     },
     {
      "title": "Code as Policies",
-     "url": null
+     "url": "https://arxiv.org/abs/2209.07753"
     },
     {
      "title": "SayCan",
-     "url": null
+     "url": "https://arxiv.org/abs/2204.01691"
     },
     {
      "title": "Plan-and-Act",
-     "url": null
+     "url": "https://arxiv.org/abs/2503.09572"
     },
     {
      "title": "Thinking vs. Doing",
-     "url": null
+     "url": "https://arxiv.org/abs/2506.07976"
     },
     {
      "title": "Calibrate-Then-Act",
-     "url": null
+     "url": "https://arxiv.org/abs/2602.16699"
     },
     {
      "title": "Recursive Agent Optimization (RAO)",
-     "url": null
+     "url": "https://arxiv.org/abs/2605.06639"
     },
     {
      "title": "Multi-Agent Computer Use (MACU)",
-     "url": null
+     "url": "https://arxiv.org/abs/2606.01533"
     }
    ],
    "links": [],
@@ -432,7 +432,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-06-coding-agents.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -448,32 +448,32 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-07-computer-use-agents.pdf",
    "notes": null,
    "readings": [
     {
      "title": "WebArena",
-     "url": null
+     "url": "https://arxiv.org/abs/2307.13854"
     },
     {
      "title": "VisualWebArena",
-     "url": null
+     "url": "https://arxiv.org/abs/2401.13649"
     },
     {
      "title": "OSWorld",
-     "url": null
+     "url": "https://arxiv.org/abs/2404.07972"
     },
     {
      "title": "OpenCUA",
-     "url": null
+     "url": "https://arxiv.org/abs/2508.09123"
     },
     {
      "title": "CUA-Gym",
-     "url": null
+     "url": "https://arxiv.org/abs/2605.25624"
     },
     {
      "title": "Multi-Agent Computer Use (MACU)",
-     "url": null
+     "url": "https://arxiv.org/abs/2606.01533"
     }
    ],
    "links": [],
@@ -489,7 +489,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-08-sft.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -505,24 +505,24 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-09-rl-basics.pdf",
    "notes": null,
    "readings": [
     {
      "title": "ReST",
-     "url": null
+     "url": "https://arxiv.org/abs/2308.08998"
     },
     {
      "title": "ReST-EM",
-     "url": null
+     "url": "https://arxiv.org/abs/2312.06585"
     },
     {
      "title": "DeepSeekMath",
-     "url": null
+     "url": "https://arxiv.org/abs/2402.03300"
     },
     {
      "title": "DrGRPO",
-     "url": null
+     "url": "https://arxiv.org/abs/2503.20783"
     }
    ],
    "links": [],
@@ -538,32 +538,32 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-10-deep-research-agents.pdf",
    "notes": null,
    "readings": [
     {
      "title": "OpenScholar",
-     "url": null
+     "url": "https://www.nature.com/articles/s41586-025-10072-4"
     },
     {
      "title": "BrowseComp",
-     "url": null
+     "url": "https://arxiv.org/abs/2504.12516"
     },
     {
      "title": "DeepResearch Bench",
-     "url": null
+     "url": "https://arxiv.org/abs/2506.11763"
     },
     {
      "title": "Tongyi DeepResearch",
-     "url": null
+     "url": "https://arxiv.org/abs/2510.24701"
     },
     {
      "title": "DR Tulu",
-     "url": null
+     "url": "https://arxiv.org/abs/2511.19399"
     },
     {
      "title": "AgentIR",
-     "url": null
+     "url": "https://arxiv.org/abs/2603.04384"
     }
    ],
    "links": [],
@@ -579,7 +579,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-11-rl-advanced.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -595,7 +595,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-12-rl-systems.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -611,7 +611,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-13-agent-safety.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -627,7 +627,7 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-14-openhands.pdf",
    "notes": null,
    "readings": [],
    "links": [],
@@ -643,24 +643,24 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-15-orchestration-and-monitoring.pdf",
    "notes": null,
    "readings": [
     {
      "title": "Building effective agents",
-     "url": null
+     "url": "https://www.anthropic.com/engineering/building-effective-agents"
     },
     {
      "title": "Thinking in LangGraph",
-     "url": null
+     "url": "https://docs.langchain.com/oss/python/langgraph/thinking-in-langgraph"
     },
     {
      "title": "Diagnosing a performance regression on Terminal-Bench with Docent",
-     "url": null
+     "url": "https://transluce.org/docent/blog/terminal-bench"
     },
     {
      "title": "Hodoscope: Unsupervised Monitoring for AI Misbehaviors",
-     "url": null
+     "url": "https://arxiv.org/abs/2604.11072"
     }
    ],
    "links": [],
@@ -680,7 +680,7 @@
    "readings": [
     {
      "title": "Securing our frontier model training environment",
-     "url": null
+     "url": "https://openai.com/index/securing-our-frontier-model-training-environment/"
     }
    ],
    "links": [],
@@ -695,28 +695,28 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/2026-10-27-zora-wang.pdf",
    "notes": null,
    "readings": [
     {
      "title": "How Well Does Agent Development Reflect Real-World Work?",
-     "url": null
+     "url": "https://arxiv.org/abs/2603.01203"
     },
     {
      "title": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
-     "url": null
+     "url": "https://arxiv.org/abs/2510.04374"
     },
     {
      "title": "CollabSkill: Evaluating Human-Agent Collaboration on Real-World Tasks",
-     "url": null
+     "url": "https://arxiv.org/abs/2606.09833"
     },
     {
      "title": "Efficient Test-Time Adaptation through Human-AI Interaction",
-     "url": null
+     "url": "https://arxiv.org/abs/2609.04141"
     },
     {
      "title": "Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the U.S. Workforce",
-     "url": null
+     "url": "https://arxiv.org/abs/2506.06576"
     }
    ],
    "links": [],
@@ -731,32 +731,32 @@
    "videoParts": [],
    "playlist": null,
    "videoTerm": null,
-   "slides": null,
+   "slides": "https://www.cmu-agents.com/slides/lecture-18-multi-agent-systems.pdf",
    "notes": null,
    "readings": [
     {
      "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
-     "url": null
+     "url": "https://arxiv.org/abs/2305.14325"
     },
     {
      "title": "Multi-Agent Computer Use",
-     "url": null
+     "url": "https://arxiv.org/abs/2606.01533"
     },
     {
      "title": "Scaling Discovery through Test-Time Communication",
-     "url": null
+     "url": "https://arxiv.org/abs/2609.21032"
     },
     {
      "title": "SWEET-RL: Training Multi-Turn LLM Agents on Collaborative Reasoning Tasks",
-     "url": null
+     "url": "https://arxiv.org/abs/2503.15478"
     },
     {
      "title": "Don’t lie to your friends: Learning what you know from collaborative self-play",
-     "url": null
+     "url": "https://arxiv.org/abs/2503.14481"
     },
     {
      "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
-     "url": null
+     "url": "https://arxiv.org/abs/2402.06782"
     }
    ],
    "links": [],
@@ -875,7 +875,7 @@
   "lectures": 23,
   "videos": 14,
   "olderVideos": 0,
-  "slides": 0,
+  "slides": 17,
   "assignments": 3
  }
 }

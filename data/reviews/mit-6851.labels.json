@@ -1,0 +1,237 @@
+{
+ "course": "mit-6851",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "4182268",
+   "stance": "rec",
+   "why": "Recommends Demaine's 6.851 videos as fresher and higher-res, with awesome subjects.",
+   "liked": [
+    "good video quality",
+    "fascinating topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Video footage is fresher and of higher res. Subjects are awesome too."
+  },
+  {
+   "id": "8344359",
+   "stance": "rec",
+   "why": "Points to the OCW persistence lectures as very informative.",
+   "liked": [
+    "persistent data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the lectures on them are very informative"
+  },
+  {
+   "id": "8506705",
+   "stance": "reference",
+   "why": "Cites the Spring 2012 first lecture as a reference on persistence.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "10926949",
+   "stance": "rec",
+   "why": "Says Demaine's course offers interesting time-travel data structure ideas.",
+   "liked": [
+    "time-travel data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine's course on advanced data structures gives some interesting ideas for time-travel-based games"
+  },
+  {
+   "id": "14732481",
+   "stance": "rec",
+   "why": "Points readers to 6.851's lectures on cache-oblivious algorithms.",
+   "liked": [
+    "cache-oblivious structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "For those interested MIT 6.851 Advanced Data Structures covers Cache-Oblivious algorithms"
+  },
+  {
+   "id": "14743624",
+   "stance": "rec",
+   "why": "Says the OCW course covers exotic structures in good detail; worth watching.",
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The MIT OCW Advanced Data Structures course goes over these in pretty good detail. Definitely worth a watch."
+  },
+  {
+   "id": "16319246",
+   "stance": "rec",
+   "why": "Recommends Demaine's course, starting at the cache-oblivious lecture.",
+   "liked": [
+    "cache-oblivious structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I would like to recommend the MIT Advanced Data Structures course, by prof. Erik Demaine"
+  },
+  {
+   "id": "18208110",
+   "stance": "rec",
+   "why": "Calls Demaine's two succinct data structure lectures good.",
+   "liked": [
+    "succinct data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine [1] gave two good lectures on succinct data structures [2] in the 2012 MIT 6.851 Advanced Data Structures course"
+  },
+  {
+   "id": "18761939",
+   "stance": "rec",
+   "why": "Says Demaine's course is worth a look and has no equivalent elsewhere.",
+   "liked": [
+    "unique course"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I didn't manage to find an equivalent to his course anywhere when I was looking around a few years ago."
+  },
+  {
+   "id": "20045350",
+   "stance": "reference",
+   "why": "Describes the Fall 2017 page: lectures, notes, problem sets and books.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "20771160",
+   "stance": "reference",
+   "why": "Lists self-study resources; the course mention is past the shown text.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "21153489",
+   "stance": "rec",
+   "why": "Points interview candidates to the 6.851 site for advanced material.",
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The rest from [1 - 4] goes straight into the advanced details"
+  },
+  {
+   "id": "22057447",
+   "stance": "strong_rec",
+   "why": "Calls MIT's Advanced Data Structures course just great.",
+   "liked": [
+    "thorough coverage"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "MIT OCW has a course on Advanced Data Structures which is just great!"
+  },
+  {
+   "id": "23922158",
+   "stance": "reference",
+   "why": "Lists the course among advanced self-study courses beyond the shown text.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "undergrad in theory CS",
+   "quote": null
+  },
+  {
+   "id": "32187267",
+   "stance": "rec",
+   "why": "Points to the 6.851 playlist for y-fast tries and fast integer structures.",
+   "liked": [
+    "integer data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Coolest thing I've learned recently was Y-fast trie."
+  },
+  {
+   "id": "32789749",
+   "stance": "rec",
+   "why": "Points to the course's interesting cache-oblivious algorithms.",
+   "liked": [
+    "cache-oblivious structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "had some interesting \"cache-oblivious\" algorithms"
+  },
+  {
+   "id": "37973657",
+   "stance": "reference",
+   "why": "Cites the Spring 2021 lectures for a persistence construction.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40738981",
+   "stance": "rec",
+   "why": "Calls the course lectures great, including retroactive data structures.",
+   "liked": [
+    "time-travel data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The Advanced Data Structures course lectures are great"
+  },
+  {
+   "id": "41047045",
+   "stance": "rec",
+   "why": "Points to the 6.851 scribe notes as a light read on range trees.",
+   "liked": [
+    "readable scribe notes"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Adding a reference here to a very lightweight read on range trees"
+  },
+  {
+   "id": "43284228",
+   "stance": "rec",
+   "why": "Calls Demaine's succinct data structure lectures great.",
+   "liked": [
+    "succinct data structures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Erik Demaine has a few great lectures on succinct data structures too"
+  }
+ ]
+}

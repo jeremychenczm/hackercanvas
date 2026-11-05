@@ -1,0 +1,40 @@
+{
+ "course": "mit-6s191",
+ "mode": "replace",
+ "note": "IAP 2026 lectures 1-9 are the first nine videos of the official 6.S191 YouTube playlist, which the course site links lecture by lecture; matched by title. The playlist also holds earlier years.",
+ "sources": [
+  {
+   "playlist": "PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI",
+   "term": "IAP 2026",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     5
+    ],
+    "l06": [
+     6
+    ],
+    "l07": [
+     7
+    ],
+    "l08": [
+     8
+    ],
+    "l09": [
+     9
+    ]
+   }
+  }
+ ]
+}

@@ -7,10 +7,34 @@
  ],
  "nodes": [
   {
+   "id": "harvard-cs2680",
+   "code": "CS2680",
+   "school": "Harvard",
+   "name": "Modern AI Systems: Agents and System Optimizations",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
    "id": "leiden-allm",
    "code": "TBD",
    "school": "Leiden",
    "name": "Agentic Large Language Models",
+   "topic": "AI Agents",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2026,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "mit-6s978",
+   "code": "6.S978",
+   "school": "MIT",
+   "name": "Engineering AI Systems and Agents (AI Engineering)",
    "topic": "AI Agents",
    "group": "LLMs & Agents",
    "firstOfferedYear": 2026,
@@ -139,6 +163,18 @@
    "videos": 0
   },
   {
+   "id": "harvard-cs2881r",
+   "code": "CS 2881R",
+   "school": "Harvard",
+   "name": "AI Safety",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 14
+  },
+  {
    "id": "hkust-comp4901b",
    "code": "COMP 4901B",
    "school": "HKUST",
@@ -147,6 +183,18 @@
    "group": "LLMs & Agents",
    "firstOfferedYear": 2025,
    "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs146s",
+   "code": "CS146S",
+   "school": "Stanford",
+   "name": "The Modern Software Developer",
+   "topic": "Programming & SWE",
+   "group": "Foundations",
+   "firstOfferedYear": 2025,
+   "hnScore": 1.0,
    "grade": null,
    "videos": 0
   },
@@ -167,6 +215,18 @@
    "code": "CS395T",
    "school": "UT Austin",
    "name": "Foundations of Machine Learning for Systems Researchers",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2025,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-15779",
+   "code": "15-779",
+   "school": "CMU",
+   "name": "Advanced Topics in Machine Learning Systems (LLM Edition)",
    "topic": "ML Systems",
    "group": "LLMs & Agents",
    "firstOfferedYear": 2025,
@@ -283,11 +343,47 @@
    "videos": 11
   },
   {
+   "id": "mit-6s978-dgm",
+   "code": "6.S978",
+   "school": "MIT",
+   "name": "Deep Generative Models",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-10423",
+   "code": "10-423/623/723",
+   "school": "CMU",
+   "name": "Generative AI",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
    "id": "cmu-11868",
    "code": "11-868",
    "school": "CMU",
    "name": "Large Language Model Systems",
    "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2024,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "cmu-11891",
+   "code": "11-891",
+   "school": "CMU",
+   "name": "Neural Code Generation",
+   "topic": "NLP & LLMs",
    "group": "LLMs & Agents",
    "firstOfferedYear": 2024,
    "hnScore": 0.0,
@@ -343,6 +439,18 @@
    "videos": 0
   },
   {
+   "id": "stanford-cs329x",
+   "code": "CS329X",
+   "school": "Stanford",
+   "name": "Human-Centered LLMs",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2023,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
    "id": "mit-65940",
    "code": "6.5940",
    "school": "MIT",
@@ -353,6 +461,42 @@
    "hnScore": 1.5,
    "grade": null,
    "videos": 14
+  },
+  {
+   "id": "mit-67960",
+   "code": "6.7960",
+   "school": "MIT",
+   "name": "Deep Learning",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2021,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 22
+  },
+  {
+   "id": "stanford-cs25",
+   "code": "CS25",
+   "school": "Stanford",
+   "name": "Transformers United",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2021,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 9
+  },
+  {
+   "id": "cmu-10714",
+   "code": "10-414/714",
+   "school": "CMU",
+   "name": "Deep Learning Systems: Algorithms and Implementation",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2020,
+   "hnScore": 3.5,
+   "grade": "B-",
+   "videos": 22
   },
   {
    "id": "mit-missing",
@@ -367,6 +511,18 @@
    "videos": 9
   },
   {
+   "id": "cmu-17445",
+   "code": "17-445/645",
+   "school": "CMU",
+   "name": "Machine Learning in Production",
+   "topic": "ML Systems",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2019,
+   "hnScore": 0.0,
+   "grade": null,
+   "videos": 24
+  },
+  {
    "id": "princeton-cos484",
    "code": "COS 484",
    "school": "Princeton",
@@ -377,6 +533,18 @@
    "hnScore": 0.0,
    "grade": null,
    "videos": 0
+  },
+  {
+   "id": "stanford-cs149",
+   "code": "CS149",
+   "school": "Stanford",
+   "name": "Parallel Computing",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 2019,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 19
   },
   {
    "id": "mit-18065",
@@ -463,6 +631,18 @@
    "videos": 18
   },
   {
+   "id": "cmu-11711",
+   "code": "11-711",
+   "school": "CMU",
+   "name": "Advanced Natural Language Processing",
+   "topic": "NLP & LLMs",
+   "group": "LLMs & Agents",
+   "firstOfferedYear": 2017,
+   "hnScore": 1.0,
+   "grade": null,
+   "videos": 23
+  },
+  {
    "id": "cmu-11785",
    "code": "11-785",
    "school": "CMU",
@@ -473,6 +653,18 @@
    "hnScore": 0.0,
    "grade": null,
    "videos": 19
+  },
+  {
+   "id": "mit-6s191",
+   "code": "6.S191",
+   "school": "MIT",
+   "name": "Introduction to Deep Learning",
+   "topic": "Deep Learning",
+   "group": "Machine Learning",
+   "firstOfferedYear": 2017,
+   "hnScore": 3.0,
+   "grade": "B",
+   "videos": 9
   },
   {
    "id": "stanford-cs224n",
@@ -544,6 +736,18 @@
    "firstOfferedYear": 2015,
    "hnScore": 2.0,
    "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs166",
+   "code": "CS166",
+   "school": "Stanford",
+   "name": "Advanced Data Structures",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 2013,
+   "hnScore": 3.5,
+   "grade": "B-",
    "videos": 0
   },
   {
@@ -643,6 +847,30 @@
    "videos": 23
   },
   {
+   "id": "cmu-15418",
+   "code": "15-418/618",
+   "school": "CMU",
+   "name": "Parallel Computer Architecture and Programming",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 2009,
+   "hnScore": 2.0,
+   "grade": null,
+   "videos": 0
+  },
+  {
+   "id": "stanford-cs193p",
+   "code": "CS193p",
+   "school": "Stanford",
+   "name": "Developing Apps for iOS",
+   "topic": "Programming & SWE",
+   "group": "Foundations",
+   "firstOfferedYear": 2008,
+   "hnScore": 41.5,
+   "grade": "A",
+   "videos": 16
+  },
+  {
    "id": "cmu-15112",
    "code": "15-112",
    "school": "CMU",
@@ -715,6 +943,18 @@
    "videos": 0
   },
   {
+   "id": "nand2tetris",
+   "code": "Nand2Tetris",
+   "school": "HUJI",
+   "name": "From Nand to Tetris: Building a Modern Computer From First Principles",
+   "topic": "Architecture",
+   "group": "Systems",
+   "firstOfferedYear": 2005,
+   "hnScore": 34.5,
+   "grade": "A",
+   "videos": 0
+  },
+  {
    "id": "mit-65660",
    "code": "6.5660",
    "school": "MIT",
@@ -737,6 +977,18 @@
    "hnScore": 2.5,
    "grade": "F",
    "videos": 27
+  },
+  {
+   "id": "mit-6851",
+   "code": "6.851",
+   "school": "MIT",
+   "name": "Advanced Data Structures",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 2003,
+   "hnScore": 14.5,
+   "grade": "A",
+   "videos": 22
   },
   {
    "id": "mit-6042j",
@@ -967,6 +1219,18 @@
    "videos": 0
   },
   {
+   "id": "princeton-cos226",
+   "code": "COS 226",
+   "school": "Princeton",
+   "name": "Algorithms and Data Structures",
+   "topic": "Algorithms & Theory",
+   "group": "Foundations",
+   "firstOfferedYear": 1992,
+   "hnScore": 29.0,
+   "grade": "A-",
+   "videos": 0
+  },
+  {
    "id": "stanford-cs107",
    "code": "CS 107",
    "school": "Stanford",
@@ -1097,6 +1361,18 @@
    "hnScore": 10.5,
    "grade": "C-",
    "videos": 26
+  },
+  {
+   "id": "mit-6001",
+   "code": "6.001",
+   "school": "MIT",
+   "name": "Structure and Interpretation of Computer Programs",
+   "topic": "Intro CS",
+   "group": "Foundations",
+   "firstOfferedYear": 1980,
+   "hnScore": 29.0,
+   "grade": "A-",
+   "videos": 20
   },
   {
    "id": "stanford-cs106a",
@@ -1357,6 +1633,32 @@
   },
   {
    "type": "prereq",
+   "source": "cmu-10601",
+   "target": "cmu-10423",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "cmu-10423:a"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-11785",
+   "target": "cmu-10423",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "url": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "cmu-10423:a"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15213",
+   "target": "cmu-10714",
+   "kind": "required",
+   "quote": "Systems programming (15-213 or equivalent)",
+   "url": "https://dlsyscourse.org/"
+  },
+  {
+   "type": "prereq",
    "source": "cmu-10202",
    "target": "cmu-11768",
    "kind": "recommended",
@@ -1380,6 +1682,23 @@
    "kind": "recommended",
    "quote": "The course follows up on material learned in 15-122 and 15-150",
    "url": "https://www.cs.cmu.edu/~15210/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15213",
+   "target": "cmu-15418",
+   "kind": "required",
+   "quote": "15-213 (Introduction to Computer Systems) is a strict prerequisite.",
+   "url": "https://www.cs.cmu.edu/~418/"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-15440",
+   "target": "cmu-15418",
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "url": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "cmu-15418:a"
   },
   {
    "type": "prereq",
@@ -1413,6 +1732,15 @@
    "quote": "15-214/17-214 or 15-213, or equivalent.",
    "url": "https://cmu-17-356.github.io/syllabus/",
    "anyOf": "cmu-17356:a"
+  },
+  {
+   "type": "prereq",
+   "source": "cmu-10601",
+   "target": "cmu-17445",
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "url": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "cmu-17445:a"
   },
   {
    "type": "prereq",
@@ -1540,6 +1868,56 @@
   },
   {
    "type": "prereq",
+   "source": "mit-6046j",
+   "target": "mit-6851",
+   "kind": "required",
+   "quote": "6.046 or equivalent background in discrete mathematics and algorithms.",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-67960",
+   "target": "mit-6s978-dgm",
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "url": "https://mit-6s978.github.io/"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-61800",
+   "target": "mit-6s978",
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "url": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "mit-6s978:a"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-61810",
+   "target": "mit-6s978",
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "url": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "mit-6s978:a"
+  },
+  {
+   "type": "prereq",
+   "source": "mit-6006",
+   "target": "mit-6s978",
+   "kind": "recommended",
+   "quote": "We recommend 6.1210 or equivalent algorithmic maturity.",
+   "url": "https://ai-eng.oasys-lab.org/"
+  },
+  {
+   "type": "prereq",
+   "source": "princeton-cos126",
+   "target": "princeton-cos226",
+   "kind": "required",
+   "quote": "COS 126 or approval by the COS placement officer.",
+   "url": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/"
+  },
+  {
+   "type": "prereq",
    "source": "stanford-cs106b",
    "target": "stanford-cs103",
    "kind": "required",
@@ -1604,12 +1982,79 @@
   },
   {
    "type": "prereq",
+   "source": "stanford-cs221",
+   "target": "stanford-cs146s",
+   "kind": "recommended",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "url": "https://themodernsoftware.dev/",
+   "anyOf": "stanford-cs146s:b"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs229",
+   "target": "stanford-cs146s",
+   "kind": "recommended",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "url": "https://themodernsoftware.dev/",
+   "anyOf": "stanford-cs146s:b"
+  },
+  {
+   "type": "prereq",
    "source": "stanford-cs110",
    "target": "stanford-cs155",
    "kind": "required",
    "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
    "url": "https://cs155.stanford.edu/info.html",
    "anyOf": "stanford-cs155:a"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs166",
+   "kind": "required",
+   "quote": "The prerequisites for CS166 are CS161 and CS107.",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/syllabus"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs103",
+   "target": "stanford-cs166",
+   "kind": "required",
+   "quote": "This first assignment is designed as a refresher of the concepts that you’ve seen in the prerequisite courses leading into CS166 (namely, CS103, CS107, CS109, and CS161).",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs109",
+   "target": "stanford-cs166",
+   "kind": "required",
+   "quote": "This first assignment is designed as a refresher of the concepts that you’ve seen in the prerequisite courses leading into CS166 (namely, CS103, CS107, CS109, and CS161).",
+   "url": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106a",
+   "target": "stanford-cs193p",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "url": "https://bulletin.stanford.edu/courses/2085821"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs106b",
+   "target": "stanford-cs193p",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "url": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "stanford-cs193p:a"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs107",
+   "target": "stanford-cs193p",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "url": "https://bulletin.stanford.edu/courses/2085821"
   },
   {
    "type": "prereq",
@@ -1768,6 +2213,33 @@
   },
   {
    "type": "prereq",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs25",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "url": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "stanford-cs25:a"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs231n",
+   "target": "stanford-cs25",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "url": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "stanford-cs25:a"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs230",
+   "target": "stanford-cs25",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "url": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "stanford-cs25:a"
+  },
+  {
+   "type": "prereq",
    "source": "stanford-cs107",
    "target": "stanford-cs251",
    "kind": "required",
@@ -1782,6 +2254,24 @@
    "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
    "url": "https://bulletin.stanford.edu/courses/2263721",
    "anyOf": "stanford-cs329a:a"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs224n",
+   "target": "stanford-cs329x",
+   "kind": "recommended",
+   "quote": "CS224N or CS229 (strongly preferred), or equivalent background in natural language processing or machine learning.",
+   "url": "https://web.stanford.edu/class/cs329x/index.html",
+   "anyOf": "stanford-cs329x:a"
+  },
+  {
+   "type": "prereq",
+   "source": "stanford-cs229",
+   "target": "stanford-cs329x",
+   "kind": "recommended",
+   "quote": "CS224N or CS229 (strongly preferred), or equivalent background in natural language processing or machine learning.",
+   "url": "https://web.stanford.edu/class/cs329x/index.html",
+   "anyOf": "stanford-cs329x:a"
   },
   {
    "type": "prereq",
@@ -1859,6 +2349,12 @@
   },
   {
    "type": "related",
+   "source": "berkeley-cs61a",
+   "target": "mit-6001",
+   "shared": 2
+  },
+  {
+   "type": "related",
    "source": "caltech-cs156",
    "target": "mit-6004",
    "shared": 2
@@ -1891,6 +2387,18 @@
    "type": "related",
    "source": "mit-6006",
    "target": "mit-6042j",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "harvard-cs50x",
+   "target": "princeton-cos226",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-1806",
+   "target": "princeton-cos226",
    "shared": 2
   },
   {
@@ -1933,6 +2441,12 @@
    "type": "related",
    "source": "mit-61810",
    "target": "mit-65660",
+   "shared": 2
+  },
+  {
+   "type": "related",
+   "source": "mit-missing",
+   "target": "nand2tetris",
    "shared": 2
   },
   {
@@ -2079,6 +2593,60 @@
     "id": null
    }
   ],
+  "cmu-10423:a": [
+   {
+    "code": "10-301",
+    "id": "cmu-10601"
+   },
+   {
+    "code": "10-315",
+    "id": null
+   },
+   {
+    "code": "10-601",
+    "id": "cmu-10601"
+   },
+   {
+    "code": "10-701",
+    "id": null
+   },
+   {
+    "code": "10-715",
+    "id": null
+   },
+   {
+    "code": "11-485",
+    "id": "cmu-11785"
+   },
+   {
+    "code": "11-685",
+    "id": "cmu-11785"
+   },
+   {
+    "code": "11-785",
+    "id": "cmu-11785"
+   }
+  ],
+  "cmu-10714:a": [
+   {
+    "code": "21-240",
+    "id": null
+   },
+   {
+    "code": "21-241",
+    "id": null
+   }
+  ],
+  "cmu-10714:b": [
+   {
+    "code": "21-127",
+    "id": null
+   },
+   {
+    "code": "15-151",
+    "id": null
+   }
+  ],
   "cmu-11768:a": [
    {
     "code": "11-667",
@@ -2117,6 +2685,20 @@
     "id": null
    }
   ],
+  "cmu-15418:a": [
+   {
+    "code": "15-410",
+    "id": null
+   },
+   {
+    "code": "15-440",
+    "id": "cmu-15440"
+   },
+   {
+    "code": "15-411",
+    "id": null
+   }
+  ],
   "cmu-17356:a": [
    {
     "code": "15-213",
@@ -2124,6 +2706,30 @@
    },
    {
     "code": "15-214",
+    "id": null
+   }
+  ],
+  "cmu-17445:a": [
+   {
+    "code": "10-301",
+    "id": "cmu-10601"
+   },
+   {
+    "code": "10-315",
+    "id": null
+   },
+   {
+    "code": "05-434",
+    "id": null
+   }
+  ],
+  "harvard-cs2881r:a": [
+   {
+    "code": "CS 181",
+    "id": null
+   },
+   {
+    "code": "6.036",
     "id": null
    }
   ],
@@ -2147,6 +2753,72 @@
     "id": "mit-61810"
    }
   ],
+  "mit-67960:a": [
+   {
+    "code": "6.3720",
+    "id": null
+   },
+   {
+    "code": "6.3900",
+    "id": null
+   },
+   {
+    "code": "6.C01",
+    "id": null
+   }
+  ],
+  "mit-6s978-dgm:a": [
+   {
+    "code": "6.8300",
+    "id": null
+   },
+   {
+    "code": "6.8301",
+    "id": null
+   },
+   {
+    "code": "6.8610",
+    "id": null
+   },
+   {
+    "code": "6.8611",
+    "id": null
+   }
+  ],
+  "mit-6s978:a": [
+   {
+    "code": "6.1020",
+    "id": null
+   },
+   {
+    "code": "6.1800",
+    "id": "mit-61800"
+   },
+   {
+    "code": "6.1810",
+    "id": "mit-61810"
+   }
+  ],
+  "stanford-cs146s:a": [
+   {
+    "code": "CS 111",
+    "id": null
+   },
+   {
+    "code": "CS 161",
+    "id": null
+   }
+  ],
+  "stanford-cs146s:b": [
+   {
+    "code": "CS 221",
+    "id": "stanford-cs221"
+   },
+   {
+    "code": "CS 229",
+    "id": "stanford-cs229"
+   }
+  ],
   "stanford-cs155:a": [
    {
     "code": "CS 110",
@@ -2154,6 +2826,26 @@
    },
    {
     "code": "CS 111",
+    "id": null
+   }
+  ],
+  "stanford-cs193p:a": [
+   {
+    "code": "CS 106B",
+    "id": "stanford-cs106b"
+   },
+   {
+    "code": "CS 106X",
+    "id": null
+   }
+  ],
+  "stanford-cs193p:b": [
+   {
+    "code": "CS 108",
+    "id": null
+   },
+   {
+    "code": "CS 43",
     "id": null
    }
   ],
@@ -2245,6 +2937,20 @@
     "id": null
    }
   ],
+  "stanford-cs25:a": [
+   {
+    "code": "CS 224N",
+    "id": "stanford-cs224n"
+   },
+   {
+    "code": "CS 231N",
+    "id": "stanford-cs231n"
+   },
+   {
+    "code": "CS 230",
+    "id": "stanford-cs230"
+   }
+  ],
   "stanford-cs329a:a": [
    {
     "code": "CS 224N",
@@ -2253,6 +2959,16 @@
    {
     "code": "CS 229S",
     "id": null
+   }
+  ],
+  "stanford-cs329x:a": [
+   {
+    "code": "CS 224N",
+    "id": "stanford-cs224n"
+   },
+   {
+    "code": "CS 229",
+    "id": "stanford-cs229"
    }
   ],
   "stanford-cs329z:a": [

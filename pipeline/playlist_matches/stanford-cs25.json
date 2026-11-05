@@ -1,0 +1,40 @@
+{
+ "course": "stanford-cs25",
+ "mode": "replace",
+ "note": "All nine Spring 2026 (V6) talks are on Stanford Online's official CS25 playlist, which the course's Recordings page links; matched by title.",
+ "sources": [
+  {
+   "playlist": "PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM",
+   "term": "Spring 2026",
+   "lectures": {
+    "l01": [
+     42
+    ],
+    "l02": [
+     43
+    ],
+    "l03": [
+     44
+    ],
+    "l04": [
+     45
+    ],
+    "l05": [
+     46
+    ],
+    "l06": [
+     48
+    ],
+    "l07": [
+     47
+    ],
+    "l08": [
+     50
+    ],
+    "l09": [
+     49
+    ]
+   }
+  }
+ ]
+}

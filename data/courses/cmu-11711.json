@@ -1,0 +1,1398 @@
+{
+ "id": "cmu-11711",
+ "code": "11-711",
+ "name": "Advanced Natural Language Processing",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "NLP & LLMs",
+ "term": "Spring 2026",
+ "termStart": "2026-01-13",
+ "firstOffered": "Spring 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Sean Welleck"
+ ],
+ "language": "Python",
+ "prerequisites": "No hard prerequisites; Python programming, probability and linear algebra expected; prior deep learning experience highly recommended",
+ "formerly": "11-747",
+ "officialUrl": "https://cmu-l3.github.io/anlp-spring2026/",
+ "sourceUrl": "https://cmu-l3.github.io/anlp-spring2026/#schedule",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "CMU's graduate course on modern NLP from the Language Technologies Institute, built around the foundations of large language models: representations, recurrent and transformer architectures, pretraining, fine-tuning, decoding, retrieval, multimodal and diffusion models, evaluation, reinforcement learning for LLMs and agents, and efficiency topics such as quantization, parallelism, mixture of experts and test-time scaling. Students build a minimal LLaMA, an end-to-end NLP system, and then reproduce and extend a recent paper in a team research project with a poster session.",
+ "hnAliases": [
+  "11-711",
+  "CMU 11-711",
+  "11-747",
+  "CMU Advanced NLP",
+  "nn4nlp",
+  "Neubig"
+ ],
+ "hnMatch": "(?<![\\d.,\\-/])\\b11-(711|747)\\b(?![.\\-/]\\d)|\\b(cmu|cs)\\s?11-?(711|747)\\b|nn4nlp|phontron\\.com/class/(anlp|nn4nlp)|cmu-l3\\.github\\.io/anlp|\\b(cmu|neubig|welleck)\\b.{0,30}\\b(advanced nlp|anlp)\\b|\\b(advanced nlp|anlp)\\b.{0,30}\\b(cmu|neubig|welleck)\\b|\\bneubig\\b.{0,60}\\b(class|course|lectures?)\\b|\\b(class|course|lectures?)\\b.{0,40}\\bneubig\\b",
+ "video": {
+  "status": "older",
+  "term": "Fall 2024",
+  "playlist": "PL8PYTP1V4I8D4BeyjwWczukWq9d8PNyZp",
+  "note": "Spring 2026 (Sean Welleck) lectures are not posted publicly, and neither are Spring or Fall 2025. Videos are Graham Neubig's Fall 2024 11-711 recordings from his official YouTube channel (playlist \"CMU Advanced NLP Fall 2024\"), matched to the Spring 2026 lectures by topic; Fall 2024 lectures with no matching topic are under Older recordings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Jan 12",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Jan 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Jan 26",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Build Your Own LLaMa",
+     "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment1"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Feb 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 1"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Feb 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: End-to-end NLP System Building",
+     "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment2"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Feb 16",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 2"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Feb 23",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: Project Proposal & State-of-the-art Reimplementation",
+     "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment3&4"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Final Project",
+     "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment3&4"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Mar 2",
+   "items": [
+    {
+     "type": "event",
+     "title": "Spring Break (no class)"
+    },
+    {
+     "type": "event",
+     "title": "Spring Break (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Mar 9",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 3"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Mar 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Mar 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Project Hours / Assignment 3.1 Presentations"
+    },
+    {
+     "type": "event",
+     "title": "Quiz 4"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Apr 6",
+   "items": [
+    {
+     "type": "event",
+     "title": "Quiz 5"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    },
+    {
+     "type": "event",
+     "title": "Spring Carnival (no class)"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Exam"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Apr 20",
+   "items": [
+    {
+     "type": "event",
+     "title": "Poster Session 1"
+    },
+    {
+     "type": "event",
+     "title": "Poster Session 2"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2024",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    },
+    {
+     "type": "lecture",
+     "id": "r04"
+    },
+    {
+     "type": "lecture",
+     "id": "r05"
+    },
+    {
+     "type": "lecture",
+     "id": "r06"
+    },
+    {
+     "type": "lecture",
+     "id": "r07"
+    },
+    {
+     "type": "lecture",
+     "id": "r08"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction & Fundamentals",
+   "date": "2026-01-13",
+   "lecturer": null,
+   "youtube": "MM48kc5Zq8A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-01-intro.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Natural Language Understanding with Distributed Representation (Ch. 1)",
+     "url": "https://arxiv.org/abs/1511.07916"
+    },
+    {
+     "title": "Machine Learning: a Lecture Note (Ch. 1)",
+     "url": "https://arxiv.org/abs/2505.03861"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/01_intro",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Fundamentals: Learned Representations",
+   "date": "2026-01-15",
+   "lecturer": null,
+   "youtube": "F4ww_V6tA-w",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-02-representations.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Natural Language Understanding with Distributed Representation (Ch. 2, Ch. 3)",
+     "url": "https://arxiv.org/abs/1511.07916"
+    },
+    {
+     "title": "(Video) Let's build the GPT Tokenizer",
+     "url": "https://www.youtube.com/watch?v=zduSFxRajkE"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/02_wordrep_classification",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Fundamentals: Autoregressive Language Modeling",
+   "date": "2026-01-20",
+   "lecturer": null,
+   "youtube": "111E7iaRgY4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-03-lm.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Natural Language Understanding with Distributed Representation (Ch. 5 up to 5.4.2)",
+     "url": "https://arxiv.org/abs/1511.07916"
+    },
+    {
+     "title": "A Neural Probabilistic Language Model",
+     "url": "https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf"
+    },
+    {
+     "title": "Understanding the difficulty of training deep feedforward neural networks",
+     "url": "https://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/03_lm_fundamentals",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Architectures I: Recurrent Neural Networks",
+   "date": "2026-01-22",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-04-rnns.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Natural Language Understanding with Distributed Representation (Ch. 4, Ch. 5.5-5.6, Ch. 6)",
+     "url": "https://arxiv.org/abs/1511.07916"
+    },
+    {
+     "title": "Recurrent neural network based language model",
+     "url": "https://www.isca-archive.org/interspeech_2010/mikolov10_interspeech.pdf"
+    },
+    {
+     "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+     "url": "https://arxiv.org/pdf/1406.1078"
+    },
+    {
+     "title": "Why LSTMs Stop Your Gradients From Vanishing: A View from the Backwards Pass",
+     "url": "https://weberna.github.io/blog/2017/11/15/LSTM-Vanishing-Gradients.html"
+    },
+    {
+     "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+     "url": "https://arxiv.org/abs/1409.0473"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/04_recurrent",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l05": {
+   "num": 5,
+   "title": "Architectures II: Attention and Transformers",
+   "date": "2026-01-27",
+   "lecturer": null,
+   "youtube": "vlAIa1eZVR4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-05-attention-transformers.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Attention Is All You Need",
+     "url": "https://arxiv.org/pdf/1706.03762"
+    },
+    {
+     "title": "The Annotated Transformer",
+     "url": "https://nlp.seas.harvard.edu/annotated-transformer/"
+    },
+    {
+     "title": "Root Mean Square Layer Normalization",
+     "url": "https://arxiv.org/pdf/1910.07467"
+    },
+    {
+     "title": "On Layer Normalization in the Transformer Architecture",
+     "url": "https://arxiv.org/pdf/2002.04745"
+    },
+    {
+     "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+     "url": "https://arxiv.org/abs/2104.09864"
+    },
+    {
+     "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+     "url": "https://arxiv.org/pdf/2305.13245"
+    },
+    {
+     "title": "(Helpful Blog Post): Why Are Sines and Cosines Used For Positional Encoding?",
+     "url": "https://mfaizan.github.io/2023/04/02/sines.html"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/05_transformers",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Learning I: Pretraining",
+   "date": "2026-01-29",
+   "lecturer": null,
+   "youtube": "2oO8dQwT0ek",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-06-pretraining.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models are Unsupervised Multitask Learners",
+     "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf"
+    },
+    {
+     "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+     "url": "https://arxiv.org/abs/2406.17557"
+    },
+    {
+     "title": "OLMo 3",
+     "url": "https://arxiv.org/abs/2512.13961"
+    },
+    {
+     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+     "url": "https://arxiv.org/abs/1810.04805"
+    },
+    {
+     "title": "LLaMA: Open and Efficient Foundation Language Models",
+     "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+     "title": "OpenWebMath: An Open Dataset of High-Quality Mathematical Web Text",
+     "url": "https://arxiv.org/abs/2310.06786"
+    },
+    {
+     "title": "Dolma: an Open Corpus of Three Trillion Tokens for Language Model Pretraining Research",
+     "url": "https://arxiv.org/abs/2402.00159"
+    },
+    {
+     "title": "Scaling Laws for Neural Language Models",
+     "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+     "title": "Training Compute-Optimal Large Language Models",
+     "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+     "title": "DeepSeek LLM: Scaling Open-Source Language Models with Longtermism",
+     "url": "https://arxiv.org/abs/2401.02954"
+    },
+    {
+     "title": "Language Modeling Is Compression",
+     "url": "https://arxiv.org/abs/2309.10668"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/06_pretraining",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Scaling Laws and In-Context Learning",
+   "date": "2026-02-03",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-07-pretraining2-prompting.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Language Models are Few-Shot Learners",
+     "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+     "title": "Deep Learning Scaling is Predictable, Empirically",
+     "url": "https://arxiv.org/abs/1712.00409"
+    },
+    {
+     "title": "Scaling Laws for Neural Language Models",
+     "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+     "title": "Training Compute-Optimal Large Language Models",
+     "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+     "title": "DeepSeek LLM: Scaling Open-Source Language Models with Longtermism",
+     "url": "https://arxiv.org/abs/2401.02954"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/07_icl_prompting",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l08": {
+   "num": 8,
+   "title": "Learning III: Fine-tuning and Distillation",
+   "date": "2026-02-05",
+   "lecturer": null,
+   "youtube": "iWcGS0gCL1E",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-08-finetuning.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+     "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+     "title": "Sequence-Level Knowledge Distillation",
+     "url": "https://arxiv.org/abs/1606.07947"
+    },
+    {
+     "title": "Universal Language Model Fine-tuning for Text Classification",
+     "url": "https://arxiv.org/pdf/1801.06146"
+    },
+    {
+     "title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions",
+     "url": "https://arxiv.org/abs/2104.08773"
+    },
+    {
+     "title": "Finetuned Language Models Are Zero-Shot Learners",
+     "url": "https://arxiv.org/abs/2109.01652"
+    },
+    {
+     "title": "Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks",
+     "url": "https://arxiv.org/abs/2204.07705"
+    },
+    {
+     "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+     "url": "https://arxiv.org/abs/2212.10560"
+    },
+    {
+     "title": "Orca: Progressive Learning from Complex Explanation Traces of GPT-4",
+     "url": "https://arxiv.org/abs/2306.02707"
+    },
+    {
+     "title": "Symbolic Knowledge Distillation: from General Language Models to Commonsense Models",
+     "url": "https://drive.google.com/file/d/1xMohjQcTmQuUd_OiZ3hB1r47WB1WM3Am/view"
+    },
+    {
+     "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "url": "https://arxiv.org/abs/2305.14314"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/08_finetuning",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Inference II: Decoding Algorithms",
+   "date": "2026-02-10",
+   "lecturer": null,
+   "youtube": "0s1gZe_BcQ0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-09-decoding.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "From Decoding to Meta-Generation: Inference-time Algorithms for Large Language Models (Sections 1-3)",
+     "url": "https://arxiv.org/abs/2406.16838"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/09_decoding",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Modeling I: Retrieval and RAG",
+   "date": "2026-02-12",
+   "lecturer": "Akari Asai",
+   "youtube": "KfQaYk4k9eM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-10-rag.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Retrieval-based Language Models and Applications",
+     "url": "https://aclanthology.org/2023.acl-tutorials.6/"
+    },
+    {
+     "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+     "url": "https://arxiv.org/abs/2310.11511"
+    },
+    {
+     "title": "Task-aware Retrieval with Instructions",
+     "url": "https://arxiv.org/abs/2211.09260"
+    },
+    {
+     "title": "When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories",
+     "url": "https://arxiv.org/abs/2212.10511"
+    },
+    {
+     "title": "Reliable, Adaptable, and Attributable Language Models with Retrieval",
+     "url": "https://arxiv.org/abs/2403.03187"
+    },
+    {
+     "title": "Scaling Retrieval-Based Language Models with a Trillion-Token Datastore",
+     "url": "https://arxiv.org/abs/2407.12854"
+    },
+    {
+     "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-Augmented LMs",
+     "url": "https://arxiv.org/abs/2411.14199"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Modeling II: Multimodal I",
+   "date": "2026-02-17",
+   "lecturer": null,
+   "youtube": "iEinTXrwK8A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-11-multimodal.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+     "url": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+     "title": "Learning Transferable Visual Models From Natural Language Supervision",
+     "url": "https://arxiv.org/abs/2103.00020"
+    },
+    {
+     "title": "Visual Instruction Tuning",
+     "url": "https://arxiv.org/abs/2304.08485"
+    },
+    {
+     "title": "Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models",
+     "url": "https://arxiv.org/abs/2409.17146"
+    },
+    {
+     "title": "PaliGemma: A versatile 3B VLM for transfer",
+     "url": "https://arxiv.org/abs/2407.07726"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/11_multimodal_i",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l12": {
+   "num": 12,
+   "title": "Modeling III: Multimodal II",
+   "date": "2026-02-19",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-12-multimodal-ii.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Neural Discrete Representation Learning",
+     "url": "https://arxiv.org/abs/1711.00937"
+    },
+    {
+     "title": "Taming Transformers for High-Resolution Image Synthesis",
+     "url": "https://arxiv.org/abs/2012.09841"
+    },
+    {
+     "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
+     "url": "https://arxiv.org/abs/2405.09818"
+    },
+    {
+     "title": "(Blog Post) Image GPT",
+     "url": "https://openai.com/index/image-gpt/"
+    },
+    {
+     "title": "Generative Pretraining from Pixels",
+     "url": "https://cdn.openai.com/papers/Generative_Pretraining_from_Pixels_V2.pdf"
+    },
+    {
+     "title": "Pixel Recurrent Neural Networks",
+     "url": "https://arxiv.org/abs/1601.06759"
+    },
+    {
+     "title": "Zero-Shot Text-to-Image Generation",
+     "url": "https://arxiv.org/abs/2102.12092"
+    },
+    {
+     "title": "Auto-Encoding Variational Bayes",
+     "url": "https://arxiv.org/abs/1312.6114"
+    },
+    {
+     "title": "Rethinking Generative Image Pretraining: How Far Are We from Scaling Up Next-Pixel Prediction?",
+     "url": "https://arxiv.org/abs/2511.08704"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/12_multimodal_ii",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l13": {
+   "num": 13,
+   "title": "Evaluation Techniques",
+   "date": "2026-02-24",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-13-evaluation.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+     "url": "https://arxiv.org/abs/2411.00640"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/13_evaluation",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l14": {
+   "num": 14,
+   "title": "Research Skills and Experimental Design",
+   "date": "2026-02-26",
+   "lecturer": null,
+   "youtube": "hs37ze1j41A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-14-experimentation.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+     "url": "https://arxiv.org/abs/2411.00640"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/14_experimental",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l15": {
+   "num": 15,
+   "title": "Modeling IV: Diffusion and Flows",
+   "date": "2026-03-10",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-15-multimodal-iii.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Denoising Diffusion Probabilistic Models",
+     "url": "https://arxiv.org/abs/2006.11239"
+    },
+    {
+     "title": "Flow Matching for Generative Modeling",
+     "url": "https://arxiv.org/abs/2210.02747"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/15_diffusion",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l16": {
+   "num": 16,
+   "title": "Reinforcement Learning I: Fundamentals",
+   "date": "2026-03-12",
+   "lecturer": null,
+   "youtube": "hCnKbwPntrE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-16-rl.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Deep Reinforcement Learning: Pong from Pixels",
+     "url": "https://karpathy.github.io/2016/05/31/rl/"
+    },
+    {
+     "title": "Spinning Up in Deep RL (Part 1, Part 3, Vanilla PG, PPO)",
+     "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html"
+    },
+    {
+     "title": "Proximal Policy Optimization Algorithms",
+     "url": "https://arxiv.org/abs/1707.06347"
+    },
+    {
+     "title": "High-Dimensional Continuous Control Using Generalized Advantage Estimation",
+     "url": "https://arxiv.org/abs/1506.02438"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/16_rl",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l17": {
+   "num": 17,
+   "title": "Reinforcement Learning II: Applications",
+   "date": "2026-03-17",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-17-rl-llms.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Training language models to follow instructions with human feedback",
+     "url": "https://arxiv.org/abs/2203.02155"
+    },
+    {
+     "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+     "title": "AlpacaFarm: A Simulation Framework for Methods that Learn from Human Feedback",
+     "url": "https://arxiv.org/abs/2305.14387"
+    },
+    {
+     "title": "Deep reinforcement learning from human preferences",
+     "url": "https://arxiv.org/abs/1706.03741"
+    },
+    {
+     "title": "Fine-Tuning Language Models from Human Preferences",
+     "url": "https://arxiv.org/abs/1909.08593"
+    },
+    {
+     "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+     "url": "https://arxiv.org/abs/2305.18290"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/17_rl_llm",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l18": {
+   "num": 18,
+   "title": "Language Model-Based Agents",
+   "date": "2026-03-19",
+   "lecturer": null,
+   "youtube": "a3SjRsqV9ZA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-18-zora.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "World of Bits: An Open-Domain Platform for Web-Based Agents",
+     "url": "https://proceedings.mlr.press/v70/shi17a/shi17a.pdf"
+    },
+    {
+     "title": "WebGPT: Browser-assisted question-answering with human feedback",
+     "url": "https://arxiv.org/pdf/2112.09332"
+    },
+    {
+     "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+     "url": "https://arxiv.org/pdf/2207.01206"
+    },
+    {
+     "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+     "url": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+     "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
+     "url": "https://arxiv.org/abs/2401.13649"
+    },
+    {
+     "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+     "url": "https://arxiv.org/abs/2404.07972"
+    },
+    {
+     "title": "Programming with Pixels: Computer-Use Meets Software Engineering",
+     "url": "https://arxiv.org/abs/2502.18525"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l19": {
+   "num": 19,
+   "title": "Quantization",
+   "date": "2026-03-26",
+   "lecturer": null,
+   "youtube": "DvVGkj4zhVU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-19-quantization.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+     "url": "https://arxiv.org/abs/2208.07339"
+    },
+    {
+     "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+     "url": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+     "title": "8-bit Optimizers via Block-wise Quantization",
+     "url": "https://arxiv.org/abs/2110.02861"
+    },
+    {
+     "title": "The case for 4-bit precision: k-bit Inference Scaling Laws",
+     "url": "https://arxiv.org/abs/2212.09720"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/19_quantization",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l20": {
+   "num": 20,
+   "title": "Parallelism and Distributed Training",
+   "date": "2026-03-31",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-20-scaling-parallelism.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "The Ultra-Scale Playbook: Training LLMs on GPU Clusters",
+     "url": "https://huggingface.co/spaces/nanotron/ultrascale-playbook"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cmu-l3/anlp-spring2026-code/tree/main/20_parallelism",
+     "kind": "code"
+    }
+   ],
+   "description": null
+  },
+  "l21": {
+   "num": 21,
+   "title": "Mixture of Experts",
+   "date": "2026-04-02",
+   "lecturer": null,
+   "youtube": "E4Rg4qTw4xw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-21-moe.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "A Review of Sparse Expert Models in Deep Learning",
+     "url": "https://arxiv.org/abs/2209.01667"
+    },
+    {
+     "title": "OLMoE: Open Mixture-of-Experts Language Models",
+     "url": "https://arxiv.org/abs/2409.02060"
+    },
+    {
+     "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+     "url": "https://arxiv.org/abs/2401.06066"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l22": {
+   "num": 22,
+   "title": "Scaling Sequence Length",
+   "date": "2026-04-07",
+   "lecturer": null,
+   "youtube": "t_FZAGUjbks",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-22-longcontext.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Self-attention Does Not Need O(n2) Memory",
+     "url": "https://arxiv.org/abs/2112.05682"
+    },
+    {
+     "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+     "url": "https://arxiv.org/abs/2312.00752"
+    },
+    {
+     "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+     "url": "https://arxiv.org/abs/2205.14135"
+    },
+    {
+     "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
+     "url": "https://arxiv.org/abs/2310.01889"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l23": {
+   "num": 23,
+   "title": "Test-Time Scaling",
+   "date": "2026-04-14",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://cmu-l3.github.io/anlp-spring2026/static_files/anlp-s2026-23-inference-scaling.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "From Decoding to Meta-Generation: Inference-time Algorithms for Large Language Models (Sections 4-7)",
+     "url": "https://arxiv.org/abs/2406.16838"
+    },
+    {
+     "title": "NeurIPS 2024 LLM Inference Tutorial (Reading List)",
+     "url": "https://cmu-l3.github.io/neurips2024-inference-tutorial/"
+    },
+    {
+     "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+     "title": "s1: Simple test-time scaling",
+     "url": "https://arxiv.org/abs/2501.19393"
+    },
+    {
+     "title": "L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2503.04697"
+    }
+   ],
+   "links": [],
+   "description": null
+  },
+  "r01": {
+   "num": 1,
+   "title": "Prompting and Complex Reasoning",
+   "date": null,
+   "lecturer": null,
+   "youtube": "1Faf1cTe3T8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r02": {
+   "num": 2,
+   "title": "Domain Specific Modeling: Code and Math",
+   "date": null,
+   "lecturer": null,
+   "youtube": "qHNUVpKO2dc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r03": {
+   "num": 3,
+   "title": "Agents for Software Development and Web Browsing",
+   "date": null,
+   "lecturer": null,
+   "youtube": "lcNVAyNlp20",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r04": {
+   "num": 4,
+   "title": "Linguistics and Computational Linguistics",
+   "date": null,
+   "lecturer": null,
+   "youtube": "5qA0DtprgFY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r05": {
+   "num": 5,
+   "title": "Learning From/For Knowledge Bases",
+   "date": null,
+   "lecturer": null,
+   "youtube": "qOVPZQtu4Vc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r06": {
+   "num": 6,
+   "title": "Multilingual NLP",
+   "date": null,
+   "lecturer": null,
+   "youtube": "viORVn1TZ_E",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r07": {
+   "num": 7,
+   "title": "Safety, Ethics, and Bias in NLP Systems",
+   "date": null,
+   "lecturer": null,
+   "youtube": "nYp0hmwZBMY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "r08": {
+   "num": 8,
+   "title": "MagicPIG & Factor: Methods for Long Context LMs (guest lecture, Beidi Chen)",
+   "date": null,
+   "lecturer": null,
+   "youtube": "bUqhwzl-Zlg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2024",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Build Your Own LLaMa",
+   "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment1",
+   "assigned": "2026-01-28",
+   "due": "2026-02-12"
+  },
+  {
+   "title": "Assignment 2: End-to-end NLP System Building",
+   "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment2",
+   "assigned": "2026-02-12",
+   "due": "2026-02-26"
+  },
+  {
+   "title": "Assignment 3: Project Proposal & State-of-the-art Reimplementation",
+   "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment3&4",
+   "assigned": "2026-02-26",
+   "due": "2026-04-02"
+  },
+  {
+   "title": "Assignment 4: Final Project",
+   "url": "https://cmu-l3.github.io/anlp-spring2026/assignments/assignment3&4",
+   "assigned": "2026-02-26",
+   "due": "2026-04-27"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Graduate",
+  "workload": "Heavy: LLaMA build, NLP system, team project",
+  "bestFor": "aspiring NLP researchers learning LLM foundations",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ]
+ },
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 31,
+  "videos": 23,
+  "olderVideos": 23,
+  "slides": 23,
+  "assignments": 4
+ }
+}

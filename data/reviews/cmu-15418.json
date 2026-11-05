@@ -1,0 +1,158 @@
+{
+ "course": "cmu-15418",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 7,
+  "mentionPeople": 6,
+  "mentionMonths": 6,
+  "labeled": 6,
+  "people": 2,
+  "reviewMonths": 2,
+  "strong_rec": 0,
+  "rec": 2,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 4
+ },
+ "hnScore": 2.0,
+ "recMonths": 2,
+ "strongMonths": 0,
+ "score": 0.75,
+ "grade": null,
+ "liked": [
+  {
+   "phrase": "great class",
+   "count": 1
+  },
+  {
+   "phrase": "memorable final project",
+   "count": 1
+  },
+  {
+   "phrase": "good lecture slides",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2013": 2,
+  "2018": 1,
+  "2019": 1,
+  "2020": 1,
+  "2022": 1,
+  "2024": 1
+ },
+ "reviews": [
+  {
+   "id": "39937953",
+   "author": "paulmd",
+   "date": "2024-04-05",
+   "story": "PCIe 7.0 Draft 0.5 Spec: 512 GB/s over PCIe x16 On Track For 2025",
+   "storyId": 39932378,
+   "url": "https://news.ycombinator.com/item?id=39937953",
+   "text": ">  AI models do not need coherent memory, the access pattern is regular enough that you can make do with explicit barriers.\n\nresponse to both this and the sibling:  even for training, I remember some speculation that explicit synchronization might not even be needed, especially in the middle stages of training (past the early part, before fine tuning).  it's not \"correct\" but the gradient descent will eventually fix it anyway, as long as the error signal doesn't exceed the rate of gradient descent.  And \"error signal\" here isn't just the noise itself but the error in gradient descent caused by incorrect sync - if the average delta in the descent is very slow, so is the amount of error it introduces, right?\n\nactually iirc there was some thought that the noise might help bounce the model out of local optimums.  little bit of a Simulated Annealing idea there.\n\n> The bigger problem is that by the time PCIe 7.0 will be actually available, 242GB/s per direction will probably not be sufficient for anything interesting.\n\nyea it's this - SemiAnalysis/Dylan Patel actually has been doing some great pieces on this.\n\nbackground:\n\nnetworks really don't scale past about 8-16 nodes.  8 is a hypercube, that's easy.  You can do 16 with ringbus or xy-grid arrangements (although I don't think xy-grid has proven satisfactory for anything except systolic arrays imo).  But as you increase the number of nodes past 8, link count blows out tremendously, bisection bandwidth stagnates, worst-case distan",
+   "ownChars": 7617,
+   "stance": "reference",
+   "why": "Cites its interconnect lecture slides when discussing network scaling.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "33762741",
+   "author": "ArtWomb",
+   "date": "2022-11-27",
+   "story": "Why Unreal Engine 5.1 is a Deal [video]",
+   "storyId": 33762000,
+   "url": "https://news.ycombinator.com/item?id=33762741",
+   "text": "I think it's a big deal because of efficient micropolygons. I know for myself a custom sub-pixel shaded micropolygon renderer running natively on vulkan is what I am looking forward to most for xmas holiday hacking ;)\n\nhttps://advances.realtimerendering.com/s2021/Karis_Nanite_SI...\n\nBuilding a micropolygon rendering pipeline\n\nhttps://www.cs.cmu.edu/afs/cs/academic/class/15418-s12/www/l...",
+   "ownChars": 263,
+   "stance": "reference",
+   "why": "Links its micropolygon rendering pipeline lecture as a resource.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "23172876",
+   "author": "alkonaut",
+   "date": "2020-05-13",
+   "story": "A first look at Unreal Engine 5",
+   "storyId": 23167794,
+   "url": "https://news.ycombinator.com/item?id=23172876",
+   "text": "No details yet, but hopefully that will follow soon.\n\nI don’t think the SSD but rather the GPU would be doing the tesselation...\n\nHere is a good presentation on micropolygon rendering (note: nothing says nanite works like this at all): https://www.cs.cmu.edu/afs/cs/academic/class/15418-s12/www/l...",
+   "ownChars": 235,
+   "stance": "rec",
+   "why": "Points to its lecture as a good presentation on micropolygon rendering.",
+   "liked": [
+    "good lecture slides"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Here is a good presentation on micropolygon rendering"
+  },
+  {
+   "id": "17042231",
+   "author": "learc83",
+   "date": "2018-05-10",
+   "story": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+   "storyId": 17040368,
+   "url": "https://news.ycombinator.com/item?id=17042231",
+   "text": ">CMU doesn't generally craft their degrees for industry-marketability;\n\nI don't think a CS degree should be a trade program, but avoiding actively harming students job prospects by adding a few more electives isn't quite the same things as crafting their degrees for industry-marketability.\n\n>they tore out functional programming above 15-150\n\nI'm looking at the requirements for the BS in CS right now. I don't see any function programming requirements above 15-150.\n\n>OS, and Networking\n\nIt looks like neither is required right now. Here's the relevant section.\n\n    Choose 1\n\n    15-410: Operating System Design and Implementation\n\n    15-411: Compiler Design\n\n    15-418: Parallel Computer Architecture and Programming\n\n    15-440: Distributed Systems\n\n    15-441: Computer Networks\n\n    Others as designated by the CS Undergraduate Program\n\n> if they bent the CS degree instead of introducing a new AI degree, could higher-learning institutions continue to trust that a CMU CS undergrad had a solid foundation in functional programming, discrete mathematics, and systems theory?\n\nLooks like the functional programming, and discrete math requirements are the same.\n\nSystems is an overloaded word, so I'm going to assume you mean software systems, since that requirement is what is removed. The systems requirement is already just chose one from above list. I don't think taking 1 network class means you have a solid foundation of systems theory.",
+   "ownChars": 1450,
+   "stance": "reference",
+   "why": "Lists it as one option for CMU's CS systems requirement.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5805255",
+   "author": "bkase",
+   "date": "2013-06-01",
+   "story": "CUDA grep",
+   "storyId": 5803943,
+   "url": "https://news.ycombinator.com/item?id=5805255",
+   "text": "Well I woke up to a nice surprise!\n\nSince people seem really interested in this, mburman and I are going to spend the day fixing up this project.\n\nThis was a final project for 15-418 in Spring of 2012 (that was a great class). We need to update it for the newer versions of CUDA, and we'll probably clean up some of our code since we're both better programmers now.\n\nPull-requests always welcome!",
+   "ownChars": 396,
+   "stance": "rec",
+   "why": "Former student calls it a great class; CUDA grep was their final project.",
+   "liked": [
+    "great class",
+    "memorable final project"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "CMU student, Spring 2012",
+   "quote": "This was a final project for 15-418 in Spring of 2012 (that was a great class)."
+  },
+  {
+   "id": "5804217",
+   "author": "glurgh",
+   "date": "2013-06-01",
+   "story": "CUDA grep",
+   "storyId": 5803943,
+   "url": "https://news.ycombinator.com/item?id=5804217",
+   "text": "It's seems to be a project for\n\nhttp://dolores.sp.cs.cmu.edu/15418_spr13/\n\nWhich answers the first question that comes to mind 'why would anyone do this, for an i/o bound process'. For homework, of course.",
+   "ownChars": 164,
+   "stance": "reference",
+   "why": "Notes that CUDA grep was a homework project for the course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

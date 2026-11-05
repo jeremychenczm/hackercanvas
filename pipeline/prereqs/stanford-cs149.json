@@ -1,0 +1,14 @@
+{
+ "course": "stanford-cs149",
+ "prereqs": [
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CS111: Operating Systems Principles is a strongly recommended prerequisite for CS149.",
+   "source": "https://gfxcourses.stanford.edu/cs149/fall25/courseinfo"
+  }
+ ],
+ "notes": "Fall 2025 course info page. The Stanford Bulletin says the course 'is open to students who have completed the introductory CS course sequence through 111.' CS 111 is not in the catalog. The page also expects C/C++ reading, writing and debugging skills and some experience creating threads."
+}

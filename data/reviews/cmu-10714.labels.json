@@ -1,0 +1,60 @@
+{
+ "course": "cmu-10714",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "36443328",
+   "stance": "rec",
+   "why": "Calls it a very good open CMU course that goes deep into library internals.",
+   "liked": [
+    "deep dive into framework internals",
+    "free online"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The second course dives much deeper into the internals of the libraries and all."
+  },
+  {
+   "id": "38199702",
+   "stance": "strong_rec",
+   "why": "Favorite ML course for its project: building a mini PyTorch and training models.",
+   "liked": [
+    "build your own PyTorch",
+    "well-designed assignments"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the assignments make you write your own mini version of PyTorch and use it to train models, how cool is that!"
+  },
+  {
+   "id": "38956190",
+   "stance": "rec",
+   "why": "Recommends its online lectures for strong fundamentals in production ML performance.",
+   "liked": [
+    "free YouTube lectures",
+    "strong ML systems fundamentals"
+   ],
+   "caveats": [
+    "not general software performance"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "it is especially useful for engineers interested in building strong fundamentals that will serve them well when taking ML models into production environments"
+  },
+  {
+   "id": "39060567",
+   "stance": "rec",
+   "why": "Points to it as a good course that builds a micrograd-like library and extends it.",
+   "liked": [
+    "build your own PyTorch",
+    "covers hardware acceleration"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "There's a good course that builds something like micrograd in the beginning and extends on it"
+  }
+ ]
+}

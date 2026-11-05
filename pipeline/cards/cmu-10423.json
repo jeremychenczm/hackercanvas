@@ -1,0 +1,12 @@
+{
+ "course": "cmu-10423",
+ "whyHN": null,
+ "level": "Advanced",
+ "workload": "Heavy: five programming homeworks plus team project",
+ "bestFor": "students past intro ML building generative models",
+ "topics": [
+  "Deep Learning",
+  "NLP & LLMs",
+  "Computer Vision"
+ ]
+}

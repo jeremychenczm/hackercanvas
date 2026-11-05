@@ -1,0 +1,74 @@
+{
+ "course": "cmu-11711",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 2,
+  "mentionPeople": 2,
+  "mentionMonths": 2,
+  "labeled": 2,
+  "people": 1,
+  "reviewMonths": 1,
+  "strong_rec": 0,
+  "rec": 1,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 1
+ },
+ "hnScore": 1.0,
+ "recMonths": 1,
+ "strongMonths": 0,
+ "score": 0.6667,
+ "grade": null,
+ "liked": [
+  {
+   "phrase": "up-to-date topics",
+   "count": 1
+  }
+ ],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {
+  "2017": 2
+ },
+ "reviews": [
+  {
+   "id": "15636464",
+   "author": "stablemap",
+   "date": "2017-11-06",
+   "story": "CMU Neural Nets for NLP 2017 [video]",
+   "storyId": 15636438,
+   "url": "https://news.ycombinator.com/item?id=15636464",
+   "text": "This is a course in progress. I think he's forgotten to add the most recent videos to the playlist but they're on the channel. Slides, code and references here:\n\nhttp://phontron.com/class/nn4nlp2017/schedule.html",
+   "ownChars": 160,
+   "stance": "reference",
+   "why": "Notes the in-progress course's videos on his channel and links slides and code.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "15596618",
+   "author": "woodson",
+   "date": "2017-10-31",
+   "story": "An Introduction to Deep Learning for Language Modeling",
+   "storyId": 15593408,
+   "url": "https://news.ycombinator.com/item?id=15596618",
+   "text": "Also, check out Graham Neubig's NN for NLP class at CMU: http://phontron.com/class/nn4nlp2017/schedule.html\nIt covers a lot of current stuff. The class is still running, so not all videos/materials are there yet.",
+   "ownChars": 162,
+   "stance": "rec",
+   "why": "Recommends Neubig's CMU neural-nets-for-NLP class for its current material.",
+   "liked": [
+    "up-to-date topics"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Also, check out Graham Neubig's NN for NLP class at CMU"
+  }
+ ]
+}

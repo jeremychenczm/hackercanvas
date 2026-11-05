@@ -2,6 +2,7 @@
 
     python -I pipeline/check_videos.py          # report only
     python -I pipeline/check_videos.py --fix    # also drop unavailable videos from lectures
+    python -I pipeline/check_videos.py --fix <course-id> ...   # just these courses
 
 Uses videos.list (1 quota unit per 50 ids).
 - Unavailable (not returned = deleted, or private): --fix removes it from the lecture.
@@ -29,7 +30,8 @@ def key():
 
 def main():
     k, fix = key(), "--fix" in sys.argv
-    files = sorted(COURSES.glob("*.json"))
+    only = {a for a in sys.argv[1:] if not a.startswith("--")}  # course ids; none = every course
+    files = sorted(p for p in COURSES.glob("*.json") if not only or p.stem in only)
     where = {}
     for p in files:
         c = json.loads(p.read_text("utf-8"))

@@ -1,0 +1,11 @@
+{
+ "course": "cmu-17445",
+ "whyHN": null,
+ "level": "Intermediate",
+ "workload": "Heavy: five homeworks, weekly labs, four-milestone team project",
+ "bestFor": "engineers shipping ML, LLM and agent products",
+ "topics": [
+  "ML Systems",
+  "Programming & SWE"
+ ]
+}

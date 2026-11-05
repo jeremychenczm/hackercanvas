@@ -1,0 +1,12 @@
+{
+ "course": "harvard-cs2680",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Heavy: five agent and serving builds, plus project",
+ "bestFor": "systems students building and serving LLM agents",
+ "topics": [
+  "ML Systems",
+  "AI Agents",
+  "Systems & OS"
+ ]
+}

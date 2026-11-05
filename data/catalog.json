@@ -1,5 +1,51 @@
 [
  {
+  "id": "harvard-cs2680",
+  "code": "CS2680",
+  "name": "Modern AI Systems: Agents and System Optimizations",
+  "school": "Harvard University",
+  "schoolShort": "Harvard",
+  "term": "Fall 2026",
+  "topic": "ML Systems",
+  "color": "#AF601A",
+  "instructors": [
+   "Juncheng Yang"
+  ],
+  "officialUrl": "https://cs2680.com/",
+  "firstOffered": "Fall 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "ML Systems",
+   "AI Agents",
+   "Systems & OS"
+  ],
+  "stats": {
+   "lectures": 24,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 13,
+   "assignments": 6
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The course policy page states that lectures are not recorded."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
   "id": "leiden-allm",
   "code": "TBD",
   "name": "Agentic Large Language Models",
@@ -45,6 +91,52 @@
    "people": 0,
    "mentions": 1,
    "mentionPeople": 1
+  }
+ },
+ {
+  "id": "mit-6s978",
+  "code": "6.S978",
+  "name": "Engineering AI Systems and Agents (AI Engineering)",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2026",
+  "topic": "AI Agents",
+  "color": "#A93226",
+  "instructors": [
+   "Omar Khattab"
+  ],
+  "officialUrl": "https://ai-eng.oasys-lab.org/",
+  "firstOffered": "Fall 2026",
+  "firstOfferedYear": 2026,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "AI Agents",
+   "NLP & LLMs",
+   "Programming & SWE"
+  ],
+  "stats": {
+   "lectures": 9,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 7,
+   "assignments": 1
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 is the first offering; its recordings are on MIT Panopto behind an MIT login, so there is no public video."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -117,7 +209,7 @@
    "lectures": 23,
    "videos": 14,
    "olderVideos": 0,
-   "slides": 0,
+   "slides": 17,
    "assignments": 3
   },
   "cover": "UwfjzyLnvMg",
@@ -501,6 +593,51 @@
   }
  },
  {
+  "id": "harvard-cs2881r",
+  "code": "CS 2881R",
+  "name": "AI Safety",
+  "school": "Harvard University",
+  "schoolShort": "Harvard",
+  "term": "Fall 2026",
+  "topic": "NLP & LLMs",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Boaz Barak"
+  ],
+  "officialUrl": "https://boazbk.github.io/mltheoryseminar/",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "Machine Learning"
+  ],
+  "stats": {
+   "lectures": 20,
+   "videos": 14,
+   "olderVideos": 10,
+   "slides": 2,
+   "assignments": 1
+  },
+  "cover": "j4WSktB5Ni0",
+  "coverImg": null,
+  "video": {
+   "status": "mixed",
+   "term": "Fall 2025",
+   "playlist": "PL_b4B2IWlal3j01Rbj5ebT663E7x4bl_W",
+   "note": "The course's official YouTube playlist, linked from the Fall 2025 course page and Homework Zero, holds both years. Fall 2026 lectures 1, 3, 5 and 8 are posted (lecture 8 has only Nathan Lambert's talk and the student experiment, not the Sam Altman Q&A); matched by title. Three later lectures fall back to the Fall 2025 recording on the same topic, and the other Fall 2025 recordings are under Older recordings."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
   "id": "hkust-comp4901b",
   "code": "COMP 4901B",
   "name": "Large Language Models",
@@ -543,6 +680,52 @@
    "people": 0,
    "mentions": 0,
    "mentionPeople": 0
+  }
+ },
+ {
+  "id": "stanford-cs146s",
+  "code": "CS146S",
+  "name": "The Modern Software Developer",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "Programming & SWE",
+  "color": "#148F77",
+  "instructors": [
+   "Mihail Eric"
+  ],
+  "officialUrl": "https://themodernsoftware.dev/",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "Programming & SWE",
+   "AI Agents",
+   "Tools"
+  ],
+  "stats": {
+   "lectures": 39,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 17,
+   "assignments": 13
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The course is not recorded. Fall 2026 slides sit behind the site's email-subscription form, so they are not linked; the Fall 2025 slides and assignments are public and kept in their own module."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 2,
+   "mentionPeople": 2
   }
  },
  {
@@ -636,6 +819,51 @@
    "people": 0,
    "mentions": 4,
    "mentionPeople": 4
+  }
+ },
+ {
+  "id": "cmu-15779",
+  "code": "15-779",
+  "name": "Advanced Topics in Machine Learning Systems (LLM Edition)",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2025",
+  "topic": "ML Systems",
+  "color": "#C0392B",
+  "instructors": [
+   "Zhihao Jia"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~zhihaoj2/15-779/",
+  "firstOffered": "Fall 2025",
+  "firstOfferedYear": 2025,
+  "firstOfferedMonth": 8,
+  "formerly": null,
+  "topics": [
+   "ML Systems",
+   "Architecture"
+  ],
+  "stats": {
+   "lectures": 21,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 19,
+   "assignments": 0
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The course site posts slides only; no lecture recordings are linked."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
   }
  },
  {
@@ -1052,6 +1280,98 @@
   }
  },
  {
+  "id": "mit-6s978-dgm",
+  "code": "6.S978",
+  "name": "Deep Generative Models",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2024",
+  "topic": "Deep Learning",
+  "color": "#922B21",
+  "instructors": [
+   "Kaiming He"
+  ],
+  "officialUrl": "https://mit-6s978.github.io/",
+  "firstOffered": "Fall 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "Deep Learning",
+   "Computer Vision"
+  ],
+  "stats": {
+   "lectures": 24,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 7,
+   "assignments": 6
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2024 was the only offering. The course site links no lecture recordings, so there is no public video."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
+  "id": "cmu-10423",
+  "code": "10-423/623/723",
+  "name": "Generative AI",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "Deep Learning",
+  "color": "#AF601A",
+  "instructors": [
+   "Matt Gormley",
+   "Aran Nayebi"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~mgormley/courses/10423/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "Deep Learning",
+   "NLP & LLMs",
+   "Computer Vision"
+  ],
+  "stats": {
+   "lectures": 26,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 26,
+   "assignments": 7
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Lectures are recorded to CMU Panopto, but the Spring 2026 folder and the folders of the four earlier offerings (Spring 2024 to Fall 2025) list no public sessions."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
   "id": "cmu-11868",
   "code": "11-868",
   "name": "Large Language Model Systems",
@@ -1086,6 +1406,52 @@
    "term": null,
    "playlist": null,
    "note": "No public lecture recordings were found. Mon/Wed lectures are listed; Friday recitations are omitted."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
+  "id": "cmu-11891",
+  "code": "11-891",
+  "name": "Neural Code Generation",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2025",
+  "topic": "NLP & LLMs",
+  "color": "#5B2C6F",
+  "instructors": [
+   "Daniel Fried"
+  ],
+  "officialUrl": "https://cmu-codegen.github.io/f2025/",
+  "firstOffered": "Spring 2024",
+  "firstOfferedYear": 2024,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "AI Agents",
+   "Programming & SWE"
+  ],
+  "stats": {
+   "lectures": 22,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 13,
+   "assignments": 0
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No lecture recordings are public for Fall 2025 or Spring 2024."
   },
   "hn": {
    "grade": null,
@@ -1278,6 +1644,51 @@
   }
  },
  {
+  "id": "stanford-cs329x",
+  "code": "CS329X",
+  "name": "Human-Centered LLMs",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2026",
+  "topic": "NLP & LLMs",
+  "color": "#922B21",
+  "instructors": [
+   "Diyi Yang"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs329x/",
+  "firstOffered": "Spring 2023",
+  "firstOfferedYear": 2023,
+  "firstOfferedMonth": 4,
+  "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "HCI"
+  ],
+  "stats": {
+   "lectures": 17,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 10,
+   "assignments": 6
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public recordings: the course site links no videos for Fall 2026 or any earlier offering."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
   "id": "mit-65940",
   "code": "6.5940",
   "name": "TinyML and Efficient Deep Learning Computing",
@@ -1321,6 +1732,146 @@
    "people": 1,
    "mentions": 3,
    "mentionPeople": 3
+  }
+ },
+ {
+  "id": "mit-67960",
+  "code": "6.7960",
+  "name": "Deep Learning",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Fall 2026",
+  "topic": "Deep Learning",
+  "color": "#7B241C",
+  "instructors": [
+   "Phillip Isola",
+   "Kaiming He"
+  ],
+  "officialUrl": "https://deeplearning6-7960.github.io/",
+  "firstOffered": "Fall 2021",
+  "firstOfferedYear": 2021,
+  "firstOfferedMonth": 9,
+  "formerly": "6.S898",
+  "topics": [
+   "Deep Learning",
+   "Machine Learning"
+  ],
+  "stats": {
+   "lectures": 34,
+   "videos": 22,
+   "olderVideos": 22,
+   "slides": 14,
+   "assignments": 4
+  },
+  "cover": "6FkRvTtUc-o",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "Fall 2024",
+   "playlist": "PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8",
+   "note": "Fall 2026 recordings are on Canvas behind an MIT login. Videos are from Fall 2024 (Isola, Beery, Bernstein), on MIT OpenCourseWare's official YouTube playlist; matched to Fall 2026 lectures by topic, the rest listed as older recordings. Fall 2025 has no public video."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
+  "id": "stanford-cs25",
+  "code": "CS25",
+  "name": "Transformers United",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#2E4053",
+  "instructors": [
+   "Steven Feng",
+   "Karan Singh",
+   "Michael C. Frank",
+   "Christopher Manning"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs25/",
+  "firstOffered": "Fall 2021",
+  "firstOfferedYear": 2021,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ],
+  "stats": {
+   "lectures": 9,
+   "videos": 9,
+   "olderVideos": 0,
+   "slides": 7,
+   "assignments": 0
+  },
+  "cover": "bHSDPgZYie0",
+  "coverImg": null,
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM",
+   "note": "All nine Spring 2026 (V6) talks are on Stanford Online's official CS25 playlist, which the course's Recordings page links; matched by title."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 2,
+   "mentionPeople": 2
+  }
+ },
+ {
+  "id": "cmu-10714",
+  "code": "10-414/714",
+  "name": "Deep Learning Systems: Algorithms and Implementation",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "ML Systems",
+  "color": "#943126",
+  "instructors": [
+   "Tianqi Chen",
+   "Tim Dettmers"
+  ],
+  "officialUrl": "https://dlsyscourse.org/",
+  "firstOffered": "Fall 2020",
+  "firstOfferedYear": 2020,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "ML Systems",
+   "Deep Learning"
+  ],
+  "stats": {
+   "lectures": 24,
+   "videos": 22,
+   "olderVideos": 22,
+   "slides": 13,
+   "assignments": 8
+  },
+  "cover": "ftP5HeOvsI0",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "Fall 2022",
+   "playlist": null,
+   "note": "Fall 2026 lectures are recorded for enrolled students only. The lecture schedule links the 2022 public online course recording for each lecture (Zico Kolter and Tianqi Chen); 2022 has no recording for lectures 22 and 25."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8333,
+   "hnScore": 3.5,
+   "people": 4,
+   "mentions": 4,
+   "mentionPeople": 4
   }
  },
  {
@@ -1371,6 +1922,52 @@
   }
  },
  {
+  "id": "cmu-17445",
+  "code": "17-445/645",
+  "name": "Machine Learning in Production",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "ML Systems",
+  "color": "#0E6655",
+  "instructors": [
+   "Christian Kästner",
+   "Bogdan Vasilescu"
+  ],
+  "officialUrl": "https://mlip-cmu.github.io/f2026/",
+  "firstOffered": "Fall 2019",
+  "firstOfferedYear": 2019,
+  "firstOfferedMonth": 9,
+  "formerly": "Software Engineering for AI-Enabled Systems",
+  "topics": [
+   "ML Systems",
+   "Programming & SWE"
+  ],
+  "stats": {
+   "lectures": 24,
+   "videos": 24,
+   "olderVideos": 24,
+   "slides": 17,
+   "assignments": 18
+  },
+  "cover": "sJb780Na9Ks",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "Spring 2026",
+   "playlist": "PLDS2JMJnJzdmubSKnanmIwzr08cionWm_",
+   "note": "Fall 2026 lectures are not posted yet; every lecture has the Spring 2026 recording of the same lecture, from the official playlist that the course pages link (the Spring 2026 schedule embeds each video). Matched by title."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0,
+   "hnScore": 0.0,
+   "people": 0,
+   "mentions": 0,
+   "mentionPeople": 0
+  }
+ },
+ {
   "id": "princeton-cos484",
   "code": "COS 484",
   "name": "Natural Language Processing",
@@ -1414,6 +2011,53 @@
    "people": 0,
    "mentions": 0,
    "mentionPeople": 0
+  }
+ },
+ {
+  "id": "stanford-cs149",
+  "code": "CS149",
+  "name": "Parallel Computing",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Fall 2025",
+  "topic": "Architecture",
+  "color": "#117A65",
+  "instructors": [
+   "Kayvon Fatahalian",
+   "Kunle Olukotun"
+  ],
+  "officialUrl": "https://gfxcourses.stanford.edu/cs149/fall25/",
+  "firstOffered": "Winter 2019",
+  "firstOfferedYear": 2019,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "Architecture",
+   "Systems & OS",
+   "ML Systems"
+  ],
+  "stats": {
+   "lectures": 21,
+   "videos": 19,
+   "olderVideos": 19,
+   "slides": 18,
+   "assignments": 9
+  },
+  "cover": "V1tINV2-9p4",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "Fall 2023",
+   "playlist": "PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp",
+   "note": "Fall 2025 lectures were not released publicly; the course site links Stanford Online's official playlist of the Fall 2023 lectures, matched by topic. Fall 2025 lectures 11 and 12 (specialized-hardware programming, AI datacenters) have no 2023 counterpart; three 2023 lectures with no Fall 2025 match are under Older recordings."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 4,
+   "mentionPeople": 4
   }
  },
  {
@@ -1735,6 +2379,51 @@
   }
  },
  {
+  "id": "cmu-11711",
+  "code": "11-711",
+  "name": "Advanced Natural Language Processing",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Spring 2026",
+  "topic": "NLP & LLMs",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Sean Welleck"
+  ],
+  "officialUrl": "https://cmu-l3.github.io/anlp-spring2026/",
+  "firstOffered": "Spring 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 1,
+  "formerly": "11-747",
+  "topics": [
+   "NLP & LLMs",
+   "Deep Learning"
+  ],
+  "stats": {
+   "lectures": 31,
+   "videos": 23,
+   "olderVideos": 23,
+   "slides": 23,
+   "assignments": 4
+  },
+  "cover": "MM48kc5Zq8A",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "Fall 2024",
+   "playlist": "PL8PYTP1V4I8D4BeyjwWczukWq9d8PNyZp",
+   "note": "Spring 2026 (Sean Welleck) lectures are not posted publicly, and neither are Spring or Fall 2025. Videos are Graham Neubig's Fall 2024 11-711 recordings from his official YouTube channel (playlist \"CMU Advanced NLP Fall 2024\"), matched to the Spring 2026 lectures by topic; Fall 2024 lectures with no matching topic are under Older recordings."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.6667,
+   "hnScore": 1.0,
+   "people": 1,
+   "mentions": 2,
+   "mentionPeople": 2
+  }
+ },
+ {
   "id": "cmu-11785",
   "code": "11-785",
   "name": "Introduction to Deep Learning",
@@ -1777,6 +2466,53 @@
    "people": 0,
    "mentions": 14,
    "mentionPeople": 13
+  }
+ },
+ {
+  "id": "mit-6s191",
+  "code": "6.S191",
+  "name": "Introduction to Deep Learning",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "IAP 2026",
+  "topic": "Deep Learning",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Alexander Amini",
+   "Ava Amini"
+  ],
+  "officialUrl": "https://introtodeeplearning.com/",
+  "firstOffered": "IAP 2017",
+  "firstOfferedYear": 2017,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "Deep Learning",
+   "Computer Vision",
+   "NLP & LLMs"
+  ],
+  "stats": {
+   "lectures": 9,
+   "videos": 9,
+   "olderVideos": 0,
+   "slides": 9,
+   "assignments": 3
+  },
+  "cover": "II4giR4vOOo",
+  "coverImg": null,
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI",
+   "note": "IAP 2026 lectures 1-9 are the first nine videos of the official 6.S191 YouTube playlist, which the course site links lecture by lecture; matched by title. The playlist also holds earlier years."
+  },
+  "hn": {
+   "grade": "B",
+   "score": 0.8571,
+   "hnScore": 3.0,
+   "people": 5,
+   "mentions": 9,
+   "mentionPeople": 8
   }
  },
  {
@@ -2053,6 +2789,50 @@
    "people": 2,
    "mentions": 7,
    "mentionPeople": 7
+  }
+ },
+ {
+  "id": "stanford-cs166",
+  "code": "CS166",
+  "name": "Advanced Data Structures",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2026",
+  "topic": "Algorithms & Theory",
+  "color": "#196F3D",
+  "instructors": [
+   "Keith Schwarz"
+  ],
+  "officialUrl": "https://web.stanford.edu/class/cs166/",
+  "firstOffered": "Spring 2013",
+  "firstOfferedYear": 2013,
+  "firstOfferedMonth": 4,
+  "formerly": null,
+  "topics": [
+   "Algorithms & Theory"
+  ],
+  "stats": {
+   "lectures": 19,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 19,
+   "assignments": 6
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The syllabus says lectures are not recorded this quarter. The course site links no public recordings of earlier offerings."
+  },
+  "hn": {
+   "grade": "B-",
+   "score": 0.8333,
+   "hnScore": 3.5,
+   "people": 4,
+   "mentions": 7,
+   "mentionPeople": 6
   }
  },
  {
@@ -2415,6 +3195,96 @@
   }
  },
  {
+  "id": "cmu-15418",
+  "code": "15-418/618",
+  "name": "Parallel Computer Architecture and Programming",
+  "school": "Carnegie Mellon University",
+  "schoolShort": "CMU",
+  "term": "Fall 2026",
+  "topic": "Architecture",
+  "color": "#2874A6",
+  "instructors": [
+   "Brian Railing",
+   "Dimitrios Skarlatos"
+  ],
+  "officialUrl": "https://www.cs.cmu.edu/~418/",
+  "firstOffered": "2009",
+  "firstOfferedYear": 2009,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "Architecture",
+   "Systems & OS"
+  ],
+  "stats": {
+   "lectures": 24,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 23,
+   "assignments": 7
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "No public recordings. The Spring 2026 and earlier schedules (back to Fall 2020) link YouTube recordings that need an andrew.cmu.edu sign-in, and 2019-2021 terms link Panopto sessions that need a CMU login. The only YouTube playlist found is an unofficial 2016 re-upload, not used."
+  },
+  "hn": {
+   "grade": null,
+   "score": 0.75,
+   "hnScore": 2.0,
+   "people": 2,
+   "mentions": 7,
+   "mentionPeople": 6
+  }
+ },
+ {
+  "id": "stanford-cs193p",
+  "code": "CS193p",
+  "name": "Developing Apps for iOS",
+  "school": "Stanford University",
+  "schoolShort": "Stanford",
+  "term": "Spring 2025",
+  "topic": "Programming & SWE",
+  "color": "#AF601A",
+  "instructors": [
+   "Paul Hegarty"
+  ],
+  "officialUrl": "https://cs193p.stanford.edu/",
+  "firstOffered": "Spring 2008",
+  "firstOfferedYear": 2008,
+  "firstOfferedMonth": 4,
+  "formerly": null,
+  "topics": [
+   "Programming & SWE"
+  ],
+  "stats": {
+   "lectures": 16,
+   "videos": 16,
+   "olderVideos": 0,
+   "slides": 0,
+   "assignments": 9
+  },
+  "cover": "kCjDulwChRQ",
+  "coverImg": null,
+  "video": {
+   "status": "latest",
+   "term": null,
+   "playlist": "PLoROMvodv4rPHblRXKsJCQs8TLGpiCTrG",
+   "note": "All 16 Spring 2025 lectures are on Stanford Online's official YouTube playlist, which the course site links lecture by lecture; matched by lecture number."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9706,
+   "hnScore": 41.5,
+   "people": 49,
+   "mentions": 105,
+   "mentionPeople": 93
+  }
+ },
+ {
   "id": "cmu-15112",
   "code": "15-112",
   "name": "Fundamentals of Programming and Computer Science",
@@ -2688,6 +3558,53 @@
   }
  },
  {
+  "id": "nand2tetris",
+  "code": "Nand2Tetris",
+  "name": "From Nand to Tetris: Building a Modern Computer From First Principles",
+  "school": "Hebrew University of Jerusalem",
+  "schoolShort": "HUJI",
+  "term": "Self-paced",
+  "topic": "Architecture",
+  "color": "#CA6F1E",
+  "instructors": [
+   "Noam Nisan",
+   "Shimon Schocken"
+  ],
+  "officialUrl": "https://www.nand2tetris.org/",
+  "firstOffered": "2005",
+  "firstOfferedYear": 2005,
+  "firstOfferedMonth": 1,
+  "formerly": null,
+  "topics": [
+   "Architecture",
+   "PL & Compilers",
+   "Systems & OS"
+  ],
+  "stats": {
+   "lectures": 12,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 12,
+   "assignments": 12
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "The official lecture videos are in the paid Coursera courses (Part I is linked from nand2tetris.org), so they are linked, not embedded. Short official tool demos from nand2tetris.org are linked on the matching units."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9697,
+   "hnScore": 34.5,
+   "people": 31,
+   "mentions": 704,
+   "mentionPeople": 484
+  }
+ },
+ {
   "id": "mit-65660",
   "code": "6.5660",
   "name": "Computer Systems Security",
@@ -2773,6 +3690,50 @@
    "people": 3,
    "mentions": 16,
    "mentionPeople": 13
+  }
+ },
+ {
+  "id": "mit-6851",
+  "code": "6.851",
+  "name": "Advanced Data Structures",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2021",
+  "topic": "Algorithms & Theory",
+  "color": "#AF601A",
+  "instructors": [
+   "Erik Demaine"
+  ],
+  "officialUrl": "https://courses.csail.mit.edu/6.851/spring21/",
+  "firstOffered": "Spring 2003",
+  "firstOfferedYear": 2003,
+  "firstOfferedMonth": 2,
+  "formerly": "6.897",
+  "topics": [
+   "Algorithms & Theory"
+  ],
+  "stats": {
+   "lectures": 22,
+   "videos": 22,
+   "olderVideos": 22,
+   "slides": 0,
+   "assignments": 11
+  },
+  "cover": "T0yzrZL1py0",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "Spring 2012",
+   "playlist": null,
+   "note": "Spring 2021 ran as an inverted class built on the 22 lectures recorded in Spring 2012. The videos are MIT OpenCourseWare's official YouTube uploads of those lectures, taken from each OCW session page; the course site also hosts them as MP4 files with synced notes."
+  },
+  "hn": {
+   "grade": "A",
+   "score": 0.9412,
+   "hnScore": 14.5,
+   "people": 15,
+   "mentions": 20,
+   "mentionPeople": 20
   }
  },
  {
@@ -3646,6 +4607,53 @@
   }
  },
  {
+  "id": "princeton-cos226",
+  "code": "COS 226",
+  "name": "Algorithms and Data Structures",
+  "school": "Princeton University",
+  "schoolShort": "Princeton",
+  "term": "Fall 2026",
+  "topic": "Algorithms & Theory",
+  "color": "#922B21",
+  "instructors": [
+   "Kevin Wayne",
+   "Marcel Dall'Agnol",
+   "Bob Tarjan"
+  ],
+  "officialUrl": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/",
+  "firstOffered": "1992",
+  "firstOfferedYear": 1992,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "Algorithms & Theory",
+   "Programming & SWE"
+  ],
+  "stats": {
+   "lectures": 22,
+   "videos": 0,
+   "olderVideos": 0,
+   "slides": 21,
+   "assignments": 7
+  },
+  "cover": null,
+  "coverImg": null,
+  "video": {
+   "status": "none",
+   "term": null,
+   "playlist": null,
+   "note": "Fall 2026 lecture recordings are on Panopto inside Canvas (Princeton login). The booksite's studio lecture videos are by subscription (CUbits), and the same lectures are in the Coursera MOOCs Algorithms Part I and II, linked on the matching lectures."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9333,
+   "hnScore": 29.0,
+   "people": 28,
+   "mentions": 143,
+   "mentionPeople": 118
+  }
+ },
+ {
   "id": "stanford-cs107",
   "code": "CS 107",
   "name": "Computer Organization and Systems",
@@ -4133,6 +5141,53 @@
    "people": 12,
    "mentions": 37,
    "mentionPeople": 29
+  }
+ },
+ {
+  "id": "mit-6001",
+  "code": "6.001",
+  "name": "Structure and Interpretation of Computer Programs",
+  "school": "Massachusetts Institute of Technology",
+  "schoolShort": "MIT",
+  "term": "Spring 2005",
+  "topic": "Intro CS",
+  "color": "#2E4053",
+  "instructors": [
+   "Eric Grimson",
+   "Peter Szolovits",
+   "Trevor Darrell"
+  ],
+  "officialUrl": "https://ocw.mit.edu/courses/6-001-structure-and-interpretation-of-computer-programs-spring-2005/",
+  "firstOffered": "1980",
+  "firstOfferedYear": 1980,
+  "firstOfferedMonth": 9,
+  "formerly": null,
+  "topics": [
+   "Intro CS",
+   "PL & Compilers"
+  ],
+  "stats": {
+   "lectures": 36,
+   "videos": 20,
+   "olderVideos": 20,
+   "slides": 0,
+   "assignments": 6
+  },
+  "cover": "-J_xL4IGhJA",
+  "coverImg": null,
+  "video": {
+   "status": "older",
+   "term": "1986",
+   "playlist": null,
+   "note": "Spring 2005 lectures were not recorded on video. The videos are the twenty 1986 lectures by Hal Abelson and Gerald Jay Sussman, given for Hewlett-Packard employees and posted on OCW's 6.001 page from MIT OpenCourseWare's YouTube channel. Ten are attached to the 2005 lecture on the same topic; the other ten are under Older recordings."
+  },
+  "hn": {
+   "grade": "A-",
+   "score": 0.9242,
+   "hnScore": 29.0,
+   "people": 31,
+   "mentions": 333,
+   "mentionPeople": 253
   }
  },
  {

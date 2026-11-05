@@ -1,0 +1,30 @@
+{
+ "course": "harvard-cs2881r",
+ "generated": "2026-11-04",
+ "method": "HN Algolia search (all years) for the course's names, filtered by its match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "counts": {
+  "mentions": 0,
+  "mentionPeople": 0,
+  "mentionMonths": 0,
+  "labeled": 0,
+  "people": 0,
+  "reviewMonths": 0,
+  "strong_rec": 0,
+  "rec": 0,
+  "mixed": 0,
+  "critical": 0,
+  "joke": 0,
+  "reference": 0
+ },
+ "hnScore": 0.0,
+ "recMonths": 0,
+ "strongMonths": 0,
+ "score": 0,
+ "grade": null,
+ "liked": [],
+ "caveats": [],
+ "hours": [],
+ "hoursMedian": null,
+ "byYear": {},
+ "reviews": []
+}

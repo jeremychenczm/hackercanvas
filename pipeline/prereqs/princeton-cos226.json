@@ -1,0 +1,14 @@
+{
+ "course": "princeton-cos226",
+ "prereqs": [
+  {
+   "code": "COS 126",
+   "school": "Princeton",
+   "catalogId": "princeton-cos126",
+   "kind": "required",
+   "quote": "COS 126 or approval by the COS placement officer.",
+   "source": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/"
+  }
+ ],
+ "notes": "The Fall 2026 syllabus gives COS 126 as the only prerequisite, with placement-officer approval as the alternative."
+}

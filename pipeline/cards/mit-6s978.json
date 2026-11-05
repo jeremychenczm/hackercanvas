@@ -1,0 +1,12 @@
+{
+ "course": "mit-6s978",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: two open-ended homeworks, quizzes, team project",
+ "bestFor": "engineers building reliable LLM systems and agents",
+ "topics": [
+  "AI Agents",
+  "NLP & LLMs",
+  "Programming & SWE"
+ ]
+}

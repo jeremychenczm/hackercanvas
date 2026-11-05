@@ -1,0 +1,42 @@
+{
+ "course": "stanford-cs146s",
+ "prereqs": [
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 161",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 221",
+   "school": "Stanford",
+   "catalogId": "stanford-cs221",
+   "kind": "recommended",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "b"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "recommended",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "b"
+  }
+ ],
+ "notes": "Course site overview (Fall 2026 and Fall 2025 state the same). 'CS111/CS161 equivalent programming experience' read as CS 111 or CS 161; neither is in the catalog. The FAQ adds 'strong programming fundamentals (CS111 and above) are essential.'"
+}

@@ -1,0 +1,58 @@
+{
+ "course": "stanford-cs193p",
+ "prereqs": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821"
+  },
+  {
+   "code": "CS 106B",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 106X",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821"
+  },
+  {
+   "code": "CS 108",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "object-oriented (e.g. CS108) and/or functional programming languages (e.g. CS43) are most highly recommended",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "b"
+  },
+  {
+   "code": "CS 43",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "object-oriented (e.g. CS108) and/or functional programming languages (e.g. CS43) are most highly recommended",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "b"
+  }
+ ],
+ "notes": "Stanford Bulletin entry for CS193P (iOS Application Development); the public course site states no prerequisites. CS 106X is the accelerated alternative to CS 106B."
+}

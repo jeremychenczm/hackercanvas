@@ -1,0 +1,1063 @@
+{
+ "id": "cmu-17445",
+ "code": "17-445/645",
+ "name": "Machine Learning in Production",
+ "school": "Carnegie Mellon University",
+ "schoolShort": "CMU",
+ "topic": "ML Systems",
+ "term": "Fall 2026",
+ "termStart": "2026-08-25",
+ "firstOffered": "Fall 2019",
+ "firstOfferedYear": 2019,
+ "firstOfferedMonth": 9,
+ "instructors": [
+  "Christian Kästner",
+  "Bogdan Vasilescu"
+ ],
+ "language": "Python",
+ "prerequisites": "No formal prerequisites; some ML experience (e.g. 10-301, 10-315 or 05-434) and basic programming",
+ "formerly": "Software Engineering for AI-Enabled Systems",
+ "officialUrl": "https://mlip-cmu.github.io/f2026/",
+ "sourceUrl": "https://mlip-cmu.github.io/f2026/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "A software engineering course on turning ML models, LLMs and AI agents into products that run in the real world: requirements and risk, model and system testing, deployment, MLOps pipelines, scaling, monitoring, security, safety, explainability and fairness. Students build, deploy and operate a movie recommendation service for a simulated million users as a team project, alongside individual assignments and weekly tool labs (Kafka, Docker, CI, Prometheus, MCP).",
+ "hnAliases": [
+  "17-445",
+  "17-645",
+  "mlip-cmu",
+  "Machine Learning in Production CMU",
+  "Kaestner Machine Learning in Production",
+  "11-695"
+ ],
+ "hnMatch": "(?<![\\d.\\-/])\\b17-[46]45\\b|(?<![\\d.\\-/])\\b11-695\\b|mlip-cmu|ckaestne\\.github\\.io/seai|machine learning in production.{0,60}(\\bcmu\\b|carnegie|k(a|ä|ae)stner)|(\\bcmu\\b|carnegie|k(a|ä|ae)stner).{0,60}machine learning in production",
+ "video": {
+  "status": "older",
+  "term": "Spring 2026",
+  "playlist": "PLDS2JMJnJzdmubSKnanmIwzr08cionWm_",
+  "note": "Fall 2026 lectures are not posted yet; every lecture has the Spring 2026 recording of the same lecture, from the official playlist that the course pages link (the Spring 2026 schedule embeds each video). Matched by title."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Aug 24",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Stream processing: Apache Kafka",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab01.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Aug 31",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "I1: ML Product",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I1_llm_features.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Coding agents and agent harnesses",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab02.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Sep 7",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "I2: Recommendation model",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I2_model.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Collaboration with git",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab03.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Sep 14",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "I3: Risk",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I3_risks.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Model testing",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab04.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Sep 21",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Containers: Docker",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab05.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Sep 28",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "M1: Modeling and First Deployment",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Continuous Integration",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab06.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Oct 5",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "event",
+     "title": "Midterm"
+    },
+    {
+     "type": "event",
+     "title": "No lab (happy Fall break)"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Oct 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Fall break, no classes"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Oct 19",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Agents and MCP",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab07.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Oct 26",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "M2: Infrastructure Quality",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Monitoring: Prometheus, Grafana",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab08.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 2",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "I4: MCP and Security",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I4_agent_security.md"
+    },
+    {
+     "type": "event",
+     "title": "Democracy day, no classes"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Lab: Provenance: DVC vs Roar",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab09.md"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Nov 9",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "event",
+     "title": "Lab: Model explainability tools"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · Nov 16",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "M3: Monitoring and CD",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · Nov 23",
+   "items": [
+    {
+     "type": "assignment",
+     "title": "I5: Explainability",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I5_explainability.md"
+    },
+    {
+     "type": "lecture",
+     "id": "l23"
+    },
+    {
+     "type": "event",
+     "title": "Thanksgiving break, no classes"
+    }
+   ]
+  },
+  {
+   "title": "Week 15 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l24"
+    },
+    {
+     "type": "event",
+     "title": "Midterm"
+    },
+    {
+     "type": "assignment",
+     "title": "M4: Fairness, Security and Feedback Loops",
+     "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md"
+    },
+    {
+     "type": "event",
+     "title": "No lab"
+    }
+   ]
+  },
+  {
+   "title": "Week 16 · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final project presentations in registrar-assigned final exam slot (5:30-8:30pm)"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Introduction and Motivation",
+   "date": "2026-08-25",
+   "lecturer": null,
+   "youtube": "sJb780Na9Ks",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1BpS3K6OFcKM6VRp2OeyVH_A-2quO5Ky4eLXzT_jglO8/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 1",
+     "url": "https://mlip-cmu.github.io/book/01/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Correctness and Risk",
+   "date": "2026-08-27",
+   "lecturer": null,
+   "youtube": "iXPlvfq8V2U",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1GfH7wYM833xKFKmkrYqHWyUgctuaSFD6ACBbwu0O3jw/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 2",
+     "url": "https://mlip-cmu.github.io/book/02/"
+    },
+    {
+     "title": "Book chapter 3",
+     "url": "https://mlip-cmu.github.io/book/03/"
+    },
+    {
+     "title": "Book chapter 15",
+     "url": "https://mlip-cmu.github.io/book/15/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Setting Goals, Gathering Requirements",
+   "date": "2026-09-01",
+   "lecturer": null,
+   "youtube": "Xmzm2LMhRL4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1Yt2QQS8AvkFp7W5yuw8oYDRQ92RrlPbhexzyG1SHxJ0/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 5",
+     "url": "https://mlip-cmu.github.io/book/05/"
+    },
+    {
+     "title": "Book chapter 6",
+     "url": "https://mlip-cmu.github.io/book/06/"
+    },
+    {
+     "title": "Making data science systems work",
+     "url": "https://journals.sagepub.com/doi/full/10.1177/2053951720939605"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Planning for Mistakes",
+   "date": "2026-09-03",
+   "lecturer": null,
+   "youtube": "Bn0TaiJhhcA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1v_LTMhbBJvZ-h2y-xxvBf79ad7G23Rrfxa5E_OJEwWA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 7",
+     "url": "https://mlip-cmu.github.io/book/07/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Model Quality",
+   "date": "2026-09-08",
+   "lecturer": null,
+   "youtube": "fLsJQuLGjSg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1Pm8oH4JJVNCg01QzUpAsiemyknhkAF-7b5DxjbnnWmc/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 15",
+     "url": "https://mlip-cmu.github.io/book/15/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Behavioral Model Testing",
+   "date": "2026-09-10",
+   "lecturer": null,
+   "youtube": "uJ052mn5a-0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1CwF4Z-tsuW-SqXd9KItClmWB-_X5UroMPpfhsesjRYU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Who validates the validators? Aligning LLM-assisted evaluation of llm outputs with human preferences",
+     "url": "https://dl.acm.org/doi/abs/10.1145/3654777.3676450"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Fostering Interdisciplinary (Student) Teams",
+   "date": "2026-09-15",
+   "lecturer": null,
+   "youtube": "WuBGODc9AWY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1JtFBCB2Zm6Dy0s8E98rmGUzLit03zVhyTVGzv0XkYrA/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 15",
+     "url": "https://mlip-cmu.github.io/book/15/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "Testing and Experimenting in Production",
+   "date": "2026-09-17",
+   "lecturer": null,
+   "youtube": "7Fquc4nLjDI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1GcZdFHrTh-NHHsZE4go6Zqxn06sJAdVS1HkrGxFKWtg/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 19",
+     "url": "https://mlip-cmu.github.io/book/19/"
+    },
+    {
+     "title": "The ML Test Score",
+     "url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46555.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Deploying a Model",
+   "date": "2026-09-22",
+   "lecturer": null,
+   "youtube": "kS-7QQY3mYk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1RpM4bfnefP_jda0UQTBRSLK6BY7W3unB4vSbjBQh7mM/edit?usp=sharing ",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 10",
+     "url": "https://mlip-cmu.github.io/book/10/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Automating and Testing ML Pipelines",
+   "date": "2026-09-24",
+   "lecturer": null,
+   "youtube": "P1qjoyjF4vQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1IuspK3yVIuvCySZuMqoLc4o8WS3AEVxwnKiT8FOgYP4/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 11",
+     "url": "https://mlip-cmu.github.io/book/11/"
+    },
+    {
+     "title": "Book chapter 18",
+     "url": "https://mlip-cmu.github.io/book/18/"
+    },
+    {
+     "title": "Book chapter 19",
+     "url": "https://mlip-cmu.github.io/book/19/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Supplementary code",
+     "url": "https://github.com/mlip-cmu/pipeline-testing",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Data Quality",
+   "date": "2026-09-29",
+   "lecturer": null,
+   "youtube": "Mr1mh-maTWg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1gP7GbYW9iEEAAI87eaLF4IYmZx3FWeT7b9KxEviHInU/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 16",
+     "url": "https://mlip-cmu.github.io/book/16/"
+    },
+    {
+     "title": "Data Cascades in High-Stakes AI",
+     "url": "https://dl.acm.org/doi/abs/10.1145/3411764.3445518"
+    }
+   ],
+   "links": [
+    {
+     "title": "Supplementary code",
+     "url": "https://github.com/mlip-cmu/data-quality/",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l12": {
+   "num": 12,
+   "title": "Scaling the System",
+   "date": "2026-10-01",
+   "lecturer": null,
+   "youtube": "t0ujo3NoPZo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/157-zNSoxfOsG93JWdjK1OTBN4GvxznvpwOqOMuV1QFk/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 12",
+     "url": "https://mlip-cmu.github.io/book/12/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Supplementary code",
+     "url": "https://github.com/mlip-cmu/scaling",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l13": {
+   "num": 13,
+   "title": "Planning for Operations",
+   "date": "2026-10-06",
+   "lecturer": null,
+   "youtube": "OkD75fHsn5Y",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1u9OSCalPWSgEKZpMIuXj_t_E_PDt-8otF5WgtarZf5E/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 13",
+     "url": "https://mlip-cmu.github.io/book/13/"
+    },
+    {
+     "title": "How Engineers Operationalize Machine Learning",
+     "url": "https://dl.acm.org/doi/abs/10.1145/3653697"
+    }
+   ],
+   "links": [
+    {
+     "title": "Supplementary code",
+     "url": "https://github.com/mlip-cmu/operations",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l14": {
+   "num": 14,
+   "title": "ML Security",
+   "date": "2026-10-20",
+   "lecturer": null,
+   "youtube": "ItWvj0ReC7Y",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1j6XI4ReSD80mnbYRsbggmybybWAhZgG0SStjEBaYOHs/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 28",
+     "url": "https://mlip-cmu.github.io/book/28/"
+    }
+   ],
+   "links": [
+    {
+     "title": "Supplementary code",
+     "url": "https://github.com/mlip-cmu/ml-security",
+     "kind": "code"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l15": {
+   "num": 15,
+   "title": "System Security",
+   "date": "2026-10-22",
+   "lecturer": null,
+   "youtube": "0uEfkQse-U0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1jentclft_LJtu3uHkcOqNLSa5OwcC0omJbnmn-oudek/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 28",
+     "url": "https://mlip-cmu.github.io/book/28/"
+    },
+    {
+     "title": "Supabase MCP can leak your entire SQL database",
+     "url": "https://www.generalanalysis.com/blog/supabase-mcp-blog"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l16": {
+   "num": 16,
+   "title": "Safety",
+   "date": "2026-10-27",
+   "lecturer": null,
+   "youtube": "-Ke2rjadoVM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1m1C2UsddyVo-GkUXFuBhqvYAl0mGHpEovOSvyOtD-Zk/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 27",
+     "url": "https://mlip-cmu.github.io/book/27/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l17": {
+   "num": 17,
+   "title": "Process & Technical Debt",
+   "date": "2026-10-29",
+   "lecturer": null,
+   "youtube": "puBKuS34ykA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": "https://docs.google.com/presentation/d/1ZbXanCUtDCglz7atXbLt1J0uqVDh2RVopow0M-gL-RM/edit?usp=sharing",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 20",
+     "url": "https://mlip-cmu.github.io/book/20/"
+    },
+    {
+     "title": "Book chapter 22",
+     "url": "https://mlip-cmu.github.io/book/22/"
+    },
+    {
+     "title": "Hidden Technical Debt in Machine Learning Systems",
+     "url": "https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l18": {
+   "num": 18,
+   "title": "Versioning, Provenance, and Reproducibility",
+   "date": "2026-11-05",
+   "lecturer": null,
+   "youtube": "yDLVD1wJdPo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 24",
+     "url": "https://mlip-cmu.github.io/book/24/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l19": {
+   "num": 19,
+   "title": "Explainability",
+   "date": "2026-11-10",
+   "lecturer": null,
+   "youtube": "SUUhCgaFLRo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 25",
+     "url": "https://mlip-cmu.github.io/book/25/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l20": {
+   "num": 20,
+   "title": "Transparency",
+   "date": "2026-11-12",
+   "lecturer": null,
+   "youtube": "kBc2t88Tn0A",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 29",
+     "url": "https://mlip-cmu.github.io/book/29/"
+    },
+    {
+     "title": "\"Hello AI\": Uncovering the Onboarding Needs...",
+     "url": "https://dl.acm.org/doi/abs/10.1145/3359206"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l21": {
+   "num": 21,
+   "title": "Accountability and Ethics",
+   "date": "2026-11-17",
+   "lecturer": null,
+   "youtube": "3T62WT4Vgqg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 23",
+     "url": "https://mlip-cmu.github.io/book/23/"
+    },
+    {
+     "title": "Book chapter 26",
+     "url": "https://mlip-cmu.github.io/book/26/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l22": {
+   "num": 22,
+   "title": "Measuring Fairness",
+   "date": "2026-11-19",
+   "lecturer": null,
+   "youtube": "xEvvx_x43Zc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 26",
+     "url": "https://mlip-cmu.github.io/book/26/"
+    },
+    {
+     "title": "Human Perceptions of Fairness in Algorithmic Decision Making",
+     "url": "https://dl.acm.org/doi/pdf/10.1145/3178876.3186138"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l23": {
+   "num": 23,
+   "title": "Building Fairer Systems",
+   "date": "2026-11-24",
+   "lecturer": null,
+   "youtube": "fKV8YXskflo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Book chapter 26",
+     "url": "https://mlip-cmu.github.io/book/26/"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l24": {
+   "num": 24,
+   "title": "Explainability Discussion / Summary / Review",
+   "date": "2026-12-01",
+   "lecturer": null,
+   "youtube": "fwDlhL2u2tY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2026",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "Lab: Stream processing: Apache Kafka",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab01.md",
+   "assigned": null,
+   "due": "2026-08-28"
+  },
+  {
+   "title": "I1: ML Product",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I1_llm_features.md",
+   "assigned": null,
+   "due": "2026-09-01"
+  },
+  {
+   "title": "Lab: Coding agents and agent harnesses",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab02.md",
+   "assigned": null,
+   "due": "2026-09-04"
+  },
+  {
+   "title": "I2: Recommendation model",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I2_model.md",
+   "assigned": null,
+   "due": "2026-09-08"
+  },
+  {
+   "title": "Lab: Collaboration with git",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab03.md",
+   "assigned": null,
+   "due": "2026-09-11"
+  },
+  {
+   "title": "I3: Risk",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I3_risks.md",
+   "assigned": null,
+   "due": "2026-09-15"
+  },
+  {
+   "title": "Lab: Model testing",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab04.md",
+   "assigned": null,
+   "due": "2026-09-18"
+  },
+  {
+   "title": "Lab: Containers: Docker",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab05.md",
+   "assigned": null,
+   "due": "2026-09-25"
+  },
+  {
+   "title": "M1: Modeling and First Deployment",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md",
+   "assigned": null,
+   "due": "2026-09-29"
+  },
+  {
+   "title": "Lab: Continuous Integration",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab06.md",
+   "assigned": null,
+   "due": "2026-10-02"
+  },
+  {
+   "title": "Lab: Agents and MCP",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab07.md",
+   "assigned": null,
+   "due": "2026-10-23"
+  },
+  {
+   "title": "M2: Infrastructure Quality",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md",
+   "assigned": null,
+   "due": "2026-10-27"
+  },
+  {
+   "title": "Lab: Monitoring: Prometheus, Grafana",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab08.md",
+   "assigned": null,
+   "due": "2026-10-30"
+  },
+  {
+   "title": "I4: MCP and Security",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I4_agent_security.md",
+   "assigned": null,
+   "due": "2026-11-03"
+  },
+  {
+   "title": "Lab: Provenance: DVC vs Roar",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/labs/lab09.md",
+   "assigned": null,
+   "due": "2026-11-06"
+  },
+  {
+   "title": "M3: Monitoring and CD",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md",
+   "assigned": null,
+   "due": "2026-11-17"
+  },
+  {
+   "title": "I5: Explainability",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/I5_explainability.md",
+   "assigned": null,
+   "due": "2026-11-24"
+  },
+  {
+   "title": "M4: Fairness, Security and Feedback Loops",
+   "url": "https://github.com/mlip-cmu/f2026/blob/main/assignments/project.md",
+   "assigned": null,
+   "due": "2026-12-04"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Intermediate",
+  "workload": "Heavy: five homeworks, weekly labs, four-milestone team project",
+  "bestFor": "engineers shipping ML, LLM and agent products",
+  "topics": [
+   "ML Systems",
+   "Programming & SWE"
+  ]
+ },
+ "color": "#0E6655",
+ "stats": {
+  "lectures": 24,
+  "videos": 24,
+  "olderVideos": 24,
+  "slides": 17,
+  "assignments": 18
+ }
+}

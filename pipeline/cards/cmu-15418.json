@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15418",
+ "whyHN": null,
+ "level": "Advanced",
+ "workload": "Heavy: four CUDA/OpenMP/MPI assignments, final project",
+ "bestFor": "systems programmers learning parallel hardware and GPUs",
+ "topics": [
+  "Architecture",
+  "Systems & OS"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "course": "cmu-15779",
+ "whyHN": null,
+ "level": "Graduate",
+ "workload": "Moderate: paper reviews and a research project",
+ "bestFor": "systems researchers optimizing LLM training and serving",
+ "topics": [
+  "ML Systems",
+  "Architecture"
+ ]
+}

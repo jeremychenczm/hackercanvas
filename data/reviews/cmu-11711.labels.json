@@ -1,0 +1,26 @@
+{
+ "course": "cmu-11711",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "15596618",
+   "stance": "rec",
+   "why": "Recommends Neubig's CMU neural-nets-for-NLP class for its current material.",
+   "liked": ["up-to-date topics"],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Also, check out Graham Neubig's NN for NLP class at CMU"
+  },
+  {
+   "id": "15636464",
+   "stance": "reference",
+   "why": "Notes the in-progress course's videos on his channel and links slides and code.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

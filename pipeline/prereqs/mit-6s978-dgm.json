@@ -1,0 +1,50 @@
+{
+ "course": "mit-6s978-dgm",
+ "prereqs": [
+  {
+   "code": "6.7960",
+   "school": "MIT",
+   "catalogId": "mit-67960",
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/"
+  },
+  {
+   "code": "6.8300",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.8301",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.8610",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.8611",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  }
+ ],
+ "notes": "Course home page. Deep learning (6.S898, now 6.7960 = mit-67960, added in the same batch) plus one of computer vision 6.8300/6.8301 or NLP 6.8610/6.8611."
+}

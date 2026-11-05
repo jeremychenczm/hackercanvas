@@ -1,0 +1,113 @@
+{
+ "course": "mit-67960",
+ "mode": "replace",
+ "note": "Fall 2026 recordings are on Canvas behind an MIT login. Videos are from Fall 2024 (Isola, Beery, Bernstein), on MIT OpenCourseWare's official YouTube playlist; matched to Fall 2026 lectures by topic, the rest listed as older recordings. Fall 2025 has no public video.",
+ "sources": [
+  {
+   "playlist": "PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8",
+   "term": "Fall 2024",
+   "lectures": {
+    "l01": [
+     1
+    ],
+    "l02": [
+     2
+    ],
+    "l03": [
+     3
+    ],
+    "l04": [
+     4
+    ],
+    "l05": [
+     10
+    ],
+    "l06": [
+     8
+    ],
+    "l07": [
+     6
+    ],
+    "l09": [
+     11,
+     12
+    ],
+    "l13": [
+     20
+    ],
+    "l14": [
+     14
+    ],
+    "l17": [
+     17
+    ],
+    "l18": [
+     18,
+     19
+    ]
+   },
+   "older": [
+    {
+     "positions": [
+      5
+     ],
+     "title": "Architectures: Graphs"
+    },
+    {
+     "positions": [
+      7
+     ],
+     "title": "Scaling Rules for Optimization"
+    },
+    {
+     "positions": [
+      9
+     ],
+     "title": "Hacker's Guide to Deep Learning"
+    },
+    {
+     "positions": [
+      13
+     ],
+     "title": "Representation Learning: Theory"
+    },
+    {
+     "positions": [
+      15
+     ],
+     "title": "Generative Models: Representation Learning Meets Generative Modeling"
+    },
+    {
+     "positions": [
+      16
+     ],
+     "title": "Generative Models: Conditional Models"
+    },
+    {
+     "positions": [
+      21
+     ],
+     "title": "Language Models"
+    },
+    {
+     "positions": [
+      22
+     ],
+     "title": "Metrized Deep Learning"
+    },
+    {
+     "positions": [
+      23
+     ],
+     "title": "Inference Methods for Deep Learning"
+    },
+    {
+     "positions": [
+      24
+     ],
+     "title": "PyTorch Tutorial"
+    }
+   ]
+  }
+ ]
+}

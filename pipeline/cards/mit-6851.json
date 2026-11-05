@@ -1,0 +1,10 @@
+{
+ "course": "mit-6851",
+ "whyHN": "Commenters point to Demaine's free lectures for topics that are hard to find taught elsewhere, especially cache-oblivious, succinct and time-travel (persistent and retroactive) structures, and praise their depth and video quality.",
+ "level": "Graduate",
+ "workload": "Moderate: weekly one-page problem sets, optional project",
+ "bestFor": "theory-minded engineers wanting research-level data structures",
+ "topics": [
+  "Algorithms & Theory"
+ ]
+}

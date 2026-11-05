@@ -1,7 +1,7 @@
 {
  "course": "mit-61800",
  "generated": "2026-11-04",
- "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
+ "method": "Full Hacker News archive (open-index/hacker-news) scanned for the course's match rule, plus HN Algolia for newer comments; comments with 100+ characters of own text; one per commenter, up to 60 spread over time, labeled by an LLM.",
  "counts": {
   "mentions": 40,
   "mentionPeople": 35,

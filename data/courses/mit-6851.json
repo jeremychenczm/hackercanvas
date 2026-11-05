@@ -1,0 +1,1101 @@
+{
+ "id": "mit-6851",
+ "code": "6.851",
+ "name": "Advanced Data Structures",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Algorithms & Theory",
+ "term": "Spring 2021",
+ "termStart": "2021-02-18",
+ "firstOffered": "Spring 2003",
+ "firstOfferedYear": 2003,
+ "firstOfferedMonth": 2,
+ "instructors": [
+  "Erik Demaine"
+ ],
+ "language": null,
+ "prerequisites": "6.046 or equivalent background in discrete mathematics and algorithms, or permission of the instructor",
+ "formerly": "6.897",
+ "officialUrl": "https://courses.csail.mit.edu/6.851/spring21/",
+ "sourceUrl": "https://courses.csail.mit.edu/6.851/spring21/lectures/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Erik Demaine's graduate course on the major results and open problems in data structures: persistence and retroactivity, geometric structures, dynamic optimality of binary search trees, cache-oblivious structures, hashing, integer structures such as van Emde Boas and fusion trees, static trees, strings, succinct structures and dynamic graphs, with matching lower bounds. Spring 2021 ran inverted: students watch the 22 recorded lectures, then work in class on problems (including open research problems), with weekly one-page problem sets and optional research or coding projects.",
+ "hnAliases": [
+  "6.851",
+  "MIT 6.851",
+  "Advanced Data Structures",
+  "Erik Demaine",
+  "Demaine data structures",
+  "courses.csail.mit.edu/6.851"
+ ],
+ "hnMatch": "(?<![\\d.$])\\b6\\.851\\b(?!\\.\\d)|advanced data structures.{0,50}\\b(mit|demaine|ocw|6\\.851)\\b|\\b(mit|demaine('s)?)\\b.{0,40}advanced data structures|demaine('s)?.{0,30}\\bdata structures? (course|class|lectures?|videos?)\\b",
+ "video": {
+  "status": "older",
+  "term": "Spring 2012",
+  "playlist": null,
+  "note": "Spring 2021 ran as an inverted class built on the 22 lectures recorded in Spring 2012. The videos are MIT OpenCourseWare's official YouTube uploads of those lectures, taken from each OCW session page; the course site also hosts them as MP4 files with synced notes."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Feb 15",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C01: Class format and content overview"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 1",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Feb 22",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C02: Temporal"
+    },
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 2",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Mar 1",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C03: Geometric"
+    },
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 3",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Mar 8",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C04: Dynamic optimality"
+    },
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 4",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Mar 15",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C05: Memory hierarchy"
+    },
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 5",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps5.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Mar 22",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C06: Memory hierarchy + Dictionaries"
+    },
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 6",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps6.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Mar 29",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C07: Integer"
+    },
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 7",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps7.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Apr 5",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C08: Integer"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 8",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps8.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Apr 12",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C09: Static trees + Strings"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Apr 19",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C10: Succinct"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 10",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps10.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Apr 26",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C11: Dynamic graph"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    },
+    {
+     "type": "lecture",
+     "id": "l20"
+    },
+    {
+     "type": "assignment",
+     "title": "Problem Set 11",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps11.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · May 3",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C12: Dynamic graph lower bounds + History of memory models"
+    },
+    {
+     "type": "lecture",
+     "id": "l21"
+    },
+    {
+     "type": "lecture",
+     "id": "l22"
+    }
+   ]
+  },
+  {
+   "title": "Week 13 · May 10",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C13: Free-For-All"
+    }
+   ]
+  },
+  {
+   "title": "Week 14 · May 17",
+   "items": [
+    {
+     "type": "event",
+     "title": "Class C14: Wrapup Session"
+    },
+    {
+     "type": "assignment",
+     "title": "Project (write-up and recorded presentation)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/project/"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Temporal: class overview, pointer machine, partial persistence, full persistence, confluent persistence, functional",
+   "date": "2021-02-25",
+   "lecturer": "Erik Demaine",
+   "youtube": "T0yzrZL1py0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L01.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec1.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L01.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-1-persistent-data-structures/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Temporal: partial retroactivity, full retroactivity, nonoblivious retroactivity",
+   "date": "2021-02-25",
+   "lecturer": "Erik Demaine",
+   "youtube": "WqCWghETNDc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L02.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec2.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L02.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-2-retroactive-data-structures/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Geometric: point location via persistence, dynamic via retroactive; orthogonal range queries, range trees, layered range trees, dynamizing augmentation via weight balance, fractional cascading",
+   "date": "2021-03-04",
+   "lecturer": "Erik Demaine",
+   "youtube": "NMxLL3D5qd8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L03.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec3.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L03.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-3-geometric-structures-i/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Geometric: O(log n) 3D orthogonal range searching via fractional cascading; kinetic data structures",
+   "date": "2021-03-04",
+   "lecturer": "Erik Demaine",
+   "youtube": "FzS0n_Z8lrk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L04.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec4.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L04.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-4-geometric-structures-ii/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Dynamic optimality: binary search trees, analytic bounds, splay trees, geometric view, greedy algorithm",
+   "date": "2021-03-11",
+   "lecturer": "Erik Demaine",
+   "youtube": "DZ7jt1F8KKw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L05.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec5.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L05.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-5-dynamic-optimality-i/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "Dynamic optimality: independent rectangle, Wilber, and Signed Greedy lower bounds; key-independent optimality; O(lg lg n)-competitive Tango trees",
+   "date": "2021-03-11",
+   "lecturer": "Erik Demaine",
+   "youtube": "NoOYvZvH_FU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L06.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec6.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L06.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-6-dynamic-optimality-ii/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "Memory hierarchy: models, cache-oblivious B-trees",
+   "date": "2021-03-18",
+   "lecturer": "Erik Demaine",
+   "youtube": "V3omVLzI0WE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L07.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec7.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L07.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-7-memory-hierarchy-models/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "Memory hierarchy: ordered-file maintenance, list labeling, order queries, cache-oblivious priority queues",
+   "date": "2021-03-18",
+   "lecturer": "Erik Demaine",
+   "youtube": "bY8f4DSkQ6M",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L08.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec8.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L08.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-8-cache-oblivious-structures-i/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Memory hierarchy: distribution sweeping via lazy funnelsort; cache-oblivious orthogonal 2D range searching: batched and online",
+   "date": "2021-03-25",
+   "lecturer": "Erik Demaine",
+   "youtube": "Fs4-E4Nj1Ks",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L09.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec9.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L09.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-9-cache-oblivious-structures-ii/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l10": {
+   "num": 10,
+   "title": "Dictionaries: universal, k-wise independent, simple tabulation hashing; chaining, dynamic perfect hashing, linear probing, cuckoo hashing",
+   "date": "2021-03-25",
+   "lecturer": "Erik Demaine",
+   "youtube": "Mf9Nn9PbGsE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L10.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec10.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L10.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-10-dictionaries/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l11": {
+   "num": 11,
+   "title": "Integer: models, predecessor problem, van Emde Boas, x-fast and y-fast trees, indirection",
+   "date": "2021-04-01",
+   "lecturer": "Erik Demaine",
+   "youtube": "u-HHY1ylhHY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L11.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec11.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L11.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-11-integer-models/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l12": {
+   "num": 12,
+   "title": "Integer: fusion trees: sketching, parallel comparison, most significant set bit",
+   "date": "2021-04-01",
+   "lecturer": "Erik Demaine",
+   "youtube": "xSGorVW8j6Q",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L12.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec12.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L12.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-12-fusion-trees/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l13": {
+   "num": 13,
+   "title": "Integer: predecessor lower bound via round elimination",
+   "date": "2021-04-08",
+   "lecturer": "Erik Demaine",
+   "youtube": "RecEYrnvGPM",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L13.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec13.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L13.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-13-integer-lower-bounds/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l14": {
+   "num": 14,
+   "title": "Integer: sorting in linear time for w = Ω(lg^(2+ε) n), priority queues",
+   "date": "2021-04-08",
+   "lecturer": "Erik Demaine",
+   "youtube": "pOKy3RZbSws",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L14.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec14.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L14.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-14-sorting-in-linear-time/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l15": {
+   "num": 15,
+   "title": "Static trees: least common ancestor, range minimum queries, level ancestor",
+   "date": "2021-04-15",
+   "lecturer": "Erik Demaine",
+   "youtube": "0rCFkuQS968",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L15.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec15.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L15.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-15-static-trees/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l16": {
+   "num": 16,
+   "title": "Strings: suffix tree, suffix array, linear-time construction for large alphabets, suffix tray, document retrieval",
+   "date": "2021-04-15",
+   "lecturer": "Erik Demaine",
+   "youtube": "NinWEPPrkDQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L16.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec16.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L16.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-16-strings/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l17": {
+   "num": 17,
+   "title": "Succinct: rank, select, tries",
+   "date": "2021-04-22",
+   "lecturer": "Erik Demaine",
+   "youtube": "3Y2weLDiUWw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L17.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec17.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L17.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-17-succinct-structures-i/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l18": {
+   "num": 18,
+   "title": "Succinct: compact suffix arrays and trees",
+   "date": "2021-04-22",
+   "lecturer": "Erik Demaine",
+   "youtube": "ABX-Hvn8ymE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L18.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec18.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L18.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-18-succinct-structures-ii/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l19": {
+   "num": 19,
+   "title": "Dynamic graphs: link-cut trees, heavy-light decomposition",
+   "date": "2021-04-29",
+   "lecturer": "Erik Demaine",
+   "youtube": "XZLN6NxEQWo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L19.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec19.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L19.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-19-dynamic-graphs-i/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l20": {
+   "num": 20,
+   "title": "Dynamic graphs: Euler tour trees, decremental connectivity in trees in O(1), fully dynamic connectivity in O(lg^2 n), survey",
+   "date": "2021-04-29",
+   "lecturer": "Erik Demaine",
+   "youtube": "L7ywsci9ujo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L20.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec20.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L20.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-20-dynamic-graphs-ii/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l21": {
+   "num": 21,
+   "title": "Dynamic graphs: Ω(lg n)",
+   "date": "2021-05-06",
+   "lecturer": "Erik Demaine",
+   "youtube": "Yarwp7TNTL4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L21.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec21.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L21.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-21-dynamic-connectivity-lower-bound/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  },
+  "l22": {
+   "num": 22,
+   "title": "History of memory models: idealized 2-level, red-blue pebble game, external memory, HMM, BT, (U)MH, cache oblivious",
+   "date": "2021-05-06",
+   "lecturer": "Erik Demaine",
+   "youtube": "3e1ZF1L1VhY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Spring 2012",
+   "slides": null,
+   "notes": "https://courses.csail.mit.edu/6.851/spring21/lectures/L22.pdf",
+   "readings": [],
+   "links": [
+    {
+     "title": "Scribe notes",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/scribe/lec22.pdf",
+     "kind": "notes"
+    },
+    {
+     "title": "Video with synced notes (course site, MP4)",
+     "url": "https://courses.csail.mit.edu/6.851/spring21/lectures/L22.html",
+     "kind": "video"
+    },
+    {
+     "title": "OCW lecture page (video, transcript)",
+     "url": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/session-22-history-of-memory-models/",
+     "kind": "link"
+    }
+   ],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "Problem Set 1",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps1.pdf",
+   "assigned": "2021-02-18",
+   "due": "2021-02-25"
+  },
+  {
+   "title": "Problem Set 2",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps2.pdf",
+   "assigned": "2021-02-25",
+   "due": "2021-03-04"
+  },
+  {
+   "title": "Problem Set 3",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps3.pdf",
+   "assigned": "2021-03-04",
+   "due": "2021-03-11"
+  },
+  {
+   "title": "Problem Set 4",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps4.pdf",
+   "assigned": "2021-03-11",
+   "due": "2021-03-18"
+  },
+  {
+   "title": "Problem Set 5",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps5.pdf",
+   "assigned": "2021-03-18",
+   "due": "2021-03-25"
+  },
+  {
+   "title": "Problem Set 6",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps6.pdf",
+   "assigned": "2021-03-25",
+   "due": "2021-04-01"
+  },
+  {
+   "title": "Problem Set 7",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps7.pdf",
+   "assigned": "2021-04-01",
+   "due": "2021-04-08"
+  },
+  {
+   "title": "Problem Set 8",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps8.pdf",
+   "assigned": "2021-04-08",
+   "due": "2021-04-15"
+  },
+  {
+   "title": "Problem Set 10",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps10.pdf",
+   "assigned": "2021-04-22",
+   "due": "2021-04-29"
+  },
+  {
+   "title": "Problem Set 11",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/psets/ps11.pdf",
+   "assigned": "2021-04-29",
+   "due": "2021-05-06"
+  },
+  {
+   "title": "Project (write-up and recorded presentation)",
+   "url": "https://courses.csail.mit.edu/6.851/spring21/project/",
+   "assigned": null,
+   "due": "2021-05-20"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Commenters point to Demaine's free lectures for topics that are hard to find taught elsewhere, especially cache-oblivious, succinct and time-travel (persistent and retroactive) structures, and praise their depth and video quality.",
+  "level": "Graduate",
+  "workload": "Moderate: weekly one-page problem sets, optional project",
+  "bestFor": "theory-minded engineers wanting research-level data structures",
+  "topics": [
+   "Algorithms & Theory"
+  ]
+ },
+ "color": "#AF601A",
+ "stats": {
+  "lectures": 22,
+  "videos": 22,
+  "olderVideos": 22,
+  "slides": 0,
+  "assignments": 11
+ }
+}

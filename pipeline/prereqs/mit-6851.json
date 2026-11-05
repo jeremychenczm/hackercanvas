@@ -1,0 +1,14 @@
+{
+ "course": "mit-6851",
+ "prereqs": [
+  {
+   "code": "6.046",
+   "school": "MIT",
+   "catalogId": "mit-6046j",
+   "kind": "required",
+   "quote": "6.046 or equivalent background in discrete mathematics and algorithms.",
+   "source": "https://courses.csail.mit.edu/6.851/spring21/"
+  }
+ ],
+ "notes": "Spring 2021 course page; it also allows permission from the instructor instead. 6.046 is now 6.046J (mit-6046j)."
+}

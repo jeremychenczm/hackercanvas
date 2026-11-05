@@ -1,0 +1,760 @@
+{
+ "id": "stanford-cs149",
+ "code": "CS149",
+ "name": "Parallel Computing",
+ "school": "Stanford University",
+ "schoolShort": "Stanford",
+ "topic": "Architecture",
+ "term": "Fall 2025",
+ "termStart": "2025-09-23",
+ "firstOffered": "Winter 2019",
+ "firstOfferedYear": 2019,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Kayvon Fatahalian",
+  "Kunle Olukotun"
+ ],
+ "language": "C++, ISPC, CUDA",
+ "prerequisites": "CS111 strongly recommended; C/C++ programming and debugging, basic threads",
+ "formerly": null,
+ "officialUrl": "https://gfxcourses.stanford.edu/cs149/fall25/",
+ "sourceUrl": "https://gfxcourses.stanford.edu/cs149/fall25/",
+ "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
+ "summary": "Stanford's course on parallel hardware and how to program it: multi-core CPUs with SIMD and multithreading, GPUs and CUDA, data-parallel thinking, work distribution and locality, DNN inference, hardware accelerators and AI datacenters, cache coherence, memory consistency, lock-free programming and transactional memory. Students write five programming assignments, from ISPC and task scheduling to a CUDA renderer, a Trainium2 kernel and fast CUDA kernels, plus four written assignments.",
+ "hnAliases": [
+  "CS149",
+  "CS 149",
+  "Stanford CS149",
+  "Stanford parallel computing course"
+ ],
+ "hnMatch": "(?<![\\w.-])cs ?149\\b(?![.\\d%-])|gfxcourses\\.stanford\\.edu/cs149|\\bstanford('s)? parallel (computing|programming) (course|class)",
+ "video": {
+  "status": "older",
+  "term": "Fall 2023",
+  "playlist": "PLoROMvodv4rMp7MTFr4hQsDEcX7Bx6Odp",
+  "note": "Fall 2025 lectures were not released publicly; the course site links Stanford Online's official playlist of the Fall 2023 lectures, matched by topic. Fall 2025 lectures 11 and 12 (specialized-hardware programming, AI datacenters) have no 2023 counterpart; three 2023 lectures with no Fall 2025 match are under Older recordings."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Sep 22",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    },
+    {
+     "type": "lecture",
+     "id": "l02"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 29",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    },
+    {
+     "type": "lecture",
+     "id": "l04"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 1: Analyzing Parallel Program Performance on a Quad-Core CPU",
+     "url": "https://github.com/stanford-cs149/asst1"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 1",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst1.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Oct 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    },
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 2: Scheduling Task Graphs on a Multi-Core CPU",
+     "url": "https://github.com/stanford-cs149/asst2"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Oct 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "lecture",
+     "id": "l10"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 2",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst2.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l11"
+    },
+    {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 3: A Circle Renderer in CUDA",
+     "url": "https://github.com/stanford-cs149/asst3"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · Nov 3",
+   "items": [
+    {
+     "type": "event",
+     "title": "Democracy Day (no class)"
+    },
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 3",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst3.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 10",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 4: Fused Conv+MaxPool on the Trainium2 Accelerator",
+     "url": "https://github.com/stanford-cs149/asst4-trainium2"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 17",
+   "items": [
+    {
+     "type": "event",
+     "title": "Midterm Exam (no class)"
+    },
+    {
+     "type": "lecture",
+     "id": "l16"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Dec 1",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l17"
+    },
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "assignment",
+     "title": "Assignment 5: Make the World's Fastest CUDA Kernels",
+     "url": "https://github.com/stanford-cs149/asst5-kernels"
+    },
+    {
+     "type": "assignment",
+     "title": "Written Assignment 4",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst4.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 12 · Dec 8",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Exam"
+    }
+   ]
+  },
+  {
+   "title": "Older recordings · Fall 2023",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "r01"
+    },
+    {
+     "type": "lecture",
+     "id": "r02"
+    },
+    {
+     "type": "lecture",
+     "id": "r03"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Why Parallelism? Why Efficiency?",
+   "date": "2025-09-23",
+   "lecturer": null,
+   "youtube": "V1tINV2-9p4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/efficiency/01_efficiency_hyF1AJq.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/efficiency/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Challenges of parallelizing code, motivations for parallel chips, processor basics",
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "A Modern Multi-Core Processor (Part I)",
+   "date": "2025-09-25",
+   "lecturer": null,
+   "youtube": "CKmNpAO5rS4",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/multicore1/02_basicarch.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/multicore1/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Forms of parallelism: multi-core, SIMD, and multi-threading",
+   "embed": false
+  },
+  "l03": {
+   "num": 3,
+   "title": "Modern Multi-Core Architecture (Part II) + ISPC Programming Abstractions",
+   "date": "2025-09-30",
+   "lecturer": null,
+   "youtube": "F4bVSyz_jxo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/multicore2/03_multicore2-ispc_WueDBzT.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/multicore2/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Finish up multi-threaded and latency vs. bandwidth. ISPC programming, abstraction vs. implementation",
+   "embed": false
+  },
+  "l04": {
+   "num": 4,
+   "title": "Parallelizing Code: An Example Thought Process",
+   "date": "2025-10-02",
+   "lecturer": null,
+   "youtube": "0-ztm8SKq70",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/thoughtprocess/04_progbasics.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/thoughtprocess/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Process of parallelizing a program in data parallel and shared address space models",
+   "embed": false
+  },
+  "l05": {
+   "num": 5,
+   "title": "Program Optimization 1: Work Distribution and Scheduling",
+   "date": "2025-10-07",
+   "lecturer": null,
+   "youtube": "mmO2Ri_dJkk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/perfopt1/05_progperf1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/perfopt1/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Achieving good work distribution while minimizing overhead, scheduling Cilk programs with work stealing",
+   "embed": false
+  },
+  "l06": {
+   "num": 6,
+   "title": "Program Optimization 2: Locality and Communication",
+   "date": "2025-10-09",
+   "lecturer": null,
+   "youtube": "Mhdny2JNhmc",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/perfopt2/06_progperf2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/perfopt2/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Message passing, async vs. blocking sends/receives, pipelining, increasing arithmetic intensity, avoiding contention",
+   "embed": false
+  },
+  "l07": {
+   "num": 7,
+   "title": "GPU Architecture and CUDA Programming",
+   "date": "2025-10-14",
+   "lecturer": null,
+   "youtube": "qQTDF0CBoxE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/gpuarch/07_gpuarch.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/gpuarch/",
+     "kind": "slides"
+    }
+   ],
+   "description": "CUDA programming abstractions, and how they are implemented on modern GPUs",
+   "embed": false
+  },
+  "l08": {
+   "num": 8,
+   "title": "Data-Parallel Thinking",
+   "date": "2025-10-16",
+   "lecturer": null,
+   "youtube": "Ba3TqxSgnTk",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/dataparallel/08_dataparallel.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/dataparallel/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Data-parallel operations like map, reduce, scan, prefix sum, groupByKey",
+   "embed": false
+  },
+  "l09": {
+   "num": 9,
+   "title": "Efficiently Evaluating DNNs on GPUs: Transformers and ConvNets",
+   "date": "2025-10-21",
+   "lecturer": null,
+   "youtube": "qbKtU0X6-WU",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/dnninference/09_dnneval.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/dnninference/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Efficiently scheduling DNN layers, mapping convs to matrix-multiplication, transformers, layer fusion",
+   "embed": false
+  },
+  "l10": {
+   "num": 10,
+   "title": "Hardware Specialization",
+   "date": "2025-10-23",
+   "lecturer": null,
+   "youtube": "2tAb3EgyjNw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/accelerators/10_Specialized.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/accelerators/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Energy-efficient computing, motivation for and design of hardware accelerators. Case study on DNN accelerator design.",
+   "embed": false
+  },
+  "l11": {
+   "num": 11,
+   "title": "Programming Systems for Specialized Hardware",
+   "date": "2025-10-28",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/proghardware/11_SpecializedHardwareProgramming.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/proghardware/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Modern trends and programming systems for creating specialized hardware"
+  },
+  "l12": {
+   "num": 12,
+   "title": "Mapping AI Applications to the Datacenter Computer",
+   "date": "2025-10-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/aidatacenter/12_AI_DatacenterMapping.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/aidatacenter/",
+     "kind": "slides"
+    }
+   ],
+   "description": "How modern AI applications are served at datacenter scale"
+  },
+  "l13": {
+   "num": 13,
+   "title": "Domain-Specific Programming Systems and AI-Driven Performance Optimization",
+   "date": "2025-11-06",
+   "lecturer": null,
+   "youtube": "sRuyBNxCkGQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/aiperfoptimization/13_autooptimize.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/aiperfoptimization/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Domain-specific programming abstractions for writing high-performance code, automatic program optimization, with a focus on optimization driven by AI agents",
+   "embed": false
+  },
+  "l14": {
+   "num": 14,
+   "title": "Cache Coherence",
+   "date": "2025-11-11",
+   "lecturer": null,
+   "youtube": "lrCfG2CPDEw",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/cachecoherence/14_coherence.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/cachecoherence/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Invalidation-based coherence using MSI and MESI, false sharing",
+   "embed": false
+  },
+  "l15": {
+   "num": 15,
+   "title": "Implementing Synchronization + Memory Consistency",
+   "date": "2025-11-13",
+   "lecturer": null,
+   "youtube": "nFXWmo9MFiY",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/sync_consistency/15_consistency.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/sync_consistency/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Fine-grained synchronization via locks, motivation for relaxed consistency, implications to programmers.",
+   "embed": false
+  },
+  "l16": {
+   "num": 16,
+   "title": "Fine-Grained Locking and Lock-Free Programming",
+   "date": "2025-11-20",
+   "lecturer": null,
+   "youtube": "GA1ObImqaMo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/finegrainedsync/16_finegrainedlock.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/finegrainedsync/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Fine-grained synchronization via locks, basics of lock-free programming: single-reader/writer queues, lock-free stacks, the ABA problem",
+   "embed": false
+  },
+  "l17": {
+   "num": 17,
+   "title": "Transactional Memory (Part I)",
+   "date": "2025-12-02",
+   "lecturer": null,
+   "youtube": "rFFf3WIJ7BA",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/transactions/17_transactionalmem.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/transactions/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Motivation for transactions, design space of transactional memory implementations, STM and HTM basics",
+   "embed": false
+  },
+  "l18": {
+   "num": 18,
+   "title": "Transactional Memory (Part II) + Ask Me Anything with Kunle and Kayvon",
+   "date": "2025-12-04",
+   "lecturer": null,
+   "youtube": "Tbk1vnYLQqI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": "https://gfxcourses.stanford.edu/cs149/fall25content/media/wrapup/18_transactionalmem_A4wu1Q8.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [
+    {
+     "title": "Lecture slides (web)",
+     "url": "https://gfxcourses.stanford.edu/cs149/fall25/lecture/wrapup/",
+     "kind": "slides"
+    }
+   ],
+   "description": "Suggestions for post cs149 topics. AMA with the course staff.",
+   "embed": false
+  },
+  "r01": {
+   "num": 1,
+   "title": "Distributed Data-Parallel Computing Using Spark",
+   "date": null,
+   "lecturer": null,
+   "youtube": "jaMWmLq422U",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": false
+  },
+  "r02": {
+   "num": 2,
+   "title": "Midterm Review",
+   "date": null,
+   "lecturer": null,
+   "youtube": "nHPKVtLz5Ko",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": false
+  },
+  "r03": {
+   "num": 3,
+   "title": "Accessing Memory + Course Wrap Up",
+   "date": null,
+   "lecturer": null,
+   "youtube": "J7v_ubArrno",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": "Fall 2023",
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": false
+  }
+ },
+ "assignments": [
+  {
+   "title": "Assignment 1: Analyzing Parallel Program Performance on a Quad-Core CPU",
+   "url": "https://github.com/stanford-cs149/asst1",
+   "assigned": null,
+   "due": "2025-10-06"
+  },
+  {
+   "title": "Assignment 2: Scheduling Task Graphs on a Multi-Core CPU",
+   "url": "https://github.com/stanford-cs149/asst2",
+   "assigned": null,
+   "due": "2025-10-16"
+  },
+  {
+   "title": "Assignment 3: A Circle Renderer in CUDA",
+   "url": "https://github.com/stanford-cs149/asst3",
+   "assigned": null,
+   "due": "2025-10-30"
+  },
+  {
+   "title": "Assignment 4: Fused Conv+MaxPool on the Trainium2 Accelerator",
+   "url": "https://github.com/stanford-cs149/asst4-trainium2",
+   "assigned": null,
+   "due": "2025-11-13"
+  },
+  {
+   "title": "Assignment 5: Make the World's Fastest CUDA Kernels",
+   "url": "https://github.com/stanford-cs149/asst5-kernels",
+   "assigned": null,
+   "due": "2025-12-04"
+  },
+  {
+   "title": "Written Assignment 1",
+   "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst1.pdf",
+   "assigned": null,
+   "due": "2025-10-09"
+  },
+  {
+   "title": "Written Assignment 2",
+   "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst2.pdf",
+   "assigned": null,
+   "due": "2025-10-21"
+  },
+  {
+   "title": "Written Assignment 3",
+   "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst3.pdf",
+   "assigned": null,
+   "due": "2025-11-06"
+  },
+  {
+   "title": "Written Assignment 4",
+   "url": "https://gfxcourses.stanford.edu/cs149/fall25content/static/pdfs/written_asst4.pdf",
+   "assigned": null,
+   "due": "2025-12-03"
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": null,
+  "level": "Advanced",
+  "workload": "Heavy: five parallel programming assignments",
+  "bestFor": "programmers learning CPU and GPU performance",
+  "topics": [
+   "Architecture",
+   "Systems & OS",
+   "ML Systems"
+  ]
+ },
+ "color": "#117A65",
+ "stats": {
+  "lectures": 21,
+  "videos": 19,
+  "olderVideos": 19,
+  "slides": 18,
+  "assignments": 9
+ }
+}

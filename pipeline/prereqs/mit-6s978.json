@@ -1,0 +1,49 @@
+{
+ "course": "mit-6s978",
+ "prereqs": [
+  {
+   "code": "6.3900",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/"
+  },
+  {
+   "code": "6.1020",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.1800",
+   "school": "MIT",
+   "catalogId": "mit-61800",
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.1810",
+   "school": "MIT",
+   "catalogId": "mit-61810",
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.1210",
+   "school": "MIT",
+   "catalogId": "mit-6006",
+   "kind": "recommended",
+   "quote": "We recommend 6.1210 or equivalent algorithmic maturity.",
+   "source": "https://ai-eng.oasys-lab.org/"
+  }
+ ],
+ "notes": "Course home page. 6.1020, 6.1800 and 6.1810 are an either-or; 'or permission of instructor' also allowed. 6.1210 is the current number of 6.006 (mit-6006)."
+}

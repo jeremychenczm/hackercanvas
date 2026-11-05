@@ -510,6 +510,80 @@
    "anyOf": null
   }
  ],
+ "cmu-10423": [
+  {
+   "code": "10-301",
+   "school": "CMU",
+   "catalogId": "cmu-10601",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-315",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-601",
+   "school": "CMU",
+   "catalogId": "cmu-10601",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-701",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-715",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-485",
+   "school": "CMU",
+   "catalogId": "cmu-11785",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-685",
+   "school": "CMU",
+   "catalogId": "cmu-11785",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  },
+  {
+   "code": "11-785",
+   "school": "CMU",
+   "catalogId": "cmu-11785",
+   "kind": "required",
+   "quote": "Students entering the class are expected to have a pre-existing working knowledge of introductory machine learning or deep learning by taking one of (10301 or 10315 or 10601 or 10701 or 10715 or 11485 or 11685 or 11785).",
+   "source": "https://www.cs.cmu.edu/~mgormley/courses/10423/#syllabus",
+   "anyOf": "a"
+  }
+ ],
  "cmu-10601": [
   {
    "code": "15-121",
@@ -528,6 +602,53 @@
    "quote": "by having passed 15-121 or 15-122 with a grade of",
    "source": "https://www.cs.cmu.edu/~mgormley/courses/10601/",
    "anyOf": null
+  }
+ ],
+ "cmu-10714": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "Systems programming (15-213 or equivalent)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": null
+  },
+  {
+   "code": "21-240",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Linear algebra (21-240 or 21-241)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "21-241",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Linear algebra (21-240 or 21-241)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "21-127",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Mathematical background including calculus, probability, and basic proofs (21-127 or 15-151)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "b"
+  },
+  {
+   "code": "15-151",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Mathematical background including calculus, probability, and basic proofs (21-127 or 15-151)",
+   "source": "https://dlsyscourse.org/",
+   "anyOf": "b"
   }
  ],
  "cmu-11766": [
@@ -677,6 +798,53 @@
    "anyOf": null
   }
  ],
+ "cmu-15418": [
+  {
+   "code": "15-213",
+   "school": "CMU",
+   "catalogId": "cmu-15213",
+   "kind": "required",
+   "quote": "15-213 (Introduction to Computer Systems) is a strict prerequisite.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": null
+  },
+  {
+   "code": "18-447",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "18-447 (Introduction to Computer Architecture) is helpful, but not required.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": null
+  },
+  {
+   "code": "15-410",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "a"
+  },
+  {
+   "code": "15-440",
+   "school": "CMU",
+   "catalogId": "cmu-15440",
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "a"
+  },
+  {
+   "code": "15-411",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Previous experience with operating systems (15-410), distributed systems (15-440), or compilers (15-411) may also prove helpful.",
+   "source": "https://www.cs.cmu.edu/~418/",
+   "anyOf": "a"
+  }
+ ],
  "cmu-15440": [
   {
    "code": "15-213",
@@ -763,6 +931,66 @@
    "kind": "required",
    "quote": "15-214/17-214 or 15-213, or equivalent.",
    "source": "https://cmu-17-356.github.io/syllabus/",
+   "anyOf": "a"
+  }
+ ],
+ "cmu-17445": [
+  {
+   "code": "10-301",
+   "school": "CMU",
+   "catalogId": "cmu-10601",
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "source": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "a"
+  },
+  {
+   "code": "10-315",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "source": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "a"
+  },
+  {
+   "code": "05-434",
+   "school": "CMU",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "Courses such as 10-301, 10-315, and 05-434 will prepare you well, but project experience or self-learning from books or online courses will likely be sufficient for our purposes.",
+   "source": "https://mlip-cmu.github.io/f2026/",
+   "anyOf": "a"
+  }
+ ],
+ "harvard-cs2680": [
+  {
+   "code": "CS 61",
+   "school": "Harvard",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS61, and at least one graduate-level course in computer systems.",
+   "source": "https://cs2680.com/",
+   "anyOf": null
+  }
+ ],
+ "harvard-cs2881r": [
+  {
+   "code": "CS 181",
+   "school": "Harvard",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We require mathematical maturity and proficiency with proofs, probability, and information theory, along with the foundations of machine learning at the level of an undergraduate course such as Harvard CS 181 or MIT 6.036.",
+   "source": "https://boazbk.github.io/mltheoryseminar/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.036",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "We require mathematical maturity and proficiency with proofs, probability, and information theory, along with the foundations of machine learning at the level of an undergraduate course such as Harvard CS 181 or MIT 6.036.",
+   "source": "https://boazbk.github.io/mltheoryseminar/",
    "anyOf": "a"
   }
  ],
@@ -999,6 +1227,160 @@
    "anyOf": null
   }
  ],
+ "mit-67960": [
+  {
+   "code": "18.05",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": null
+  },
+  {
+   "code": "6.3720",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.3900",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.C01",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Pre-requisites: 18.05 and (6.3720, 6.3900, or 6.C01)",
+   "source": "https://deeplearning6-7960.github.io/",
+   "anyOf": "a"
+  }
+ ],
+ "mit-6851": [
+  {
+   "code": "6.046",
+   "school": "MIT",
+   "catalogId": "mit-6046j",
+   "kind": "required",
+   "quote": "6.046 or equivalent background in discrete mathematics and algorithms.",
+   "source": "https://courses.csail.mit.edu/6.851/spring21/",
+   "anyOf": null
+  }
+ ],
+ "mit-6s978-dgm": [
+  {
+   "code": "6.7960",
+   "school": "MIT",
+   "catalogId": "mit-67960",
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": null
+  },
+  {
+   "code": "6.8300",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.8301",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.8610",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.8611",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prereqs: DL 6.S898 (now 6.7960) or equivalent, and CV 6.8300/6.8301 or NLP 6.8610/6.8611",
+   "source": "https://mit-6s978.github.io/",
+   "anyOf": "a"
+  }
+ ],
+ "mit-6s978": [
+  {
+   "code": "6.3900",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": null
+  },
+  {
+   "code": "6.1020",
+   "school": "MIT",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.1800",
+   "school": "MIT",
+   "catalogId": "mit-61800",
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.1810",
+   "school": "MIT",
+   "catalogId": "mit-61810",
+   "kind": "required",
+   "quote": "Prerequisites are 6.3900 and either 6.1020, 6.1800, or 6.1810, or permission of instructor.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": "a"
+  },
+  {
+   "code": "6.1210",
+   "school": "MIT",
+   "catalogId": "mit-6006",
+   "kind": "recommended",
+   "quote": "We recommend 6.1210 or equivalent algorithmic maturity.",
+   "source": "https://ai-eng.oasys-lab.org/",
+   "anyOf": null
+  }
+ ],
+ "princeton-cos226": [
+  {
+   "code": "COS 126",
+   "school": "Princeton",
+   "catalogId": "princeton-cos126",
+   "kind": "required",
+   "quote": "COS 126 or approval by the COS placement officer.",
+   "source": "https://www.cs.princeton.edu/courses/archive/fall26/cos226/",
+   "anyOf": null
+  }
+ ],
  "princeton-cos484": [
   {
    "code": "COS 324",
@@ -1105,6 +1487,55 @@
    "anyOf": null
   }
  ],
+ "stanford-cs146s": [
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 161",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 221",
+   "school": "Stanford",
+   "catalogId": "stanford-cs221",
+   "kind": "recommended",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "b"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "recommended",
+   "quote": "CS111/CS161 equivalent programming experience. CS221/229 recommended.",
+   "source": "https://themodernsoftware.dev/",
+   "anyOf": "b"
+  }
+ ],
+ "stanford-cs149": [
+  {
+   "code": "CS 111",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "CS111: Operating Systems Principles is a strongly recommended prerequisite for CS149.",
+   "source": "https://gfxcourses.stanford.edu/cs149/fall25/courseinfo",
+   "anyOf": null
+  }
+ ],
  "stanford-cs155": [
   {
    "code": "CS 110",
@@ -1123,6 +1554,100 @@
    "quote": "Pre-requisites: CS110/CS111 (Principles of Computer Systems)",
    "source": "https://cs155.stanford.edu/info.html",
    "anyOf": "a"
+  }
+ ],
+ "stanford-cs166": [
+  {
+   "code": "CS161",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "The prerequisites for CS166 are CS161 and CS107.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/syllabus",
+   "anyOf": null
+  },
+  {
+   "code": "CS107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "The prerequisites for CS166 are CS161 and CS107.",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/syllabus",
+   "anyOf": null
+  },
+  {
+   "code": "CS103",
+   "school": "Stanford",
+   "catalogId": "stanford-cs103",
+   "kind": "required",
+   "quote": "This first assignment is designed as a refresher of the concepts that you’ve seen in the prerequisite courses leading into CS166 (namely, CS103, CS107, CS109, and CS161).",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/",
+   "anyOf": null
+  },
+  {
+   "code": "CS109",
+   "school": "Stanford",
+   "catalogId": "stanford-cs109",
+   "kind": "required",
+   "quote": "This first assignment is designed as a refresher of the concepts that you’ve seen in the prerequisite courses leading into CS166 (namely, CS103, CS107, CS109, and CS161).",
+   "source": "https://web.stanford.edu/class/archive/cs/cs166/cs166.1266/psets/ps0/",
+   "anyOf": null
+  }
+ ],
+ "stanford-cs193p": [
+  {
+   "code": "CS 106A",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106a",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": null
+  },
+  {
+   "code": "CS 106B",
+   "school": "Stanford",
+   "catalogId": "stanford-cs106b",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 106X",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 107",
+   "school": "Stanford",
+   "catalogId": "stanford-cs107",
+   "kind": "required",
+   "quote": "CS106A and B (or X) and CS107 (or equivalent) are hard prerequisites.",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": null
+  },
+  {
+   "code": "CS 108",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "object-oriented (e.g. CS108) and/or functional programming languages (e.g. CS43) are most highly recommended",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "b"
+  },
+  {
+   "code": "CS 43",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "recommended",
+   "quote": "object-oriented (e.g. CS108) and/or functional programming languages (e.g. CS43) are most highly recommended",
+   "source": "https://bulletin.stanford.edu/courses/2085821",
+   "anyOf": "b"
   }
  ],
  "stanford-cs221": [
@@ -1454,6 +1979,35 @@
    "anyOf": null
   }
  ],
+ "stanford-cs25": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "source": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 231N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs231n",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "source": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 230",
+   "school": "Stanford",
+   "catalogId": "stanford-cs230",
+   "kind": "required",
+   "quote": "Prerequisites: basic Deep Learning and Transformers knowledge (understanding of attention) or completion of CS224N, CS231N, or CS230.",
+   "source": "https://bulletin.stanford.edu/courses/2233491",
+   "anyOf": "a"
+  }
+ ],
  "stanford-cs251": [
   {
    "code": "CS 107",
@@ -1500,6 +2054,26 @@
    "kind": "required",
    "quote": "Prerequisites: CS224N or CS229S; Fluency in Python programming and using large language model APIs.",
    "source": "https://bulletin.stanford.edu/courses/2263721",
+   "anyOf": "a"
+  }
+ ],
+ "stanford-cs329x": [
+  {
+   "code": "CS 224N",
+   "school": "Stanford",
+   "catalogId": "stanford-cs224n",
+   "kind": "recommended",
+   "quote": "CS224N or CS229 (strongly preferred), or equivalent background in natural language processing or machine learning.",
+   "source": "https://web.stanford.edu/class/cs329x/index.html",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 229",
+   "school": "Stanford",
+   "catalogId": "stanford-cs229",
+   "kind": "recommended",
+   "quote": "CS224N or CS229 (strongly preferred), or equivalent background in natural language processing or machine learning.",
+   "source": "https://web.stanford.edu/class/cs329x/index.html",
    "anyOf": "a"
   }
  ],

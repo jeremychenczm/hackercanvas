@@ -35,6 +35,8 @@ PANOPTO = ROOT / "pipeline" / "cache" / "panopto"
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ATTR = re.compile(r"""(?:href|src|data-src|data-href)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))""", re.I)
 BARE = re.compile(r"""https?://[^\s"'<>()\]]+""")
+# path-like string literals in a saved JS bundle: "/slides/l01.pdf", "./notes/x.html", "hw/hw1.zip"
+JS_PATH = re.compile(r"""["'`]((?:\.{0,2}/)?[\w~%-][\w~%./-]*(?:\.[A-Za-z0-9]{1,5}|/)(?:[?#][^"'`\s]*)?)["'`]""")
 
 
 def norm(u: str) -> str:
@@ -66,6 +68,14 @@ def page_evidence(cid: str):
                 urls.add(norm(urljoin(base, href)))
         for bare in BARE.findall(html.unescape(raw)):
             urls.add(norm(bare.rstrip(".,;")))
+        if "javascript" in (meta.get("type") or "") or name.endswith(".js"):
+            # a single-page app resolves its links against the page, not the bundle: try the site root
+            # and the bundle's own folder, on the bundle's host only
+            root = urljoin(base, "/")
+            for path in JS_PATH.findall(raw):
+                if "/" in path and not path.startswith("//"):
+                    urls.add(norm(urljoin(root, path.lstrip("./"))))
+                    urls.add(norm(urljoin(base, path)))
     return urls, "\n".join(blob)
 
 

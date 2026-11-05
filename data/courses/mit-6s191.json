@@ -1,0 +1,340 @@
+{
+ "id": "mit-6s191",
+ "code": "6.S191",
+ "name": "Introduction to Deep Learning",
+ "school": "Massachusetts Institute of Technology",
+ "schoolShort": "MIT",
+ "topic": "Deep Learning",
+ "term": "IAP 2026",
+ "termStart": "2026-01-05",
+ "firstOffered": "IAP 2017",
+ "firstOfferedYear": 2017,
+ "firstOfferedMonth": 1,
+ "instructors": [
+  "Alexander Amini",
+  "Ava Amini"
+ ],
+ "language": "Python",
+ "prerequisites": "Calculus (derivatives) and linear algebra (matrix multiplication); Python experience helpful but not necessary",
+ "formerly": null,
+ "officialUrl": "https://introtodeeplearning.com/",
+ "sourceUrl": "https://introtodeeplearning.com/",
+ "license": "Materials belong to the course staff and are released under the MIT license. HackerCanvas links to them; it does not copy files.",
+ "summary": "MIT's annual one-week IAP bootcamp on deep learning, open to listeners and beginners from outside computer science: neural network basics, sequence models and transformers, computer vision, generative models and reinforcement learning, then guest lectures from industry on topics such as AI safety, AI for science and large-scale training. Three Python software labs cover music generation, debiasing a facial detection system and fine-tuning an LLM, and the program ends with a project proposal competition. Lectures were taught in person in January 2026 and released online weekly from March 30 (the dates below).",
+ "hnAliases": [
+  "6.S191",
+  "MIT 6.S191",
+  "6s191",
+  "introtodeeplearning",
+  "MIT Introduction to Deep Learning",
+  "Alexander Amini"
+ ],
+ "hnMatch": "(?<![\\w.$])6\\.?s191\\b|introtodeeplearning\\.com|\\bmit'?s? intro(duction)? to deep learning\\b|\\b(alexander|ava) amini\\b",
+ "video": {
+  "status": "latest",
+  "term": null,
+  "playlist": "PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI",
+  "note": "IAP 2026 lectures 1-9 are the first nine videos of the official 6.S191 YouTube playlist, which the course site links lecture by lecture; matched by title. The playlist also holds earlier years."
+ },
+ "modules": [
+  {
+   "title": "Week 1 · Mar 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l01"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Apr 6",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l02"
+    },
+    {
+     "type": "assignment",
+     "title": "Software Lab 1: Deep Learning in Python; Music Generation",
+     "url": "https://github.com/MITDeepLearning/introtodeeplearning/tree/master/lab1"
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Apr 13",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l03"
+    }
+   ]
+  },
+  {
+   "title": "Week 4 · Apr 20",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l04"
+    },
+    {
+     "type": "assignment",
+     "title": "Software Lab 2: Facial Detection Systems",
+     "url": "https://github.com/MITDeepLearning/introtodeeplearning/tree/master/lab2"
+    }
+   ]
+  },
+  {
+   "title": "Week 5 · Apr 27",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l05"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · May 4",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l06"
+    },
+    {
+     "type": "assignment",
+     "title": "Software Lab 3: Fine-Tune an LLM, You Must!",
+     "url": "https://github.com/MITDeepLearning/introtodeeplearning/tree/master/lab3"
+    }
+   ]
+  },
+  {
+   "title": "Week 7 · May 11",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l07"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · May 18",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l08"
+    },
+    {
+     "type": "event",
+     "title": "Final Project: work on final projects"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · May 25",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l09"
+    },
+    {
+     "type": "event",
+     "title": "Project Work"
+    },
+    {
+     "type": "event",
+     "title": "Project Presentations: pitch your ideas, awards, and celebration"
+    }
+   ]
+  }
+ ],
+ "lectures": {
+  "l01": {
+   "num": 1,
+   "title": "Intro to Deep Learning",
+   "date": "2026-03-30",
+   "lecturer": null,
+   "youtube": "II4giR4vOOo",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L1.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l02": {
+   "num": 2,
+   "title": "Deep Sequence Modeling",
+   "date": "2026-04-06",
+   "lecturer": null,
+   "youtube": "d02VkQ9MP44",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L2.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l03": {
+   "num": 3,
+   "title": "Deep Computer Vision",
+   "date": "2026-04-13",
+   "lecturer": null,
+   "youtube": "pqIcoskUuWs",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L3.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l04": {
+   "num": 4,
+   "title": "Deep Generative Modeling",
+   "date": "2026-04-20",
+   "lecturer": null,
+   "youtube": "R8V8CbuxryI",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L4.pdf",
+   "notes": null,
+   "readings": [
+    {
+     "title": "Software Lab 2 paper (AAAI)",
+     "url": "https://introtodeeplearning.com/AAAI_MitigatingAlgorithmicBias.pdf"
+    }
+   ],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l05": {
+   "num": 5,
+   "title": "Deep Reinforcement Learning",
+   "date": "2026-04-27",
+   "lecturer": null,
+   "youtube": "1ij3dweHu-0",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L5.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l06": {
+   "num": 6,
+   "title": "New Frontiers",
+   "date": "2026-05-04",
+   "lecturer": null,
+   "youtube": "ev7cLSd-ySE",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L6.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l07": {
+   "num": 7,
+   "title": "The Three Laws of AI",
+   "date": "2026-05-11",
+   "lecturer": "Douglas Blank (Comet ML)",
+   "youtube": "XKOpA7iaJvg",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L7.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l08": {
+   "num": 8,
+   "title": "AI for Science",
+   "date": "2026-05-18",
+   "lecturer": "Chris Bishop (Microsoft)",
+   "youtube": "rZACoZD8AG8",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L8.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  },
+  "l09": {
+   "num": 9,
+   "title": "Secrets to Massively Parallel Training",
+   "date": "2026-05-25",
+   "lecturer": "Mathias Lechner (Liquid AI)",
+   "youtube": "UZZD9d9YqnQ",
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://introtodeeplearning.com/slides/6S191_MIT_DeepLearning_L9.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "embed": true
+  }
+ },
+ "assignments": [
+  {
+   "title": "Software Lab 1: Deep Learning in Python; Music Generation",
+   "url": "https://github.com/MITDeepLearning/introtodeeplearning/tree/master/lab1",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Software Lab 2: Facial Detection Systems",
+   "url": "https://github.com/MITDeepLearning/introtodeeplearning/tree/master/lab2",
+   "assigned": null,
+   "due": null
+  },
+  {
+   "title": "Software Lab 3: Fine-Tune an LLM, You Must!",
+   "url": "https://github.com/MITDeepLearning/introtodeeplearning/tree/master/lab3",
+   "assigned": null,
+   "due": null
+  }
+ ],
+ "fetched": "2026-11-04",
+ "card": {
+  "whyHN": "Commenters point to the free YouTube lectures, especially the transformers lecture, as a good ground-up introduction to modern deep learning. One wishes the same lecturer taught every session instead of alternating.",
+  "level": "Intro",
+  "workload": "Light: one-week bootcamp, three Python software labs",
+  "bestFor": "beginners wanting a fast deep learning overview",
+  "topics": [
+   "Deep Learning",
+   "Computer Vision",
+   "NLP & LLMs"
+  ]
+ },
+ "color": "#CA6F1E",
+ "stats": {
+  "lectures": 9,
+  "videos": 9,
+  "olderVideos": 0,
+  "slides": 9,
+  "assignments": 3
+ }
+}

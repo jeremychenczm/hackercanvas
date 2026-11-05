@@ -1,0 +1,670 @@
+{
+ "course": "mit-6001",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "5675",
+   "stance": "rec",
+   "why": "Lists the SICP lectures among the most helpful resources for founders.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "no college CS education",
+   "quote": "Structure and Interpretation of Computer Programs (SICP)"
+  },
+  {
+   "id": "45981",
+   "stance": "reference",
+   "why": "Asks whether 6.001 was required at MIT.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "149806",
+   "stance": "rec",
+   "why": "Tells a wannabe hacker to watch the SICP lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Watch the SICP lectures"
+  },
+  {
+   "id": "297321",
+   "stance": "rec",
+   "why": "Suggests the 6.001 video lectures alongside the SICP book.",
+   "liked": [
+    "complements the book"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I second the recommendation for SICP, but I'd also suggest the video lectures"
+  },
+  {
+   "id": "431930",
+   "stance": "strong_rec",
+   "why": "Says finishing the SICP course beats many professionals' grounding.",
+   "liked": [
+    "deep programming fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Finish this course and you'll have a better grounding than many of today's professional programmers"
+  },
+  {
+   "id": "531497",
+   "stance": "reference",
+   "why": "A 6.01 TA explains how 6.01 differs from 6.001.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "former 6.01 TA",
+   "quote": null
+  },
+  {
+   "id": "545284",
+   "stance": "rec",
+   "why": "Points to the lectures, calling them all wonderful.",
+   "liked": [
+    "metacircular evaluator lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "they're all wonderful"
+  },
+  {
+   "id": "602713",
+   "stance": "reference",
+   "why": "Debates MIT's move from 6.001 and Scheme to 6.01 and Python.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "674653",
+   "stance": "joke",
+   "why": "Jokes that HN upvotes SICP video links out of religious duty.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "714765",
+   "stance": "rec",
+   "why": "Rewatching the filmed SICP lectures as a nice Scheme refresher.",
+   "liked": [
+    "Scheme refresher"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "it is a nice refresh of Scheme"
+  },
+  {
+   "id": "1224411",
+   "stance": "rec",
+   "why": "Had a mini-enlightenment in the first lecture.",
+   "liked": [
+    "mind-opening lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "Had a sort of mini-enlightenment on the first lecture."
+  },
+  {
+   "id": "1463632",
+   "stance": "other",
+   "why": "About Berkeley's SICP course, not MIT 6.001.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "1584137",
+   "stance": "rec",
+   "why": "Loves the SICP lectures but prefers live teaching.",
+   "liked": [
+    "charming lecturers"
+   ],
+   "caveats": [
+    "recorded, not live"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "I love the SICP lectures and I'm really happy the web as given me the opportunity to see them."
+  },
+  {
+   "id": "1758955",
+   "stance": "reference",
+   "why": "Notes MIT's former SICP course now programs robots.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "2599586",
+   "stance": "rec",
+   "why": "Lectures complement the book and are simply charming.",
+   "liked": [
+    "charming lecturers",
+    "complements the book"
+   ],
+   "caveats": [
+    "not a book replacement"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "the Abelson and Sussman lectures are simply charming"
+  },
+  {
+   "id": "2847126",
+   "stance": "rec",
+   "why": "Took distance 6.001 and found it deep, original and very challenging.",
+   "liked": [
+    "deep programming fundamentals"
+   ],
+   "caveats": [
+    "very challenging"
+   ],
+   "hours": null,
+   "background": "CS grad student",
+   "quote": "found it just as deep and original, and even more challenging"
+  },
+  {
+   "id": "2927438",
+   "stance": "mixed",
+   "why": "Lectures were mind-blowing but went over their head; switched to HtDP.",
+   "liked": [
+    "mind-opening lectures"
+   ],
+   "caveats": [
+    "very challenging"
+   ],
+   "hours": null,
+   "background": "self-learner",
+   "quote": "the video lectures of Sussman and the other guy was mind blowing to me and most of it went over my head"
+  },
+  {
+   "id": "3142756",
+   "stance": "reference",
+   "why": "Notes even 6.001 skipped register machines and bytecode.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "3556356",
+   "stance": "rec",
+   "why": "Says their own intro course was no match for 6.001.",
+   "liked": [
+    "deep programming fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "assuming my intro = MIT 6.001 would be cheating myself"
+  },
+  {
+   "id": "3748379",
+   "stance": "reference",
+   "why": "Clarifies that 6.001 is the SICP course, not 6.00.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4011428",
+   "stance": "reference",
+   "why": "Notes 6.001 no longer exists at MIT.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "4179880",
+   "stance": "rec",
+   "why": "Took 6.001 as a freshman and says Scheme was great.",
+   "liked": [
+    "Scheme"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took 6.001 at MIT",
+   "quote": "I took 6.001 and 18.001 freshman year. Scheme was great."
+  },
+  {
+   "id": "4295067",
+   "stance": "rec",
+   "why": "Suggests the 6.001 videos, especially 1A and the evaluator lectures.",
+   "liked": [
+    "complements the book",
+    "metacircular evaluator lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "You should also complement your reading by watching some of the videos of Abelson and Sussman teaching 6.001"
+  },
+  {
+   "id": "4788362",
+   "stance": "reference",
+   "why": "Clarifies which MIT course taught SICP.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5011862",
+   "stance": "reference",
+   "why": "Suggests Berkeley CS61A as an alternative to 6.001.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5516394",
+   "stance": "strong_rec",
+   "why": "Calls Sussman's SICP lectures a delight from a great teacher.",
+   "liked": [
+    "charming lecturers"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "His SICP lectures are also a delight. He seems genuinely happy to be talking about computing - and turning people onto what he loves. A great teacher"
+  },
+  {
+   "id": "5632576",
+   "stance": "reference",
+   "why": "Says Chicago's 1990 intro sequence was basically 6.001.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "5646869",
+   "stance": "rec",
+   "why": "The lectures' 'wishful thinking' idea changed how they approach problems.",
+   "liked": [
+    "wishful thinking idea"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It really changed how I approach new problems and now I use it all the time."
+  },
+  {
+   "id": "6309952",
+   "stance": "reference",
+   "why": "Mentions watching SICP lectures as a leisure-time activity.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7256533",
+   "stance": "joke",
+   "why": "Jokes that coders are 'Georges', a nod to the SICP lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "7606872",
+   "stance": "reference",
+   "why": "Says a big part of the SICP course is writing your own language.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "8002381",
+   "stance": "rec",
+   "why": "Laments losing 6.001's solid fundamentals; it was formative.",
+   "liked": [
+    "deep programming fundamentals"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "took 6.001 at MIT",
+   "quote": "I can't help but feel like that really solid exploration of programming fundamentals is crucial, and something important has been lost."
+  },
+  {
+   "id": "8060276",
+   "stance": "reference",
+   "why": "Wonders if there is a market for a guided online SICP course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "9319332",
+   "stance": "rec",
+   "why": "Suggests the MIT SICP lectures and book to a 13-year-old.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "the MIT SICP lectures & book to start learning CS/functional programming"
+  },
+  {
+   "id": "9842709",
+   "stance": "rec",
+   "why": "Calls the MIT lectures good, alongside Brian Harvey's.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "self-taught, EE degree",
+   "quote": "And of course the lectures from MIT itself are good too"
+  },
+  {
+   "id": "11630403",
+   "stance": "rec",
+   "why": "Wishes they could have attended the 1986 SICP lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "longtime Python programmer",
+   "quote": "I really wish I could have experienced those SICP lectures in 86."
+  },
+  {
+   "id": "12506054",
+   "stance": "rec",
+   "why": "Agrees the 1980s lectures' blackboard recursion demos are great teaching.",
+   "liked": [
+    "blackboard recursion demos"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I really liked the SICP lectures from 1980s where the lecturer goes ahead and demonstrates recursion"
+  },
+  {
+   "id": "13825363",
+   "stance": "reference",
+   "why": "Notes Sussman covers Towers of Hanoi in the lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "17415823",
+   "stance": "other",
+   "why": "About Berkeley CS61A, not MIT 6.001.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18064136",
+   "stance": "reference",
+   "why": "Retells the lectures' point on why it is called computer science.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "18890941",
+   "stance": "strong_rec",
+   "why": "Watched the lectures as a Java developer and absolutely loved them.",
+   "liked": [
+    "mind-opening lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": "Java developer",
+   "quote": "I watched the SICP lectures after a few years as a java developer and absolutely loved them."
+  },
+  {
+   "id": "20607985",
+   "stance": "rec",
+   "why": "Says the lectures are worth watching to see programs as data.",
+   "liked": [
+    "programs as data"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "It would genuinely be worth your while to watch the SICP lectures with Gerry Sussman and Hal Abelson"
+  },
+  {
+   "id": "22148582",
+   "stance": "reference",
+   "why": "Connects 'wishful thinking' in the SICP lectures to typed design.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "24428918",
+   "stance": "reference",
+   "why": "Quotes Wikipedia on SICP and MIT's former 6.001.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "26299372",
+   "stance": "mixed",
+   "why": "Calls the video lectures great but Sussman's delivery hard to follow.",
+   "liked": [
+    "charming lecturers"
+   ],
+   "caveats": [
+    "hard-to-follow delivery"
+   ],
+   "hours": null,
+   "background": null,
+   "quote": "Jerry Sussman treats the audience like a compiler."
+  },
+  {
+   "id": "27782531",
+   "stance": "rec",
+   "why": "Watched the original SICP course on OCW and it was a treat.",
+   "liked": [
+    "charming lecturers"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "The original SICP course is up on OCW, watched it years ago and it was a treat"
+  },
+  {
+   "id": "29008879",
+   "stance": "rec",
+   "why": "Suggests the SICP lecture on N queens as well paced and interesting.",
+   "liked": [
+    "well paced"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I suggest the MIT SICP lecture on it because it is well paced and interesting."
+  },
+  {
+   "id": "31685948",
+   "stance": "reference",
+   "why": "Recounts Sussman explaining why MIT dropped the SICP course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "34335165",
+   "stance": "rec",
+   "why": "Says the old SICP videos are still mind-blowing and worth a look.",
+   "liked": [
+    "mind-opening lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "I watched at least some of the old SICP videos on youtube which are still mind blowing and worth a look."
+  },
+  {
+   "id": "34592080",
+   "stance": "strong_rec",
+   "why": "Names the original SICP lectures among the best lecture series.",
+   "liked": [
+    "mind-opening lectures"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "i can't believe no one has mentioned the original SICP lectures yet :)!"
+  },
+  {
+   "id": "35099847",
+   "stance": "reference",
+   "why": "Quotes Abelson's 1986 lecture on Lisp syntax trees.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "36480462",
+   "stance": "rec",
+   "why": "The authors' videos added value beyond the second-edition book.",
+   "liked": [
+    "complements the book"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "They added lots of value and emphasis beyond the written material."
+  },
+  {
+   "id": "38016039",
+   "stance": "rec",
+   "why": "Says watching the OCW SICP videos is worthwhile for novices.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "there's nothing wrong with watching e.g. the MIT OpenCourseWare Structure and Interpretation of Computer Programs (SICP) videos"
+  },
+  {
+   "id": "39458017",
+   "stance": "reference",
+   "why": "Notes 6.001 aimed at beginners before MIT moved to Python.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40668935",
+   "stance": "reference",
+   "why": "Notes MIT replaced Scheme with Python in its intro course.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "40701573",
+   "stance": "reference",
+   "why": "A former 6.001 lab TA recalls students unlearning BASIC.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": "former 6.001 lab TA",
+   "quote": null
+  },
+  {
+   "id": "41860059",
+   "stance": "reference",
+   "why": "Seeds a torrent of the SICP lectures.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "42672881",
+   "stance": "reference",
+   "why": "Discusses Scheme and Racket; the mention is past the shown text.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  },
+  {
+   "id": "44687148",
+   "stance": "mixed",
+   "why": "A former TA calls 6.001 intellectually deep but painful.",
+   "liked": [
+    "deep programming fundamentals"
+   ],
+   "caveats": [
+    "painful at times"
+   ],
+   "hours": null,
+   "background": "took 6.001; 6.01 TA",
+   "quote": "These were intellectually deep classes, although there was pain in them, and they weren't universally beloved."
+  },
+  {
+   "id": "45880579",
+   "stance": "reference",
+   "why": "Uses finishing the SICP course as a bar for knowing programming.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}

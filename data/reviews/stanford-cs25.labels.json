@@ -1,0 +1,28 @@
+{
+ "course": "stanford-cs25",
+ "scheme": "v2",
+ "labels": [
+  {
+   "id": "40800137",
+   "stance": "rec",
+   "why": "Suggests CS25 for keeping transformer knowledge current.",
+   "liked": [
+    "keeps knowledge current"
+   ],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": "so one has to consistently update their knowledge to be relevant (CS25 could help there)"
+  },
+  {
+   "id": "49089605",
+   "stance": "reference",
+   "why": "Cites a CS25 talk on chain-of-thought emerging at scale.",
+   "liked": [],
+   "caveats": [],
+   "hours": null,
+   "background": null,
+   "quote": null
+  }
+ ]
+}
