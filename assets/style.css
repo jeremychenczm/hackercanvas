@@ -138,6 +138,13 @@ h3 { font-size: 17px; font-weight: 700; }
 .hw-select.s-done { border-color: var(--ok); color: #0b5d35; }
 .linkish { background: none; border: 0; padding: 0; color: var(--link); font: inherit; font-size: 13px; cursor: pointer; }
 .linkish:hover { text-decoration: underline; }
+.btn.on { background: var(--brand-soft); border-color: var(--brand); color: var(--brand); }
+.bad { color: #b3261e; }
+.sync-panel { max-width: 720px; margin: 4px 0 8px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 4px; background: #fff; font-size: 14px; }
+.sync-panel p { margin: 0 0 10px; }
+.sync-panel ol { margin: 0 0 12px; padding-left: 20px; }
+.sync-panel .row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.sync-panel input { flex: 1 1 240px; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: 14px; }
 
 /* ---------- sidebar boxes ---------- */
 .side-box { margin-bottom: 24px; }

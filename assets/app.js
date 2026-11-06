@@ -54,11 +54,17 @@
   const done = () => store.get("done", {});
   const isDone = (cid, lid) => (done()[cid] || []).includes(lid);
   const myCourses = () => store.get("my", {});
+  // Every progress write stamps "updated", which sync compares across browsers.
+  function saveProgress(k, v) {
+    store.set(k, v);
+    store.set("updated", new Date().toISOString());
+    if (syncCfg()) { clearTimeout(syncState.timer); syncState.timer = setTimeout(syncAndRefresh, 1500); }
+  }
   function setCourse(cid, status) {
     const m = myCourses();
     if (status) m[cid] = { since: today(), ...m[cid], status, touched: new Date().toISOString() };
     else delete m[cid];
-    store.set("my", m);
+    saveProgress("my", m);
   }
   // Marking anything in a course adds it to My courses.
   const touch = (cid) => setCourse(cid, myCourses()[cid]?.status || "active");
@@ -67,7 +73,7 @@
     const set = new Set(d[cid] || []);
     set.has(lid) ? set.delete(lid) : set.add(lid);
     d[cid] = [...set];
-    store.set("done", d);
+    saveProgress("done", d);
     touch(cid);
   }
   const HW_STATES = [["todo", "Not started"], ["doing", "In progress"], ["done", "Done"]];
@@ -79,7 +85,7 @@
     const c = h[cid] || {};
     if (state === "todo") delete c[key]; else c[key] = state;
     h[cid] = c;
-    store.set("hw", h);
+    saveProgress("hw", h);
     touch(cid);
   }
   // A module item names its assignment by URL and title, but some share a URL (15-213's labs page) or add a prefix.
@@ -104,8 +110,11 @@
     store.set("my", Object.fromEntries(Object.entries(done()).filter(([, ids]) => ids.length).map(([cid]) => [cid, { status: "active", since: today(), touched: now }])));
   }
   const PROGRESS_KEYS = ["done", "my", "hw"];
+  // Marks made before "updated" existed get the oldest stamp, so a synced copy from another browser wins over them.
+  if (!store.get("updated", null) && PROGRESS_KEYS.some((k) => Object.keys(store.get(k, {})).length)) store.set("updated", "1970-01-01T00:00:00.000Z");
+  const progressData = () => ({ app: "hackercanvas", version: 1, updated: store.get("updated", null), ...Object.fromEntries(PROGRESS_KEYS.map((k) => [k, store.get(k, {})])) });
   function exportProgress() {
-    const data = { app: "hackercanvas", version: 1, exported: new Date().toISOString(), ...Object.fromEntries(PROGRESS_KEYS.map((k) => [k, store.get(k, {})])) };
+    const data = { ...progressData(), exported: new Date().toISOString() };
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
     a.download = `hackercanvas-progress-${today()}.json`;
@@ -119,10 +128,117 @@
       alert("That file is not a HackerCanvas progress export."); return;
     }
     if (!confirm(`Replace the progress saved in this browser with the file from ${fmtDate(String(data.exported || "").slice(0, 10)) || "an unknown date"}?`)) return;
-    PROGRESS_KEYS.forEach((k) => store.set(k, data[k]));
+    PROGRESS_KEYS.forEach((k) => saveProgress(k, data[k]));
     await rerender();
   }
-  const ui = { reviewFilter: "all", reviewSort: "newest", topic: "all", school: "all", sort: "new", q: "" };
+
+  // ---------------------------------------------------------------- sync (optional)
+  // A secret GitHub Gist holds the same JSON as Export. Each browser keeps its own token (gist scope only).
+  // On load and when the tab comes back, the copy with the newer "updated" wins; changes go up 1.5 s after they're made.
+  const SYNC_FILE = "hackercanvas-progress.json";
+  const TOKEN_URL = "https://github.com/settings/tokens/new?scopes=gist&description=HackerCanvas%20sync";
+  const syncCfg = () => store.get("sync", null); // { token, gist, last }
+  const syncState = { busy: false, connecting: false, error: "", timer: null };
+  const ghHeaders = (token, body) => ({ Accept: "application/vnd.github+json", Authorization: `Bearer ${token}`, ...(body ? { "Content-Type": "application/json" } : {}) });
+  async function gh(token, path, opts = {}) {
+    const r = await fetch("https://api.github.com" + path, { ...opts, cache: "no-store", headers: ghHeaders(token, opts.body) });
+    if (r.status === 401) throw new Error("GitHub didn't accept the token. It may have expired or been revoked.");
+    if (r.status === 403 || r.status === 404) throw new Error("GitHub refused. Check that the token has the gist scope.");
+    if (!r.ok) throw new Error(`GitHub answered ${r.status}.`);
+    return r.json();
+  }
+  const pushBody = () => JSON.stringify({ files: { [SYNC_FILE]: { content: JSON.stringify(progressData(), null, 2) } } });
+  // Returns true when the gist's copy replaced this browser's.
+  async function syncNow() {
+    const cfg = syncCfg();
+    if (!cfg || syncState.busy) return false;
+    clearTimeout(syncState.timer); syncState.timer = null;
+    syncState.busy = true;
+    let changed = false;
+    try {
+      const g = await gh(cfg.token, `/gists/${cfg.gist}`);
+      let remote = null;
+      try { remote = JSON.parse(g.files?.[SYNC_FILE]?.content || "null"); } catch { /* unreadable: overwrite it */ }
+      const local = store.get("updated", null);
+      if (remote?.app === "hackercanvas" && remote.updated && (!local || remote.updated > local)) {
+        PROGRESS_KEYS.forEach((k) => store.set(k, remote[k] && typeof remote[k] === "object" ? remote[k] : {}));
+        store.set("updated", remote.updated);
+        changed = true;
+      } else if (local && local !== remote?.updated) {
+        await gh(cfg.token, `/gists/${cfg.gist}`, { method: "PATCH", body: pushBody() });
+      }
+      store.set("sync", { ...syncCfg(), last: new Date().toISOString() });
+      syncState.error = "";
+    } catch (err) { syncState.error = err.message; }
+    syncState.busy = false;
+    return changed;
+  }
+  async function syncAndRefresh() {
+    const changed = await syncNow();
+    // Don't redraw over a playing video; the new marks show on the next page.
+    if (changed && !document.querySelector(".video-wrap iframe")) await rerender();
+    else { const el = document.getElementById("sync-line"); if (el) el.innerHTML = syncLine(); }
+  }
+  async function syncConnect(token) {
+    token = token.trim();
+    if (!token) return;
+    syncState.connecting = true; syncState.error = "";
+    await rerender();
+    try {
+      let gist = null;
+      for (let page = 1; page <= 10 && !gist; page++) { // reuse the gist another browser made
+        const list = await gh(token, `/gists?per_page=100&page=${page}`);
+        gist = list.find((g) => g.files?.[SYNC_FILE])?.id || null;
+        if (list.length < 100) break;
+      }
+      if (!gist) {
+        gist = (await gh(token, "/gists", { method: "POST", body: JSON.stringify({ description: "HackerCanvas progress, synced by hackercanvas.com", public: false,
+          files: { [SYNC_FILE]: { content: JSON.stringify(progressData(), null, 2) } } }) })).id;
+      }
+      store.set("sync", { token, gist, last: null });
+      syncState.connecting = false;
+      await syncNow();
+    } catch (err) { syncState.error = err.message; }
+    syncState.connecting = false;
+    await rerender();
+  }
+  function syncDisconnect() {
+    store.set("sync", null);
+    syncState.error = ""; clearTimeout(syncState.timer); syncState.timer = null;
+  }
+  const clock = (iso) => {
+    const d = new Date(iso), mins = Math.round((Date.now() - d) / 60000);
+    return mins < 1 ? "just now" : mins < 60 ? `${mins} min ago` : d.toDateString() === new Date().toDateString()
+      ? d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : fmtDate(d.toLocaleDateString("en-CA"));
+  };
+  function syncLine() {
+    const cfg = syncCfg();
+    if (!cfg) return "Saved in this browser only. Export a file to back it up, or sync it to other devices through GitHub.";
+    if (syncState.error) return `<span class="bad">Sync failed: ${esc(syncState.error)}</span>`;
+    return `Synced through a secret GitHub Gist${cfg.last ? ` · last synced ${clock(cfg.last)}` : ""}.`;
+  }
+  function syncPanel() {
+    const cfg = syncCfg();
+    if (cfg) return `<div class="sync-panel">
+      <p>This browser syncs with <a href="https://gist.github.com/${esc(cfg.gist)}" target="_blank" rel="noopener">your secret gist</a>. To add another device, open HackerCanvas there, press Sync and paste a token: this one, or a new one from <a href="${TOKEN_URL}" target="_blank" rel="noopener">GitHub</a>.</p>
+      <div class="row"><button class="btn" data-action="sync-now">Sync now</button><button class="btn" data-action="sync-disconnect">Disconnect this browser</button></div>
+      <p class="muted small">Disconnecting removes the token from this browser and leaves the gist. To stop sync everywhere, delete the token on GitHub.</p></div>`;
+    return `<div class="sync-panel">
+      <p><b>Sync across devices with a GitHub Gist.</b> Your progress goes into a secret gist in your GitHub account, and every browser you connect reads and writes it. A secret gist isn't listed or searchable, but anyone with its link can open it.</p>
+      <ol><li><a href="${TOKEN_URL}" target="_blank" rel="noopener">Create a GitHub token</a> with only the <b>gist</b> scope (the link fills it in).</li><li>Paste it here. It is kept in this browser only.</li></ol>
+      <div class="row"><input id="sync-token" type="password" autocomplete="off" spellcheck="false" placeholder="ghp_…" aria-label="GitHub token">
+        <button class="btn primary" data-action="sync-connect" ${syncState.connecting ? "disabled" : ""}>${syncState.connecting ? "Connecting…" : "Connect"}</button></div>
+      ${syncState.error ? `<p class="bad small">${esc(syncState.error)}</p>` : ""}</div>`;
+  }
+  document.addEventListener("visibilitychange", () => {
+    const cfg = syncCfg();
+    if (!cfg) return;
+    if (document.visibilityState === "hidden" && syncState.timer) { // leaving with an unsent change: send it now
+      clearTimeout(syncState.timer); syncState.timer = null;
+      fetch(`https://api.github.com/gists/${cfg.gist}`, { method: "PATCH", keepalive: true, headers: ghHeaders(cfg.token, true), body: pushBody() }).catch(() => {});
+    } else if (document.visibilityState === "visible") syncAndRefresh();
+  });
+  const ui = { reviewFilter: "all", reviewSort: "newest", topic: "all", school: "all", sort: "new", q: "", syncOpen: false };
 
   // ---------------------------------------------------------------- data
   const loadCatalog = () => json("data/catalog.json");
@@ -241,8 +357,10 @@
       <a class="map-banner" href="#/map"><span>✦</span><div><b>Course map</b><br>See how all the courses connect: one lane per field, prerequisites from left to right.</div></a>
       <div class="section-head"><h2>My courses</h2>
         <button class="btn" data-action="export" title="Download your progress as a JSON file">Export progress</button>
-        <label class="btn" title="Load a progress file exported earlier">Import<input type="file" accept=".json,application/json" data-action="import" hidden></label></div>
-      <p class="muted small">Saved in this browser only. Export a file to back it up or to move it to another browser.</p>
+        <label class="btn" title="Load a progress file exported earlier">Import<input type="file" accept=".json,application/json" data-action="import" hidden></label>
+        <button class="btn ${ui.syncOpen ? "on" : ""}" data-action="sync-toggle" aria-expanded="${ui.syncOpen}" title="Sync your progress across devices">Sync</button></div>
+      <p class="muted small" id="sync-line">${syncLine()}</p>
+      ${ui.syncOpen ? syncPanel() : ""}
       ${myCards.length ? `<div class="cards">${myCards.join("")}</div>`
         : `<div class="notice">You haven't started a course yet. Open a course and press <b>Start this course</b>, then mark lectures and assignments as you finish them.</div>`}
       <h2 style="margin-top:40px">Newest courses</h2>
@@ -1029,6 +1147,10 @@
     else if (a === "course-start") { setCourse(t.dataset.course, "active"); await rerender(); }
     else if (a === "course-leave") { setCourse(t.dataset.course, null); await rerender(); }
     else if (a === "export") exportProgress();
+    else if (a === "sync-toggle") { ui.syncOpen = !ui.syncOpen; await rerender(); }
+    else if (a === "sync-connect") syncConnect(document.getElementById("sync-token")?.value || "");
+    else if (a === "sync-now") syncAndRefresh();
+    else if (a === "sync-disconnect") { syncDisconnect(); await rerender(); }
     else if (a === "toggle-nav") { store.set("navHidden", !store.get("navHidden", false)); document.querySelector(".course-layout")?.classList.toggle("nav-hidden"); }
     else if (a === "toggle-module") {
       const mod = t.closest(".module"); const key = mod.dataset.key; const c = store.get("collapsed", {});
@@ -1059,6 +1181,7 @@
   document.addEventListener("keydown", (e) => {
     if ((e.key === "Enter" || e.key === " ") && e.target.matches?.(".module-head[data-action]")) { e.preventDefault(); e.target.click(); }
     if (e.key === "Enter" && e.target.id === "search-q") { e.preventDefault(); runSearch(); }
+    if (e.key === "Enter" && e.target.id === "sync-token") { e.preventDefault(); syncConnect(e.target.value); }
   });
   window.addEventListener("hashchange", async () => {
     ui.reviewFilter = "all";
@@ -1066,4 +1189,5 @@
     window.scrollTo(0, 0);
   });
   route();
+  if (syncCfg()) syncAndRefresh();
 })();
