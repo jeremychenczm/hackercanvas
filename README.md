@@ -9,7 +9,8 @@
 
 The site also has:
 - a course map: one lane per field, with courses ordered left to right by their stated prerequisites. It also marks "any one of" alternatives and links courses recommended by the same people;
-- semantic search over lectures and courses, which runs in the browser.
+- semantic search over lectures and courses, which runs in the browser;
+- a personal progress dashboard: start a course, mark lectures and assignments done by hand, and see each course's progress and next lecture. It is saved in the browser, with export and import as a JSON file.
 
 It is built the way Karpathy's HackerTube is: scan the full HN archive, let an LLM label the comments, and put a familiar UI on top. [DATA.md](DATA.md) describes the data and the method.
 

@@ -123,6 +123,22 @@ h3 { font-size: 17px; font-weight: 700; }
 .card .icons span { display: inline-flex; align-items: center; gap: 5px; }
 .card .icons svg { width: 17px; height: 17px; }
 
+/* ---------- my progress (marked by hand, saved in the browser) ---------- */
+.section-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
+.section-head h2 { margin: 0 auto 0 0; }
+.card .mine { display: grid; gap: 3px; padding: 8px 16px 0; font-size: 13px; color: var(--ink); }
+.card .mine .next { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.status { justify-self: start; border-radius: 3px; padding: 1px 8px; font-size: 12px; font-weight: 700; background: var(--line-soft); color: var(--ink-soft); }
+.status.finished { background: #e6f4ec; color: #0b5d35; }
+.status.doing { background: #fdf3dc; color: #7a5400; }
+.my-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin: 14px 0 4px; padding: 10px 14px; border: 1px solid var(--line-soft); border-radius: 4px; background: #fafbfc; font-size: 14px; }
+.status-select, .hw-select { padding: 5px 8px; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: 14px; background: #fff; color: var(--ink); }
+.hw-select { font-size: 13px; padding: 3px 6px; }
+.hw-select.s-doing { border-color: #b07a00; color: #7a5400; }
+.hw-select.s-done { border-color: var(--ok); color: #0b5d35; }
+.linkish { background: none; border: 0; padding: 0; color: var(--link); font: inherit; font-size: 13px; cursor: pointer; }
+.linkish:hover { text-decoration: underline; }
+
 /* ---------- sidebar boxes ---------- */
 .side-box { margin-bottom: 24px; }
 .side-box h3 { border-bottom: 1px solid var(--line); padding-bottom: 6px; font-size: 15px; }

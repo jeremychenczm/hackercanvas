@@ -46,14 +46,81 @@
     `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${name === "check" ? 3.2 : 1.8}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name]}</svg>`;
 
   // ---------------------------------------------------------------- state
+  // Progress lives in this browser only. Everything is marked by hand; Export/Import on the dashboard moves it.
+  //   done: { courseId: [lectureId] }
+  //   my:   { courseId: { status: "active" | "paused" | "finished", since: "YYYY-MM-DD", touched: ISO time } }
+  //   hw:   { courseId: { "url|title": "doing" | "done" } }
+  const today = () => new Date().toLocaleDateString("en-CA"); // local YYYY-MM-DD
   const done = () => store.get("done", {});
   const isDone = (cid, lid) => (done()[cid] || []).includes(lid);
+  const myCourses = () => store.get("my", {});
+  function setCourse(cid, status) {
+    const m = myCourses();
+    if (status) m[cid] = { since: today(), ...m[cid], status, touched: new Date().toISOString() };
+    else delete m[cid];
+    store.set("my", m);
+  }
+  // Marking anything in a course adds it to My courses.
+  const touch = (cid) => setCourse(cid, myCourses()[cid]?.status || "active");
   function toggleDone(cid, lid) {
     const d = done();
     const set = new Set(d[cid] || []);
     set.has(lid) ? set.delete(lid) : set.add(lid);
     d[cid] = [...set];
     store.set("done", d);
+    touch(cid);
+  }
+  const HW_STATES = [["todo", "Not started"], ["doing", "In progress"], ["done", "Done"]];
+  const hwKey = (a) => `${a.url}|${a.title}`;
+  const hwAll = () => store.get("hw", {});
+  const hwState = (cid, a) => hwAll()[cid]?.[hwKey(a)] || "todo";
+  function setHw(cid, key, state) {
+    const h = hwAll();
+    const c = h[cid] || {};
+    if (state === "todo") delete c[key]; else c[key] = state;
+    h[cid] = c;
+    store.set("hw", h);
+    touch(cid);
+  }
+  // A module item names its assignment by URL and title, but some share a URL (15-213's labs page) or add a prefix.
+  function assignmentFor(course, item) {
+    const same = course.assignments.filter((a) => a.url === item.url);
+    return same.find((a) => a.title === item.title) || (same.length === 1 ? same[0] : same.find((a) => item.title.includes(a.title))) || item;
+  }
+  function progressOf(course) {
+    const order = lectureOrder(course);
+    const d = new Set(done()[course.id] || []);
+    const h = hwAll()[course.id] || {};
+    return {
+      lectures: order.length, lecturesDone: order.filter((id) => d.has(id)).length,
+      hw: course.assignments.length, hwDone: course.assignments.filter((a) => h[hwKey(a)] === "done").length,
+      hwDoing: course.assignments.filter((a) => h[hwKey(a)] === "doing"),
+      next: order.find((id) => !d.has(id)),
+    };
+  }
+  // Lecture marks made before My courses existed: put those courses on the list once.
+  if (store.get("my", null) === null) {
+    const now = new Date().toISOString();
+    store.set("my", Object.fromEntries(Object.entries(done()).filter(([, ids]) => ids.length).map(([cid]) => [cid, { status: "active", since: today(), touched: now }])));
+  }
+  const PROGRESS_KEYS = ["done", "my", "hw"];
+  function exportProgress() {
+    const data = { app: "hackercanvas", version: 1, exported: new Date().toISOString(), ...Object.fromEntries(PROGRESS_KEYS.map((k) => [k, store.get(k, {})])) };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+    a.download = `hackercanvas-progress-${today()}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+  async function importProgress(file) {
+    let data;
+    try { data = JSON.parse(await file.text()); } catch { alert("That file is not valid JSON."); return; }
+    if (data?.app !== "hackercanvas" || !PROGRESS_KEYS.every((k) => data[k] && typeof data[k] === "object" && !Array.isArray(data[k]))) {
+      alert("That file is not a HackerCanvas progress export."); return;
+    }
+    if (!confirm(`Replace the progress saved in this browser with the file from ${fmtDate(String(data.exported || "").slice(0, 10)) || "an unknown date"}?`)) return;
+    PROGRESS_KEYS.forEach((k) => store.set(k, data[k]));
+    await rerender();
   }
   const ui = { reviewFilter: "all", reviewSort: "newest", topic: "all", school: "all", sort: "new", q: "" };
 
@@ -113,7 +180,7 @@
       <div class="crumbs">${crumbs.map((c, i) => (i === crumbs.length - 1 ? `<span class="here">${esc(c[0])}</span>` : `<a href="${c[1]}">${esc(c[0])}</a><span class="sep">›</span>`)).join("")}</div></div>`;
 
   // ---------------------------------------------------------------- dashboard
-  function courseCard(c) {
+  function courseCard(c, extra = "") {
     const lectures = c.stats.lectures;
     const watched = (done()[c.id] || []).length;
     const pct = lectures ? Math.round((watched / lectures) * 100) : 0;
@@ -133,6 +200,7 @@
         <span class="term">${esc(c.term)}</span>
       </div>
       <div class="progress" title="${watched} of ${lectures} lectures marked done"><span style="width:${pct}%"></span></div>
+      ${extra}
       <div class="icons">
         <span title="Lecture videos">${icon("video")}${c.stats.videos}</span>
         <span title="Slide decks">${icon("file")}${c.stats.slides}</span>
@@ -150,16 +218,40 @@
       .filter((x) => REVIEW_STANCES.includes(x.stance) && x.quote)
       .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
     const totals = catalog.reduce((a, c) => ({ l: a.l + c.stats.lectures, v: a.v + c.stats.videos, p: a.p + (c.hn?.people || 0) }), { l: 0, v: 0, p: 0 });
+    // My courses: in progress first, then paused, then finished; most recently touched first within each.
+    const mine = myCourses();
+    const rank = { active: 0, paused: 1, finished: 2 };
+    const myCats = catalog.filter((c) => mine[c.id])
+      .sort((a, b) => rank[mine[a.id].status] - rank[mine[b.id].status] || String(mine[b.id].touched).localeCompare(String(mine[a.id].touched)));
+    const myData = await Promise.all(myCats.map((c) => loadCourse(c.id)));
+    const myCards = myCats.map((c, i) => {
+      const course = myData[i];
+      if (!course) return courseCard(c);
+      const p = progressOf(course), st = mine[c.id].status;
+      const nl = p.next && course.lectures[p.next];
+      return courseCard(c, `<div class="mine">
+        ${st !== "active" ? `<span class="status ${st}">${st === "paused" ? "Paused" : "Finished"}</span>` : ""}
+        <span>${p.lecturesDone}/${p.lectures} lectures${p.hw ? ` · ${p.hwDone}/${p.hw} assignments` : ""}${p.hwDoing.length ? ` · ${p.hwDoing.length} in progress` : ""}</span>
+        ${nl && st !== "finished" ? `<a class="next" href="#/c/${c.id}/lecture/${p.next}" title="${esc(nl.title)}">Up next: ${esc(nl.title)}</a>` : ""}</div>`);
+    });
+    const todo = myCats.flatMap((c, i) => (myData[i] && mine[c.id].status === "active" ? progressOf(myData[i]).hwDoing.map((a) => ({ c, a })) : []));
     return header([["Dashboard"]]) + `<div class="dash"><div class="dash-main">
       <h1>Dashboard</h1>
       <p class="muted">${plural(catalog.length, "course")} · ${totals.l} lectures · ${totals.v} videos · ${totals.p} HN reviewers · <a href="#/courses">Browse all courses</a></p>
       <a class="map-banner" href="#/map"><span>✦</span><div><b>Course map</b><br>See how all the courses connect: one lane per field, prerequisites from left to right.</div></a>
-      <h2 style="margin-top:28px">Newest courses</h2>
+      <div class="section-head"><h2>My courses</h2>
+        <button class="btn" data-action="export" title="Download your progress as a JSON file">Export progress</button>
+        <label class="btn" title="Load a progress file exported earlier">Import<input type="file" accept=".json,application/json" data-action="import" hidden></label></div>
+      <p class="muted small">Saved in this browser only. Export a file to back it up or to move it to another browser.</p>
+      ${myCards.length ? `<div class="cards">${myCards.join("")}</div>`
+        : `<div class="notice">You haven't started a course yet. Open a course and press <b>Start this course</b>, then mark lectures and assignments as you finish them.</div>`}
+      <h2 style="margin-top:40px">Newest courses</h2>
       <p class="muted small">Sorted by when the course was first taught.</p>
       <div class="cards">${catalog.slice(0, 8).map(courseCard).join("")}</div>
       ${reviewed.length ? `<h2 style="margin-top:40px">Most recommended on Hacker News</h2>
       <div class="cards">${reviewed.slice(0, 8).map(courseCard).join("")}</div>` : ""}</div>
       <aside class="right-side">
+        ${todo.length ? `<div class="side-box"><h3>To do</h3>${todo.map(({ c, a }) => `<div class="feed-item">${icon("assignment").replace("<svg", '<svg width="18" height="18" style="flex:none;color:#0b6fb8"')}<div><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><br><a class="muted" href="#/c/${c.id}/assignments">${esc(c.schoolShort)} ${esc(codeOf(c))}</a> <span class="muted">· in progress</span></div></div>`).join("")}</div>` : ""}
         <div class="side-box"><h3>Recent HN reviews</h3>
           ${recent.map((r) => `<div class="feed-item">${avatar(r.author, 28)}<div><span class="who">${esc(r.author)}</span> on <a href="#/c/${r.course.id}/discussions">${esc(codeOf(r.course))}</a> <span class="muted">· ${fmtDate(r.date, { month: "short", year: "numeric" })}</span><q>${esc(clip(r.quote, 120))}</q></div></div>`).join("") || `<p class="muted small">No reviews yet.</p>`}
         </div>
@@ -194,9 +286,20 @@
     const nextId = order.find((id) => !isDone(course.id, id)) || order[0];
     const next = course.lectures[nextId];
     const g = reviews?.grade;
+    const me = myCourses()[course.id], p = progressOf(course);
+    const myBar = me
+      ? `<div class="my-bar">
+          <select class="status-select" data-action="course-status" data-course="${course.id}" aria-label="Course status">
+            ${[["active", "In progress"], ["paused", "Paused"], ["finished", "Finished"]].map(([v, t]) => `<option value="${v}" ${me.status === v ? "selected" : ""}>${t}</option>`).join("")}</select>
+          <span>${p.lecturesDone}/${p.lectures} lectures${p.hw ? ` · ${p.hwDone}/${p.hw} assignments${p.hwDoing.length ? ` (${p.hwDoing.length} in progress)` : ""}` : ""} · started ${fmtDate(me.since)}</span>
+          <button class="linkish" data-action="course-leave" data-course="${course.id}" title="Your checkmarks stay; start the course again to bring them back">Remove from my courses</button></div>`
+      : `<div class="my-bar">
+          <button class="btn primary" data-action="course-start" data-course="${course.id}">${icon("check")}Start this course</button>
+          <span class="muted">Puts it on your dashboard, where you follow the lectures and assignments you mark done.</span></div>`;
     const inner = `
       <h1>${esc(course.name)}</h1>
       <p class="muted">${esc(course.school)} · ${esc(course.instructors.join(", "))}</p>
+      ${myBar}
       <p class="home-summary">${esc(course.summary)}</p>
       ${course.card ? `<div class="course-card">
         ${course.card.whyHN ? `<p><b>Why Hacker News recommends it.</b> ${esc(course.card.whyHN)}</p>` : ""}
@@ -224,7 +327,7 @@
         <a class="btn btn-block" href="#/c/${course.id}/grades">${icon("assignment")}See the grade breakdown</a>
       </div>
       <div class="side-box"><h3>Course</h3>
-        <a class="btn btn-block primary" href="#/c/${course.id}/modules">${icon("courses")}View modules</a>
+        <a class="btn btn-block ${me ? "primary" : ""}" href="#/c/${course.id}/modules">${icon("courses")}View modules</a>
         <a class="btn btn-block" href="${esc(course.officialUrl)}" target="_blank" rel="noopener">${icon("external")}Open official site</a>
       </div>
       <div id="course-links"></div>`;
@@ -274,10 +377,12 @@
   function itemRow(course, item) {
     if (item.type === "lecture") return lectureRow(course, item.id);
     if (item.type === "assignment") {
-      const a = course.assignments.find((x) => x.url === item.url) || item;
+      const a = assignmentFor(course, item);
+      const st = hwState(course.id, a), on = st === "done";
       return `<div class="item-row">${icon("assignment", "ico assignment")}
         <div class="main"><a class="title" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.title)} ${icon("external", "ext").replace("<svg", '<svg width="12" height="12"')}</a>
-        <div class="meta">${a.assigned ? `<span>Assigned ${fmtDate(a.assigned, { month: "short", day: "numeric" })}</span>` : ""}${a.due ? `<span>Due ${fmtDate(a.due, { month: "short", day: "numeric" })}</span>` : ""}<span>On the official site</span></div></div></div>`;
+        <div class="meta">${st === "doing" ? `<span class="status doing">In progress</span>` : ""}${a.assigned ? `<span>Assigned ${fmtDate(a.assigned, { month: "short", day: "numeric" })}</span>` : ""}${a.due ? `<span>Due ${fmtDate(a.due, { month: "short", day: "numeric" })}</span>` : ""}<span>On the official site</span></div></div>
+        <button class="check ${on ? "on" : ""}" data-action="hw-toggle" data-course="${course.id}" data-key="${esc(hwKey(a))}" title="${on ? "Marked done" : "Mark as done"}" aria-pressed="${on}">${icon("check")}</button></div>`;
     }
     return `<div class="item-row event">${icon("event", "ico")}<div class="main"><span class="title">${esc(item.title)}</span></div></div>`;
   }
@@ -357,9 +462,15 @@
 
   // ---------------------------------------------------------------- assignments, files, syllabus, people
   function viewAssignments(course, reviews) {
-    const rows = course.assignments.map((a) => `<tr><td>${icon("assignment").replace("<svg", '<svg width="16" height="16" style="vertical-align:-3px;margin-right:6px;color:#0b6fb8"')}<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td>${fmtDate(a.assigned) || "—"}</td><td>${fmtDate(a.due) || "—"}</td></tr>`).join("");
+    const rows = course.assignments.map((a) => {
+      const st = hwState(course.id, a);
+      return `<tr><td>${icon("assignment").replace("<svg", '<svg width="16" height="16" style="vertical-align:-3px;margin-right:6px;color:#0b6fb8"')}<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></td><td>${fmtDate(a.assigned) || "—"}</td><td>${fmtDate(a.due) || "—"}</td>
+        <td><select class="hw-select s-${st}" data-action="hw" data-course="${course.id}" data-key="${esc(hwKey(a))}" aria-label="Status of ${esc(a.title)}">${HW_STATES.map(([v, t]) => `<option value="${v}" ${st === v ? "selected" : ""}>${t}</option>`).join("")}</select></td></tr>`;
+    }).join("");
+    const p = progressOf(course);
     const inner = `<h1>Assignments</h1>
-      ${rows ? `<div class="table-wrap"><table class="list"><thead><tr><th>Assignment</th><th>Assigned</th><th>Due</th></tr></thead><tbody>${rows}</tbody></table></div>
+      ${rows ? `<p class="muted small">${p.hwDone} of ${p.hw} done${p.hwDoing.length ? ` · ${p.hwDoing.length} in progress` : ""}</p>
+      <div class="table-wrap"><table class="list"><thead><tr><th>Assignment</th><th>Assigned</th><th>Due</th><th>My status</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="muted small" style="margin-top:12px">Assignments open on the course's own site. Due dates are from the original term.</p>`
       : `<p class="empty">This course has no graded assignments listed on its site.</p>`}`;
     return courseFrame(course, reviews, "assignments", "Assignments", inner);
@@ -576,7 +687,7 @@
       <h3 style="margin-top:20px">What this site does not do</h3>
       <ul>
         <li>It does not copy slides or files. Every file link goes to the course's own server.</li>
-        <li>It has no accounts. Progress checkmarks stay in your browser.</li>
+        <li>It has no accounts. Your progress (started courses, lecture checkmarks, assignment status) stays in your browser. Use Export progress on the dashboard to back it up.</li>
       </ul>
       <div class="notice">HackerCanvas is a personal project. It is not affiliated with Instructure, Canvas, Y Combinator, Hacker News or any university.</div></div>`;
   }
@@ -909,6 +1020,15 @@
       wrap.innerHTML = `<iframe src="${esc(t.dataset.src)}" title="${esc(t.dataset.title)}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"></iframe>`;
     }
     else if (a === "toggle-done") { e.preventDefault(); toggleDone(t.dataset.course, t.dataset.lid); await rerender(); }
+    else if (a === "hw-toggle") {
+      e.preventDefault();
+      const cur = hwAll()[t.dataset.course]?.[t.dataset.key];
+      setHw(t.dataset.course, t.dataset.key, cur === "done" ? "todo" : "done");
+      await rerender();
+    }
+    else if (a === "course-start") { setCourse(t.dataset.course, "active"); await rerender(); }
+    else if (a === "course-leave") { setCourse(t.dataset.course, null); await rerender(); }
+    else if (a === "export") exportProgress();
     else if (a === "toggle-nav") { store.set("navHidden", !store.get("navHidden", false)); document.querySelector(".course-layout")?.classList.toggle("nav-hidden"); }
     else if (a === "toggle-module") {
       const mod = t.closest(".module"); const key = mod.dataset.key; const c = store.get("collapsed", {});
@@ -930,6 +1050,12 @@
     else if (a === "search") { runSearch(); }
   });
   document.addEventListener("input", (e) => { if (e.target.matches?.("#course-q, #course-topic, #course-school, #course-sort")) applyCourseFilter(); });
+  document.addEventListener("change", async (e) => {
+    const t = e.target, a = t.dataset?.action;
+    if (a === "hw") { setHw(t.dataset.course, t.dataset.key, t.value); await rerender(); }
+    else if (a === "course-status") { setCourse(t.dataset.course, t.value); await rerender(); }
+    else if (a === "import" && t.files?.[0]) { const f = t.files[0]; t.value = ""; await importProgress(f); }
+  });
   document.addEventListener("keydown", (e) => {
     if ((e.key === "Enter" || e.key === " ") && e.target.matches?.(".module-head[data-action]")) { e.preventDefault(); e.target.click(); }
     if (e.key === "Enter" && e.target.id === "search-q") { e.preventDefault(); runSearch(); }
