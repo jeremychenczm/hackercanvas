@@ -28,6 +28,11 @@ Rules for the tools:
    - Videos on other hosts (Panopto, Kaltura, bilibili, …) that need no login can be a `links` entry `{"title": "Video (Panopto)", "url": …, "kind": "link"}`. Skip videos that need a login.
    - If the page links only a whole-course playlist, put its id in `video.playlist`. Also give each lecture `"playlist": {"list": "<ID>", "index": N}` (N starts at 1), but only when the page clearly says the playlist holds the lectures in order. Otherwise leave lecture videos null.
 3. **Video status** goes in the `video` object: `latest` (all from the newest term), `older` (all from older terms), `mixed` (both) or `none`.
+4. **Assignments no offering posts publicly** (for example CS229, whose handouts go out only on Gradescope): students' GitHub copies may stand in.
+   - Read the quarter from the handout source (`\def\qtr{...}` in `psN.tex`), not from the repo name.
+   - Prefer a complete set from the same instructors as the newest offering. Use it only when its main content matches the newest offering's topics and the other recent sets: compare the problems themselves, not just their names.
+   - Link the handout only: a PDF with no answers in it, or a starter folder whose `*-sol.tex` files are empty. Never link solutions.
+   - Put the term in each title (`Problem Set 1 (Spring 2023)`), set `"unofficial": true`, and place each set after the newest-term lecture that covers it.
 
 Skip the course (write no file) when nothing useful is public, for example when everything is behind Canvas or another login. Report the reason.
 
@@ -91,7 +96,7 @@ Field rules:
   - With dates, use one module per week (weeks start on Monday): `Week N · Mon D`.
   - Without dates, use the site's own units, or groups of about four lectures (`Lectures 1–4`).
   - Every lecture appears in exactly one module.
-- `assignments`: homework, projects, labs and problem sets linked from the site, with dates when listed. Also place each one in the module of the week it is assigned.
+- `assignments`: homework, projects, labs and problem sets linked from the site, with dates when listed. Also place each one in the module of the week it is assigned. Add `"unofficial": true` to a student copy (rule 4 above).
 - `hnAliases`: 3–6 strings people would type on Hacker News, including former numbers and nicknames.
 - `hnMatch`: a case-insensitive regex that matches those mentions but not unrelated numbers.
 - Write all text in English. Keep titles as the site writes them.

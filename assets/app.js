@@ -499,7 +499,7 @@
       const st = hwState(course.id, a), on = st === "done";
       return `<div class="item-row">${icon("assignment", "ico assignment")}
         <div class="main"><a class="title" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.title)} ${icon("external", "ext").replace("<svg", '<svg width="12" height="12"')}</a>
-        <div class="meta">${st === "doing" ? `<span class="status doing">In progress</span>` : ""}${a.assigned ? `<span>Assigned ${fmtDate(a.assigned, { month: "short", day: "numeric" })}</span>` : ""}${a.due ? `<span>Due ${fmtDate(a.due, { month: "short", day: "numeric" })}</span>` : ""}<span>On the official site</span></div></div>
+        <div class="meta">${st === "doing" ? `<span class="status doing">In progress</span>` : ""}${a.assigned ? `<span>Assigned ${fmtDate(a.assigned, { month: "short", day: "numeric" })}</span>` : ""}${a.due ? `<span>Due ${fmtDate(a.due, { month: "short", day: "numeric" })}</span>` : ""}<span>${a.unofficial ? "Student's GitHub copy" : "On the official site"}</span></div></div>
         <button class="check ${on ? "on" : ""}" data-action="hw-toggle" data-course="${course.id}" data-key="${esc(hwKey(a))}" title="${on ? "Marked done" : "Mark as done"}" aria-pressed="${on}">${icon("check")}</button></div>`;
     }
     return `<div class="item-row event">${icon("event", "ico")}<div class="main"><span class="title">${esc(item.title)}</span></div></div>`;
@@ -589,7 +589,9 @@
     const inner = `<h1>Assignments</h1>
       ${rows ? `<p class="muted small">${p.hwDone} of ${p.hw} done${p.hwDoing.length ? ` · ${p.hwDoing.length} in progress` : ""}</p>
       <div class="table-wrap"><table class="list"><thead><tr><th>Assignment</th><th>Assigned</th><th>Due</th><th>My status</th></tr></thead><tbody>${rows}</tbody></table></div>
-      <p class="muted small" style="margin-top:12px">Assignments open on the course's own site. Due dates are from the original term.</p>`
+      <p class="muted small" style="margin-top:12px">${course.assignments.some((a) => a.unofficial)
+        ? "The course doesn't post its assignments publicly, so these link to students' GitHub copies of the original handouts, not to their solutions."
+        : "Assignments open on the course's own site."} Due dates are from the original term.</p>`
       : `<p class="empty">This course has no graded assignments listed on its site.</p>`}`;
     return courseFrame(course, reviews, "assignments", "Assignments", inner);
   }
