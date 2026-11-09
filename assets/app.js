@@ -365,9 +365,9 @@
         : `<div class="notice">You haven't started a course yet. Open a course and press <b>Start this course</b>, then mark lectures and assignments as you finish them.</div>`}
       <h2 style="margin-top:40px">Newest courses</h2>
       <p class="muted small">Sorted by when the course was first taught.</p>
-      <div class="cards">${catalog.slice(0, 8).map(courseCard).join("")}</div>
+      <div class="cards">${catalog.slice(0, 8).map((c) => courseCard(c)).join("")}</div>
       ${reviewed.length ? `<h2 style="margin-top:40px">Most recommended on Hacker News</h2>
-      <div class="cards">${reviewed.slice(0, 8).map(courseCard).join("")}</div>` : ""}</div>
+      <div class="cards">${reviewed.slice(0, 8).map((c) => courseCard(c)).join("")}</div>` : ""}</div>
       <aside class="right-side">
         ${todo.length ? `<div class="side-box"><h3>To do</h3>${todo.map(({ c, a }) => `<div class="feed-item">${icon("assignment").replace("<svg", '<svg width="18" height="18" style="flex:none;color:#0b6fb8"')}<div><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><br><a class="muted" href="#/c/${c.id}/assignments">${esc(c.schoolShort)} ${esc(codeOf(c))}</a> <span class="muted">· in progress</span></div></div>`).join("")}</div>` : ""}
         <div class="side-box"><h3>Recent HN reviews</h3>
