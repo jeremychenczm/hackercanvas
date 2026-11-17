@@ -148,7 +148,10 @@
   "term": "Fall 2026",
   "topic": "AI Agents",
   "color": "#7B241C",
-  "instructors": [],
+  "instructors": [
+   "Diyi Yang",
+   "Michael Ryan"
+  ],
   "officialUrl": "https://web.stanford.edu/class/cs329z/",
   "firstOffered": "Fall 2026",
   "firstOfferedYear": 2026,
@@ -159,19 +162,19 @@
    "NLP & LLMs"
   ],
   "stats": {
-   "lectures": 11,
-   "videos": 0,
+   "lectures": 15,
+   "videos": 8,
    "olderVideos": 0,
-   "slides": 11,
+   "slides": 14,
    "assignments": 2
   },
-  "cover": null,
+  "cover": "DGI4vucR71w",
   "coverImg": null,
   "video": {
-   "status": "none",
+   "status": "latest",
    "term": null,
-   "playlist": null,
-   "note": "No public videos."
+   "playlist": "PLPRcF5HR02_U",
+   "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist (posted from November 2026); the course site is a bare file directory and does not link them."
   },
   "hn": {
    "grade": null,

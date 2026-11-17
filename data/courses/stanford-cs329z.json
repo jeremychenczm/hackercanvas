@@ -10,14 +10,17 @@
  "firstOffered": "Fall 2026",
  "firstOfferedYear": 2026,
  "firstOfferedMonth": 9,
- "instructors": [],
+ "instructors": [
+  "Diyi Yang",
+  "Michael Ryan"
+ ],
  "language": null,
  "prerequisites": null,
  "formerly": null,
  "officialUrl": "https://web.stanford.edu/class/cs329z/",
  "sourceUrl": "https://web.stanford.edu/class/cs329z/slides/",
  "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
- "summary": "A Stanford course on engineering AI agents. The public site is only a file directory, so lecture titles are not listed; it exposes numbered lecture slide decks, a homework data set and a paper-video assignment sheet.",
+ "summary": "A Stanford course on building LLM agents: context engineering, retrieval (from BM25 to agentic RAG), tool use and MCP, agent frameworks such as DSPy and LangGraph, design patterns like ReAct and CodeAct, memory, and multi-agent systems. The site is a bare file directory with numbered slide decks, a homework data set and a paper-video assignment; lecture titles come from Stanford Online's recordings.",
  "hnAliases": [
   "CS329Z",
   "Stanford CS329Z",
@@ -25,10 +28,10 @@
  ],
  "hnMatch": "\bcs-?329z\b|engineering ai agents",
  "video": {
-  "status": "none",
+  "status": "latest",
   "term": null,
-  "playlist": null,
-  "note": "No public videos."
+  "playlist": "PLPRcF5HR02_U",
+  "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist (posted from November 2026); the course site is a bare file directory and does not link them."
  },
  "modules": [
   {
@@ -79,7 +82,7 @@
    ]
   },
   {
-   "title": "Lectures 9–11",
+   "title": "Lectures 9–12",
    "items": [
     {
      "type": "lecture",
@@ -94,9 +97,30 @@
      "id": "l11"
     },
     {
+     "type": "lecture",
+     "id": "l12"
+    },
+    {
      "type": "assignment",
      "title": "Paper video assignment",
      "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Lectures 13–15",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l13"
+    },
+    {
+     "type": "lecture",
+     "id": "l14"
+    },
+    {
+     "type": "lecture",
+     "id": "l15"
     }
    ]
   }
@@ -104,115 +128,131 @@
  "lectures": {
   "l01": {
    "num": 1,
-   "title": "Lecture 1",
+   "title": "What Are AI Agents? Agentic Systems Explained",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Diyi Yang",
+   "youtube": "DGI4vucR71w",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": false
   },
   "l02": {
    "num": 2,
-   "title": "Lecture 2",
+   "title": "LLMs for Agent Builders: Context Engineering",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Michael Ryan",
+   "youtube": "Vr1NzH8bT44",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture02.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": false
   },
   "l03": {
    "num": 3,
-   "title": "Lecture 3",
+   "title": "RAG Explained: From BM25 to Agentic RAG",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Diyi Yang",
+   "youtube": "psLc-46GqY0",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": true
   },
   "l04": {
    "num": 4,
-   "title": "Lecture 4",
+   "title": "How AI Agents Use Tools: Function Calling & MCP",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Diyi Yang",
+   "youtube": "s0S38lz6O7M",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": true
   },
   "l05": {
    "num": 5,
-   "title": "Lecture 5",
+   "title": "DSPy vs. LangGraph: AI Agent Frameworks Explained",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Michael Ryan",
+   "youtube": "q0Q-Hy8TTps",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture05.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": true
   },
   "l06": {
    "num": 6,
-   "title": "Lecture 6",
+   "title": "AI Agent Design Patterns: ReAct, CodeAct & More",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Michael Ryan",
+   "youtube": "JC_pLC5EX_w",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture06.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": true
   },
   "l07": {
    "num": 7,
-   "title": "Lecture 7",
+   "title": "How AI Agent Memory Works: MemGPT & Memory Types",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Michael Ryan",
+   "youtube": "qh5tP6PBZ6U",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture07.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": true
   },
   "l08": {
    "num": 8,
-   "title": "Lecture 8",
+   "title": "Multi-Agent Systems: When More Agents Help or Hurt",
    "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "lecturer": "Michael Ryan",
+   "youtube": "TlX_ft_PQIM",
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture08.pdf",
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": [],
+   "embed": true
   },
   "l09": {
    "num": 9,
@@ -226,7 +266,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": []
   },
   "l10": {
    "num": 10,
@@ -240,7 +281,8 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": []
   },
   "l11": {
    "num": 11,
@@ -254,7 +296,68 @@
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null
+   "description": null,
+   "videoParts": []
+  },
+  "l12": {
+   "num": 12,
+   "title": "Lecture 12",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture12.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l13": {
+   "num": 13,
+   "title": "Lecture 13",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l14": {
+   "num": 14,
+   "title": "Lecture 14",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
+  },
+  "l15": {
+   "num": 15,
+   "title": "Lecture 15",
+   "date": null,
+   "lecturer": null,
+   "youtube": null,
+   "playlist": null,
+   "videoTerm": null,
+   "slides": "https://web.stanford.edu/class/cs329z/slides/lecture15.pdf",
+   "notes": null,
+   "readings": [],
+   "links": [],
+   "description": null,
+   "videoParts": []
   }
  },
  "assignments": [
@@ -271,13 +374,13 @@
    "due": null
   }
  ],
- "fetched": "2026-11-03",
+ "fetched": "2026-11-17",
  "color": "#7B241C",
  "stats": {
-  "lectures": 11,
-  "videos": 0,
+  "lectures": 15,
+  "videos": 8,
   "olderVideos": 0,
-  "slides": 11,
+  "slides": 14,
   "assignments": 2
  },
  "card": {
