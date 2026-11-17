@@ -10,6 +10,9 @@ A match file:
                  "lectures": {"l01": [1], "l02": [4, 5, 6]},          (playlist positions, 1-based; several = parts)
                  "older": [{"positions": [9], "title": "..."}]} ]}    (no matching lecture -> "Older recordings")
 
+A position can also be a video id ("l01": ["DGI4vucR71w"]). Use ids for playlists that add new
+videos at the top (Stanford Online does), since every upload shifts the positions there.
+
 mode "replace": clear every lecture's video first (videos come only from the sources).
 mode "merge":   keep videos already on lectures; only fill lectures listed in the sources.
 Sources are listed newest first; a term equal to the course term counts as the latest
@@ -46,7 +49,7 @@ def apply(m):
     rec_items, older_terms, n_rec = [], [], 0
     for src in m["sources"]:
         items = json.loads((ROOT / "pipeline" / "cache" / "pages" / cid / f"youtube-playlist-{src['playlist']}.json").read_text("utf-8"))
-        by_pos = {it["position"]: it for it in items}
+        by_pos = {it["position"]: it for it in items} | {it["videoId"]: it for it in items}  # a position or a video id
 
         def term_of(pos):
             t = next((t for k, t in (src.get("termByTitle") or {}).items() if k in by_pos[pos]["title"]), src["term"])

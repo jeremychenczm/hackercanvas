@@ -40,6 +40,9 @@ sys.path.insert(0, str(PIPE))
 import fetch  # noqa: E402  (reuse its user agent and charset handling)
 
 
+sys.stdout.reconfigure(errors="replace")  # a GBK console can't print everything the child scripts output
+
+
 def run(script, *args, python=None, show=3):
     cmd = [str(python or sys.executable), "-I", str(PIPE / script), *args]
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -105,7 +108,7 @@ def new_playlist_videos(courses, state):
         ids = [it["videoId"] for it in items if it.get("videoId")]
         seen_now[c["id"]] = ids
         on_lectures = {v for l in c["lectures"].values() for v in [l.get("youtube"), *(l.get("videoParts") or [])] if v}
-        known = set(state.get(c["id"], ids))  # first run: everything counts as known
+        known = set(state.get(c["id"], []))  # a playlist new to the state: only videos already on lectures count as known
         fresh = [it for it in items if it.get("videoId") not in known and it.get("videoId") not in on_lectures]
         if fresh:
             todo.append({"course": c["id"], "playlist": list_id,
