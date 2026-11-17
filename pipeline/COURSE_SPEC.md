@@ -17,6 +17,16 @@ Rules for the tools:
 - Put any helper script in `pipeline/cache/work/<id>/` and delete it when you finish.
 - Change only `data/courses/<id>.json` and `pipeline/cache/`. Do not touch other courses, the catalog or the front end.
 
+## Which site
+
+Build from the course's own site: the page with the schedule. A directory listing (an "Index of" page of
+files) is never the course site, even when it holds the slides.
+
+Stanford courses often keep their real site away from `web.stanford.edu/class/<code>/`. Before you use
+that path, check `<code>.stanford.edu` (CS329Z: `cs329z.stanford.edu`), `stanford-<code>.github.io`
+(CS336) and any link the `web.stanford.edu` page gives. Stanford Online also posts lectures on YouTube
+that course sites don't link, so sweep its channel too (`youtube_sweep.py`).
+
 ## Which offering
 
 1. **Materials** (schedule, slides, notes, readings, assignments) come from the **newest offering** with a public site. An in-progress term is fine. List every scheduled lecture and leave unposted materials as `null`.

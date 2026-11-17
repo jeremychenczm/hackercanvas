@@ -37,7 +37,7 @@ Use these only as leads, and verify each lead on the official site:
 
 ## 3. Rules for each candidate
 
-- **Evidence:** `latestUrl` must load (HTTP 200) and be the official course site. `firstOfferedEvidence` must cite a page, such as a previous-offerings list or an archive URL. "estimate:" is allowed only when no page says, and then the course is flagged for checking.
+- **Evidence:** `latestUrl` must load (HTTP 200) and be the official course site, never a directory listing of files. For Stanford, check `<code>.stanford.edu` and `stanford-<code>.github.io` before `web.stanford.edu/class/<code>/` (see "Which site" in `COURSE_SPEC.md`). `firstOfferedEvidence` must cite a page, such as a previous-offerings list or an archive URL. "estimate:" is allowed only when no page says, and then the course is flagged for checking.
 - **Renumbered courses:** look up successors and keep the current code (11-747 → 11-711, 6.S898 → 6.7960, 6.033 → 6.1800). Put the old codes in `hnAliases`, so HN comments under the old number still count.
 - **Videos:** note where the recordings are (YouTube, Panopto, the course site, or behind a login). Videos are not required to be a candidate.
 - **JavaScript-only sites** (React/Vue, where the HTML is an empty shell) are fine. Fetch the JS bundle too, as described in `pipeline/fetch.py`.
