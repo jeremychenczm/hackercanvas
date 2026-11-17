@@ -2,7 +2,7 @@
  "course": "stanford-cs329z",
  "whyHN": null,
  "level": "Graduate",
- "workload": "Light: slides, one homework, paper video",
+ "workload": "Moderate: two homeworks, quizzes, paper video, team project",
  "bestFor": "engineers building LLM agent systems",
  "topics": [
   "AI Agents",

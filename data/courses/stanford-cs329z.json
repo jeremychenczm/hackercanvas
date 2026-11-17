@@ -6,21 +6,22 @@
  "schoolShort": "Stanford",
  "topic": "AI Agents",
  "term": "Fall 2026",
- "termStart": "2026-09-01",
+ "termStart": "2026-09-23",
  "firstOffered": "Fall 2026",
  "firstOfferedYear": 2026,
  "firstOfferedMonth": 9,
  "instructors": [
   "Diyi Yang",
-  "Michael Ryan"
+  "Michael Ryan",
+  "John Yang"
  ],
  "language": null,
- "prerequisites": null,
+ "prerequisites": "Any of CS224N, CS224U, CS224V or CS336, or equivalent background in NLP",
  "formerly": null,
- "officialUrl": "https://web.stanford.edu/class/cs329z/",
- "sourceUrl": "https://web.stanford.edu/class/cs329z/slides/",
+ "officialUrl": "https://cs329z.stanford.edu/",
+ "sourceUrl": "https://cs329z.stanford.edu/",
  "license": "Materials belong to the course staff. HackerCanvas links to them; it does not copy files.",
- "summary": "A Stanford course on building LLM agents: context engineering, retrieval (from BM25 to agentic RAG), tool use and MCP, agent frameworks such as DSPy and LangGraph, design patterns like ReAct and CodeAct, memory, and multi-agent systems. The site is a bare file directory with numbered slide decks, a homework data set and a paper-video assignment; lecture titles come from Stanford Online's recordings.",
+ "summary": "A Stanford course on engineering LLM agents, from simple pipelines to autonomous agents: retrieval, tool use and MCP, frameworks such as DSPy and LangGraph, design patterns, memory, multi-agent systems, optimization, the data agents need, evaluation and safety. Students build an agent harness from scratch and an evaluation suite in two homeworks, record a paper video, and build and evaluate their own agent in a quarter-long team project.",
  "hnAliases": [
   "CS329Z",
   "Stanford CS329Z",
@@ -31,16 +32,26 @@
   "status": "latest",
   "term": null,
   "playlist": "PLPRcF5HR02_U",
-  "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist (posted from November 2026); the course site is a bare file directory and does not link them."
+  "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist, posted one a day since November 9, 2026."
  },
  "modules": [
   {
-   "title": "Lectures 1–4",
+   "title": "Week 1 · Sep 21",
    "items": [
     {
      "type": "lecture",
      "id": "l01"
     },
+    {
+     "type": "assignment",
+     "title": "Course project (teams of 1–3)",
+     "url": "https://cs329z.stanford.edu/project.html"
+    }
+   ]
+  },
+  {
+   "title": "Week 2 · Sep 28",
+   "items": [
     {
      "type": "lecture",
      "id": "l02"
@@ -48,25 +59,30 @@
     {
      "type": "lecture",
      "id": "l03"
-    },
+    }
+   ]
+  },
+  {
+   "title": "Week 3 · Oct 5",
+   "items": [
     {
      "type": "lecture",
      "id": "l04"
     },
     {
+     "type": "lecture",
+     "id": "l05"
+    },
+    {
      "type": "assignment",
-     "title": "Homework 1 data (emails.jsonl.gz)",
-     "url": "https://web.stanford.edu/class/cs329z/hw1/emails.jsonl.gz"
+     "title": "HW1: Build an Agentic Harness",
+     "url": "https://github.com/cs329z/assignment1-harness"
     }
    ]
   },
   {
-   "title": "Lectures 5–8",
+   "title": "Week 4 · Oct 12",
    "items": [
-    {
-     "type": "lecture",
-     "id": "l05"
-    },
     {
      "type": "lecture",
      "id": "l06"
@@ -74,20 +90,25 @@
     {
      "type": "lecture",
      "id": "l07"
-    },
-    {
-     "type": "lecture",
-     "id": "l08"
     }
    ]
   },
   {
-   "title": "Lectures 9–12",
+   "title": "Week 5 · Oct 19",
    "items": [
     {
      "type": "lecture",
-     "id": "l09"
+     "id": "l08"
     },
+    {
+     "type": "lecture",
+     "id": "l09"
+    }
+   ]
+  },
+  {
+   "title": "Week 6 · Oct 26",
+   "items": [
     {
      "type": "lecture",
      "id": "l10"
@@ -97,23 +118,28 @@
      "id": "l11"
     },
     {
-     "type": "lecture",
-     "id": "l12"
-    },
-    {
      "type": "assignment",
-     "title": "Paper video assignment",
-     "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf"
+     "title": "HW2: Evaluate an Agent",
+     "url": "https://github.com/cs329z/assignment2-harness"
     }
    ]
   },
   {
-   "title": "Lectures 13–15",
+   "title": "Week 7 · Nov 2",
    "items": [
     {
      "type": "lecture",
-     "id": "l13"
+     "id": "l12"
     },
+    {
+     "type": "lecture",
+     "id": "l13"
+    }
+   ]
+  },
+  {
+   "title": "Week 8 · Nov 9",
+   "items": [
     {
      "type": "lecture",
      "id": "l14"
@@ -121,6 +147,55 @@
     {
      "type": "lecture",
      "id": "l15"
+    },
+    {
+     "type": "assignment",
+     "title": "Paper video (10–15 min)",
+     "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Week 9 · Nov 16",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l16"
+    },
+    {
+     "type": "lecture",
+     "id": "l17"
+    }
+   ]
+  },
+  {
+   "title": "Week 10 · Nov 23",
+   "items": [
+    {
+     "type": "event",
+     "title": "Thanksgiving recess: no class"
+    }
+   ]
+  },
+  {
+   "title": "Week 11 · Nov 30",
+   "items": [
+    {
+     "type": "lecture",
+     "id": "l18"
+    },
+    {
+     "type": "lecture",
+     "id": "l19"
+    }
+   ]
+  },
+  {
+   "title": "Finals · Dec 7",
+   "items": [
+    {
+     "type": "event",
+     "title": "Final Project Demo Day, 3:30–6:30 p.m."
     }
    ]
   }
@@ -128,265 +203,590 @@
  "lectures": {
   "l01": {
    "num": 1,
-   "title": "What Are AI Agents? Agentic Systems Explained",
-   "date": null,
+   "title": "Introduction — What Are Agentic Systems?",
+   "date": "2026-09-23",
    "lecturer": "Diyi Yang",
    "youtube": "DGI4vucR71w",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Zaharia et al. \"The Shift from Models to Compound AI Systems.\" BAIR Blog (2024).",
+     "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/"
+    },
+    {
+     "title": "Weng. \"LLM Powered Autonomous Agents.\" Lil'Log (2023).",
+     "url": "https://lilianweng.github.io/posts/2023-06-23-agent/"
+    },
+    {
+     "title": "Kapoor et al. \"AI Agents That Matter.\" TMLR (2025).",
+     "url": "https://arxiv.org/abs/2407.01502"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "Course logistics, a brief history of agents, and the anatomy of an agent: LLM core, reasoning, memory, tools, and environment. Compound AI systems and workflows vs. agents, plus the key challenges of reliability, training, safety, and evaluation.",
    "embed": false
   },
   "l02": {
    "num": 2,
-   "title": "LLMs for Agent Builders: Context Engineering",
-   "date": null,
+   "title": "LLMs for Builders",
+   "date": "2026-09-28",
    "lecturer": "Michael Ryan",
    "youtube": "Vr1NzH8bT44",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture02.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Vaswani et al. \"Attention Is All You Need.\" NeurIPS (2017).",
+     "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+     "title": "Katharopoulos et al. \"Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention.\" ICML (2020).",
+     "url": "https://arxiv.org/abs/2006.16236"
+    },
+    {
+     "title": "Rajasekaran et al. \"Effective Context Engineering for AI Agents.\" Anthropic (2025).",
+     "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "Language model internals for agent builders: decoding strategies, transformer attention (including linear and hybrid) and context length, the pretraining-to-post-training pipeline, inference and test-time scaling, structured I/O and constrained decoding, and context engineering.",
    "embed": false
   },
   "l03": {
    "num": 3,
-   "title": "RAG Explained: From BM25 to Agentic RAG",
-   "date": null,
+   "title": "Retrieval-Augmented Generation (RAG)",
+   "date": "2026-09-30",
    "lecturer": "Diyi Yang",
    "youtube": "psLc-46GqY0",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Lewis et al. \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.\" NeurIPS (2020).",
+     "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+     "title": "Karpukhin et al. \"Dense Passage Retrieval for Open-Domain Question Answering.\" EMNLP (2020).",
+     "url": "https://arxiv.org/abs/2004.04906"
+    },
+    {
+     "title": "Khattab & Zaharia. \"ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.\" SIGIR (2020).",
+     "url": "https://arxiv.org/abs/2004.12832"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "Why retrieval helps, then the RAG pipeline end to end: indexing (chunking, contextual retrieval, RAPTOR, HNSW), retrievers from BM25 and DPR to hybrid search, reranking, and ColBERT, agentic RAG (Self-RAG, Search-R1), and common failure modes. Plus a course project overview.",
    "embed": true
   },
   "l04": {
    "num": 4,
-   "title": "How AI Agents Use Tools: Function Calling & MCP",
-   "date": null,
+   "title": "Tool Use & Function Calling",
+   "date": "2026-10-05",
    "lecturer": "Diyi Yang",
    "youtube": "s0S38lz6O7M",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Schick et al. \"Toolformer: Language Models Can Teach Themselves to Use Tools.\" NeurIPS (2023).",
+     "url": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+     "title": "Patil et al. \"Gorilla: Large Language Model Connected with Massive APIs.\" NeurIPS (2024).",
+     "url": "https://arxiv.org/abs/2305.15334"
+    },
+    {
+     "title": "Model Context Protocol Specification, revision 2025-06-18. modelcontextprotocol.io (2025).",
+     "url": "https://modelcontextprotocol.io/specification/2025-06-18"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "Why LLMs need tools and how they learn to use them: Toolformer, scaling to thousands of APIs with Gorilla and ToolLLM, standard interfaces from REST to function calling to MCP, evaluating tool use with BFCL, ToolBench, and τ-bench, and common failure modes.",
    "embed": true
   },
   "l05": {
    "num": 5,
-   "title": "DSPy vs. LangGraph: AI Agent Frameworks Explained",
-   "date": null,
+   "title": "Frameworks & Orchestration",
+   "date": "2026-10-07",
    "lecturer": "Michael Ryan",
    "youtube": "q0Q-Hy8TTps",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture05.pdf",
    "notes": null,
-   "readings": [],
-   "links": [],
-   "description": null,
-   "videoParts": [],
+   "readings": [
+    {
+     "title": "Khattab et al. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" ICLR (2024).",
+     "url": "https://arxiv.org/abs/2310.03714"
+    },
+    {
+     "title": "LangChain. \"LangGraph Overview.\" LangChain Docs.",
+     "url": "https://docs.langchain.com/oss/python/langgraph/overview"
+    },
+    {
+     "title": "Arena.ai. \"HarnessTax: How Much Does the Harness Matter for Coding Agents?\" Arena Blog (2026).",
+     "url": "https://arena.ai/blog/coding-agents-harness-tax"
+    }
+   ],
+   "links": [
+    {
+     "title": "Lecture code",
+     "url": "https://github.com/cs329z/lecture5-frameworks",
+     "kind": "code"
+    }
+   ],
+   "description": "The data, system, and evals pillars of agent engineering, with live demos of DSPy (signatures, modules, optimizers) and LangGraph (state, nodes, edges).",
    "embed": true
   },
   "l06": {
    "num": 6,
-   "title": "AI Agent Design Patterns: ReAct, CodeAct & More",
-   "date": null,
+   "title": "Agent Design Patterns & Scaffolds",
+   "date": "2026-10-12",
    "lecturer": "Michael Ryan",
    "youtube": "JC_pLC5EX_w",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture06.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Yao et al. \"ReAct: Synergizing Reasoning and Acting in Language Models.\" ICLR (2023).",
+     "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+     "title": "Schluntz & Zhang. \"Building Effective AI Agents.\" Anthropic (2024).",
+     "url": "https://www.anthropic.com/engineering/building-effective-agents"
+    },
+    {
+     "title": "LangChain. \"Context Engineering.\" LangChain Blog (2025).",
+     "url": "https://www.langchain.com/blog/context-engineering-for-agents"
+    },
+    {
+     "title": "Shinn et al. \"Reflexion: Language Agents with Verbal Reinforcement Learning.\" NeurIPS (2023).",
+     "url": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+     "title": "Wang et al. \"Executable Code Actions Elicit Better LLM Agents.\" ICML (2024).",
+     "url": "https://arxiv.org/abs/2402.01030"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "Workflows vs. agents and the design patterns for each: five composable workflow patterns, reasoning and acting patterns (ReAct, Reflexion, CodeAct, ReWOO), and context-management patterns (event logs, compaction, observation masking, context isolation). Case study of the Pi harness.",
    "embed": true
   },
   "l07": {
    "num": 7,
-   "title": "How AI Agent Memory Works: MemGPT & Memory Types",
-   "date": null,
+   "title": "Agent Memory Architectures",
+   "date": "2026-10-14",
    "lecturer": "Michael Ryan",
    "youtube": "qh5tP6PBZ6U",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture07.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Sumers et al. \"Cognitive Architectures for Language Agents.\" TMLR (2024).",
+     "url": "https://arxiv.org/abs/2309.02427"
+    },
+    {
+     "title": "Packer et al. \"MemGPT: Towards LLMs as Operating Systems.\" arXiv (2023).",
+     "url": "https://arxiv.org/abs/2310.08560"
+    },
+    {
+     "title": "Park et al. \"Generative Agents: Interactive Simulacra of Human Behavior.\" UIST (2023).",
+     "url": "https://arxiv.org/abs/2304.03442"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "Why agents need memory and the four types (working, episodic, semantic, procedural). Four architecture patterns: skill libraries, tiered hierarchies like MemGPT, reflective consolidation, and memory maintenance. Memory benchmarks and open problems in forgetting, privacy, and over-personalization.",
    "embed": true
   },
   "l08": {
    "num": 8,
-   "title": "Multi-Agent Systems: When More Agents Help or Hurt",
-   "date": null,
+   "title": "Multi-Agent Systems",
+   "date": "2026-10-19",
    "lecturer": "Michael Ryan",
    "youtube": "TlX_ft_PQIM",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture08.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Wu et al. \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation.\" COLM (2024).",
+     "url": "https://arxiv.org/abs/2308.08155"
+    },
+    {
+     "title": "Cemri et al. \"Why Do Multi-Agent LLM Systems Fail?\" NeurIPS Datasets & Benchmarks (2025).",
+     "url": "https://arxiv.org/abs/2503.13657"
+    },
+    {
+     "title": "Kim et al. \"Towards a Science of Scaling Agent Systems.\" arXiv (2025).",
+     "url": "https://arxiv.org/abs/2512.08296"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": [],
+   "description": "When to use single vs. multi-agent systems and how to build them: orchestration patterns (orchestrator, swarm, hybrid), communication through handoffs, message boards, and the A2A protocol, and coordination infrastructure (task ledgers, shared memory, worktree isolation).",
    "embed": true
   },
   "l09": {
    "num": 9,
-   "title": "Lecture 9",
-   "date": null,
-   "lecturer": null,
-   "youtube": null,
+   "title": "Optimization",
+   "date": "2026-10-21",
+   "lecturer": "Michael Ryan",
+   "youtube": "e_m99aR7_3Q",
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture09.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Agrawal et al. \"GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning.\" ICLR (2026).",
+     "url": "https://arxiv.org/abs/2507.19457"
+    },
+    {
+     "title": "Opsahl-Ong et al. \"Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs.\" EMNLP (2024).",
+     "url": "https://arxiv.org/abs/2406.11695"
+    },
+    {
+     "title": "Shao et al. \"DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models.\" arXiv (2024).",
+     "url": "https://arxiv.org/abs/2402.03300"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "When optimization pays off and how to do it: context optimization (bootstrapped few-shot, MIPROv2, OPRO, TextGrad, GEPA), weight optimization (SFT on agent rollouts, RL with PPO and GRPO, on-policy distillation), agents as optimizers (Darwin Gödel Machine, autoresearch), and when to optimize…",
+   "embed": true
   },
   "l10": {
    "num": 10,
-   "title": "Lecture 10",
-   "date": null,
-   "lecturer": null,
+   "title": "Guest Lecture: Terminal-Bench",
+   "date": "2026-10-26",
+   "lecturer": "Ryan Marten, Alex Shaw",
    "youtube": null,
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture10.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Terminal-Bench project site (leaderboard, tasks, and harness).",
+     "url": "https://www.tbench.ai/"
+    },
+    {
+     "title": "Merrill et al. \"Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.\" ICLR (2026).",
+     "url": "https://arxiv.org/abs/2601.11868"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "Ryan Marten and Alex Shaw (Laude Institute), co-creators of Terminal-Bench, on benchmarking how well AI agents accomplish real-world tasks in a terminal environment."
   },
   "l11": {
    "num": 11,
-   "title": "Lecture 11",
-   "date": null,
+   "title": "What Data Do Agents Need?",
+   "date": "2026-10-28",
    "lecturer": null,
    "youtube": null,
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture11.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Shankar. \"Data Flywheels for LLM Applications.\" (2024).",
+     "url": "https://www.sh-reya.com/blog/ai-engineering-flywheel/"
+    },
+    {
+     "title": "Tan et al. \"Large Language Models for Data Annotation and Synthesis: A Survey.\" EMNLP (2024).",
+     "url": "https://aclanthology.org/2024.emnlp-main.54/"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "Traces, demonstrations, and feedback, data for optimization vs. evaluation, data flywheels, synthetic data generation, and collecting data from human-agent interaction."
   },
   "l12": {
    "num": 12,
-   "title": "Lecture 12",
-   "date": null,
+   "title": "Data Selection & Quality",
+   "date": "2026-11-02",
    "lecturer": null,
    "youtube": null,
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture12.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Yang et al. \"SWE-smith: Scaling Data for Software Engineering Agents.\" NeurIPS D&B (2025).",
+     "url": "https://arxiv.org/abs/2504.21798"
+    },
+    {
+     "title": "Shankar et al. \"Who Validates the Validators? Aligning LLM-Assisted Evaluation with Human Preferences.\" UIST (2024).",
+     "url": "https://arxiv.org/abs/2404.12272"
+    },
+    {
+     "title": "Zhou et al. \"LIMA: Less Is More for Alignment.\" NeurIPS (2023).",
+     "url": "https://arxiv.org/abs/2305.11206"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "Finding maximally informative data, filtering and selection strategies, tiny-but-targeted benchmarks, annotation practices, quality assessment, and building datasets from agent traces."
   },
   "l13": {
    "num": 13,
-   "title": "Lecture 13",
-   "date": null,
+   "title": "Evaluation Fundamentals & Benchmark Design",
+   "date": "2026-11-04",
    "lecturer": null,
    "youtube": null,
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Zhu et al. \"Establishing Best Practices for Building Rigorous Agentic Benchmarks.\" (2025).",
+     "url": "https://arxiv.org/abs/2507.02825"
+    },
+    {
+     "title": "Press. \"How to Build Good Language Modeling Benchmarks.\" (2024).",
+     "url": "https://ofir.io/How-to-Build-Good-Language-Modeling-Benchmarks/"
+    },
+    {
+     "title": "Polo et al. \"tinyBenchmarks: Evaluating LLMs with Fewer Examples.\" ICML (2024).",
+     "url": "https://arxiv.org/abs/2402.14992"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "Why evals are hard, the 4-tuple framework (request, environment, stopping criteria, scorer), designing each component, properties of good benchmarks, realistic scaffolding, and reliability dimensions."
   },
   "l14": {
    "num": 14,
-   "title": "Lecture 14",
-   "date": null,
-   "lecturer": null,
+   "title": "Fireside Chat with Andrew Ng",
+   "date": "2026-11-09",
+   "lecturer": "Andrew Ng",
    "youtube": null,
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": null,
    "notes": null,
    "readings": [],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "A fireside chat with Andrew Ng, hosted by Diyi Yang. Professor Ng is the founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford."
   },
   "l15": {
    "num": 15,
-   "title": "Lecture 15",
-   "date": null,
+   "title": "LLM-as-Judge & Evaluation Infrastructure",
+   "date": "2026-11-11",
    "lecturer": null,
    "youtube": null,
+   "videoParts": [],
    "playlist": null,
    "videoTerm": null,
    "slides": "https://web.stanford.edu/class/cs329z/slides/lecture15.pdf",
    "notes": null,
-   "readings": [],
+   "readings": [
+    {
+     "title": "Grace et al. \"Demystifying Evals for AI Agents.\" Anthropic (2026).",
+     "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+    },
+    {
+     "title": "Zheng et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS (2023).",
+     "url": "https://arxiv.org/abs/2306.05685"
+    },
+    {
+     "title": "Ryan et al. \"AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators.\" ICLR (2026).",
+     "url": "https://arxiv.org/abs/2512.17267"
+    },
+    {
+     "title": "Zhu et al. \"AutoLibra: Agent Metric Induction from Open-Ended Human Feedback.\" ICLR (2026).",
+     "url": "https://openreview.net/forum?id=4BjGVZ7Bxn"
+    }
+   ],
    "links": [],
-   "description": null,
-   "videoParts": []
+   "description": "The three grader types, designing judge prompts, known biases, pairwise vs. pointwise evaluation, non-determinism metrics (pass@k vs. pass^k), harness design, and Anthropic's 8-step roadmap."
+  },
+  "l16": {
+   "num": 16,
+   "title": "Guest Lecture: SWE-bench",
+   "date": "2026-11-16",
+   "lecturer": "Carlos Jimenez, Alexander Wettig",
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Jimenez et al. \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\" ICLR (2024).",
+     "url": "https://arxiv.org/abs/2310.06770"
+    }
+   ],
+   "links": [],
+   "description": "Carlos Jimenez and Alexander Wettig (Anthropic), creators of SWE-bench, on the evolution and future of evaluations for coding capabilities and beyond."
+  },
+  "l17": {
+   "num": 17,
+   "title": "Agent Safety & Guardrails",
+   "date": "2026-11-18",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Shao et al. \"PrivacyLens: Evaluating Privacy Norm Awareness of LMs in Action.\" NeurIPS D&B (2024).",
+     "url": "https://arxiv.org/abs/2409.00138"
+    },
+    {
+     "title": "Zhang & Yang. \"Searching for Privacy Risks in LLM Agents via Simulation.\" arXiv (2025).",
+     "url": "https://arxiv.org/abs/2508.10880"
+    },
+    {
+     "title": "Li. \"Agentic LLMs as Powerful Deanonymizers.\" arXiv (2026).",
+     "url": "https://arxiv.org/abs/2601.05918"
+    },
+    {
+     "title": "Wen et al. \"Contextualized Privacy Defense for LLM Agents.\" arXiv (2026).",
+     "url": "https://arxiv.org/abs/2603.02983"
+    },
+    {
+     "title": "OpenAI. \"Understanding Prompt Injections: A Frontier Security Challenge.\" (2025).",
+     "url": "https://openai.com/index/prompt-injections/"
+    },
+    {
+     "title": "Anthropic. \"Anthropic's Responsible Scaling Policy.\" (2023).",
+     "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy"
+    }
+   ],
+   "links": [],
+   "description": "Privacy risks of tool access, prompt injection (including indirect injection), red-teaming, sandboxing and permission models, output guardrails, liability considerations, responsible deployment, and human-in-the-loop patterns."
+  },
+  "l18": {
+   "num": 18,
+   "title": "Coding & Software Agents",
+   "date": "2026-11-30",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Yang et al. \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering.\" NeurIPS (2024).",
+     "url": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+     "title": "Wang et al. \"OpenHands: An Open Platform for AI Software Developers.\" ICLR (2025).",
+     "url": "https://arxiv.org/abs/2407.16741"
+    },
+    {
+     "title": "Anthropic. \"Claude Code: Best Practices for Agentic Coding.\" (2025).",
+     "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+    },
+    {
+     "title": "Young. \"Effective Harnesses for Long-Running Agents.\" Anthropic (2025).",
+     "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"
+    }
+   ],
+   "links": [],
+   "description": "How coding agents work end to end: the SWE-agent, Claude Code, and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple framework in practice, and the future of software development with agents."
+  },
+  "l19": {
+   "num": 19,
+   "title": "Personal Agents",
+   "date": "2026-12-02",
+   "lecturer": null,
+   "youtube": null,
+   "videoParts": [],
+   "playlist": null,
+   "videoTerm": null,
+   "slides": null,
+   "notes": null,
+   "readings": [
+    {
+     "title": "Shaikh et al. \"Creating General User Models from Computer Use.\" UIST (2025).",
+     "url": "https://arxiv.org/abs/2505.10831"
+    },
+    {
+     "title": "Shaikh et al. \"Learning Next Action Predictors from Human-Computer Interaction.\" arXiv (2026).",
+     "url": "https://arxiv.org/abs/2603.05923"
+    },
+    {
+     "title": "Steinberger. \"OpenClaw: Open-source proactive AI agent.\" (2025).",
+     "url": "https://github.com/openclaw/openclaw"
+    }
+   ],
+   "links": [],
+   "description": "From reactive to proactive, personal agents: General User Models (GUM), Next Action Prediction, open-source proactive personal agents, privacy and trust implications, and when agents should initiate vs. wait (mixed initiative)."
   }
  },
  "assignments": [
   {
-   "title": "Homework 1 data (emails.jsonl.gz)",
-   "url": "https://web.stanford.edu/class/cs329z/hw1/emails.jsonl.gz",
+   "title": "Course project (teams of 1–3)",
+   "url": "https://cs329z.stanford.edu/project.html",
    "assigned": null,
-   "due": null
+   "due": "2026-12-11"
   },
   {
-   "title": "Paper video assignment",
+   "title": "HW1: Build an Agentic Harness",
+   "url": "https://github.com/cs329z/assignment1-harness",
+   "assigned": "2026-10-05",
+   "due": "2026-10-30"
+  },
+  {
+   "title": "HW2: Evaluate an Agent",
+   "url": "https://github.com/cs329z/assignment2-harness",
+   "assigned": "2026-11-01",
+   "due": "2026-11-23"
+  },
+  {
+   "title": "Paper video (10–15 min)",
    "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf",
    "assigned": null,
-   "due": null
+   "due": "2026-11-13"
   }
  ],
  "fetched": "2026-11-17",
  "color": "#7B241C",
  "stats": {
-  "lectures": 15,
-  "videos": 8,
+  "lectures": 19,
+  "videos": 9,
   "olderVideos": 0,
   "slides": 14,
-  "assignments": 2
+  "assignments": 4
  },
  "card": {
   "whyHN": null,
   "level": "Graduate",
-  "workload": "Light: slides, one homework, paper video",
+  "workload": "Moderate: two homeworks, quizzes, paper video, team project",
   "bestFor": "engineers building LLM agent systems",
   "topics": [
    "AI Agents",

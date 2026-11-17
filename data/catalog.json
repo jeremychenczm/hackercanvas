@@ -150,9 +150,10 @@
   "color": "#7B241C",
   "instructors": [
    "Diyi Yang",
-   "Michael Ryan"
+   "Michael Ryan",
+   "John Yang"
   ],
-  "officialUrl": "https://web.stanford.edu/class/cs329z/",
+  "officialUrl": "https://cs329z.stanford.edu/",
   "firstOffered": "Fall 2026",
   "firstOfferedYear": 2026,
   "firstOfferedMonth": 9,
@@ -162,11 +163,11 @@
    "NLP & LLMs"
   ],
   "stats": {
-   "lectures": 15,
-   "videos": 8,
+   "lectures": 19,
+   "videos": 9,
    "olderVideos": 0,
    "slides": 14,
-   "assignments": 2
+   "assignments": 4
   },
   "cover": "DGI4vucR71w",
   "coverImg": null,
@@ -174,7 +175,7 @@
    "status": "latest",
    "term": null,
    "playlist": "PLPRcF5HR02_U",
-   "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist (posted from November 2026); the course site is a bare file directory and does not link them."
+   "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist, posted one a day since November 9, 2026."
   },
   "hn": {
    "grade": null,

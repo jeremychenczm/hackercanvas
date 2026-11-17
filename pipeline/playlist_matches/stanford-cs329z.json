@@ -1,7 +1,7 @@
 {
  "course": "stanford-cs329z",
  "mode": "replace",
- "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist (posted from November 2026); the course site is a bare file directory and does not link them.",
+ "note": "Fall 2026 lectures come from Stanford Online's YouTube playlist, posted one a day since November 9, 2026.",
  "sources": [
   {
    "playlist": "PLPRcF5HR02_U",
@@ -30,6 +30,9 @@
     ],
     "l08": [
      "TlX_ft_PQIM"
+    ],
+    "l09": [
+     "e_m99aR7_3Q"
     ]
    }
   }

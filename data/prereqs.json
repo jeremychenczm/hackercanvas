@@ -2082,27 +2082,36 @@
    "code": "CS 224N",
    "school": "Stanford",
    "catalogId": "stanford-cs224n",
-   "kind": "recommended",
-   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
-   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+   "kind": "required",
+   "quote": "Any of CS224N, CS224U, CS224V, CS336, or equivalent background in natural language processing.",
+   "source": "https://cs329z.stanford.edu/logistics.html",
+   "anyOf": "a"
+  },
+  {
+   "code": "CS 224U",
+   "school": "Stanford",
+   "catalogId": null,
+   "kind": "required",
+   "quote": "Any of CS224N, CS224U, CS224V, CS336, or equivalent background in natural language processing.",
+   "source": "https://cs329z.stanford.edu/logistics.html",
    "anyOf": "a"
   },
   {
    "code": "CS 224V",
    "school": "Stanford",
    "catalogId": null,
-   "kind": "recommended",
-   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
-   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+   "kind": "required",
+   "quote": "Any of CS224N, CS224U, CS224V, CS336, or equivalent background in natural language processing.",
+   "source": "https://cs329z.stanford.edu/logistics.html",
    "anyOf": "a"
   },
   {
    "code": "CS 336",
    "school": "Stanford",
    "catalogId": "stanford-cs336",
-   "kind": "recommended",
-   "quote": "Strongly recommended: CS 224N, 224V, CS 336, or equivalent",
-   "source": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
+   "kind": "required",
+   "quote": "Any of CS224N, CS224U, CS224V, CS336, or equivalent background in natural language processing.",
+   "source": "https://cs329z.stanford.edu/logistics.html",
    "anyOf": "a"
   }
  ],
