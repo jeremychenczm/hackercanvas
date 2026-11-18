@@ -91,6 +91,10 @@ def main():
     if v.returncode:
         bad = [l for l in v.stdout.splitlines() if l and not l.startswith("OK")]
         sys.exit("Validation failed, nothing uploaded:\n  " + "\n  ".join(bad[:20]))
+    if any((ROOT / "data" / "study").glob("*.json")):
+        v = subprocess.run([sys.executable, "-I", str(ROOT / "pipeline" / "validate_study.py"), "--all"], cwd=ROOT, capture_output=True, text=True)
+        if v.returncode:
+            sys.exit("Study guide validation failed, nothing uploaded:\n" + v.stdout[-2000:])
     archive, count, version = pack()
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
     remote = (f'set -e; R="{path}/releases/{stamp}"; mkdir -p "$R"; tar xzf - -C "$R"; '

@@ -26,6 +26,7 @@ It ends with a to-do list, also saved to `pipeline/cache/update-report.json`.
 | `label <course>: N comments` | Label `pipeline/cache/hn/<id>.sample.json` entries without a label, following `LABELING_PROMPT.md`, into `data/reviews/<id>.labels.json`. Then `python -I pipeline/build_reviews.py <id>`. |
 | `videos <course>: N new in playlist` | Add the new positions (or video ids, for playlists that add new videos at the top) to `pipeline/playlist_matches/<id>.json` by title (a lecture, or `older`). Then `apply_playlists.py <id>` and `check_videos.py --fix <id>`. |
 | `page <course>: content changed` | Re-fetch that page with `fetch.py <id> <url>` (and the JS bundle for JS-only sites). Add new lectures, slides and readings per `COURSE_SPEC.md`, then `validate_course.py <id>`. Pages that change on every load (dates, counters) can be skipped once checked. |
+| `study <course>: no plan yet for ...` | Write those lectures' plans per `STUDY_PROMPT.md` (fetch their sources first), then `validate_study.py <id>`. |
 | `ERROR ...` | Fix before deploying. YouTube quota errors clear the next day. |
 
 Several courses can be handed to parallel agents. Each one runs scripts only with its own course ids, as

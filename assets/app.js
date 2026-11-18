@@ -244,6 +244,8 @@
   const loadCatalog = () => json("data/catalog.json");
   const loadCourse = (id) => json(`data/courses/${id}.json`);
   const loadReviews = (id) => json(`data/reviews/${id}.json`);
+  const loadStudy = (course) => (course?.stats?.study ? json(`data/study/${course.id}.json`) : Promise.resolve(null));
+  const hms = (s) => { s = Math.round(s); const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
   const lectureOrder = (course) =>
     course.modules.flatMap((m) => m.items.filter((i) => i.type === "lecture").map((i) => i.id));
   const lectureLabel = (course, l) => {
@@ -381,12 +383,12 @@
 
   // ---------------------------------------------------------------- course frame
   const COURSE_NAV = [
-    ["", "Home"], ["modules", "Modules"], ["assignments", "Assignments"], ["discussions", "Discussions"],
+    ["", "Home"], ["modules", "Modules"], ["study", "Study guide"], ["assignments", "Assignments"], ["discussions", "Discussions"],
     ["grades", "Grades"], ["files", "Files"], ["syllabus", "Syllabus"], ["people", "People"],
   ];
   function courseFrame(course, reviews, active, title, inner, right = "", extraCrumbs = []) {
     const hidden = store.get("navHidden", false);
-    const nav = COURSE_NAV.map(([key, label]) => {
+    const nav = COURSE_NAV.filter(([key]) => key !== "study" || course.stats?.study).map(([key, label]) => {
       const count = key === "discussions" && reviewList(reviews).length ? `<span class="count">${reviewList(reviews).length}</span>` : "";
       return `<a class="${key === active ? "active" : ""}" href="#/c/${course.id}${key ? "/" + key : ""}">${label}${count}</a>`;
     }).join("");
@@ -522,7 +524,137 @@
   }
 
   // ---------------------------------------------------------------- lecture view
-  function viewLecture(course, reviews, lid) {
+  // ---------------------------------------------------------------- study guide
+  const STUDY_LANGS = ["English", "Chinese (中文)", "Spanish (Español)", "Hindi (हिन्दी)", "Japanese (日本語)", "Korean (한국어)",
+    "French (Français)", "German (Deutsch)", "Portuguese (Português)", "Vietnamese (Tiếng Việt)", "Arabic (العربية)", "Russian (Русский)"];
+  const dots = (n) => `<span class="diff" title="Difficulty ${n} of 5" aria-label="Difficulty ${n} of 5">${"●".repeat(n)}<span>${"●".repeat(5 - n)}</span></span>`;
+  const ytAt = (id, t) => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}&t=${Math.floor(t)}s`;
+  const pageRange = (pg) => (pg[0] === pg[1] ? `slide ${pg[0]}` : `slides ${pg[0]}–${pg[1]}`);
+  const hwFor = (study, lid) => (study?.overview?.assignments || []).filter((a) => a.lectures.includes(lid)).map((a) => a.title);
+
+  function studyPrompt(course, lid, study) {
+    const l = course.lectures[lid], p = study.lectures[lid];
+    const lang = store.get("studyLang", "English");
+    const about = store.get("studyAbout", "").trim();
+    const hw = hwFor(study, lid);
+    const lines = [
+      `I want to study ${course.schoolShort} ${codeOf(course) || ""} "${course.name}", ${lectureLabel(course, l)}: "${l.title}"${l.lecturer ? ` (${l.lecturer})` : ""}, by working through its transcript and slides with you instead of watching the video.`.replace(/\s+/g, " "),
+      "",
+      "Materials (I'll attach or paste them):",
+      l.slides && `- Slides (${p.pages} pages): ${l.slides}`,
+      l.youtube && `- Video (${hms(p.duration)}): https://www.youtube.com/watch?v=${l.youtube}. The transcript is under the video's description: "Show transcript".`,
+      course.officialUrl && `- Course site: ${course.officialUrl}`,
+      "",
+      `About me: ${about || "[what you already know, and what you find hard]"}`,
+      `Goal: understand this lecture well${hw.length ? ` and be ready for ${hw.join(" and ")}` : ""}.`,
+      "",
+      "How to teach me:",
+      "1. Follow the transcript and the slides together, in the lecture's order. Rebuild the lecturer's reasoning; don't just restate the slides.",
+      "2. Keep apart what the lecturer says, what the slides show and what you add. Quote the lecturer only from the transcript. If the materials don't cover something, say so instead of guessing.",
+      "3. One small idea at a time. Wait for me to say \"continue\" before the next one.",
+      "4. For each formula, explain every symbol and each step. For diagrams and architectures, follow the data through them with a small concrete example.",
+      "5. When the lecture assumes something I may not know, fill it in briefly, without going beyond the lecture.",
+      "6. After each idea, ask me one or two short questions to check that I understood.",
+      `7. Explain in ${lang}.${lang === "English" ? "" : " Keep technical terms in English the first time you use them."}`,
+      "",
+      "Lecture plan (video time, slide pages):",
+      ...p.units.flatMap((u, i) => [
+        `${i + 1}. ${u.title}${u.depth === "skim" ? " (context, go lighter)" : ""}: ${hms(u.start)}–${hms(u.end)}${u.pages ? `, ${pageRange(u.pages)}` : ""}`,
+        `   ${u.points.join("; ")}`,
+      ]),
+      p.background.length ? "" : null,
+      p.background.length ? `Background this lecture assumes: ${p.background.join("; ")}.` : null,
+      "",
+      "Where the transcript and slides part ways:",
+      "- The transcript may be auto-generated: when a name or term looks garbled, use the spelling on the slides.",
+      ...(p.caveats || []).map((x) => `- ${x}`),
+      "",
+      "Start with unit 1, first point.",
+    ];
+    return lines.filter((x) => x !== null && x !== undefined && x !== false).join("\n");
+  }
+
+  function studyPlanSection(course, lid, study) {
+    const l = course.lectures[lid], p = study?.lectures?.[lid];
+    if (!p) return "";
+    const offsite = l.youtube && l.embed === false;
+    const at = (t) => !l.youtube ? `<span>${hms(t)}</span>`
+      : offsite ? `<a href="${esc(ytAt(l.youtube, t))}" target="_blank" rel="noopener">${hms(t)}</a>`
+      : `<button class="linkish" data-action="seek" data-yt="${esc(l.youtube)}" data-t="${Math.floor(t)}" data-title="${esc(l.title)}">${hms(t)}</button>`;
+    const units = p.units.map((u, i) => `
+      <li class="unit ${u.depth}">
+        <div class="unit-head"><span class="unit-num">${i + 1}</span><span class="unit-title">${esc(u.title)}</span>${u.depth === "skim" ? `<span class="tag skim" title="Context: lighter reading">Skim</span>` : `<span class="tag core" title="Needed for the rest of the course or the homework">Core</span>`}</div>
+        <div class="unit-meta">${icon("video")}<span>${at(u.start)}–${hms(u.end)}</span> <span class="muted">(${Math.round((u.end - u.start) / 60)} min)</span>${u.pages && l.slides ? ` <span class="sep">·</span> ${icon("file")}<a href="${esc(l.slides)}#page=${u.pages[0]}" target="_blank" rel="noopener">${pageRange(u.pages)}</a>` : ""}</div>
+        <ul class="points">${u.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+        ${u.use ? `<div class="unit-use">${icon("assignment")}<span>${esc(u.use)}</span></div>` : ""}
+      </li>`).join("");
+    const lang = store.get("studyLang", "English");
+    ui.studyCtx = { course, lid, study }; // the prompt box re-renders its text from this when its options change
+    return `
+      <section class="study" id="study-plan">
+        <div class="study-head"><h2>Study plan</h2>
+          <span class="muted small">${dots(p.difficulty)} · ${hms(p.duration)} video · ${p.pages} slide pages · ${p.units.length} parts</span></div>
+        <p class="study-summary">${esc(p.summary)}</p>
+        ${p.whyHard ? `<p class="small"><b>What makes it hard:</b> ${esc(p.whyHard)}</p>` : ""}
+        <div class="study-cols">
+          ${p.background.length ? `<div><h3>Review first</h3><ul>${p.background.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+          <div><h3>After this lecture you can</h3><ul>${p.goals.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+        </div>
+        ${p.caveats?.length ? `<div class="caveats"><h3>Studying from the transcript and slides</h3><ul>${p.caveats.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+        <ol class="units">${units}</ol>
+        <details class="prompt-box" ${store.get("promptOpen", false) ? "open" : ""}>
+          <summary data-action="prompt-open">${icon("chat")}Study this lecture with an AI chat</summary>
+          <p class="small">Paste this into ChatGPT, Claude or another assistant, and attach the slides PDF and the video's transcript (on YouTube, under the description: <i>Show transcript</i>). It teaches one idea at a time and follows the plan above.</p>
+          <div class="prompt-opts">
+            <label>Explain in <select data-study="lang">${STUDY_LANGS.map((x) => `<option ${x === lang ? "selected" : ""}>${esc(x)}</option>`).join("")}</select></label>
+            <label class="grow">About you <input data-study="about" type="text" value="${esc(store.get("studyAbout", ""))}" placeholder="e.g. I know Python and basic probability; attention is new to me"></label>
+          </div>
+          <textarea class="prompt-text" readonly rows="14" aria-label="Study prompt">${esc(studyPrompt(course, lid, study))}</textarea>
+          <div class="row"><button class="btn primary" data-action="copy-prompt">${icon("check")}Copy prompt</button><span class="muted small copy-note" aria-live="polite"></span></div>
+        </details>
+        <p class="muted small">Written by Claude from this lecture's YouTube transcript and slides. Times and pages point into the originals; check them when something looks off.</p>
+      </section>`;
+  }
+
+  function viewStudy(course, reviews, study) {
+    if (!study) return courseFrame(course, reviews, "study", "Study guide", `<p class="empty">No study guide for this course yet.</p>`);
+    const o = study.overview, P = study.lectures;
+    const L = (lid) => course.lectures[lid];
+    const ref = (lid) => `<a href="#/c/${course.id}/lecture/${lid}" title="${esc(L(lid).title)}">${esc(lectureLabel(course, L(lid)))}</a>`;
+    const assignUrl = Object.fromEntries((course.assignments || []).map((a) => [a.title, a.url]));
+    const phases = o.phases.map((ph) => `
+      <div class="module phase"><div class="module-head static"><h3>${esc(ph.title)}</h3><span class="muted small">${plural(ph.lectures.length, "lecture")}</span></div>
+        <p class="phase-sum">${esc(ph.summary)}</p>
+        ${ph.lectures.map((lid) => { const l = L(lid), p = P[lid]; return `
+        <div class="item-row">${icon(hasVideo(l) ? "video" : "page", "ico" + (hasVideo(l) ? " video" : ""))}<div class="main">
+          <a class="title" href="#/c/${course.id}/lecture/${lid}${p ? "#study-plan" : ""}">${esc(lectureLabel(course, l))}: ${esc(l.title)}</a>
+          <div class="meta">${p ? `${dots(p.difficulty)}<span>${hms(p.duration)}</span><span>${plural(p.units.length, "part")}</span>${p.units.some((u) => u.depth === "skim") ? `<span>${p.units.filter((u) => u.depth === "core").length} core</span>` : ""}` : `<span>No plan yet${hasVideo(l) && l.slides ? "" : !hasVideo(l) ? ": no video" : ": no slides"}</span>`}</div>
+          ${p ? `<div class="small clamp2" title="${esc(p.summary)}">${esc(p.summary)}</div>` : ""}
+        </div></div>`; }).join("")}
+      </div>`).join("");
+    const inner = `
+      <h1>Study guide</h1>
+      <p class="home-summary">${esc(o.summary)}</p>
+      <div class="notice"><b>How to study it.</b> ${esc(o.approach)}</div>
+      <h2 style="margin-top:28px">Before you start</h2>
+      <div class="table-wrap"><table class="list"><thead><tr><th>Background</th><th>Why it matters</th><th>Used in</th></tr></thead><tbody>
+        ${o.background.map((b) => `<tr><td><b>${esc(b.topic)}</b></td><td>${esc(b.why)}</td><td>${(b.lectures || []).map(ref).join(", ")}</td></tr>`).join("")}
+      </tbody></table></div>
+      <h2 style="margin-top:28px">Course map</h2>
+      ${phases}
+      ${o.assignments?.length ? `<h2 style="margin-top:28px">Assignments and the lectures they use</h2>
+      <div class="table-wrap"><table class="list"><thead><tr><th>Assignment</th><th>What it needs</th><th>Lectures</th></tr></thead><tbody>
+        ${o.assignments.map((a) => `<tr><td>${assignUrl[a.title] ? `<a href="${esc(assignUrl[a.title])}" target="_blank" rel="noopener">${esc(a.title)}</a>` : esc(a.title)}</td><td>${esc(a.note)}</td><td>${a.lectures.map(ref).join(", ")}</td></tr>`).join("")}
+      </tbody></table></div>` : ""}
+      <p class="muted small" style="margin-top:24px">Written by Claude from each lecture's YouTube transcript and slides (updated ${fmtDate(study.updated)}). Each lecture page has the full plan, with links to the video times and slide pages, and a prompt for studying it with an AI chat.</p>`;
+    const planned = Object.keys(P).length;
+    const right = `<div class="side-box"><h3>This guide</h3>
+      <div class="feed-item"><div>${plural(planned, "lecture plan")} of ${course.stats.lectures} lectures</div></div>
+      <div class="feed-item"><div>${hms(Object.values(P).reduce((s, p) => s + p.duration, 0))} of video mapped to ${Object.values(P).reduce((s, p) => s + p.pages, 0)} slide pages</div></div></div>`;
+    return courseFrame(course, reviews, "study", "Study guide", inner, right);
+  }
+
+  function viewLecture(course, reviews, lid, study) {
     const l = course.lectures[lid];
     if (!l) return courseFrame(course, reviews, "modules", "Not found", `<p class="empty">This lecture does not exist.</p>`);
     const order = lectureOrder(course);
@@ -567,6 +699,7 @@
         `<button class="chip ${i === 0 ? "on" : ""}" data-action="part" data-src="${esc(panoptoEmbed(l.panopto, id))}" data-title="${esc(l.title)}, part ${i + 1}">Part ${i + 1}</button>`).join("")}</div>` : ""}
       <div class="resources">${res}</div>
       ${l.description ? `<p class="desc">${esc(l.description)}</p>` : ""}
+      ${studyPlanSection(course, lid, study)}
       ${readings}
       <div class="seq-footer">
         ${prev ? `<a class="btn" href="#/c/${course.id}/lecture/${prev}">${icon("prev")}Previous</a>` : "<span></span>"}
@@ -1085,7 +1218,8 @@
 
   // ---------------------------------------------------------------- router
   async function route() {
-    const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
+    const [path, anchor] = (location.hash.replace(/^#\/?/, "") || "").split("#"); // "#/c/x/lecture/l02#study-plan"
+    const parts = (path || "").split("/").filter(Boolean);
     const view = document.getElementById("view");
     let html, nav = "dashboard";
     try {
@@ -1102,8 +1236,10 @@
         if (!course) html = header([["Not found"]]) + `<div class="dash-main"><p class="empty">No course “${esc(parts[1])}”.</p></div>`;
         else {
           const page = parts[2] || "";
+          const study = page === "study" || page === "lecture" ? await loadStudy(course) : null;
           html = page === "modules" ? viewModules(course, reviews)
-            : page === "lecture" ? viewLecture(course, reviews, parts[3])
+            : page === "lecture" ? viewLecture(course, reviews, parts[3], study)
+            : page === "study" ? viewStudy(course, reviews, study)
             : page === "assignments" ? viewAssignments(course, reviews)
             : page === "discussions" ? viewDiscussions(course, reviews)
             : page === "grades" ? viewGrades(course, reviews)
@@ -1121,6 +1257,7 @@
     if (!parts.length || parts[0] !== "c") document.title = "HackerCanvas";
     renderGlobalNav(nav);
     view.innerHTML = html;
+    if (anchor) document.getElementById(anchor)?.scrollIntoView();
   }
 
   // Re-render in place (keeps scroll) after a state change.
@@ -1138,6 +1275,19 @@
     else if (a === "play") {
       const wrap = t.closest(".video-wrap");
       wrap.innerHTML = `<iframe src="${esc(t.dataset.src)}" title="${esc(t.dataset.title)}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"></iframe>`;
+    }
+    else if (a === "seek") {
+      const wrap = document.querySelector(".video-wrap");
+      if (wrap) {
+        wrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(t.dataset.yt)}?autoplay=1&rel=0&start=${Number(t.dataset.t) || 0}" title="${esc(t.dataset.title)}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"></iframe>`;
+        wrap.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+    else if (a === "prompt-open") store.set("promptOpen", !t.closest("details").open);
+    else if (a === "copy-prompt") {
+      const box = t.closest(".prompt-box"), ta = box.querySelector(".prompt-text"), note = box.querySelector(".copy-note");
+      try { await navigator.clipboard.writeText(ta.value); note.textContent = "Copied."; }
+      catch { ta.focus(); ta.select(); note.textContent = "Press Ctrl+C (⌘C) to copy the selected text."; }
     }
     else if (a === "toggle-done") { e.preventDefault(); toggleDone(t.dataset.course, t.dataset.lid); await rerender(); }
     else if (a === "hw-toggle") {
@@ -1174,6 +1324,14 @@
     else if (a === "search") { runSearch(); }
   });
   document.addEventListener("input", (e) => { if (e.target.matches?.("#course-q, #course-topic, #course-school, #course-sort")) applyCourseFilter(); });
+  const studyOption = (e) => {
+    const t = e.target, k = t.dataset?.study;
+    if (!k || !ui.studyCtx) return;
+    store.set(k === "lang" ? "studyLang" : "studyAbout", t.value);
+    const ta = t.closest(".prompt-box")?.querySelector(".prompt-text");
+    if (ta) ta.value = studyPrompt(ui.studyCtx.course, ui.studyCtx.lid, ui.studyCtx.study);
+  };
+  document.addEventListener("input", studyOption);
   document.addEventListener("change", async (e) => {
     const t = e.target, a = t.dataset?.action;
     if (a === "hw") { setHw(t.dataset.course, t.dataset.key, t.value); await rerender(); }

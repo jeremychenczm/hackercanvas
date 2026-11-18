@@ -28,13 +28,17 @@ def panopto_thumb(p):
 
 def stats(c):
     ls = list(c["lectures"].values())
-    return {
+    study = ROOT / "data" / "study" / f"{c['id']}.json"  # written per pipeline/STUDY_PROMPT.md
+    s = {
         "lectures": len(ls),
         "videos": sum(1 for l in ls if has_video(l)),
         "olderVideos": sum(1 for l in ls if has_video(l) and l.get("videoTerm")),
         "slides": sum(1 for l in ls if l.get("slides")),
         "assignments": len(c.get("assignments") or []),
     }
+    if study.exists():
+        s["study"] = len(json.loads(study.read_text("utf-8"))["lectures"])
+    return s
 
 
 def main():

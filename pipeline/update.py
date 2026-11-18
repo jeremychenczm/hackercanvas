@@ -34,6 +34,7 @@ COURSES = ROOT / "data" / "courses"
 PAGES = PIPE / "cache" / "pages"
 STATE = PIPE / "cache" / "update-state.json"
 REPORT = PIPE / "cache" / "update-report.json"
+STUDY = ROOT / "data" / "study"
 VENV_PY = next((p for p in (ROOT / ".venv" / "Scripts" / "python.exe", ROOT / ".venv" / "bin" / "python") if p.exists()), None)
 
 sys.path.insert(0, str(PIPE))
@@ -95,6 +96,18 @@ def changed_pages(courses):
     return out
 
 
+def missing_plans():
+    """Courses with a study guide whose lectures gained a YouTube video and slides but have no plan yet."""
+    todo = []
+    for path in sorted(STUDY.glob("*.json")):
+        plans = json.loads(path.read_text("utf-8"))["lectures"]
+        course = json.loads((COURSES / path.name).read_text("utf-8"))
+        lids = [lid for lid, l in course["lectures"].items() if l.get("youtube") and l.get("slides") and lid not in plans]
+        if lids:
+            todo.append({"course": path.stem, "lectures": lids})
+    return todo
+
+
 def new_playlist_videos(courses, state):
     """Playlist videos not seen at the last update and not on any lecture."""
     todo, seen_now = [], {}
@@ -119,7 +132,7 @@ def new_playlist_videos(courses, state):
 def main():
     rebuild_only = "--rebuild" in sys.argv
     courses = [json.loads(p.read_text("utf-8")) for p in sorted(COURSES.glob("*.json"))]
-    report = {"date": dt.date.today().isoformat(), "label": [], "videos": [], "pages": [], "errors": []}
+    report = {"date": dt.date.today().isoformat(), "label": [], "videos": [], "pages": [], "study": [], "errors": []}
     if not rebuild_only:
         print("1. Hacker News")
         run("fetch_hn.py", "--new", show=0)
@@ -152,6 +165,13 @@ def main():
         report["errors"].append("validation failed")
     for line in bad[:20]:
         print(f"    {line}")
+    if any(STUDY.glob("*.json")):
+        code, out = run("validate_study.py", "--all", show=0)
+        if code:
+            report["errors"].append("study guide validation failed")
+            for line in [l for l in out.splitlines() if l and not l.startswith("OK")][:20]:
+                print(f"    {line}")
+        report["study"] = missing_plans()
     diff = subprocess.run(["git", "diff", "--shortstat", "--", "data"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=1), "utf-8")
 
@@ -164,9 +184,11 @@ def main():
             print(f"            #{v['position']} {v['id']} {v['title']}")
     for x in report["pages"]:
         print(f"  page    {x['course']}: {x['change']}  {x['url']}")
+    for x in report["study"]:
+        print(f"  study   {x['course']}: no plan yet for {' '.join(x['lectures'])} (video and slides are up)")
     for e in report["errors"]:
         print(f"  ERROR   {e}")
-    if not any(report[k] for k in ("label", "videos", "pages", "errors")):
+    if not any(report[k] for k in ("label", "videos", "pages", "study", "errors")):
         print("  nothing")
     print(f"\ndata/ changes so far: {diff or 'none'}")
     sys.exit(1 if report["errors"] else 0)
