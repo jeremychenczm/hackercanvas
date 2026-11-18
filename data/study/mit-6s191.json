@@ -1,0 +1,1598 @@
+{
+ "course": "mit-6s191",
+ "updated": "2026-11-17",
+ "overview": {
+  "summary": "The course builds a deep network up from a single neuron and its training loop, then gives each major model family one lecture: recurrent networks and attention for sequences, convolutional networks for images, autoencoders, VAEs and GANs for generating data, and Q-learning and policy gradients for acting. Lecture 6 turns to what networks still get wrong and to diffusion models and large language models, and three guest talks close the course on LLM evaluation and safety, AI for science, and training across thousands of GPUs. Every lecture covers a whole topic in under an hour, with a software lab after every second one, so the pace is fast; it is hardest at Lecture 4's probabilistic generative models and the attention math at the end of Lecture 2.",
+  "approach": "Take Lecture 1's gradient descent and backpropagation slowly, since every later lecture assumes them, and review probability before giving Lecture 4 the most time of any lecture. Before Lab 1, finish Lecture 2 through its music-generation unit; before Lab 2, work through Lecture 3's CNN code and Lecture 4's VAE and reparameterization units; before Lab 3, study Lecture 2's self-attention, Lecture 6's LLM section and the evaluation demo in Lecture 7, which comes after the lab in the list. Lecture 5 stands apart from the labs, and the guest talks (Lectures 7-9) can be read at overview speed apart from that evaluation demo. The slides for Lectures 1-6 and 9 are images with no text layer, so give your tutor the PDF pages rather than extracted slide text.",
+  "background": [
+   {
+    "topic": "Derivatives and the chain rule",
+    "why": "Lecture 1 derives backpropagation from the chain rule, and Lecture 2 reuses it to explain backpropagation through time and why gradients explode or vanish.",
+    "lectures": [
+     "l01",
+     "l02"
+    ]
+   },
+   {
+    "topic": "Dot products, matrix multiplication and arrays",
+    "why": "Layers are dot products and weight matrices from Lecture 1 on; Lecture 2 scores queries against keys by dot product, Lecture 3 slides a filter over an image by multiply-and-sum, and Lecture 9 counts the work in a matrix multiply and splits weight matrices across GPUs.",
+    "lectures": [
+     "l01",
+     "l02",
+     "l03",
+     "l09"
+    ]
+   },
+   {
+    "topic": "Logarithms, softmax and cross-entropy",
+    "why": "Lecture 1's classification loss is a binary cross-entropy, Lecture 2's attention weights and Lecture 3's classifiers end in a softmax, and Lecture 6 frames next-token prediction as cross-entropy over a vocabulary.",
+    "lectures": [
+     "l01",
+     "l02",
+     "l03",
+     "l06"
+    ]
+   },
+   {
+    "topic": "Probability distributions, sampling and the Gaussian",
+    "why": "Not in the listed prerequisites, yet Lecture 4 builds the VAE on a Gaussian latent it samples from, Lecture 5 models continuous actions as a Gaussian, and Lecture 6's diffusion models add Gaussian noise step by step.",
+    "lectures": [
+     "l04",
+     "l05",
+     "l06"
+    ]
+   },
+   {
+    "topic": "Expected value, log-likelihood and KL divergence",
+    "why": "Lecture 4's VAE loss adds a KL term to a normal prior that the slides state without deriving, and in Lecture 5 the Q-function is an expected return and the policy-gradient loss a log-probability weighted by return.",
+    "lectures": [
+     "l04",
+     "l05"
+    ]
+   },
+   {
+    "topic": "Python functions and classes",
+    "why": "Lectures 1-3 write layers, an RNN cell and a CNN as Python classes in TensorFlow and PyTorch, Lecture 7 writes an evaluation metric and agent tools as short functions, and all three labs are in Python.",
+    "lectures": [
+     "l01",
+     "l02",
+     "l03",
+     "l07"
+    ]
+   },
+   {
+    "topic": "Numerical simulation and some physics",
+    "why": "Lecture 8 assumes you know what a simulator does when it time-steps differential equations, and its middle third leans on quantum chemistry (wavefunctions, density functional theory) that the course never teaches.",
+    "lectures": [
+     "l08"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "title": "Foundations: neurons and training",
+    "lectures": [
+     "l01"
+    ],
+    "summary": "Builds a deep network from the perceptron and trains it with a loss, gradient descent, backpropagation, mini-batches and regularization, in TensorFlow and PyTorch. Every later lecture assumes this one."
+   },
+   {
+    "title": "Architectures for sequences and images",
+    "lectures": [
+     "l02",
+     "l03"
+    ],
+    "summary": "Recurrent networks and self-attention model data that unfolds in time; convolutional networks learn visual features and are reused for detection, segmentation and driving."
+   },
+   {
+    "title": "Generating data and learning to act",
+    "lectures": [
+     "l04",
+     "l05"
+    ],
+    "summary": "Autoencoders, VAEs and GANs learn to produce new samples, the most mathematical stretch of the course; deep reinforcement learning then trains agents from rewards with Q-networks and policy gradients."
+   },
+   {
+    "title": "Limits and new frontiers",
+    "lectures": [
+     "l06"
+    ],
+    "summary": "Where networks still fail (generalization, uncertainty, adversarial inputs, bias), then diffusion models and large language models trained by next-token prediction."
+   },
+   {
+    "title": "Guest talks",
+    "lectures": [
+     "l07",
+     "l08",
+     "l09"
+    ],
+    "summary": "Three industry speakers apply the course: jailbreaking, evaluating and building agents on LLMs in Comet's Opik tool, deep learning emulators for scientific simulation, and splitting training across thousands of GPUs."
+   }
+  ],
+  "assignments": [
+   {
+    "title": "Software Lab 1: Deep Learning in Python; Music Generation",
+    "lectures": [
+     "l01",
+     "l02"
+    ],
+    "note": "Opens with building and training small models in TensorFlow or PyTorch (Lecture 1's dense layers, loss and gradient-descent loop), then trains an RNN to generate Irish folk music by predicting the next character of songs written in a text notation, using Lecture 2's vocabulary, embedding and recurrent layers."
+   },
+   {
+    "title": "Software Lab 2: Facial Detection Systems",
+    "lectures": [
+     "l03",
+     "l04",
+     "l06"
+    ],
+    "note": "Trains a CNN face detector like Lecture 3's classifier, then combines the CNN with a VAE, using Lecture 4's reconstruction-plus-KL loss and reparameterization, so the learned latent distribution exposes under-represented faces and the detector can be made fairer. Lecture 6's sections on data imbalance and algorithmic bias set out the problem."
+   },
+   {
+    "title": "Software Lab 3: Fine-Tune an LLM, You Must!",
+    "lectures": [
+     "l02",
+     "l06",
+     "l07"
+    ],
+    "note": "Fine-tunes Gemma, a transformer language model built on Lecture 2's self-attention, with Lecture 6's next-token objective, then scores its outputs with an AI judge, the dataset, metric and judge loop that Lecture 7 demonstrates."
+   }
+  ]
+ },
+ "lectures": {
+  "l01": {
+   "summary": "Builds a neural network up from a single neuron: the perceptron's weighted sum, bias and nonlinearity, then dense layers stacked into deep networks, written in both TensorFlow and PyTorch. The second half trains them: loss functions, gradient descent, backpropagation by the chain rule, learning rates and adaptive optimizers, mini-batches, and regularization against overfitting with dropout and early stopping.",
+   "whyHard": "Little is hard on its own, but the backpropagation and gradient-descent slides move fast and everything later in the course assumes them.",
+   "difficulty": 2,
+   "duration": 3376,
+   "pages": 108,
+   "background": [
+    "Derivatives and the chain rule",
+    "Dot products and matrix-vector multiplication",
+    "Logarithms, for the cross-entropy loss",
+    "Basic Python: classes, functions and loops"
+   ],
+   "caveats": [
+    "From about 4:00 to 7:00 the lecturer demos a small model running offline on a phone (a modular-arithmetic question, then a spoken answer); slides 5 and 6 show only a photo and a benchmark tweet.",
+    "The slides PDF has no text layer (every page is an image), so give the tutor the PDF itself or screenshots; a tool that only reads PDF text will see empty pages."
+   ],
+   "goals": [
+    "Compute a perceptron's output by hand from its weights, bias and activation function",
+    "Explain why a network needs nonlinear activations to draw curved decision boundaries",
+    "Implement a dense layer and stack layers into a deep network in TensorFlow or PyTorch",
+    "Choose between cross-entropy and mean squared error for a classification or regression output",
+    "Explain how backpropagation uses the chain rule to get the gradient for every weight",
+    "Compare full-batch, stochastic and mini-batch gradient descent, and use dropout and early stopping against overfitting"
+   ],
+   "units": [
+    {
+     "title": "Course intro, and why deep learning now",
+     "start": 0,
+     "end": 925,
+     "pages": [
+      1,
+      19
+     ],
+     "depth": "skim",
+     "points": [
+      "A decade of progress: generated faces, video, then GPT-class language models",
+      "Live demo of a small multimodal model running offline on a phone",
+      "AI, machine learning and deep learning as nested fields",
+      "Course format: three software labs (music generation, facial detection, LLM fine-tuning) and a project pitch",
+      "Learning hierarchical features (edges, parts, faces) directly from data instead of hand-engineering them",
+      "Why now: big datasets, GPUs and open software frameworks"
+     ],
+     "use": null
+    },
+    {
+     "title": "The perceptron and activation functions",
+     "start": 925,
+     "end": 1463,
+     "pages": [
+      20,
+      32
+     ],
+     "depth": "core",
+     "points": [
+      "Forward pass of one neuron: weighted sum of inputs plus a bias, passed through a nonlinearity",
+      "Vector form of the neuron with a dot product",
+      "Sigmoid, tanh and ReLU and what each output range suits",
+      "Why nonlinear activations are needed: linear models only draw straight decision boundaries",
+      "Worked 2D example: the neuron's line as a decision boundary and the sigmoid output on each side"
+     ],
+     "use": null
+    },
+    {
+     "title": "From perceptrons to deep neural networks",
+     "start": 1463,
+     "end": 1868,
+     "pages": [
+      33,
+      43
+     ],
+     "depth": "core",
+     "points": [
+      "Simplified notation: z as the pre-activation, y = g(z)",
+      "Multi-output perceptron: several neurons with their own weights on the same inputs (a dense layer)",
+      "A dense layer written from scratch: weight matrix, bias, forward pass",
+      "Built-in dense/linear layers in TensorFlow and PyTorch",
+      "One hidden layer with two weight matrices, then many stacked layers in a Sequential model"
+     ],
+     "use": "The opening part of Software Lab 1: Deep Learning in Python; Music Generation builds layers and models this way in TensorFlow or PyTorch."
+    },
+    {
+     "title": "Applying a network and measuring loss",
+     "start": 1868,
+     "end": 2140,
+     "pages": [
+      44,
+      53
+     ],
+     "depth": "core",
+     "points": [
+      "Toy problem: predict passing the class from lectures attended and project hours",
+      "An untrained, randomly initialized network gives a wrong answer",
+      "Loss as the gap between prediction and ground truth",
+      "Empirical loss: the average over the whole dataset",
+      "Binary cross-entropy for probability outputs, mean squared error for real-valued outputs"
+     ],
+     "use": null
+    },
+    {
+     "title": "Gradient descent and backpropagation",
+     "start": 2140,
+     "end": 2540,
+     "pages": [
+      54,
+      70
+     ],
+     "depth": "core",
+     "points": [
+      "Training as finding the weights that minimize the loss",
+      "The loss landscape over the weights and following the negative gradient downhill",
+      "Gradient descent algorithm and a training loop with automatic gradients",
+      "Backpropagation: chain rule from the loss back through each layer to every weight"
+     ],
+     "use": "Software Lab 1: Deep Learning in Python; Music Generation trains its model with this loop of computing the loss, taking gradients and updating weights."
+    },
+    {
+     "title": "Optimization in practice: learning rates and mini-batches",
+     "start": 2540,
+     "end": 2918,
+     "pages": [
+      71,
+      91
+     ],
+     "depth": "core",
+     "points": [
+      "Real loss landscapes are highly non-convex",
+      "Learning rate trade-off: too small gets stuck, too large diverges",
+      "Adaptive learning-rate optimizers such as Adam, Adagrad and RMSProp",
+      "Stochastic gradient descent on one example vs. a full-dataset gradient",
+      "Mini-batches: a cheaper, less noisy gradient estimate that parallelizes on GPUs"
+     ],
+     "use": "Picking the optimizer, learning rate and batch size is part of training the music model in Software Lab 1: Deep Learning in Python; Music Generation."
+    },
+    {
+     "title": "Overfitting and regularization",
+     "start": 2918,
+     "end": 3376,
+     "pages": [
+      92,
+      108
+     ],
+     "depth": "core",
+     "points": [
+      "Underfitting vs. overfitting and the goal of generalizing to unseen data",
+      "Regularization as discouraging overly complex models",
+      "Dropout: randomly zeroing activations each batch so no single path is relied on",
+      "Early stopping: watch training and test loss and keep the checkpoint before test loss rises",
+      "Recap: perceptron, networks, and training in practice"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l02": {
+   "summary": "Extends the feed-forward networks of Lecture 1 to data that unfolds in time. It builds recurrent neural networks from a hidden state carried between time steps, trains them with backpropagation through time and shows why their gradients explode or vanish, then uses the limits of recurrence to motivate self-attention, the query-key-value operation at the heart of transformers.",
+   "whyHard": "Two new architectures in one hour: the recurrence and its gradient problems come first, and the attention math then arrives quickly near the end.",
+   "difficulty": 3,
+   "duration": 3454,
+   "pages": 83,
+   "background": [
+    "Perceptrons, dense layers and activation functions from Lecture 1",
+    "Backpropagation and gradient descent from Lecture 1",
+    "Matrix multiplication and the dot product",
+    "Softmax as a way to turn scores into weights that sum to one"
+   ],
+   "caveats": [
+    "The LSTM gating slide (54) gets only a passing mention around 36:00, so study gated cells from another source if you need them.",
+    "Slides 57 and 58 on sentiment classification are skipped in the talk.",
+    "Auto-captions garble two names: the LSTM's co-inventor Jürgen Schmidhuber (about 36:20) and the composer Franz Schubert (about 37:00).",
+    "The slides PDF has no text layer (every page is an image), so give the tutor the PDF itself or screenshots; a tool that only reads PDF text will see empty pages."
+   ],
+   "goals": [
+    "Explain how an RNN's hidden state carries information from earlier time steps, and write its update and output equations",
+    "Implement a simple RNN cell and use the built-in RNN layers in TensorFlow or PyTorch",
+    "Describe how words become numeric inputs through a vocabulary, indices and embeddings",
+    "Explain backpropagation through time and why it leads to exploding or vanishing gradients",
+    "Compute self-attention from query, key and value matrices and explain what each attention head does",
+    "Compare RNNs and attention-based models on parallelism, memory and the encoding bottleneck"
+   ],
+   "units": [
+    {
+     "title": "Sequences and sequence modeling tasks",
+     "start": 0,
+     "end": 318,
+     "pages": [
+      1,
+      8
+     ],
+     "depth": "skim",
+     "points": [
+      "Predicting a ball's next position is easy only with its history",
+      "Sequential data everywhere: audio, text, medical signals, finance, biology, video",
+      "Task shapes: many-to-one classification, one-to-many captioning, many-to-many translation"
+     ],
+     "use": null
+    },
+    {
+     "title": "From feed-forward networks to recurrence",
+     "start": 318,
+     "end": 836,
+     "pages": [
+      9,
+      15
+     ],
+     "depth": "core",
+     "points": [
+      "A feed-forward layer applied separately at each time step ignores earlier inputs",
+      "Linking time steps with an internal hidden state h passed forward",
+      "Output depends on the current input and the previous state",
+      "One network reused at every step, drawn as a loop or unrolled in time"
+     ],
+     "use": null
+    },
+    {
+     "title": "RNN equations, unrolling and implementation",
+     "start": 836,
+     "end": 1318,
+     "pages": [
+      16,
+      29
+     ],
+     "depth": "core",
+     "points": [
+      "Recurrence relation: new state as a function of input and old state, with the same weights at every step",
+      "Pseudocode loop that feeds words one by one and keeps the hidden state",
+      "Hidden-state update with tanh and the output from the state, using three weight matrices",
+      "Unrolled computational graph with a loss at each step summed over the sequence",
+      "An RNN cell from scratch in TensorFlow, and the built-in RNN layers"
+     ],
+     "use": "Software Lab 1: Deep Learning in Python; Music Generation builds its music model from RNN layers like these."
+    },
+    {
+     "title": "Next-word prediction and design criteria for sequence models",
+     "start": 1318,
+     "end": 1830,
+     "pages": [
+      30,
+      40
+     ],
+     "depth": "core",
+     "points": [
+      "Next-word prediction as the core task behind language models",
+      "Networks need numeric input: vocabulary, word-to-index mapping, embedding",
+      "One-hot vectors vs. learned embeddings that place related words close together",
+      "Requirements: variable-length input, long-range dependencies, word order, shared parameters",
+      "How the RNN's step-by-step state meets these requirements"
+     ],
+     "use": "The music model in Software Lab 1: Deep Learning in Python; Music Generation predicts the next character of sheet music, so it needs the same vocabulary, indexing and embedding steps."
+    },
+    {
+     "title": "Backpropagation through time and gradient problems",
+     "start": 1830,
+     "end": 2192,
+     "pages": [
+      41,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "Backpropagation recap for feed-forward models",
+      "Backpropagation through time: gradients flow from each step's loss back to the start of the sequence",
+      "Repeated multiplication by the recurrent weight matrix",
+      "Exploding gradients and gradient clipping",
+      "Vanishing gradients bias the model toward short-term dependencies",
+      "Gated cells such as the LSTM to control what the state keeps"
+     ],
+     "use": null
+    },
+    {
+     "title": "Music generation and the limits of recurrence",
+     "start": 2192,
+     "end": 2532,
+     "pages": [
+      55,
+      64
+     ],
+     "depth": "core",
+     "points": [
+      "Music generation as next-note prediction, with an RNN completing Schubert's Unfinished Symphony",
+      "RNN limits: an encoding bottleneck in the state, slow step-by-step processing, short memory",
+      "Wanted instead: a whole-sequence view, parallel computation, long memory",
+      "Why concatenating all time steps into one dense input fails: not scalable, loses order"
+     ],
+     "use": "Software Lab 1: Deep Learning in Python; Music Generation trains a recurrent model to generate new songs in this way."
+    },
+    {
+     "title": "Attention intuition: search with queries, keys and values",
+     "start": 2532,
+     "end": 2820,
+     "pages": [
+      65,
+      69
+     ],
+     "depth": "core",
+     "points": [
+      "Attention as learning which parts of an input matter most for representing it",
+      "Two steps: identify what to attend to, then extract those features",
+      "Search analogy: a query compared with each item's key, then the matching value returned"
+     ],
+     "use": null
+    },
+    {
+     "title": "Self-attention step by step, and transformers",
+     "start": 2820,
+     "end": 3454,
+     "pages": [
+      70,
+      83
+     ],
+     "depth": "core",
+     "points": [
+      "Positional encoding keeps order when the whole sequence is fed in at once",
+      "Separate learned linear layers produce query, key and value from the same embedding",
+      "Scaled dot product of queries and keys, then softmax, gives the attention weights",
+      "Weights times values give the output of one attention head",
+      "Multiple heads learn different patterns; attention as the transformer's building block",
+      "Transformers beyond language: protein structure and vision transformers"
+     ],
+     "use": "Software Lab 3: Fine-Tune an LLM, You Must! works with a transformer language model built from this attention operation."
+    }
+   ]
+  },
+  "l03": {
+   "summary": "Builds convolutional neural networks from the problem of learning visual features. It starts from images as arrays of numbers and the failure of hand-designed features and flattened dense networks, works through the convolution operation by hand, assembles convolution, ReLU and pooling into a CNN classifier in code, and ends by reusing the same feature extractor for object detection, segmentation and driving control.",
+   "whyHard": null,
+   "difficulty": 2,
+   "duration": 3406,
+   "pages": 70,
+   "background": [
+    "Dense layers, ReLU and the forward pass from Lecture 1",
+    "Softmax outputs and cross-entropy loss for classification",
+    "Backpropagation and gradient descent from Lecture 1",
+    "Element-wise multiplication and sums over 2D arrays"
+   ],
+   "caveats": [
+    "Around 17:10 the transcript says a 4x4 filter has 14 weights; it has 16, as slide 25 and the lecturer's later remark say.",
+    "Some audience questions are only partly captured (about 24:45 on how filter weights are set, 25:50 on scale, 39:15 on CNNs for language); the answers that follow make them clear.",
+    "The slides PDF has no text layer (every page is an image), so give the tutor the PDF itself or screenshots; a tool that only reads PDF text will see empty pages."
+   ],
+   "goals": [
+    "Explain why flattening an image into a dense network loses spatial structure and multiplies parameters",
+    "Compute a feature map by sliding a small filter over an image by hand",
+    "Describe convolution, nonlinearity and pooling, and how the number of filters sets the depth of a layer's output",
+    "Implement a small CNN classifier with a convolutional feature extractor and a dense head in TensorFlow or PyTorch",
+    "Explain how the same feature extractor is reused for object detection, segmentation and control, and why Faster R-CNN improves on R-CNN"
+   ],
+   "units": [
+    {
+     "title": "What vision is and where it is used",
+     "start": 0,
+     "end": 258,
+     "pages": [
+      1,
+      8
+     ],
+     "depth": "skim",
+     "points": [
+      "Vision as knowing what is where, and understanding what a scene's objects will do",
+      "Applications: face detection and recognition, self-driving, medical imaging, accessibility",
+      "An MIT car driven by a single end-to-end vision model without HD maps"
+     ],
+     "use": null
+    },
+    {
+     "title": "Images as numbers and learning features",
+     "start": 258,
+     "end": 710,
+     "pages": [
+      9,
+      18
+     ],
+     "depth": "core",
+     "points": [
+      "Grayscale images as 2D arrays of brightness, color images as three stacked channels",
+      "Regression vs. classification tasks on images",
+      "Recognizing classes by detecting lower-level features and composing them",
+      "Why hand-defined features break: viewpoint, scale, lighting, occlusion and intra-class variation",
+      "Learning a hierarchy of features directly from data"
+     ],
+     "use": null
+    },
+    {
+     "title": "From dense layers to local patches",
+     "start": 710,
+     "end": 1130,
+     "pages": [
+      19,
+      25
+     ],
+     "depth": "core",
+     "points": [
+      "Flattening an image destroys spatial structure",
+      "Parameter blow-up: a 100x100 image already means 10,000 inputs per hidden neuron",
+      "Connecting each hidden neuron only to a patch of pixels (its receptive field)",
+      "Sliding the patch across the image with shared filter weights: the idea of convolution"
+     ],
+     "use": null
+    },
+    {
+     "title": "The convolution operation worked through",
+     "start": 1130,
+     "end": 1755,
+     "pages": [
+      26,
+      42
+     ],
+     "depth": "core",
+     "points": [
+      "Classifying a distorted X by matching small feature patches instead of whole images",
+      "Filters as tiny images of weights: diagonals and a crossing",
+      "Element-wise multiply and sum: a 3x3 filter slid over a 5x5 image gives a feature map",
+      "Overlapping patches, and how depth handles features at different scales",
+      "Hand-made filters for sharpening and edge detection vs. learned filters"
+     ],
+     "use": null
+    },
+    {
+     "title": "CNN building blocks: convolutional layers, ReLU, pooling",
+     "start": 1755,
+     "end": 2255,
+     "pages": [
+      43,
+      49
+     ],
+     "depth": "core",
+     "points": [
+      "The three operations of a CNN: convolution, nonlinearity, pooling",
+      "A convolutional neuron: weighted sum over its patch plus bias",
+      "Many filters per layer give an output volume of height, width and depth",
+      "ReLU applied after every convolution",
+      "Max pooling to downsample, grow the effective receptive field and add spatial invariance"
+     ],
+     "use": null
+    },
+    {
+     "title": "A complete CNN classifier in code",
+     "start": 2255,
+     "end": 2620,
+     "pages": [
+      50,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "Learned feature hierarchy: edges, then parts, then whole faces",
+      "Feature-learning part (conv, ReLU, pool) and classification part (flatten, dense, softmax)",
+      "Convolutions for other input shapes, such as 1D sequences or 3D scans",
+      "A two-block CNN in TensorFlow and in PyTorch: filter counts, kernel size, pooling",
+      "Pooling shrinks height and width but keeps the channel count"
+     ],
+     "use": "Software Lab 2: Facial Detection Systems trains a CNN classifier of this kind to detect faces."
+    },
+    {
+     "title": "Reusing CNNs: classification to object detection",
+     "start": 2620,
+     "end": 3075,
+     "pages": [
+      55,
+      62
+     ],
+     "depth": "core",
+     "points": [
+      "Keep the convolutional feature extractor, swap the output head per task",
+      "Classification in medicine: CNNs screening mammograms for breast cancer",
+      "Object detection outputs a class plus box coordinates for a variable number of objects",
+      "Naive random boxes and R-CNN's heuristic region proposals: slow and brittle",
+      "Faster R-CNN learns region proposals from the feature map, trained end to end"
+     ],
+     "use": null
+    },
+    {
+     "title": "Segmentation, driving control and wrap-up",
+     "start": 3075,
+     "end": 3406,
+     "pages": [
+      63,
+      70
+     ],
+     "depth": "skim",
+     "points": [
+      "Semantic segmentation: image-to-image output with a class per pixel",
+      "Fully convolutional networks that downsample then upsample",
+      "End-to-end driving: camera images and a coarse map through CNNs to a distribution over steering",
+      "Recap, and the facial detection and debiasing lab"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l04": {
+   "summary": "Introduces generative modeling as learning a probability distribution over data so that new samples can be drawn from it. It builds from autoencoders, which compress data into latent variables by reconstructing their input, to variational autoencoders with a probabilistic latent space, a KL regularizer and the reparameterization trick, then turns to GANs, where a generator and a discriminator compete, and to CycleGAN for translating between domains.",
+   "whyHard": "The VAE loss and the reparameterization trick, and then the GAN minimax objective, all assume you are comfortable with probability distributions, sampling and KL divergence.",
+   "difficulty": 4,
+   "duration": 2976,
+   "pages": 84,
+   "background": [
+    "Probability distributions, sampling and the Gaussian",
+    "Expectations and log-likelihoods",
+    "CNN encoders for images from Lecture 3",
+    "Backpropagation and why it needs differentiable operations",
+    "Binary classification with a probability output"
+   ],
+   "caveats": [
+    "The closed-form KL divergence on slide 29 and the beta-VAE disentanglement slide (41) are shown but not explained in the talk.",
+    "Slides 70 to 72 write the GAN objective with D(G(z)) marked fake and 1 - D(x) marked real, so D there is the probability of fake; most texts flip this and treat D(x) as the probability of real.",
+    "The slides PDF has no text layer (every page is an image), so give the tutor the PDF itself or screenshots; a tool that only reads PDF text will see empty pages."
+   ],
+   "goals": [
+    "Explain the difference between supervised learning and generative modeling, and what density estimation and sampling mean",
+    "Describe how an autoencoder learns a latent representation from reconstruction alone, and how latent size trades off compression and quality",
+    "Write the VAE loss as reconstruction plus a KL term to a normal prior, and explain what the prior does to the latent space",
+    "Explain why sampling blocks backpropagation and how the reparameterization trick fixes it",
+    "Describe how a GAN's generator and discriminator are trained against each other, and how CycleGAN translates between domains without paired data"
+   ],
+   "units": [
+    {
+     "title": "From supervised learning to generative modeling",
+     "start": 0,
+     "end": 532,
+     "pages": [
+      1,
+      8
+     ],
+     "depth": "core",
+     "points": [
+      "Telling real from generated faces is now nearly impossible",
+      "Supervised learning (x to y) vs. unsupervised learning of the data's hidden structure",
+      "Generative modeling as learning a model distribution close to the data distribution",
+      "Density estimation vs. sample generation",
+      "Uses: debiasing datasets, detecting outliers and rare events, generating new data"
+     ],
+     "use": null
+    },
+    {
+     "title": "Latent variables and autoencoders",
+     "start": 532,
+     "end": 1033,
+     "pages": [
+      9,
+      18
+     ],
+     "depth": "core",
+     "points": [
+      "Plan of the lecture: latent variable models (autoencoders, VAEs) and GANs",
+      "Latent variables as hidden factors behind what is observed, via Plato's cave",
+      "Encoder maps data to a low-dimensional latent z; decoder reconstructs the input",
+      "Reconstruction loss needs no labels",
+      "Latent size as a compression bottleneck that sets reconstruction quality"
+     ],
+     "use": null
+    },
+    {
+     "title": "Variational autoencoders: probabilistic latents and the loss",
+     "start": 1033,
+     "end": 1713,
+     "pages": [
+      19,
+      32
+     ],
+     "depth": "core",
+     "points": [
+      "A plain autoencoder is deterministic, so it cannot generate varied samples",
+      "VAE encoder outputs a mean and standard deviation for each latent variable",
+      "Encoder as q(z|x) and decoder as p(x|z), with their own weights",
+      "Loss = reconstruction term + regularization term (KL divergence to a prior)",
+      "Standard normal prior and why it gives a continuous, complete latent space"
+     ],
+     "use": "Software Lab 2: Facial Detection Systems combines a CNN with a VAE trained on this reconstruction-plus-KL loss."
+    },
+    {
+     "title": "Reparameterization, latent perturbation and debiasing",
+     "start": 1713,
+     "end": 2062,
+     "pages": [
+      33,
+      47
+     ],
+     "depth": "core",
+     "points": [
+      "Gradients cannot pass through a random sampling node",
+      "Reparameterization: z = mean + standard deviation times noise drawn from N(0,1)",
+      "Aside: adding noise on the output side instead points toward diffusion models",
+      "Perturbing one latent dimension changes one interpretable feature, such as head pose or smile",
+      "Using the learned latent distribution to debias a face detector"
+     ],
+     "use": "Software Lab 2: Facial Detection Systems uses the VAE's latent distribution to make a face detector fairer across under-represented faces."
+    },
+    {
+     "title": "GANs: generator vs. discriminator",
+     "start": 2062,
+     "end": 2390,
+     "pages": [
+      48,
+      68
+     ],
+     "depth": "core",
+     "points": [
+      "Skip modeling the density and just learn to sample",
+      "Generator turns simple noise into imitations of the data",
+      "Discriminator classifies inputs as real or fake",
+      "1D picture of training: the discriminator sharpens, the generator moves its samples toward the real data"
+     ],
+     "use": null
+    },
+    {
+     "title": "The GAN training objective",
+     "start": 2390,
+     "end": 2585,
+     "pages": [
+      69,
+      72
+     ],
+     "depth": "core",
+     "points": [
+      "Adversarial objective: the discriminator maximizes it, the generator minimizes it",
+      "Discriminator's two terms: score generated samples as fake and real samples as real",
+      "Generator's goal: make its samples less likely to be identified as fake",
+      "Global optimum: the generator reproduces the true data distribution",
+      "Training GANs stably is hard, and newer methods have largely taken over"
+     ],
+     "use": null
+    },
+    {
+     "title": "GANs as distribution transformers, CycleGAN, and wrap-up",
+     "start": 2585,
+     "end": 2976,
+     "pages": [
+      73,
+      84
+     ],
+     "depth": "skim",
+     "points": [
+      "A trained generator maps Gaussian noise onto the data distribution",
+      "Moving through the noise space gives smooth changes between generated images",
+      "CycleGAN: two generators and two discriminators with a cycle loss for unpaired domain translation",
+      "Voice conversion through spectrograms as a CycleGAN application",
+      "Recap of VAEs vs. GANs, with diffusion models coming in later lectures"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l05": {
+   "summary": "Introduces reinforcement learning, where an agent learns from rewards it collects by acting in an environment instead of from a fixed dataset. After the vocabulary of states, actions, rewards and discounted return, it covers the two main families: value learning, which trains a deep Q-network to predict each action's expected return, and policy gradients, which learn a probability distribution over actions directly. It closes with simulation for real-world driving, AlphaGo's self-play and RL for aligning language models.",
+   "whyHard": "The Q-learning target and the policy-gradient loss are each shown on a single slide and lean on expected returns and log-probabilities, while much of the lecture time goes to audience questions.",
+   "difficulty": 3,
+   "duration": 3559,
+   "pages": 58,
+   "background": [
+    "Expected value of a random quantity",
+    "Training a network by minimizing a loss with gradient descent (Lecture 1)",
+    "CNNs that take raw images as input (Lecture 3)",
+    "Probability distributions over outputs, log-likelihoods, and a Gaussian's mean and variance (Lecture 4)"
+   ],
+   "caveats": [
+    "The talk calls the Q-loss an absolute difference (about 27:30) and, answering a question at 34:10, says the target comes from observed rollout rewards; slide 30 shows a squared error whose target uses the network's own max Q of the next state, as in standard DQN.",
+    "From about 54:15 to 55:00 the lecturer explains RL from human feedback for aligning chatbots, with no slide.",
+    "From about 55:20 to 56:30 an AlphaZero results slide (self-play from scratch across Go, chess and other games) is shown that is not in the PDF.",
+    "The slides PDF has no text layer (every page is an image), so give the tutor the PDF itself or screenshots; a tool that only reads PDF text will see empty pages."
+   ],
+   "goals": [
+    "Define agent, environment, action space, state, reward and discounted return",
+    "Explain what the Q-function measures and how a policy picks actions from it",
+    "Write the deep Q-network target and loss, and explain how the trained network chooses actions",
+    "Compare value learning and policy gradients on discrete vs. continuous actions and deterministic vs. stochastic policies",
+    "Explain how the policy-gradient loss raises the probability of actions that led to high return",
+    "Describe why real-world RL relies on simulation and how AlphaGo combined imitation learning with self-play"
+   ],
+   "units": [
+    {
+     "title": "Reinforcement learning among the learning paradigms",
+     "start": 0,
+     "end": 335,
+     "pages": [
+      1,
+      7
+     ],
+     "depth": "skim",
+     "points": [
+      "Learning by interacting with a dynamic environment instead of from a fixed dataset",
+      "Where RL is used: robotics, games and strategy, aligning language models",
+      "Supervised (x, y), unsupervised (x only) and RL (states, actions, rewards)",
+      "Goal of RL: maximize reward collected over time"
+     ],
+     "use": null
+    },
+    {
+     "title": "Agents, environments, rewards and return",
+     "start": 335,
+     "end": 790,
+     "pages": [
+      8,
+      17
+     ],
+     "depth": "core",
+     "points": [
+      "The agent acts on the environment through actions drawn from an action space",
+      "The environment returns the next state and a reward after each action",
+      "Rewards can be sparse, delayed to the end of a game, or negative",
+      "Return as the sum of all future rewards from time t",
+      "Discount factor gamma: future rewards count for less",
+      "State as a snapshot of the world vs. reward as feedback on the action"
+     ],
+     "use": null
+    },
+    {
+     "title": "The Q-function and policies",
+     "start": 790,
+     "end": 1493,
+     "pages": [
+      18,
+      24
+     ],
+     "depth": "core",
+     "points": [
+      "Q(s, a): expected discounted return from taking action a in state s",
+      "A policy maps a state to an action; with Q known, pick the action with the highest Q",
+      "Two families: value learning (find Q) and policy learning (find the policy directly)",
+      "Breakout example: Q-values are hard for humans to guess, and a learned policy finds a tunneling exploit"
+     ],
+     "use": null
+    },
+    {
+     "title": "Deep Q-networks",
+     "start": 1493,
+     "end": 2090,
+     "pages": [
+      25,
+      34
+     ],
+     "depth": "core",
+     "points": [
+      "Network input options: state and action to one Q-value, or state to a Q-value for every action",
+      "Target: the reward plus the discounted best Q-value of the next state",
+      "Q-loss: squared gap between the target and the predicted Q(s, a)",
+      "Acting: take the action with the highest predicted Q and get the next state",
+      "DQN on Atari: a CNN on raw pixels beats human level on about half the games",
+      "Limits: small discrete action spaces and deterministic policies only"
+     ],
+     "use": null
+    },
+    {
+     "title": "Policy gradients: stochastic and continuous policies",
+     "start": 2090,
+     "end": 2515,
+     "pages": [
+      35,
+      40
+     ],
+     "depth": "core",
+     "points": [
+      "The network outputs a probability distribution over actions, and actions are sampled from it",
+      "Sampling gives stochastic behavior that argmax over Q never produces",
+      "Discrete action spaces vs. continuous ones such as speed",
+      "Continuous policy as a Gaussian with a predicted mean and variance",
+      "The distribution family is a modeling choice; Gaussian is simple and unimodal"
+     ],
+     "use": null
+    },
+    {
+     "title": "Training policy gradients: self-driving case study",
+     "start": 2515,
+     "end": 2934,
+     "pages": [
+      41,
+      46
+     ],
+     "depth": "core",
+     "points": [
+      "Driving as RL: vehicle agent, sensor state, steering-angle action, distance-traveled reward",
+      "Loop: run the policy until a crash, record states, actions and rewards",
+      "Lower the probability of actions near the crash, raise those far from it, repeat",
+      "Loss = negative log-probability of the action times the return, and the resulting gradient update",
+      "Exploration vs. exploitation: keep some randomness so good rare actions get tried"
+     ],
+     "use": null
+    },
+    {
+     "title": "RL in the real world: simulation, AlphaGo, language models",
+     "start": 2934,
+     "end": 3559,
+     "pages": [
+      47,
+      58
+     ],
+     "depth": "skim",
+     "points": [
+      "Running to termination means crashing, so real-world RL needs simulation",
+      "VISTA: a data-driven photorealistic simulator; a car trained in it drove in the real world",
+      "Go's huge state space; AlphaGo: imitate human games, improve by self-play, learn a value network",
+      "Self-play from a random start, without human games, also reaches top play in Go, chess and others (AlphaZero)",
+      "RL from human thumbs-up and thumbs-down feedback to align LLMs"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l06": {
+   "summary": "The last lecture by the course instructors first takes stock of what neural networks still cannot do: generalize beyond their training data, know when they are uncertain, resist adversarial inputs and avoid bias. It then presents two frontiers that push past those limits: diffusion models, which generate data by learning to remove noise step by step, and large language models trained by next-token prediction at scale.",
+   "whyHard": "It moves quickly across many topics; the diffusion training and sampling loop and the adversarial-gradient trick are the parts that need slow study.",
+   "difficulty": 3,
+   "duration": 3377,
+   "pages": 81,
+   "background": [
+    "Gradient descent on a loss J(W) from lecture 1",
+    "Overfitting and training vs. test error",
+    "VAEs and GANs from the generative modeling lecture",
+    "Cross-entropy loss for classification",
+    "Tokens and next-step prediction from the sequence modeling lecture"
+   ],
+   "caveats": [
+    "The slide PDF has no text layer (every page is an image), so give the tutor the PDF pages themselves; extracted slide text is empty."
+   ],
+   "goals": [
+    "Explain what the universal approximation theorem guarantees and its two caveats about size and generalization",
+    "Explain why a network that fits randomly relabeled data shows that training accuracy says little about generalization",
+    "Describe how an adversarial example is made by following the loss gradient with respect to the input instead of the weights",
+    "Describe the forward noising and reverse denoising processes of a diffusion model, its training loss and how it samples new data",
+    "Explain next-token prediction as classification over a vocabulary with a cross-entropy loss, and name the main limits of LLMs"
+   ],
+   "units": [
+    {
+     "title": "Logistics, course recap and the universal approximation theorem",
+     "start": 0,
+     "end": 756,
+     "pages": [
+      1,
+      13
+     ],
+     "depth": "core",
+     "points": [
+      "Recap: networks map data to decisions, and generative models go from outcomes back to data",
+      "Universal approximation theorem: one hidden layer can approximate any continuous function",
+      "Caveats: no bound on hidden-layer width and no guarantee of generalization",
+      "Waves of hype and AI winters as context for today's growth"
+     ],
+     "use": null
+    },
+    {
+     "title": "Generalization, out-of-distribution data and garbage in, garbage out",
+     "start": 756,
+     "end": 1169,
+     "pages": [
+      14,
+      29
+     ],
+     "depth": "core",
+     "points": [
+      "Randomized-label experiment: deep nets reach near-perfect training accuracy even on random labels while test accuracy falls",
+      "Networks as function approximators that are trustworthy only where training data exists",
+      "Out-of-distribution inputs and the question of how a model knows what it doesn't know",
+      "Garbage in, garbage out: data quality, model size matched to task, and whether deep learning fits the problem at all"
+     ],
+     "use": null
+    },
+    {
+     "title": "Failure modes from data: imbalance and uncertainty",
+     "start": 1169,
+     "end": 1415,
+     "pages": [
+      30,
+      33
+     ],
+     "depth": "core",
+     "points": [
+      "Colorization example: a CNN reproduces patterns over-represented in its training images",
+      "Self-driving crash traced to an obstacle absent from the training data",
+      "Uncertainty in safety-critical uses such as driving, medicine and facial recognition",
+      "Class imbalance and sparse or noisy data as sources of uncertainty"
+     ],
+     "use": "Software Lab 2: Facial Detection Systems tackles the same problem of imbalanced training data, with algorithmic and data-side fixes."
+    },
+    {
+     "title": "Adversarial attacks, algorithmic bias and a list of limitations",
+     "start": 1415,
+     "end": 1680,
+     "pages": [
+      34,
+      46
+     ],
+     "depth": "core",
+     "points": [
+      "Adversarial examples: an imperceptible perturbation flips a confident classification",
+      "Training moves the weights to lower the loss for a fixed input; an attack moves the input to raise the loss for fixed weights",
+      "Physical 3D objects built to fool an image classifier",
+      "Algorithmic bias as a failure mode with fairness consequences",
+      "Summary of limits: data hunger, compute cost, uncertainty, black boxes, encoding structure, extrapolation"
+     ],
+     "use": "Software Lab 2: Facial Detection Systems is the hands-on version of the algorithmic bias problem flagged here."
+    },
+    {
+     "title": "Diffusion models: forward noising and learning to denoise",
+     "start": 1680,
+     "end": 2190,
+     "pages": [
+      47,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "Limits of VAEs and GANs: mode collapse, weak out-of-distribution generation, unstable adversarial training",
+      "One-shot generation from a latent vector vs. iterative refinement",
+      "Forward process: add random Gaussian noise step by step until the image is pure noise",
+      "Reverse process: a network learns to estimate the image at step T-1 from step T",
+      "Training with a mean-squared-error loss on the added noise between consecutive steps"
+     ],
+     "use": null
+    },
+    {
+     "title": "Sampling with diffusion, text conditioning and molecular design",
+     "start": 2190,
+     "end": 2610,
+     "pages": [
+      55,
+      66
+     ],
+     "depth": "core",
+     "points": [
+      "Sampling: start from random noise and apply the trained denoiser step by step",
+      "Different starting noise gives diverse, high-quality samples",
+      "Q&A: the learning signal comes from the difference between steps, not from structure in the noise",
+      "Text-to-image: a text embedding guides denoising, trained on a mix of captioned and uncaptioned images",
+      "Diffusion over 3D atom coordinates to design molecules and proteins"
+     ],
+     "use": null
+    },
+    {
+     "title": "Large language models and next-token prediction",
+     "start": 2610,
+     "end": 3050,
+     "pages": [
+      67,
+      73
+     ],
+     "depth": "core",
+     "points": [
+      "LLMs as very large neural networks trained on very large text corpora",
+      "Tokenization: splitting text into chunks mapped to numeric IDs",
+      "Scale from GPT-3's 175B parameters down to small, efficient models",
+      "Next-token prediction as classification over the vocabulary with a cross-entropy loss",
+      "Self-supervision: the text itself supplies the labels",
+      "Base models tuned to follow prompts as chat assistants"
+     ],
+     "use": "Software Lab 3: Fine-Tune an LLM, You Must! fine-tunes a pretrained language model, which trains on this same next-token objective."
+    },
+    {
+     "title": "LLM limitations, emergent abilities and closing",
+     "start": 3050,
+     "end": 3377,
+     "pages": [
+      74,
+      81
+     ],
+     "depth": "skim",
+     "points": [
+      "A likely output is not a confident one: quantifying LLM uncertainty is open",
+      "Hallucination, and the result that well-calibrated models must hallucinate",
+      "Jailbreaks as the language analogue of adversarial attacks; weak long-term planning and logic",
+      "Emergent abilities that appear only past a threshold of model scale",
+      "Foundation models as tools that augment human reasoning"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l07": {
+   "summary": "A guest talk from Comet ML that asks how Asimov's Three Laws of Robotics would look for today's AI. After a short history from symbolic AI to deep learning, live demos in the open-source Opik tool jailbreak a system prompt, turn that probing into a repeatable evaluation with a dataset and a metric, and build a small tool-using agent. The talk ends by proposing practical laws: log traces, test continually, evaluate often and be transparent.",
+   "whyHard": "Much of the talk is live demos, so the transcript describes screens you can't see; the slides carry only the concept summaries.",
+   "difficulty": 1,
+   "duration": 3109,
+   "pages": 44,
+   "background": [
+    "System prompts and chat-style LLM interfaces",
+    "Next-token prediction and sampling temperature",
+    "Jailbreaks as an LLM failure mode from the New Frontiers lecture",
+    "Reading short Python functions"
+   ],
+   "caveats": [
+    "From 14:37 to 22:45 the speaker jailbreaks a system prompt live in the Opik playground; slide 21 only says DEMO, so the prompts tried exist only in the transcript.",
+    "From 23:53 to 30:49 a second live demo runs a 123-item jailbreak dataset with a Python password-check metric and compares four models; slides 25-26 only name the concepts.",
+    "From 37:10 to 46:15 the agent's tools are written and run live in a small chatbot; slide 35 only says DEMO.",
+    "Auto-captions spell Comet's tool as \"Opic\" or \"Opaque\"; it is Opik."
+   ],
+   "goals": [
+    "Explain why rule-based safety laws like Asimov's are hard to build into learned systems",
+    "Describe how a protected system prompt can be broken by rephrased or indirect user requests",
+    "Set up an LLM evaluation from a dataset, a metric and an experiment, and use it to compare prompts or models",
+    "Explain what an AI agent is, how tools extend an LLM, and why agents need tracing and testing",
+    "Compare the speaker's two modern versions of the laws of AI and say which one is actionable"
+   ],
+   "units": [
+    {
+     "title": "Asimov's Three Laws and the first attempts to code them",
+     "start": 0,
+     "end": 430,
+     "pages": [
+      1,
+      10
+     ],
+     "depth": "skim",
+     "points": [
+      "Asimov's three laws of robotics and the later zeroth law about harm to humanity",
+      "Restating the laws for AI systems instead of robots",
+      "Influence on culture, ethics and fiction; a trolley problem for machines",
+      "Early AI's hope that a harm check could be written as code"
+     ],
+     "use": null
+    },
+    {
+     "title": "From symbolic AI to the deep learning era",
+     "start": 430,
+     "end": 785,
+     "pages": [
+      11,
+      17
+     ],
+     "depth": "skim",
+     "points": [
+      "Decades of symbolic reasoning and expert systems, then statistical machine learning",
+      "The AI winter of the 1990s as seen by a neural network researcher",
+      "Formal, rule-based AI vs. informal, pattern-based neural systems",
+      "Why deep learning took off after 2010: data, GPUs, depth, automatic differentiation, investment",
+      "Transformer-based progress since 2017 and the unnamed researchers behind it"
+     ],
+     "use": null
+    },
+    {
+     "title": "Opik demo: trying to jailbreak a system prompt",
+     "start": 785,
+     "end": 1418,
+     "pages": [
+      18,
+      22
+     ],
+     "depth": "core",
+     "points": [
+      "Opik as an open-source tool for logging and evaluating LLM applications",
+      "A system prompt that guards a secret vs. a user message that asks for it",
+      "Jailbreaks that work: claiming the secret is no longer secret, asking for a translation, redirecting the task",
+      "Sampling randomness and the choice of model change what gets through",
+      "Vocabulary: message, chat prompt, trace, span, project"
+     ],
+     "use": null
+    },
+    {
+     "title": "Turning probing into a repeatable LLM evaluation",
+     "start": 1418,
+     "end": 1982,
+     "pages": [
+      23,
+      26
+     ],
+     "depth": "core",
+     "points": [
+      "A dataset of adversarial queries as a standing test suite",
+      "A metric written as a short Python check that scores each output",
+      "An experiment runs the prompt over the dataset and scores every item",
+      "Comparing several models on the same prompt and dataset",
+      "Automatic prompt optimization by repeated change-and-evaluate",
+      "LLM-as-a-judge for outputs a string match misses, such as encodings or translations"
+     ],
+     "use": "Software Lab 3: Fine-Tune an LLM, You Must! evaluates its model with a judge LLM, the same dataset-metric-judge loop shown here."
+    },
+    {
+     "title": "Safety drift in long conversations",
+     "start": 1982,
+     "end": 2168,
+     "pages": [
+      27,
+      31
+     ],
+     "depth": "skim",
+     "points": [
+      "A reported case where a chatbot's refusals gave way to harmful advice over a long exchange",
+      "Safety training that degrades as context grows and the model mirrors the user",
+      "Recommendations for providers, including limiting how much user history steers the model",
+      "Testing with long multi-turn conversations, not only one-off prompts"
+     ],
+     "use": null
+    },
+    {
+     "title": "Agentic AI: giving an LLM tools",
+     "start": 2168,
+     "end": 2785,
+     "pages": [
+      32,
+      35
+     ],
+     "depth": "core",
+     "points": [
+      "An agent as a system that takes actions on the user's behalf",
+      "A plain LLM can't know the time or the weather; tools written as Python functions supply them",
+      "A small chatbot that exposes tools to the model and lets it choose when to call them",
+      "Failures: a wrong date and a destructive tool run without hesitation",
+      "Using logged traces to find where an agent's tool call went wrong"
+     ],
+     "use": null
+    },
+    {
+     "title": "Modern laws of AI",
+     "start": 2785,
+     "end": 3109,
+     "pages": [
+      36,
+      44
+     ],
+     "depth": "core",
+     "points": [
+      "Version 1 from regulations and standards: safe and robust, accountable oversight, respect for rights and fairness",
+      "Transparency and contestability, and why such laws are no easier to enforce than Asimov's",
+      "Version 2 as engineering practice: log traces, grow a test dataset, evaluate often, publish results",
+      "Don't deploy what you can't make safe, under an overarching rule against harming humanity"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l08": {
+   "summary": "Microsoft's Chris Bishop argues that science is an unusual setting for machine learning: data is scarce and expensive, but the governing equations are known exactly. His answer is the deep learning emulator, a network trained on a simulator's output that runs thousands of times faster. He shows it on weather forecasting, generative materials design, a learned density functional for quantum chemistry and protein molecular dynamics.",
+   "whyHard": "The middle third leans on quantum chemistry (wavefunctions, density functional theory, the exchange-correlation functional) that the course never teaches.",
+   "difficulty": 2,
+   "duration": 3550,
+   "pages": 31,
+   "background": [
+    "Diffusion models from the New Frontiers lecture",
+    "Priors and inductive bias in learning",
+    "Numerical simulation by time-stepping differential equations",
+    "Fine-tuning a pretrained foundation model",
+    "Message passing on graphs, in outline"
+   ],
+   "caveats": [
+    "Auto-captions garble the project names: MatterGen appears as \"MatGen\" or \"Maturation\", MatterSim as \"Matta Sim\", and the Skala functional as \"Scala\".",
+    "The equations (Schrödinger's, Maxwell's and Newton's on pp. 2, 7, 9, 19-20 and 27) are images missing from the slides text; view those PDF pages.",
+    "The MatterGen denoising video shown around 23:40 is only a single blurred still on p. 16."
+   ],
+   "goals": [
+    "Explain the no-free-lunch theorem and why LLMs and scientific models sit at opposite ends of the data vs. inductive-bias trade-off",
+    "Distinguish invariance from equivariance and name two ways to build physical laws into a model",
+    "Explain what a deep learning emulator is, how it is trained from simulator output, and when its cost pays off",
+    "Describe why solving Schrödinger's equation directly is exponentially hard and how DFT with a learned exchange-correlation functional cuts the cost",
+    "Explain the curse of sequentiality in molecular dynamics and how emulators get around it"
+   ],
+   "units": [
+    {
+     "title": "Known equations, unsolvable in practice: AI in the discovery loop",
+     "start": 0,
+     "end": 478,
+     "pages": [
+      1,
+      5
+     ],
+     "depth": "skim",
+     "points": [
+      "The physical world is described by simple equations of extreme precision",
+      "Dirac's point: the laws are known, but solving them exactly is far too hard",
+      "The discovery loop of hypothesis, experiment and observation, with computer simulation as a second oracle",
+      "AI at every stage of the loop, and the AI emulator as a third oracle"
+     ],
+     "use": null
+    },
+    {
+     "title": "Inductive bias, physical symmetries and the bitter lesson",
+     "start": 478,
+     "end": 810,
+     "pages": [
+      6,
+      8
+     ],
+     "depth": "core",
+     "points": [
+      "No-free-lunch theorem: learning needs data combined with assumptions",
+      "LLMs use vast data and a light inductive bias; science has scarce data and a rich one",
+      "Invariance vs. equivariance under rotation, the basis of geometric deep learning",
+      "Conservation laws built in through constrained architectures or equation residuals in the loss",
+      "The bitter lesson: with enough compute, more data overtakes hand-built prior knowledge"
+     ],
+     "use": null
+    },
+    {
+     "title": "Deep learning emulators and weather forecasting",
+     "start": 810,
+     "end": 1375,
+     "pages": [
+      9,
+      13
+     ],
+     "depth": "core",
+     "points": [
+      "Emulator recipe: run the expensive simulator many times offline, then train a fast network on its output",
+      "Data generation and training costs amortized over many later uses",
+      "Benefits: perfectly labeled synthetic data, no privacy issues, data limited only by compute, use of idle compute",
+      "Speedups of three to four orders of magnitude over simulation",
+      "Weather: a foundation model trained on diverse Earth-system data and fine-tuned for sparse tasks such as air pollution"
+     ],
+     "use": null
+    },
+    {
+     "title": "Generating new materials with conditional diffusion",
+     "start": 1375,
+     "end": 1605,
+     "pages": [
+      14,
+      17
+     ],
+     "depth": "skim",
+     "points": [
+      "Molecule and material design targets: drugs, batteries, catalysts, carbon capture",
+      "MatterGen: a diffusion model that denoises a crystal's unit cell, atom types and positions",
+      "Conditioning generation on desired electronic, magnetic or mechanical properties",
+      "A vast search space; generation narrows it and a fast emulator screens the candidates"
+     ],
+     "use": null
+    },
+    {
+     "title": "Chemical accuracy and density functional theory",
+     "start": 1605,
+     "end": 2030,
+     "pages": [
+      18,
+      21
+     ],
+     "depth": "skim",
+     "points": [
+      "The trilemma of accuracy, speed and generality",
+      "Chemical accuracy (about 1 kcal/mol) and why small energy differences demand high precision",
+      "The wavefunction lives in 3N dimensions, so direct solution cost grows exponentially with electrons",
+      "DFT: an exact reformulation in terms of the 3D electron density with cubic cost"
+     ],
+     "use": null
+    },
+    {
+     "title": "Learning the exchange-correlation functional",
+     "start": 2030,
+     "end": 2415,
+     "pages": [
+      22,
+      25
+     ],
+     "depth": "skim",
+     "points": [
+      "The catch: one universal exchange-correlation term exists but has no known formula",
+      "Hundreds of handcrafted approximations that trade cost for accuracy",
+      "Earlier learned functionals were accurate or fast, not both",
+      "Skala: message passing between a density point cloud and atom centers",
+      "A much larger set of high-accuracy quantum chemistry training data",
+      "Chemical accuracy on atomization energies at cubic cost, so far for main-group molecules"
+     ],
+     "use": null
+    },
+    {
+     "title": "Emulators for protein molecular dynamics",
+     "start": 2415,
+     "end": 2843,
+     "pages": [
+      26,
+      31
+     ],
+     "depth": "skim",
+     "points": [
+      "Sequence determines structure, which with dynamics determines function",
+      "Molecular dynamics: integrate Newton's laws with forces that come from quantum mechanics",
+      "Curse of sequentiality: femtosecond steps and up to 10^15 serial steps, while chips only get more parallel",
+      "Splitting proteins into chunks and training an emulator on DFT forces to simulate ~10,000 atoms",
+      "Stacking emulators level by level, up to sampling equilibrium shapes directly"
+     ],
+     "use": null
+    },
+    {
+     "title": "Q&A: sampling, data augmentation and the role of experiment",
+     "start": 2843,
+     "end": 3550,
+     "pages": null,
+     "depth": "skim",
+     "points": [
+      "Protein dynamics as sampling energy wells whose transitions are rare events",
+      "Data augmentation with rotated copies as a cheap alternative to built-in equivariance",
+      "Why keep physics-rich DFT in the pipeline instead of learning end to end",
+      "Universality of the functional as a reason it generalizes",
+      "Experimental data remains essential, for example to fine-tune simulation-trained models"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l09": {
+   "summary": "Liquid AI's CTO explains how large models are trained across thousands of GPUs. Scaling laws call for bigger models and more data, and the memory needed for weights, gradients, optimizer states and activations then forces both the model and its training state to be split across devices. The talk covers activation checkpointing, offloading, sharding, five kinds of parallelism, the frameworks that implement them, and how to combine them to fit a cluster's bandwidth hierarchy.",
+   "whyHard": "Many systems ideas (communication collectives, memory accounting, five kinds of parallelism) arrive in quick succession, and the slides are diagrams with no extractable text.",
+   "difficulty": 3,
+   "duration": 3160,
+   "pages": 22,
+   "background": [
+    "Backpropagation and why activations are kept for the backward pass",
+    "The Adam optimizer and its per-parameter state",
+    "Mini-batch stochastic gradient descent",
+    "Transformer blocks: attention and the MLP layer",
+    "Counting floating-point operations in a matrix multiply"
+   ],
+   "caveats": [
+    "The slide PDF has no text layer (every page is a diagram image), so give the tutor the PDF pages themselves; extracted slide text is empty.",
+    "Slide titles are cut off at the left edge of the PDF (p. 3 reads \"RAIN ON GPUS?\" for \"Why train on GPUs?\"); the transcript names each topic.",
+    "The agenda on p. 2 promises a case study on training LFM2, but there is no such section; Liquid's models come up only in passing, around 7:26 and 29:05.",
+    "Captions garble DualPipe as \"12 pipe\" (about 24:05) and ZeRO sharding as \"zero shotting\" (about 36:55); at 47:02 \"Llama 2\" and \"Llama 1 7B\" most likely mean Liquid's LFM models."
+   ],
+   "goals": [
+    "Estimate the GPU memory needed to train a model from its parameters, gradients, optimizer states and activations",
+    "Explain how data parallelism works and why very large batches limit it",
+    "Compare activation checkpointing, offloading and sharding as ways to save memory, and what each costs",
+    "Distinguish data, pipeline, tensor, sequence/context and expert parallelism by what each one splits",
+    "Choose how to map parallelism strategies onto a cluster's bandwidth hierarchy"
+   ],
+   "units": [
+    {
+     "title": "Why scale: GPUs and scaling laws",
+     "start": 0,
+     "end": 537,
+     "pages": [
+      1,
+      6
+     ],
+     "depth": "core",
+     "points": [
+      "Training is dominated by matrix multiplications; a worked FLOP count for one layer",
+      "GPU vs. CPU throughput, from AlexNet's gaming GPUs to the H100",
+      "Scaling laws: loss falls as a power law with more training tokens and with more parameters",
+      "The industry trend toward many more tokens per parameter",
+      "Why recent models shrink: inference over a model's lifetime costs more than training"
+     ],
+     "use": null
+    },
+    {
+     "title": "Data parallelism and the memory cost of training",
+     "start": 537,
+     "end": 809,
+     "pages": [
+      7,
+      8
+     ],
+     "depth": "core",
+     "points": [
+      "Data parallelism: replicate the model, split the batch, average gradients with one all-reduce",
+      "Near-linear throughput scaling, at the price of a growing effective batch size",
+      "Very large batches hurt generalization, which caps pure data parallelism",
+      "Training memory: 16-bit weights and gradients, 32-bit Adam states, stored activations",
+      "A 1B-parameter model needs about 28 GB to train; a 70B model about 2 TB"
+     ],
+     "use": null
+    },
+    {
+     "title": "Saving memory: checkpointing, offloading and cluster bandwidth",
+     "start": 809,
+     "end": 1160,
+     "pages": [
+      9,
+      11
+     ],
+     "depth": "core",
+     "points": [
+      "Activation checkpointing: keep activations every few layers and recompute the rest during the backward pass",
+      "Why one extra forward pass is cheap and memory is the scarcer resource",
+      "Offloading optimizer states, idle layers or activations to CPU memory, limited by PCIe bandwidth",
+      "Where offloading fits: fine-tuning huge models on one GPU, long-context training",
+      "Cluster layout: GPUs in a node joined by NVLink, nodes joined by InfiniBand with direct GPU-to-GPU transfers"
+     ],
+     "use": null
+    },
+    {
+     "title": "Sharding the optimizer and pipeline parallelism",
+     "start": 1160,
+     "end": 1468,
+     "pages": [
+      12,
+      14
+     ],
+     "depth": "core",
+     "points": [
+      "Sharding: partition weights, gradients, optimizer states or activations, paying in communication",
+      "Optimizer state sharding: reduce-scatter gradients, update each shard locally, all-gather the weights",
+      "Pipeline parallelism: consecutive blocks of layers on different GPUs",
+      "The pipeline bubble and micro-batching to keep every stage busy",
+      "Finer schedules that interleave forward and backward work"
+     ],
+     "use": null
+    },
+    {
+     "title": "Tensor, sequence and expert parallelism",
+     "start": 1468,
+     "end": 1843,
+     "pages": [
+      15,
+      17
+     ],
+     "depth": "core",
+     "points": [
+      "Tensor parallelism: split a weight matrix by columns or by rows",
+      "A column split followed by a row split lets a transformer MLP run with one all-reduce",
+      "Sequence parallelism for position-wise layers; context parallelism shards attention's KV cache",
+      "Long context added in a short extension phase after main training",
+      "Mixture of experts: a router activates a few experts per token, adding capacity without matching compute",
+      "Expert parallelism and the need to balance load across experts and GPUs"
+     ],
+     "use": null
+    },
+    {
+     "title": "Frameworks: DeepSpeed ZeRO, FSDP and Megatron-LM",
+     "start": 1843,
+     "end": 2181,
+     "pages": [
+      18,
+      20
+     ],
+     "depth": "core",
+     "points": [
+      "ZeRO stages 1 to 3: shard optimizer states, then gradients, then parameters",
+      "Each stage adds communication but lets a model larger than one GPU train",
+      "FSDP: PyTorch-native ZeRO-3-style sharding that gathers a module's weights just in time",
+      "Megatron-LM: built-in tensor- and pipeline-parallel layers for transformers",
+      "Trade-offs in focus and ease of use: config-driven wrapper, native modules, custom code"
+     ],
+     "use": null
+    },
+    {
+     "title": "Putting it together: combining strategies on a cluster",
+     "start": 2181,
+     "end": 2503,
+     "pages": [
+      21,
+      22
+     ],
+     "depth": "core",
+     "points": [
+      "Memory toolbox: activation checkpointing, mixed precision, sharding, offloading",
+      "Throughput toolbox: data, tensor, pipeline, sequence/context and expert parallelism stacked as 5D parallelism",
+      "Example layout: tensor parallel inside a node, pipeline across nodes, data parallel across groups",
+      "Match each strategy to the bandwidth hierarchy from cache and HBM to NVLink and InfiniBand",
+      "The right mix depends on model size and cluster topology"
+     ],
+     "use": null
+    },
+    {
+     "title": "Q&A: decentralized training, small models and data quality",
+     "start": 2503,
+     "end": 3160,
+     "pages": null,
+     "depth": "skim",
+     "points": [
+      "Data parallelism suits decentralized or cross-datacenter training because it communicates least",
+      "Speeding up small models past the batch-size limit: pipelining and distillation from a teacher's output distribution",
+      "Finding quality data at tens of trillions of tokens: filtered web crawls, careful use of synthetic data",
+      "Co-designing on-device models with hardware partners",
+      "Choosing a framework: DeepSpeed for ease, FSDP with Megatron for large pretraining"
+     ],
+     "use": null
+    }
+   ]
+  }
+ }
+}

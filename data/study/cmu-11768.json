@@ -1,0 +1,2011 @@
+{
+ "course": "cmu-11768",
+ "updated": "2026-11-17",
+ "overview": {
+  "summary": "The course grows one idea, a language model calling tools in a loop, into agents you can evaluate, train with reinforcement learning and deploy safely. Lectures 1–7 cover the capabilities an agent needs (tools, long context, skills and memory, planning) and two domains, coding and computer use; Lectures 8–12 train agents with SFT and RL; the rest turn to safety, frameworks, interaction and search while teams do a research project that ends in posters. The three individual assignments fall due in weeks 4, 6 and 10, after which the project takes over. Many lectures are fast surveys of recent papers; the hard ones are Lecture 3 (efficient attention and RoPE scaling) and the RL block from Lecture 9, which derives the policy gradient.",
+  "approach": "Take Lectures 3 and 9 slowly: Lecture 3 packs attention variants and position scaling into minutes (only its prompt-caching unit feeds an assignment), and Lecture 9's policy gradient, baselines and GRPO/DrGRPO advantages are worth working through by hand. Before Assignment 1, study the core units of Lectures 1–2, Lecture 4's unit on SKILL.md and progressive disclosure, and Lecture 6's agentic-coding units; before Assignment 2, the evaluation units of Lectures 2, 6, 7 and 10, plus Lecture 13's sandboxing units although they come later; before Assignment 3, Lectures 8 and 9 in full, then Lecture 10's RL units and Lectures 11–12. Units marked skim (opening demos, logistics, history, Q&A, guest case studies) can be read quickly, Lecture 14 mostly revisits earlier ideas through OpenHands, and the paper surveys in Lectures 4, 5, 7 and 10 are best read for their trade-offs, not their numbers.",
+  "background": [
+   {
+    "topic": "Next-token prediction, chat templates and sampling from logits",
+    "why": "Lecture 1 treats tool calls as tokens the model writes, and Lecture 2 masks next-token logits and parses model-specific call formats.",
+    "lectures": [
+     "l01",
+     "l02"
+    ]
+   },
+   {
+    "topic": "Regular expressions, context-free grammars and JSON Schema",
+    "why": "Tools are described in JSON Schema, and Lecture 2's constrained decoding uses finite and pushdown automata for these grammars.",
+    "lectures": [
+     "l01",
+     "l02"
+    ]
+   },
+   {
+    "topic": "Transformer self-attention, KV caching and rotary position embeddings",
+    "why": "Lecture 3 builds every long-context method on them (sparse and linear attention, RoPE scaling, prompt caching), and Lecture 6 reuses its context extension.",
+    "lectures": [
+     "l03",
+     "l06"
+    ]
+   },
+   {
+    "topic": "Training a language model: SFT by maximum likelihood, RL post-training at a high level",
+    "why": "The course's stated prerequisite; lectures recap it in minutes and spend their time on agent data, rewards and RL.",
+    "lectures": [
+     "l01",
+     "l06",
+     "l07",
+     "l09",
+     "l10",
+     "l13"
+    ]
+   },
+   {
+    "topic": "Expectations, variance, unbiased estimators and gradients of log-likelihoods",
+    "why": "Lecture 9 derives REINFORCE with the log-derivative trick and proves that baselines keep the gradient unbiased while cutting its variance.",
+    "lectures": [
+     "l09"
+    ]
+   },
+   {
+    "topic": "LLM-as-a-judge evaluation",
+    "why": "Judges decide which skills are admitted (Lecture 4), score web and research tasks against rubrics (Lectures 7, 10) and monitor tool calls (Lecture 13).",
+    "lectures": [
+     "l04",
+     "l07",
+     "l10",
+     "l13"
+    ]
+   },
+   {
+    "topic": "Text-embedding retrieval and retrieval-augmented generation",
+    "why": "Lecture 4 treats memory lookup and past trajectories as retrieval, and Lecture 10 recaps dense retrieval only briefly before AgentIR.",
+    "lectures": [
+     "l04",
+     "l10"
+    ]
+   },
+   {
+    "topic": "Software basics: unit tests, git, HTTP APIs, asyncio, Docker and API tokens",
+    "why": "Lecture 2 exposes tools over REST and runs calls with asyncio, Lecture 6 grades patches with tests, and Lecture 13 sandboxes agents and scopes their tokens.",
+    "lectures": [
+     "l02",
+     "l06",
+     "l13"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "title": "Agent capabilities",
+    "lectures": [
+     "l01",
+     "l02",
+     "l03",
+     "l04",
+     "l05"
+    ],
+    "summary": "What an agent is and what it needs to work: tool calling and constrained decoding, long context with caching and compaction, skills and memory, then planning and multi-agent coordination. Assignment 1's harness draws mostly on this phase."
+   },
+   {
+    "title": "Domains: coding and computer use",
+    "lectures": [
+     "l06",
+     "l07"
+    ],
+    "summary": "How coding agents and computer-use agents are built, evaluated and trained, from the localize-edit-verify loop and SWE-bench tasks to GUI benchmarks graded by checks, judges and rubrics. Assignment 1 is due between the two lectures, and their evaluation material feeds Assignment 2."
+   },
+   {
+    "title": "Training agents",
+    "lectures": [
+     "l08",
+     "l09",
+     "l10",
+     "l11",
+     "l12"
+    ],
+    "summary": "Supervised fine-tuning on agent trajectories, RL from REINFORCE to GRPO and DrGRPO, advanced RL algorithms and RL systems, with a deep-research guest lecture that applies SFT and RL to search agents. Assignment 2 is due at the end of this phase, and Assignment 3 rests on it."
+   },
+   {
+    "title": "Safety and frameworks",
+    "lectures": [
+     "l13",
+     "l14",
+     "l15",
+     "l16"
+    ],
+    "summary": "Threat models, sandboxing, credentials and monitoring; OpenHands as a full-featured agent SDK; orchestration frameworks and trace monitoring; and a guest lecture on observability and monitoring."
+   },
+   {
+    "title": "Agents, work and interaction",
+    "lectures": [
+     "l17",
+     "l18",
+     "l19"
+    ],
+    "summary": "Agents and the future of work, multi-agent interaction and human-agent interaction, taught while teams start their projects. Assignment 3 is due in this stretch."
+   },
+   {
+    "title": "Search and guest lectures",
+    "lectures": [
+     "l20",
+     "l21",
+     "l22",
+     "l23"
+    ],
+    "summary": "Test-time search with rerankers, critic models and tree search, then guest lectures by Karthik Narasimhan and Sasha Rush before the final poster presentations."
+   }
+  ],
+  "assignments": [
+   {
+    "title": "Assignment 1 · Harness",
+    "lectures": [
+     "l01",
+     "l02",
+     "l03",
+     "l04",
+     "l05",
+     "l06"
+    ],
+    "note": "Build a ReAct-style coding agent with your own tools and use it to solve problems in a chess-engine repository, establishing a reproducible baseline. Lectures 1–2 give the loop and how calls are parsed, dispatched and matched by call ID; Lecture 4 the skill loading through an invoke_skill tool; Lecture 6 the localize-edit-verify loop and the choice of shell or edit tools. Lecture 3 bears on cost (prefix caching), Lecture 5 on deciding when the task is done."
+   },
+   {
+    "title": "Assignment 2 · Eval",
+    "lectures": [
+     "l01",
+     "l02",
+     "l06",
+     "l07",
+     "l10",
+     "l13"
+    ],
+    "note": "Build runnable benchmark tasks with Harbor and LLM-as-a-judge evaluations, then measure an agent and report its failures. Lecture 6 shows how runnable tasks with test checks are made; Lectures 2 and 7 the levels and pitfalls of evaluation; Lecture 10 weighted rubrics and judges; Lecture 1 where rewards come from. Lecture 13, though later, explains Harbor's sandbox backends and what to keep outside the sandbox."
+   },
+   {
+    "title": "Assignment 3 · Training",
+    "lectures": [
+     "l08",
+     "l09",
+     "l10",
+     "l11",
+     "l12"
+    ],
+    "note": "Train agents with RL on number search and then a Minecraft-like crafting game, implementing GRPO-style advantages with both DrGRPO changes. Lecture 9 derives what it uses: REINFORCE as a masked, reward-weighted version of Lecture 8's SFT loss, baselines, GRPO and DrGRPO. Lecture 10 shows GRPO on long tool-calling rollouts, and Lectures 11–12 continue with advanced RL algorithms and RL systems."
+   }
+  ]
+ },
+ "lectures": {
+  "l01": {
+   "summary": "The opening lecture defines an LLM agent as a model running in a loop: tools are typed interfaces, tool calls and tool results are just more tokens, and a harness parses and executes them in a ReAct-style cycle. The second half names six capabilities a good agent needs, contrasts building them through model training versus harness engineering, maps the software stack around an agent, and ends with course logistics.",
+   "whyHard": null,
+   "difficulty": 2,
+   "duration": 4073,
+   "pages": 39,
+   "background": [
+    "Next-token prediction and sampling from a language model",
+    "Chain-of-thought prompting",
+    "Supervised fine-tuning by maximum likelihood",
+    "JSON and JSON Schema",
+    "Basic reinforcement learning terms: policy and reward"
+   ],
+   "caveats": [
+    "From about 7:30 to 11:40 two demo videos play (a web agent finding a restaurant on Yelp, then OpenHands building a to-do app and testing it in a browser); slides 5–6 show only their titles.",
+    "From about 28:05 to 30:05 the lecturer scrolls through a live SWE-bench trajectory whose actions are all bash commands; slide 16 shows only its first two messages.",
+    "Auto-captions garble names: 'Graham Nubig' is Graham Neubig, 'Daniel Freed' is Daniel Fried, 'mini sui Asian' is mini-swe-agent, 'Appainer' is Apptainer, 'Laminer' is Laminar and 'Patza' is Piazza."
+   ],
+   "goals": [
+    "Explain an agent in terms of its environment, observations, actions and reward",
+    "Describe how a tool definition, a tool call and a tool result are turned into tokens the model reads and writes",
+    "Sketch a ReAct-style loop and say what the harness does at each step",
+    "Name the six agent capabilities and give one training-side and one harness-side technique for each",
+    "Compare LLM training with harness engineering as ways to fix an agent weakness, and explain why fixes usually start in the harness",
+    "Identify the components around an agent: harness, sandbox, inference server, training system and monitoring"
+   ],
+   "units": [
+    {
+     "title": "Why agents now: successes, failures, demos and the course staff",
+     "start": 0,
+     "end": 918,
+     "pages": [
+      1,
+      8
+     ],
+     "depth": "skim",
+     "points": [
+      "Parallel coding agents building a large C compiler as a success case",
+      "Context compaction dropping a user instruction in the inbox-deletion incident",
+      "Class poll on which tasks an agent may do autonomously, after asking, or never",
+      "Web GUI agent and OpenHands demos where the agent tests its own app",
+      "Teaching team, research areas and compute sponsors"
+     ],
+     "use": null
+    },
+    {
+     "title": "What an agent is, and how tools are exposed to a model",
+     "start": 918,
+     "end": 1385,
+     "pages": [
+      9,
+      12
+     ],
+     "depth": "core",
+     "points": [
+      "Russell and Norvig's agent definition mapped onto repos, websites and apps",
+      "Observations, actions and rewards from tests, LLM-as-judge rubrics or user feedback",
+      "Recap of next-token prediction and chain of thought",
+      "Tool definitions as name, description and JSON Schema, rendered by the chat template",
+      "Tool-call and tool-result messages, and writing code or bash as an alternative action format"
+     ],
+     "use": "Assignment 1 · Harness has you create your own tools and have the model call them in this format."
+    },
+    {
+     "title": "The agent loop: harness, ReAct and a real trajectory",
+     "start": 1385,
+     "end": 1820,
+     "pages": [
+      13,
+      16
+     ],
+     "depth": "core",
+     "points": [
+      "Actions as token sequences; the harness parses, validates and executes them",
+      "Toolformer as early evidence that models can be trained to call tools",
+      "ReAct loop: context, task, tool list and history feed reasoning, then a tool call",
+      "Ending an episode with a finishing tool call or a message to the user",
+      "mini-swe-agent's minimal query-then-execute loop",
+      "Reading a SWE-bench trajectory where every action is a bash command"
+     ],
+     "use": "Assignment 1 · Harness asks you to implement and extend a ReAct-style controller like this one and run it on a coding repo."
+    },
+    {
+     "title": "What makes a good agent: six capabilities, two ways to build them",
+     "start": 1820,
+     "end": 2490,
+     "pages": [
+      17,
+      18
+     ],
+     "depth": "core",
+     "points": [
+      "Common frustrations with agents as a lead-in to required capabilities",
+      "Six capabilities: tool calling, long-context coherence, customizability, task management, environment understanding, safety",
+      "Treating safety as a capability rather than a separate concern",
+      "LLM training versus harness engineering as two routes to a capability",
+      "Problems get patched in the harness first, then absorbed by model training",
+      "Why long context stays a harness problem, and why small models need more guardrails"
+     ],
+     "use": null
+    },
+    {
+     "title": "Training stages and the techniques behind each capability",
+     "start": 2490,
+     "end": 3105,
+     "pages": [
+      19,
+      25
+     ],
+     "depth": "core",
+     "points": [
+      "Pretraining, mid-training/SFT and RL, and why the course focuses on agent data and RL",
+      "Tool calling: grammar-constrained decoding and SFT on tool-calling traces",
+      "Long context: compaction, on-demand memory lookup and sub-agent delegation",
+      "Customizability through memory, skills and custom tools; task management through planning tools and long-horizon RL",
+      "Environment understanding via domain skills and training in domain-specific environments",
+      "Safety via sandboxing, limited credentials, monitoring and safety-aware RL, shown by a benchmark-escape incident"
+     ],
+     "use": null
+    },
+    {
+     "title": "Agents as systems: the software stack around the model",
+     "start": 3105,
+     "end": 3525,
+     "pages": [
+      26,
+      31
+     ],
+     "depth": "core",
+     "points": [
+      "Harness duties: state, tools, memory, control flow, validation and permissions",
+      "Coding-agent harnesses versus declarative orchestrators, expressiveness versus guardrails",
+      "Sandboxes for isolation and for reproducible evaluation environments",
+      "Inference serving with batching and KV-cache reuse for long agent contexts",
+      "Training systems that collect rollouts across distributed workers",
+      "Observability: traces, cost, latency and failure tracking"
+     ],
+     "use": "Assignment 1 · Harness has you build the harness layer of this stack and establish a reproducible baseline."
+    },
+    {
+     "title": "Course objectives, assignments and policies",
+     "start": 3525,
+     "end": 4073,
+     "pages": [
+      32,
+      39
+     ],
+     "depth": "skim",
+     "points": [
+      "Learning objectives: build, evaluate, train, reason about safety, do research",
+      "Three individual assignments (harness, evaluation, RL training) then a team project",
+      "Semester arc from capabilities to domains, training, frameworks, safety and interaction",
+      "Strict LM-training prerequisite and the enrollment form",
+      "Grading, lecture highlights, AI-tool policy with code quizzes, slack days"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l02": {
+   "summary": "A tour of tool use, the mechanism that turns a language model into an agent: what tools add, why code is an unusually powerful tool, and how tool schemas and calls are serialized, parsed, dispatched and matched by call ID. The middle covers grammar-constrained decoding with pushdown automata (XGrammar); the rest covers exposing tools through REST/OpenAPI or MCP with brokered credentials, parallel calls, and evaluating tool use.",
+   "whyHard": "The constrained-decoding section moves quickly through grammars, pushdown automata and token-level masking, and the serialization details differ from model to model.",
+   "difficulty": 3,
+   "duration": 3442,
+   "pages": 60,
+   "background": [
+    "Chat templates and special tokens in instruction-tuned models",
+    "Regular expressions and context-free grammars",
+    "Logits, softmax and sampling during decoding",
+    "HTTP and REST APIs",
+    "Python asyncio basics"
+   ],
+   "caveats": [
+    "From about 16:40 to 18:00 the lecturer sketches on the board how one completion holds thinking, a user-facing message and the tool calls (ReAct as a single output); it is not in the slides.",
+    "From about 29:50 to 30:40 a finite state automaton for a regular grammar is drawn on the board; the slides show only the pushdown automaton that extends it (slide 31).",
+    "Why one model's tool-call error rate differs across providers (FP8 vs. FP4 quantization, lossy speculative decoding, missing grammar-constrained decoding, outages) is only spoken, from about 52:30 to 55:35; slide 57 is just the chart.",
+    "Auto-captions garble names: 'Kodak' is CodeAct, 'X grammar' or 'next grammar' is XGrammar, 'Quen' is Qwen, 'Mistall' is Mistral and 'Zoro Wong' is Zora Wang."
+   ],
+   "goals": [
+    "Explain the difference between tools that extend a model and tools that facilitate it, with examples",
+    "Trace a tool call from the schema in the prompt to a parsed call, its execution and the ID-matched result",
+    "Compare JSON function calls with code actions on expressiveness, efficiency and risk",
+    "Explain how a pushdown automaton and logit masking guarantee schema-valid output, and where this still fails",
+    "Choose between direct REST access and an MCP server, weighing discovery and credential exposure",
+    "Design a tool-use evaluation covering selection, arguments, task success and operational failures"
+   ],
+   "units": [
+    {
+     "title": "What tools are and what they are for",
+     "start": 0,
+     "end": 627,
+     "pages": [
+      1,
+      12
+     ],
+     "depth": "core",
+     "points": [
+      "A tool as an interface for invoking an external program: the model proposes, software executes",
+      "Extending a model (information or actions it lacks) versus facilitating it (cheaper, more reliable operations)",
+      "When a call pays off: fresh information, exact computation, private state, external actions, weighed against latency and risk",
+      "Chat assistants as agents that make iterative tool calls",
+      "Common tool families: finish/text reply, web search (RAG as the norm), code execution, image generation, custom app functions"
+     ],
+     "use": null
+    },
+    {
+     "title": "Code as a meta-tool: programmatic tool calling",
+     "start": 627,
+     "end": 965,
+     "pages": [
+      13,
+      17
+     ],
+     "depth": "core",
+     "points": [
+      "One API call per step versus a program that composes many calls",
+      "Code as a tree of function calls with control flow, variables and libraries",
+      "CodeAct: code actions raise success rates and cut interaction turns",
+      "Risks of code actions: infinite loops, compromised libraries, broad action space, resource use",
+      "Why code execution calls for sandboxing and permissions"
+     ],
+     "use": null
+    },
+    {
+     "title": "Mechanics: how tool calls move between harness and model",
+     "start": 965,
+     "end": 1623,
+     "pages": [
+      18,
+      25
+     ],
+     "depth": "core",
+     "points": [
+      "Tool calls as token sequences, often following thinking and a user-facing message in one completion",
+      "Tool-call special tokens are usually introduced in mid-training rather than pretraining",
+      "Chat templates serialize messages and tool schemas into one input sequence",
+      "Model-specific call formats need model-specific parsers; keep the native format when fine-tuning",
+      "Harness dispatch: register, parse, look up, validate, execute, return an observation; validation vs. execution errors",
+      "Call IDs pair results with calls; an unmatched call can make a provider reject the history"
+     ],
+     "use": "Assignment 1 · Harness has you parse the model's tool calls, dispatch them to your tools and return results matched by call ID."
+    },
+    {
+     "title": "Constrained decoding for well-formed tool calls",
+     "start": 1623,
+     "end": 2132,
+     "pages": [
+      26,
+      35
+     ],
+     "depth": "core",
+     "points": [
+      "Malformed JSON calls and why patching brackets after the fact is fragile",
+      "Constraint levels: syntax, shape, types, values; they guarantee form, not correctness",
+      "JSON Schema as machine-readable validation rules",
+      "Finite automata for regular grammars versus pushdown automata for context-free grammars",
+      "Masking invalid next-token logits, checked at the byte level since tokens cross grammar boundaries",
+      "XGrammar's cached masks for context-independent tokens; output cut off by the token limit can still be invalid"
+     ],
+     "use": null
+    },
+    {
+     "title": "Exposing tools: library APIs, REST, OpenAPI and MCP",
+     "start": 2132,
+     "end": 2714,
+     "pages": [
+      36,
+      46
+     ],
+     "depth": "core",
+     "points": [
+      "In-process library functions as programmatic tools that are not remotely callable",
+      "Wrapping a function as an authenticated REST endpoint with FastAPI",
+      "OpenAPI documents give each operation a JSON Schema the model can use",
+      "Calling REST with curl from a shell puts the API credential within the agent's reach",
+      "MCP hosts, clients and servers; turning an OpenAPI spec into MCP tools with FastMCP",
+      "Credential brokering with separate MCP and upstream keys; discovery and invocation differences"
+     ],
+     "use": null
+    },
+    {
+     "title": "Parallel tool calls",
+     "start": 2714,
+     "end": 2932,
+     "pages": [
+      47,
+      51
+     ],
+     "depth": "core",
+     "points": [
+      "Latency cost of serial generate-then-call rounds",
+      "Several independent calls in one response and one round trip",
+      "Parallelize only calls with no data dependencies",
+      "Concurrent execution with asyncio.gather while preserving call IDs",
+      "RL with pressure to finish quickly taught recent models to parallelize, making strong models cheaper per task"
+     ],
+     "use": null
+    },
+    {
+     "title": "Evaluating tool use, and takeaways",
+     "start": 2932,
+     "end": 3442,
+     "pages": [
+      52,
+      60
+     ],
+     "depth": "core",
+     "points": [
+      "Berkeley Function Calling Leaderboard: single-turn, multi-turn, agentic and robustness categories",
+      "Evaluation levels: tool selection, arguments, call order, end-to-end task success",
+      "Operational quality: efficiency, reliability under timeouts and retries, safety",
+      "Failure sources split across model, harness and provider",
+      "Same model, very different tool-call error rates by provider: quantization, lossy speculative decoding, missing grammar constraints",
+      "Tool use as a layered system from capabilities to evaluation"
+     ],
+     "use": "Assignment 2 · Eval asks you to measure agent behavior and report failure cases, where these evaluation levels and failure sources apply."
+    }
+   ]
+  },
+  "l03": {
+   "summary": "Why agent contexts become huge, and the whole stack used to cope with them: how prefill, decode and serving metrics behave; hybrid architectures built from sliding-window, linear-recurrent (DeltaNet family), sparse and compressed-KV attention; and how models are trained to reach million-token contexts with RoPE scaling or no position encoding. The last third turns practical: prompt and KV caching and how a harness keeps its cache hit rate high, then context compaction and how to evaluate it.",
+   "whyHard": "The architecture and position-encoding sections pack a lot of linear-algebra notation (linear attention, delta-rule updates, RoPE scaling) into a few minutes each and defer details to the papers.",
+   "difficulty": 4,
+   "duration": 4539,
+   "pages": 54,
+   "background": [
+    "Transformer self-attention and its quadratic cost",
+    "KV caching in autoregressive decoding",
+    "Sinusoidal and rotary position embeddings",
+    "Recurrent neural networks",
+    "Data, tensor and pipeline parallelism"
+   ],
+   "caveats": [
+    "From about 25:00 to 28:20 the spoken DeltaNet explanation stumbles while the lecturer corrects himself; follow the update equations on slide 21 instead.",
+    "Mamba, the recurrent layer behind Nemotron on slide 16, is skipped at about 30:50 as too involved for the time and is not covered elsewhere in the lecture.",
+    "The compaction slides 47–51 get only a quick pass (about 1:07:20 to 1:14:00): the state-estimation notation, drift recurrence and evaluation metrics are barely spoken, and evaluation is made through an OpenHands anecdote instead.",
+    "Auto-captions garble names: 'Quen' is Qwen, 'Tapot' is TPOT, 'KI delta' is Kimi Delta Attention, 'nope', 'rope' and 'yarn' are NoPE, RoPE and YaRN, 'page detention' is PagedAttention and 'RAIX attention' is RadixAttention."
+   ],
+   "goals": [
+    "Explain why resending an agent's growing history makes cost grow quadratically, and which message types dominate a coding agent's prompt",
+    "Distinguish prefill from decode and relate each to TTFT, TPOT and throughput",
+    "Compare sliding-window, linear/delta-rule, sparse and compressed-KV attention on cost and on what history stays reachable",
+    "Explain how position interpolation and YaRN extend a RoPE model's context, and why NoPE works in causal models",
+    "Design an agent prompt layout that keeps the prompt-cache hit rate high",
+    "Choose a compaction policy and describe how to evaluate it by continuation"
+   ],
+   "units": [
+    {
+     "title": "Why agent contexts grow so fast",
+     "start": 0,
+     "end": 360,
+     "pages": [
+      1,
+      5
+     ],
+     "depth": "core",
+     "points": [
+      "Resending a growing history makes total processed tokens grow quadratically with the number of calls",
+      "Prompt makeup of OpenHands sessions: system prompt and tools, reasoning, tool calls, and tool results as the largest share",
+      "Two challenges: capacity (can the model use the evidence) and efficiency (can it be served affordably)"
+     ],
+     "use": null
+    },
+    {
+     "title": "Inference basics and effective context length",
+     "start": 360,
+     "end": 870,
+     "pages": [
+      6,
+      11
+     ],
+     "depth": "core",
+     "points": [
+      "Serving stack: scheduler, batching and the KV cache as per-request state",
+      "Prefill (compute-bound, grows with prompt length) versus decode (sequential, memory-bandwidth-bound)",
+      "Serving metrics: TTFT, TPOT, throughput and cost; interactive versus background use",
+      "Refresher on causal self-attention and its quadratic cost",
+      "Advertised versus effective context: needle-in-a-haystack tests and forgotten mid-session instructions"
+     ],
+     "use": null
+    },
+    {
+     "title": "Local and global attention in hybrid architectures",
+     "start": 870,
+     "end": 1208,
+     "pages": [
+      12,
+      18
+     ],
+     "depth": "core",
+     "points": [
+      "Scale of pairwise comparisons at million-token contexts",
+      "Capping comparisons per position to go from O(n²) to O(wn)",
+      "Hybrid stacks that interleave several cheap local layers with one global layer in recent open models",
+      "Four recurring mechanisms: sliding window, linear/recurrent, sparse, KV compression",
+      "Sliding-window attention and a receptive field that grows with depth"
+     ],
+     "use": null
+    },
+    {
+     "title": "Linear attention and the delta-rule family",
+     "start": 1208,
+     "end": 1874,
+     "pages": [
+      19,
+      23
+     ],
+     "depth": "core",
+     "points": [
+      "Removing the softmax lets the sum be reassociated into a fixed-size state matrix updated like an RNN",
+      "Trade-off: linear cost but less expressive, with no relative weighting of past tokens",
+      "DeltaNet: predict the value from the state and write only the error, scaled by a step size",
+      "Gated DeltaNet: scalar decay so distant context fades",
+      "Kimi Delta Attention: per-channel decay for mixed memory lifetimes; Mamba as a related recurrent design"
+     ],
+     "use": null
+    },
+    {
+     "title": "Sparse attention and KV-cache compression",
+     "start": 1874,
+     "end": 2178,
+     "pages": [
+      24,
+      25
+     ],
+     "depth": "core",
+     "points": [
+      "Fixed sparse patterns: predictable cost but blind to the query",
+      "Content-dependent top-K selection with a cheap low-dimensional scorer, as in DeepSeek Sparse Attention",
+      "Grouped-query and multi-query attention shrink the KV cache by sharing keys and values across heads",
+      "Multi-head latent attention caches a small latent and reconstructs per-head keys and values"
+     ],
+     "use": null
+    },
+    {
+     "title": "Training models for long context",
+     "start": 2178,
+     "end": 3129,
+     "pages": [
+      26,
+      36
+     ],
+     "depth": "core",
+     "points": [
+      "Short-to-long curricula, since coherent 128K-token data is scarce and packed documents don't teach cross-document attention",
+      "Absolute encodings, RoPE's dependence on relative distance, and NoPE working under causal masking",
+      "Extending RoPE past the training length: position interpolation and YaRN's frequency-selective scaling",
+      "How recent open models reach 1M tokens: partial RoPE plus YaRN versus NoPE with progressive training",
+      "Long-context data: books, codebases, multi-document corpora, agent trajectories, synthetic tasks",
+      "Context parallelism (ring attention) and missing kernels for new attention variants"
+     ],
+     "use": null
+    },
+    {
+     "title": "Prompt and KV caching across agent calls",
+     "start": 3129,
+     "end": 3965,
+     "pages": [
+      37,
+      44
+     ],
+     "depth": "core",
+     "points": [
+      "Reusing the KV state of an unchanged prefix so only new tool results need prefill",
+      "Measured compute savings, and cached input priced around a tenth of regular input",
+      "Healthy agent cache hit rates of roughly 90–95%",
+      "PagedAttention block tables (vLLM) and RadixAttention prefix trees (SGLang)",
+      "Cache-aware routing and eviction windows as provider-side factors in hit rate",
+      "Harness rules: keep the system prompt fixed, append changing state at the end, avoid per-step model switching"
+     ],
+     "use": "Assignment 1 · Harness builds a loop that resends a growing history, so these prefix-stability rules decide how much its runs cost."
+    },
+    {
+     "title": "Context compaction",
+     "start": 3965,
+     "end": 4539,
+     "pages": [
+      45,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "Condensing older history into a working summary under a token budget",
+      "Compaction as state estimation: future actions should match those taken with the full history",
+      "What to keep exact (goal, constraints, IDs, recent tail), move to an evidence store, or discard",
+      "Policy choices: trigger, protected regions, summary format, recovery when compaction fails",
+      "Drift from repeated compaction",
+      "Evaluating by continuation in realistic multi-turn use, not single-turn benchmarks alone"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l04": {
+   "summary": "How agents carry knowledge from one task to the next through external artifacts rather than the context window or the weights. The lecture starts with human-authored skills (the SKILL.md package, progressive disclosure, SkillsBench evidence), surveys memory systems for facts, feedback and past trajectories, then turns to inducing skills from the agent's own experience: text workflows versus testable code skills, and the learn, use and maintain lifecycle of a skill library.",
+   "whyHard": "Little math, but many papers in quick succession; the work is keeping straight what each method stores, how it judges success, and when it adds, revises or drops an entry.",
+   "difficulty": 2,
+   "duration": 4523,
+   "pages": 46,
+   "background": [
+    "Text-embedding retrieval and retrieval-augmented generation",
+    "LLM-as-a-judge evaluation",
+    "Few-shot in-context prompting",
+    "Web-agent actions such as click and fill on page element IDs",
+    "Reinforcement learning from a scalar task reward"
+   ],
+   "caveats": [
+    "The spoken SkillsBench setup (about 26:40 to 27:30) mentions roughly 400 tasks, which does not match slide 12's 87 tasks and 18 model–harness configurations; trust the slide.",
+    "Slide 27, the Agent Workflow Memory induction prompt, is skipped at about 54:10; read it directly on the slide.",
+    "The lecture runs out of time after slide 43, so the discussion slides 44–45 (what to store, when to revise or delete a skill, human versus agent effort) are never presented.",
+    "Auto-captions garble names: 'me zero' is Mem0, 'reflection' is Reflexion, 'reasoning bench' is ReasoningBank, 'skill w weaver' is SkillWeaver, 'Zora Wong' is Zora Wang and 'Ginga' is Jinja."
+   ],
+   "goals": [
+    "Compare the context window, external artifacts and weight updates as places to keep what an agent learns",
+    "Distinguish episodes, facts and skills, and say when each is worth storing",
+    "Implement progressive disclosure for SKILL.md skill packages in a harness",
+    "Explain how memory systems add, update or delete stored facts and reuse past trajectories",
+    "Compare text workflows with code skills on flexibility, testability, efficiency and brittleness",
+    "Describe the lifecycle of an induced skill, including success judging, retrieval limits and pruning"
+   ],
+   "units": [
+    {
+     "title": "Why agents should remember across tasks",
+     "start": 0,
+     "end": 833,
+     "pages": [
+      1,
+      6
+     ],
+     "depth": "core",
+     "points": [
+      "Sub-procedures that recur across tasks on the same site, such as searching before a task-specific finish",
+      "Three places to update an agent: context, external artifacts, weights; artifacts are portable and inspectable",
+      "Kinds of experience to keep: full episodes, facts, skills",
+      "Memory versus skill, and skills induced from the agent's own memory",
+      "Authored skills (known intent, costly upkeep) versus learned skills (automatic, need verification)"
+     ],
+     "use": null
+    },
+    {
+     "title": "Authored skills: the SKILL.md package and progressive disclosure",
+     "start": 833,
+     "end": 1575,
+     "pages": [
+      7,
+      11
+     ],
+     "depth": "core",
+     "points": [
+      "Skills for work repeated under a fixed spec, such as a team's code-review rules",
+      "Package layout: SKILL.md with a YAML name and description, plus optional scripts, references and assets",
+      "Three disclosure levels: metadata always in the prompt, body when triggered, bundled files on demand",
+      "Too many skill descriptions can distract the model; triggering depends on the model and the description",
+      "A skill index in the system prompt and a skill-viewing tool whose result brings the body into context"
+     ],
+     "use": "Assignment 1 · Harness asks you to implement this skill loading with progressive disclosure through an invoke_skill tool."
+    },
+    {
+     "title": "Do skills help? Measuring and maintaining authored skills",
+     "start": 1575,
+     "end": 1940,
+     "pages": [
+      12,
+      15
+     ],
+     "depth": "core",
+     "points": [
+      "SkillsBench: curated skills on real-work tasks across many model and harness combinations",
+      "Average pass-rate gains, larger for tasks needing only a few focused skills",
+      "Skills that hurt by displacing a better default strategy",
+      "Skill sources: bundled, user-written, agent-created; draft new skills from a workflow just completed",
+      "Maintaining a PR-review skill: judge which suggestions humans kept, mine recurring failures, patch SKILL.md"
+     ],
+     "use": null
+    },
+    {
+     "title": "Memory: facts, feedback and past trajectories",
+     "start": 1940,
+     "end": 2650,
+     "pages": [
+      16,
+      20
+     ],
+     "depth": "core",
+     "points": [
+      "MemGPT: a memory hierarchy where the agent reads and writes external memory through its own function calls",
+      "Mem0: extract facts from each message and choose add, update, delete or no-op against retrieved neighbors",
+      "Text-level memory updates as an analog of delta-rule updates from the long-context lecture",
+      "Reflexion: verbal feedback on a failed attempt guides the retry",
+      "Retrieving similar past trajectories as few-shot examples, a form of RAG for agents"
+     ],
+     "use": null
+    },
+    {
+     "title": "Inducing skills from experience: text workflows",
+     "start": 2650,
+     "end": 3331,
+     "pages": [
+      21,
+      28
+     ],
+     "depth": "core",
+     "points": [
+      "Skills as reusable task chunks, and the brittleness of hard-coded element IDs",
+      "Program-induction roots: Voyager's composable code skills and DreamCoder-style library compression",
+      "Online evaluation: tasks arrive in sequence and the skill memory grows between them",
+      "Skill lifecycle: learn (judge, induce, admit), use (retrieve, act), maintain (repair, retire)",
+      "Agent Workflow Memory: LM-induced templated workflows, admitted only when a judge deems the episode successful",
+      "Gains that compound as memory grows, reaching tasks the baseline never solves"
+     ],
+     "use": null
+    },
+    {
+     "title": "Text skills versus code skills",
+     "start": 3331,
+     "end": 3955,
+     "pages": [
+      29,
+      36
+     ],
+     "depth": "core",
+     "points": [
+      "Text workflows are flexible hints, but the agent still emits every low-level action",
+      "Code skills called as tools: testable, hierarchical and step-saving, but rigid",
+      "Agent Skill Induction: induce functions, rewrite the trajectory with them, judge the executed result",
+      "Admission by practice and reward-model checks, with revision from linter or judge feedback (SkillWeaver)",
+      "Fewer steps and higher success than text skills on web tasks with repeated structure",
+      "Cross-site breakage, and PolySkill's abstract interface with per-site implementations"
+     ],
+     "use": null
+    },
+    {
+     "title": "Managing the skill lifecycle: failures, judges, retrieval, pruning, training",
+     "start": 3955,
+     "end": 4523,
+     "pages": [
+      37,
+      46
+     ],
+     "depth": "skim",
+     "points": [
+      "Learning from failures: distilled strategy lessons help, while stored failed trajectories or workflows do not",
+      "Sensitivity to judge accuracy: memory still helps across a wide range of simulated judge noise",
+      "Over-retrieval: adding more retrieved experiences can lower success",
+      "Consolidation by dropping rarely used functions to shrink the library",
+      "Training the skill inducer with RL over related task pairs, rewarding later reuse"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l05": {
+   "summary": "How agents write down and use plans on long tasks. Starting from a GPU-purchasing example and the Plan Mode of coding agents, the lecture traces decomposition from chain of thought and least-to-most prompting, contrasts classical STRIPS planning with the implicit plans of LLMs, and weighs fixed workflows against replanning. It then sorts research by four pressures (modularity, feedback, long horizons, control) and ends with MACU, where a manager plans a subtask graph for parallel computer-use workers and revises it.",
+   "whyHard": "There is little math, but it moves through about twenty papers quickly, and its main trade-offs (commit or replan, one agent or several) are judgment calls rather than rules.",
+   "difficulty": 2,
+   "duration": 4514,
+   "pages": 48,
+   "background": [
+    "The ReAct agent loop: reason, call a tool, observe, repeat",
+    "Chain-of-thought prompting and reasoning models",
+    "Context compaction and sub-agents from the context-management lecture",
+    "Skills and workflow induction from the skills-and-memory lecture"
+   ],
+   "caveats": [
+    "Slides 34 (TravelPlanner and constraints that span subtasks) and 47 (open problems) are not discussed in the video.",
+    "From about 1:05:55 to 1:07:55 the transcript is the narration of Cursor's Plan Mode video (slide 33), and near 1:11:45 a short MACU demo video (slide 39) plays with only the lecturer's commentary.",
+    "Auto-captions garble names: RAO (Recursive Agent Optimization) appears as Ralph, row or route; SayCan as sean; UGround as U groundwork; Claude Code as Cloud code; Qwen as quen."
+   ],
+   "goals": [
+    "Explain when committing to a plan up front helps and when replanning is worth its extra cost and unpredictability",
+    "Compare formal, natural-language and code representations of a plan",
+    "Describe how decomposition lets a system pair a planner with a separately trained executor, and how planner training data can be made from trajectories",
+    "Explain why long-horizon agents fail, using compounding step accuracy and self-conditioning on past errors",
+    "Design a manager-and-workers setup with a subtask dependency graph, parallel sub-agents, replanning and a human approval point"
+   ],
+   "units": [
+    {
+     "title": "A long task, Plan Mode, and what a plan is",
+     "start": 0,
+     "end": 875,
+     "pages": [
+      1,
+      6
+     ],
+     "depth": "core",
+     "points": [
+      "A reactive agent buying lab GPUs: parallel vendor searches, dependencies, late information, an irreversible purchase",
+      "The task as a dependency graph that grows when feedback forces replanning",
+      "Plan Mode in Cursor, Claude Code and Codex: read-only investigation, written plan, human review, then build",
+      "Why plan: trust and oversight, cheaper or parallel executors, fewer loops, a shared progress artifact",
+      "Working definition: intended future actions or subgoals with ordering; task-specific unlike a skill; a revisable proposal"
+     ],
+     "use": null
+    },
+    {
+     "title": "Decomposition before acting: from chain of thought to decomposed prompting",
+     "start": 875,
+     "end": 1428,
+     "pages": [
+      7,
+      10
+     ],
+     "depth": "core",
+     "points": [
+      "Chain of thought as a plan produced in the same generation as the answer: extra compute and a scratchpad",
+      "Training the chain of thought toward correct answers (STaR, DeepSeek-R1)",
+      "Least-to-most prompting: generate sub-questions, solve them in order, pass answers forward",
+      "Why sub-problems are easier: less context needed; recursive language models as a recent form",
+      "Decomposed prompting: typed sub-tasks routed to specialized handlers, with a simple programmatic ordering"
+     ],
+     "use": null
+    },
+    {
+     "title": "Acting in the world: classical planning, plan representations, workflows",
+     "start": 1428,
+     "end": 2240,
+     "pages": [
+      11,
+      16
+     ],
+     "depth": "core",
+     "points": [
+      "Actions unlike reasoning steps reveal information, can fail, and can be irreversible",
+      "Classical STRIPS planning: predicate states, preconditions and effects, search for a valid action sequence (blocks world)",
+      "With LLMs the world model is implicit: plausible plans are cheap, checking feasibility is the hard part",
+      "Plan representations: formal plans are checkable, language plans general, code plans in between (Code as Policies, Binder)",
+      "Developer-defined workflow vs. plan-then-execute vs. adaptive agent, after Anthropic's building-effective-agents advice",
+      "Up-front commitment is cheaper and predictable; replanning adapts but costs more"
+     ],
+     "use": null
+    },
+    {
+     "title": "Modularity: planners, executors, roles and affordances",
+     "start": 2240,
+     "end": 2844,
+     "pages": [
+      17,
+      22
+     ],
+     "depth": "core",
+     "points": [
+      "Four pressures for adding plan structure: modularity, feedback, long horizons, control",
+      "Planner/executor split for web agents: a large model describes the next step, a small grounding model (UGround) clicks",
+      "Plan-and-Act: a teacher model segments and labels successful trajectories to train both planner and executor",
+      "Limits of fixed-role multi-agent coding systems: rigid roles and handoff summaries that drop context",
+      "SayCan: rescoring LLM-proposed sub-tasks by a learned affordance value of whether the robot can do them"
+     ],
+     "use": null
+    },
+    {
+     "title": "Feedback: replanning, thinking vs. acting, overthinking",
+     "start": 2844,
+     "end": 3340,
+     "pages": [
+      23,
+      27
+     ],
+     "depth": "core",
+     "points": [
+      "Replanning when the environment reports a failed step (LLM-Planner in an embodied household simulator)",
+      "Spending a fixed token budget on more interaction beats longer reasoning or best-of-N sampling (test-time interaction)",
+      "Overthinking in coding agents: analysis paralysis, rogue actions, premature disengagement, and lower issue resolution",
+      "Calibrate-then-Act: giving the agent explicit priors over unknown environment facts so it knows when to check before acting"
+     ],
+     "use": "Assignment 1 · Harness has you build a ReAct coding agent that must decide when it is finished, which is where premature stopping and re-checking before declaring completion matter."
+    },
+    {
+     "title": "Long horizons: compounding errors and recursive delegation",
+     "start": 3340,
+     "end": 3800,
+     "pages": [
+      28,
+      31
+     ],
+     "depth": "core",
+     "points": [
+      "Vending-Bench: running a vending business over hundreds of simulated days and millions of tokens",
+      "A single wrong inference persists and distorts every later decision",
+      "Per-step accuracy compounds, so small step gains greatly lengthen the task a model can finish",
+      "Self-conditioning: past errors in context raise future error rates, more so in larger Qwen3 models; RL partly fixes it",
+      "RAO: training an agent to write code that launches sub-agents recursively, rewarded on its own and its children's success"
+     ],
+     "use": null
+    },
+    {
+     "title": "Control: plans as security boundaries and human approval",
+     "start": 3800,
+     "end": 4094,
+     "pages": [
+      32,
+      34
+     ],
+     "depth": "core",
+     "points": [
+      "In a ReAct loop any page content (an injected review, an adversarially perturbed image) can steer the next action",
+      "Plan-then-execute as a defense: the program accepts values from pages but not new actions",
+      "Cursor Plan Mode demo: codebase research, clarifying questions, an editable markdown plan and to-do list, then build"
+     ],
+     "use": null
+    },
+    {
+     "title": "Putting it together: multi-agent computer use (MACU)",
+     "start": 4094,
+     "end": 4514,
+     "pages": [
+      35,
+      48
+     ],
+     "depth": "core",
+     "points": [
+      "Odysseys: long web tasks drawn from real browsing histories, graded with rubrics over many GUI steps",
+      "MACU: a manager LLM builds a subtask DAG, parallel computer-use workers run in VMs, the manager checks results and revises the graph",
+      "A strong manager with a cheap local worker raises success at modest cost; weaker workers gain the most",
+      "Allowing more graph revisions raises success from about 25% to 58%",
+      "Design checklist: separable subtasks, what should trigger replanning, accumulating errors, who approves irreversible actions"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l06": {
+   "summary": "Graham Neubig builds up coding agents from the model upward. The first half covers code LLMs: pre-training data and tokenization, mid-training with code mixtures, long context and fill-in-the-middle, judging generated code by reference similarity or by running tests, and RL on test results. The second half covers agentic coding: the localize-edit-verify loop, shell-only versus dedicated edit tools, SWE-bench and how runnable training tasks are made, then frontend and wider software-engineering tasks.",
+   "whyHard": "It covers the whole pipeline (data, training objectives, evaluation, tools, environments) in one session, so many concrete mechanisms arrive quickly, each with its own pitfalls.",
+   "difficulty": 3,
+   "duration": 4729,
+   "pages": 82,
+   "background": [
+    "Next-token prediction and subword (BPE) tokenization",
+    "Supervised fine-tuning and RL post-training at a high level",
+    "The ReAct agent loop and tool calling from the first lectures",
+    "Long-context extension of positions (YaRN) from the context-management lecture",
+    "Unit tests, git diffs and GitHub pull requests"
+   ],
+   "caveats": [
+    "Slides 73-81 (models that predict code behavior, code world models, and the conclusion) were skipped for time.",
+    "SWE-rebench, a continually refreshed set of SWE-bench-style training and dev tasks, is discussed around 1:04:15 but has no slide.",
+    "Captions drop a few seconds around 37:50-39:20 (the HumanEval and CodeContests introduction), and audience answers near 52:20 and 56:10 are inaudible.",
+    "Auto-captions garble names: Swebench or sui bench = SWE-bench, sugeim = SWE-Gym, Swissmith = SWE-smith, SU rebench = SWE-rebench, encoder = InCoder, Start Coder = StarCoder, Ader = Aider, LOK agent = LocAgent, agent list = Agentless."
+   ],
+   "goals": [
+    "Explain what pre-training, mid-training and RL post-training each add to a code model",
+    "Explain how fill-in-the-middle training lets a left-to-right model fill a gap using sentinel tokens",
+    "Compare reference-based metrics (BLEU, CodeBLEU, CodeBERTScore) with execution-based evaluation, and say what pass@k measures",
+    "Describe the localize-edit-verify loop and choose a toolset and file-edit format for a coding agent",
+    "Explain how SWE-bench grades a patch with fail-to-pass and pass-to-pass tests, and how runnable training tasks are built from pull requests or injected bugs"
+   ],
+   "units": [
+    {
+     "title": "Coding tasks and pre-training a code model",
+     "start": 0,
+     "end": 1155,
+     "pages": [
+      1,
+      10
+     ],
+     "depth": "core",
+     "points": [
+      "Three levels of coding work: one-off generation, repository changes, the full software lifecycle",
+      "What a code model needs (language, editing, reasoning) and the pre-train, mid-train, RL post-train pipeline",
+      "Pre-training data: mix code with text and math; drop generated code, dedupe forks, track licenses, filter secrets (StarCoder)",
+      "Code-aware tokenization: keep whitespace and merge indentation runs; risks of tokens that span whitespace",
+      "Default-language bias toward Python (and React for UIs) from data and RL environments"
+     ],
+     "use": null
+    },
+    {
+     "title": "Mid-training: code mixtures, long context and infilling",
+     "start": 1155,
+     "end": 1845,
+     "pages": [
+      11,
+      18
+     ],
+     "depth": "core",
+     "points": [
+      "Continued training on more code (Code Llama) while keeping text and math to preserve general skills (Qwen2.5-Coder)",
+      "Long-context data built from related files in directory or dependency order; extending context to 128K",
+      "Fill-in-the-middle: sentinel tokens move the masked span to the end so a left-to-right model can use the suffix (InCoder)",
+      "Infilling beats left-to-right reranking and costs little ordinary completion ability",
+      "More signals from code: commit diffs for editing, CI failures and repairs, execution traces"
+     ],
+     "use": null
+    },
+    {
+     "title": "Evaluating generated code and RL from test results",
+     "start": 1845,
+     "end": 2832,
+     "pages": [
+      19,
+      30
+     ],
+     "depth": "core",
+     "points": [
+      "Reference metrics: BLEU misses behavior; CodeBLEU adds syntax trees and data flow; CodeBERTScore matches token embeddings",
+      "Execution-based evaluation with hidden tests; false positives from weak tests, false negatives from unstated requirements",
+      "Practical costs: dependencies in containers, library version drift, slow test suites",
+      "HumanEval and CodeContests; pass@1 versus pass@k",
+      "Non-functional qualities such as speed and maintainability (NoFunEval)",
+      "RL on pass/fail test rewards to train reasoning models for competitive programming (DeepCoder)"
+     ],
+     "use": "Assignment 2 · Eval has you build runnable evaluation tasks, where the test-quality and dependency pitfalls in this unit apply."
+    },
+    {
+     "title": "Agentic coding: the localize-edit-verify loop and Agentless",
+     "start": 2832,
+     "end": 3085,
+     "pages": [
+      31,
+      37
+     ],
+     "depth": "core",
+     "points": [
+      "From one-shot generation to iterative tool calls on an existing repository",
+      "Localize the cause, edit, verify with tests, and loop on failures (the retries-default example)",
+      "Agentless: a fixed localize-then-patch pipeline that briefly beat agents while models were weak at tool use"
+     ],
+     "use": "Assignment 1 · Harness asks for a ReAct-style coding agent that fixes problems in a chess-engine repository, which is this localize-edit-verify loop."
+    },
+    {
+     "title": "Tools for coding agents: shell, edit formats, code search",
+     "start": 3085,
+     "end": 3575,
+     "pages": [
+      38,
+      45
+     ],
+     "depth": "core",
+     "points": [
+      "A shell-only agent (mini-SWE-agent): one bash tool for searching, editing and running tests",
+      "Why add a dedicated edit tool: escaping trouble with sed and fewer choices for the model to reason about",
+      "Edit formats: whole-file writes, search/replace blocks that need a unique match, diffs whose line numbers models get wrong",
+      "Format familiarity matters: GPT-4 Turbo on Aider's benchmark, models trained on their own edit format",
+      "Finding code with ripgrep versus dependency-graph navigation tools (LocAgent)"
+     ],
+     "use": "In Assignment 1 · Harness you decide which tools your coding agent gets, so the bash-only versus edit-tool trade-off applies directly."
+    },
+    {
+     "title": "Evaluating and training coding agents: SWE-bench and runnable tasks",
+     "start": 3575,
+     "end": 4158,
+     "pages": [
+      46,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "SWE-bench: issue plus repository snapshot; a patch passes if fail-to-pass and pass-to-pass tests succeed",
+      "A runnable task: starting state with dependencies and a test command, an issue, and checks",
+      "RL on these environments with a terminal repair reward (SWE-Gym); reranking rollouts; SWE-rebench keeps adding tasks",
+      "SWE-smith: inject bugs by mutating code and keep the tests that now fail, after the idea of mutation testing",
+      "Other languages (Multi-SWE-bench) and training on several harnesses so a model works in each"
+     ],
+     "use": "The lecturer says Assignment 2 · Eval has you build runnable benchmark tasks like these, with a starting state, an issue and test checks."
+    },
+    {
+     "title": "Beyond issue fixing: frontend and the wider software lifecycle",
+     "start": 4158,
+     "end": 4729,
+     "pages": [
+      55,
+      72
+     ],
+     "depth": "skim",
+     "points": [
+      "Frontend repair: image inputs, verification by a GUI agent or a Playwright script (SWE-bench Multimodal)",
+      "Inner versus outer development loop; developers spend a small share of their day writing code",
+      "Other tasks: RL-trained localization (CodeScout), app building, library reimplementation, maintenance, test generation, CI repair",
+      "Generated practice projects (SWE-Playground, Hybrid-Gym) to train skills that transfer to new development tasks"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l07": {
+   "summary": "Guest lecturer JY Koh surveys computer-use agents (CUAs), which work through the same screens, clicks and keystrokes as people. Most of the lecture is about evaluation: from per-step grounding tests, through end-to-end checks on websites and desktops, to rubric-graded tasks that take hours, with the trade-offs of programmatic checks, model judges and human review. It closes with how CUAs are modeled (a vision-language model over interleaved screenshots and actions) and trained (grounding pre-training, SFT on human and synthetic trajectories, RL in simulated apps).",
+   "whyHard": null,
+   "difficulty": 2,
+   "duration": 4466,
+   "pages": 94,
+   "background": [
+    "The ReAct agent loop and tool calling",
+    "Vision-language models: an image encoder feeding a transformer",
+    "Supervised fine-tuning (behavior cloning) and RL from outcome rewards, at a high level",
+    "Using an LLM as a judge of model outputs"
+   ],
+   "caveats": [
+    "Slides 81-94 are an appendix of references and extra benchmarks that is not presented, and slides 76-80 (open problems) get only one sentence at about 1:13:55.",
+    "Slides 66-73 (CUA-Gym and Gym-Anything) are passed over quickly around 1:11:25; only the RL training curve on slide 69 is discussed.",
+    "Slides 13-15 and 44 hold demo videos (MyPCBench, GPT-6 Astra doing CAD) that the transcript covers only through commentary, and audience questions near 53:20 and 1:07:25 are inaudible but restated.",
+    "Auto-captions garble names: cooler, KUA or Kas = CUA (computer-use agent), mine to web = Mind2Web, Momo web mix = MolmoWebMix, cool world = CUA-World, blue mark or blue monk = blue mug, pi autogy = PyAutoGUI."
+   ],
+   "goals": [
+    "Describe the observe-reason-act loop of a computer-use agent and the actions it can emit",
+    "Compare static, programmatic end-to-end, model-judged, human and rubric-based evaluation and the failure modes of each",
+    "Explain why long-horizon benchmarks grade with rubrics and process checks rather than one pass/fail outcome",
+    "Explain how a VLM policy conditions on interleaved screenshots and actions, and why screenshots are often preferred over HTML",
+    "Outline the three training stages of a CUA and explain why RL needs resettable simulated environments"
+   ],
+   "units": [
+    {
+     "title": "What a computer-use agent is, and a brief history",
+     "start": 0,
+     "end": 730,
+     "pages": [
+      1,
+      15
+     ],
+     "depth": "core",
+     "points": [
+      "CUAs act on graphical interfaces (browser, desktop, mobile) from screenshots with human-style clicks, scrolls and typing",
+      "The observe-reason-act loop, repeated until done, then scored with a binary or partial reward",
+      "From toy environments (MiniWoB, WebShop) to realistic self-hosted sites and desktops (WebArena, OSWorld)",
+      "Apps generated end to end by coding agents with synthetic data (MyPCBench) and specialized real software (CUA-World)",
+      "Frontier models now beat human baselines on many benchmarks but remain slow and expensive"
+     ],
+     "use": null
+    },
+    {
+     "title": "What counts as success, and static evaluations",
+     "start": 730,
+     "end": 1080,
+     "pages": [
+      16,
+      23
+     ],
+     "depth": "core",
+     "points": [
+      "Computer use is harder to verify than code or math; one can judge the action, the outcome or the process",
+      "Static evaluation scores each predicted action against a recorded target, with no rollout",
+      "Grounding benchmarks (ScreenSpot-Pro): the click must land in a target box on professional-app screenshots",
+      "Offline next-action imitation (Mind2Web): cheap and fast, but marks other valid actions wrong"
+     ],
+     "use": null
+    },
+    {
+     "title": "End-to-end web evaluation: programmatic checks, judges, human review",
+     "start": 1080,
+     "end": 1773,
+     "pages": [
+      24,
+      33
+     ],
+     "depth": "core",
+     "points": [
+      "Programmatic end-state checks on self-hosted sites (WebArena): precise, but only as complete as the tests, and open to reward hacking",
+      "VisualWebArena: tasks that need screenshots, not just accessibility trees",
+      "VLM-as-judge on live websites (WebVoyager, Online-Mind2Web): realistic but drifting and less reproducible",
+      "Judge agreement with humans, and why site owners object to benchmark traffic",
+      "Human review as the costly gold standard for auditing tasks and judges"
+     ],
+     "use": "Assignment 2 · Eval has you build runnable evaluation tasks, and the point that a check only verifies what it tests applies to the checks you write."
+    },
+    {
+     "title": "Desktop and long-horizon benchmarks",
+     "start": 1773,
+     "end": 2520,
+     "pages": [
+      34,
+      45
+     ],
+     "depth": "core",
+     "points": [
+      "OSWorld: real Linux VMs, cross-app tasks, task-specific end-state checkers; Windows Agent Arena",
+      "As these saturate, attention moves to tasks that take people hours",
+      "Sparse final rewards versus rubric partial credit, plus process checks for violated constraints",
+      "Odysseys (rubric-graded live-web tasks) and OSWorld 2.0 (hours-long workflows such as CAD modeling)",
+      "CUA-World-Long: one long task per professional application, often hundreds of steps"
+     ],
+     "use": null
+    },
+    {
+     "title": "Q&A: rewards, observation formats, rubrics, contamination",
+     "start": 2520,
+     "end": 2944,
+     "pages": null,
+     "depth": "skim",
+     "points": [
+      "Benchmarks rarely penalize extra actions and lean toward false positives",
+      "Accessibility trees as extra input versus the generality of screenshot-only models",
+      "Rubrics drafted by an LLM with privileged information, then verified; rubrics resist reward hacking better than single outcomes",
+      "Training on benchmark-like tasks instead of test sets; benchmarks with explicit training splits"
+     ],
+     "use": null
+    },
+    {
+     "title": "Modeling: a VLM over interleaved screenshots and actions",
+     "start": 2944,
+     "end": 3428,
+     "pages": [
+      46,
+      57
+     ],
+     "depth": "core",
+     "points": [
+      "The policy is a VLM; goal, each new screenshot and each action are appended to a growing context",
+      "Text tokens and vision-encoder embeddings interleaved in one causal transformer that emits the next action",
+      "Frontier models use different action formats (PyAutoGUI, native tool calls, XML), which hurts reproducibility",
+      "Why screenshots over HTML: simpler, general across platforms, and strong in practice",
+      "Handling page loads by waiting before taking the next screenshot"
+     ],
+     "use": null
+    },
+    {
+     "title": "Training: grounding pre-training, SFT on trajectories, RL in simulated apps",
+     "start": 3428,
+     "end": 4466,
+     "pages": [
+      58,
+      80
+     ],
+     "depth": "core",
+     "points": [
+      "Pre-training data: screenshots with element boxes and coordinates, scraped at scale, for grounding and action prediction",
+      "SFT on human demonstrations (MolmoWebMix, AgentNet) plus filtered synthetic trajectories from a teacher with privileged inputs",
+      "Normalized coordinates (0-1000) let grounding transfer across screen resolutions",
+      "RL from scored rollouts needs resettable simulated apps; generating apps, tasks and verifiers (CUA-Gym, Gym-Anything)",
+      "RL lifts success beyond SFT and helps on long horizons where demonstrations are scarce",
+      "Open problems: speed and cost, personalization, infrastructure and UX, multi-agent systems"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l09": {
+   "summary": "Daniel Fried's first RL lecture bridges supervised fine-tuning to policy-gradient methods, using a number-guessing game (number search) as the running example. It shows why imitation falls short for agents, writes agent interaction as trajectories with an expected-reward objective, and builds up from filtered self-training (ReST) through REINFORCE and baselines to GRPO and DrGRPO. All of them are presented as different weights on the log-probabilities of the agent's own sampled actions.",
+   "whyHard": "It derives the policy gradient and proves that baselines leave it unbiased, so the notation (histories, trajectory probabilities, advantages) and the variance argument need careful re-reading.",
+   "difficulty": 4,
+   "duration": 4666,
+   "pages": 46,
+   "background": [
+    "Expectations, variance and unbiased estimators",
+    "The chain rule of probability and gradients of log-likelihoods (the SFT loss)",
+    "Supervised fine-tuning of LLM agents from the previous lecture",
+    "The sigmoid function and its derivative",
+    "Basic RL vocabulary: policy, action, observation, reward"
+   ],
+   "caveats": [
+    "Slide 12's trajectory-probability formula is missing the environment term P before (o_t+1, r_t+1 | h_t, a_t, x), as the lecturer notes at about 21:00; slide 21 has the correct form.",
+    "Reward-to-go (slide 35) is only mentioned at about 1:04:00 and the PPO comparison (slide 42) is skipped, both left for the later RL lectures.",
+    "In the bandit example the true expected gradient is 0.1875 (slides 32-33); the captions render the spoken value as .8 or .18.",
+    "Auto-captions garble names: gpo or gRPO = GRPO, Dr. gpo = DrGRPO, rest or arrest = ReST, poly gradient = policy gradient, palm dp = POMDP, PO = PPO."
+   ],
+   "goals": [
+    "Explain task mismatch, data mismatch and exposure bias in SFT for agents, and how on-policy RL addresses each",
+    "Write the expected-reward objective and derive the REINFORCE gradient with the log-derivative trick",
+    "Implement the policy-gradient loss as a masked, reward-weighted SFT loss over the tokens the policy sampled",
+    "Show that a history-dependent baseline leaves the gradient unbiased, and compute how it reduces variance in a two-armed bandit",
+    "Compute GRPO and DrGRPO advantages for a group of rollouts and explain why DrGRPO drops the standard-deviation and length normalizations"
+   ],
+   "units": [
+    {
+     "title": "Number search and an SFT recap",
+     "start": 0,
+     "end": 455,
+     "pages": [
+      1,
+      3
+     ],
+     "depth": "core",
+     "points": [
+      "Plan for the three RL lectures and what Assignment 3 will train",
+      "Number search: find a hidden number from 1 to 16 in four guesses with higher/lower feedback; reward 1 on success",
+      "Several different trajectories can succeed; halving the range is the optimal policy",
+      "Trajectory rewards: binary verifiable rewards (RLVR) versus graded ones",
+      "SFT recap: maximize the log-probability of demonstrated actions given the history"
+     ],
+     "use": "Assignment 3 · Training uses number search as its first RL environment, followed by a Minecraft-like crafting game."
+    },
+    {
+     "title": "Why SFT falls short, and the RL idea",
+     "start": 455,
+     "end": 965,
+     "pages": [
+      4,
+      7
+     ],
+     "depth": "core",
+     "points": [
+      "Task mismatch: imitating one demonstration is not maximizing success, and SFT treats every undemonstrated action alike",
+      "Data mismatch: SFT cannot learn from suboptimal or failed trajectories",
+      "Exposure bias: trained on fixed histories, the model first meets its own mistakes at test time",
+      "RL samples on-policy trajectories, scores them and shifts probability toward high reward, addressing all three"
+     ],
+     "use": null
+    },
+    {
+     "title": "Trajectories and the expected-reward objective",
+     "start": 965,
+     "end": 1610,
+     "pages": [
+      8,
+      13
+     ],
+     "depth": "core",
+     "points": [
+      "The agent-environment loop instantiated for text generation, web agents and number search",
+      "Histories, the policy over next actions, and per-step versus total trajectory reward",
+      "Partial observability: the policy conditions on the history, not on hidden environment state",
+      "Trajectory probability factors into policy terms and unknown environment terms that can only be sampled",
+      "The objective J(theta) as expected trajectory reward, with a four-trajectory worked example"
+     ],
+     "use": null
+    },
+    {
+     "title": "Expert iteration: reinforced self-training (ReST)",
+     "start": 1610,
+     "end": 1935,
+     "pages": [
+      14,
+      16
+     ],
+     "depth": "core",
+     "points": [
+      "Alternate sampling from the current policy with fine-tuning on the high-reward trajectories collected so far",
+      "With binary rewards the loss is just SFT on the successful trajectories",
+      "When no samples succeed: cold-start SFT, curricula of easier tasks, intermediate rewards"
+     ],
+     "use": null
+    },
+    {
+     "title": "REINFORCE: deriving and computing the policy gradient",
+     "start": 1935,
+     "end": 2705,
+     "pages": [
+      17,
+      24
+     ],
+     "depth": "core",
+     "points": [
+      "Why plain backpropagation fails: discrete sampled actions and a non-differentiable environment",
+      "The log-derivative (score-function) trick turns the gradient into an expectation estimable from samples",
+      "Environment terms drop out; a trajectory's log-probability is a sum over actions and their tokens",
+      "Implementation: mask to the tokens the policy generated and scale their log-probabilities by the trajectory reward",
+      "The training loop, and why with binary rewards REINFORCE resembles an online ReST"
+     ],
+     "use": "Assignment 3 · Training trains agents with RL, and this masked, reward-weighted log-likelihood is the computation its policy updates build on."
+    },
+    {
+     "title": "Advantages and baselines",
+     "start": 2705,
+     "end": 3300,
+     "pages": [
+      25,
+      29
+     ],
+     "depth": "core",
+     "points": [
+      "Plain REINFORCE gets no gradient from failed trajectories; updates should be relative to what the policy expects",
+      "Advantage as Q(h,a) minus V(h), illustrated with guesses inside the remaining 9-11 range",
+      "Estimating the advantage as reward minus a baseline: constant, running mean, learned value model or group mean",
+      "Proof that a baseline depending only on the history keeps the gradient estimate unbiased"
+     ],
+     "use": null
+    },
+    {
+     "title": "Two-armed bandit: how baselines reduce variance; reward-to-go",
+     "start": 3300,
+     "end": 3889,
+     "pages": [
+      30,
+      35
+     ],
+     "depth": "core",
+     "points": [
+      "A one-parameter sigmoid policy over two actions, where per-sample gradients can be computed exactly",
+      "Without a baseline the failed action contributes nothing and the estimates are noisy",
+      "A baseline of 0.5 keeps the expected gradient but narrows the spread of sampled estimates",
+      "Limits: every action in a trajectory shares one advantage, and good value estimates may need a separate model",
+      "Reward-to-go when rewards arrive before the end of the trajectory"
+     ],
+     "use": null
+    },
+    {
+     "title": "GRPO and DrGRPO: group-relative advantages",
+     "start": 3889,
+     "end": 4666,
+     "pages": [
+      36,
+      46
+     ],
+     "depth": "core",
+     "points": [
+      "GRPO: sample a group of rollouts (often 8) per task and use the group's mean reward as the baseline, with no value model",
+      "Original GRPO also divides by the group's standard deviation; each task instance is normalized on its own",
+      "DrGRPO drops the standard-deviation division and per-response length normalization, dividing by a constant instead",
+      "Groups where all rollouts fail or all succeed give no signal; fixes include other tasks, demonstrations, reward shaping",
+      "GRPO versus PPO's learned value model; ReST, REINFORCE and GRPO differ only in the weight on action log-probabilities"
+     ],
+     "use": "The lecturer says Assignment 3 · Training has you implement GRPO-style advantages with both DrGRPO changes."
+    }
+   ]
+  },
+  "l10": {
+   "summary": "A guest lecture by Akari Asai on agents that answer research questions by searching many times and writing a cited report. It covers how such agents are evaluated (hard-to-search benchmarks, expert domains, rubric and citation scoring), how they are trained (synthetic questions from knowledge graphs, SFT on filtered teacher trajectories, midtraining, RL with exact-match rewards and with evolving rubrics), and how the retriever should change when an agent is the one searching. The thread is that what you can evaluate decides what you can train.",
+   "whyHard": "It moves fast across many papers and benchmarks, so the link between how a task is evaluated and how its training data and rewards are built is easy to lose.",
+   "difficulty": 3,
+   "duration": 4345,
+   "pages": 124,
+   "background": [
+    "GRPO and group-relative advantages (Lecture 9)",
+    "Supervised fine-tuning on agent trajectories (Lecture 8)",
+    "Tool calling and the agent loop (Lectures 1-2)",
+    "LLM-as-a-judge evaluation",
+    "Context-length limits and context management (Lecture 3)"
+   ],
+   "caveats": [
+    "The auto-captions garble names: \"DP search\" is deep research, \"lubric\" is rubric, \"bloic\" or \"blazer comp\" is BrowseComp, \"Tony\" or \"20\" is Tongyi, and \"vivo\" or \"viva\" is retrieval.",
+    "Slide pages 90–93 (how DR Tulu's rubrics evolve), 108–111 (DR-Synth labels) and 112–114 (AgentIR accuracy vs. search calls) are images with no usable text, so open the PDF for them.",
+    "Around 51:00 the lecturer skips how DR-Synth builds per-turn relevance labels and points to the AgentIR paper, so pages 107–111 are the only account of it.",
+    "The numbers printed on the slides lag the PDF page numbers because animation builds repeat slides; the page ranges here use PDF numbering."
+   ],
+   "goals": [
+    "Explain why classical QA benchmarks fall short for deep research along four axes: search complexity, domain expertise, answer form and evidence support",
+    "Describe how BrowseComp questions are built backward from a known answer and why BrowseComp-Plus freezes the corpus",
+    "Compute a weighted rubric score and explain how a citation-support check judges each claim against its cited page",
+    "Outline the deep research training recipe (knowledge-graph question synthesis, filtered teacher trajectories, midtraining, SFT, RL) and what data each stage needs",
+    "Explain how evolving rubrics turn open-ended report quality into an RL reward",
+    "Explain why retrievers trained on bare queries underserve agents and what AgentIR passes to the retriever instead"
+   ],
+   "units": [
+    {
+     "title": "What deep research agents do",
+     "start": 0,
+     "end": 238,
+     "pages": [
+      1,
+      12
+     ],
+     "depth": "core",
+     "points": [
+      "One-search lookups vs. questions no single document answers",
+      "The plan, search, reflect and search-again loop",
+      "Synthesizing a final answer with citations to sources",
+      "Roadmap: evaluation, training, retrieval"
+     ],
+     "use": null
+    },
+    {
+     "title": "Benchmarks beyond simple QA: harder search and expert domains",
+     "start": 238,
+     "end": 836,
+     "pages": [
+      13,
+      34
+     ],
+     "depth": "core",
+     "points": [
+      "Four gaps in classical QA sets like Natural Questions: single lookup, general domain, short answers, unclear evidence use",
+      "BrowseComp: questions written backward from a known answer by stacking clues, verified to resist quick search",
+      "Accuracy grows with context length and tool-call budget (Tongyi ablation), which makes live-search evaluation slow and costly",
+      "BrowseComp-Plus: a frozen corpus with hard negatives for cheap, reproducible comparisons",
+      "Expert-domain benchmarks (FinSearchComp, MedBrowseComp, scholarly search) need expert-written and expert-verified answers"
+     ],
+     "use": "Assignment 2 · Eval has you build an evaluation for a task; the trade-offs here (verifiable short answers, frozen corpus for reproducibility, verified difficulty) are the design choices you face."
+    },
+    {
+     "title": "Evaluating long-form answers: rubrics and citations",
+     "start": 836,
+     "end": 1448,
+     "pages": [
+      35,
+      50
+     ],
+     "depth": "core",
+     "points": [
+      "Open-ended answers have many valid forms; reference-similarity metrics barely beat chance at predicting expert preference",
+      "Rubric scoring: weighted expert criteria, each checked by an LM judge, combined as a weighted average",
+      "LM-to-expert agreement on rubric items is close to expert-to-expert agreement",
+      "LM-generated rubrics (ResearchQA) scale up but contain errors such as nonexistent papers; ground and audit them",
+      "Citation checking (DeepResearch Bench): extract claim and URL pairs, judge support, report citation accuracy and supported count",
+      "Q&A: which benchmarks suit a scoped course project"
+     ],
+     "use": "Assignment 2 · Eval asks for LLM-as-a-judge evaluations; weighted rubric items judged one at a time, plus auditing the rubric itself, are a ready template."
+    },
+    {
+     "title": "The agent loop and where training data comes from",
+     "start": 1448,
+     "end": 1880,
+     "pages": [
+      51,
+      73
+     ],
+     "depth": "core",
+     "points": [
+      "Inference step by step: reasoning, tool call, tool output appended to context, cited answer",
+      "Tongyi DeepResearch's three stages: midtraining, SFT, RL, and the data each needs",
+      "Question synthesis by sampling a knowledge-graph subgraph and hiding the target entity, mirroring BrowseComp",
+      "Teacher trajectories filtered by answer correctness and format before SFT",
+      "Agentic midtraining: continual pretraining on agent trajectories gives a better starting point for the same SFT"
+     ],
+     "use": null
+    },
+    {
+     "title": "RL with verifiable rewards for search agents",
+     "start": 1880,
+     "end": 2146,
+     "pages": [
+      74,
+      83
+     ],
+     "depth": "core",
+     "points": [
+      "Search-R1 style RLVR: sample search trajectories, reward exact match with the known answer",
+      "GRPO recap: advantage relative to the group, clipped update, KL penalty to a reference policy",
+      "Long tool-heavy rollouts are slow and costly; asynchronous rollouts score finished trajectories into training batches",
+      "Efficiency measures: cached tool results, robust API handling, simulated or local search environments",
+      "Training curves: reward rises while policy entropy stays stable"
+     ],
+     "use": "Assignment 3 · Training runs a GRPO loop; this shows the same objective applied to multi-turn, tool-calling rollouts and why their cost shapes the training setup."
+    },
+    {
+     "title": "DR Tulu: RL with evolving rubrics for open-ended reports",
+     "start": 2146,
+     "end": 2698,
+     "pages": [
+      84,
+      98
+     ],
+     "depth": "core",
+     "points": [
+      "Why exact-match rewards fail for reports: coverage, relevance, factuality, supported claims",
+      "Initial rubrics generated with search, then new positive and negative rubrics written by contrasting the policy's own rollouts",
+      "A rubric buffer and a weighted LM-judge score as the reward",
+      "An 8B open model near proprietary systems at a small fraction of the cost per query",
+      "Ablations: even a small SFT warm start matters, random rewards give nothing, evolving rubrics beat fixed ones",
+      "Q&A: contrasting rollouts, rubric weights, writing rubrics with weaker models"
+     ],
+     "use": null
+    },
+    {
+     "title": "Search tools and dense retrieval basics",
+     "start": 2698,
+     "end": 2998,
+     "pages": [
+      99,
+      104
+     ],
+     "depth": "core",
+     "points": [
+      "Choosing a search backend: local BM25 or embedding index over a known corpus vs. web search, browsing and scholarly APIs",
+      "Dual-encoder retrieval: embed documents offline into a vector index, score by query-document similarity, nearest-neighbour search",
+      "Contrastive training that raises the relevant passage's score over negatives",
+      "Negatives from other questions in the batch (DPR) and hard negatives mined with BM25"
+     ],
+     "use": null
+    },
+    {
+     "title": "AgentIR: reasoning-aware retrieval for agents",
+     "start": 2998,
+     "end": 3340,
+     "pages": [
+      105,
+      123
+     ],
+     "depth": "skim",
+     "points": [
+      "Retrievers see only the latest query and lose the agent's intent and progress",
+      "Passing the current reasoning step together with the query to the retriever",
+      "DR-Synth: per-turn relevance labels from reranking each search's results against the global question and answer",
+      "Higher accuracy with fewer search calls than BM25 or a larger embedding model",
+      "Ablations: reasoning input and training each help; the latest reasoning beats the full history, which overloads the encoder"
+     ],
+     "use": null
+    },
+    {
+     "title": "Wrap-up and Q&A: open problems in deep research",
+     "start": 3340,
+     "end": 4345,
+     "pages": [
+      124,
+      124
+     ],
+     "depth": "skim",
+     "points": [
+      "Recap: tasks, evaluation, training, retrieval",
+      "Project advice: open 8B baselines, web search APIs vs. local indexes, the dollar cost of RL with live search",
+      "Where small models trail frontier models: long context and planning over many searches",
+      "Evaluation as the main bottleneck: rubric biases, synthetic questions, judging whether a report helps a downstream task",
+      "Contamination, and agents fetching benchmark answers from dataset sites"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l13": {
+   "summary": "A practical survey of how deployed agents cause harm and how to limit it. Starting from real incidents, it sorts risks into four threat models, then walks through layered defences: red teaming and safety training of the model, sandboxing what the agent can touch, scoping its credentials, and monitoring its tool calls and reasoning, ending with a brief look at safety benchmarks.",
+   "whyHard": "There is no math; the work is turning each threat model into concrete sandbox, permission and monitoring decisions, which leans on systems and security habits.",
+   "difficulty": 2,
+   "duration": 3251,
+   "pages": 43,
+   "background": [
+    "The agent loop with tool calls and observations (Lectures 1-2)",
+    "Reward hacking in benchmarks and RL training (Lecture 7)",
+    "SFT and RL with a reward model (Lectures 8-9)",
+    "LLM-as-a-judge checks",
+    "Containers and API tokens at a user level"
+   ],
+   "caveats": [
+    "The safety-evaluation pages 37–43 get about a minute from 52:55 as time runs out, and the false-alarm arithmetic on page 42 is never discussed, so study those pages from the slides.",
+    "Around 39:19 the lecturer adds Harbor, the evaluation toolkit with pluggable sandbox backends (Apptainer was formerly called Singularity), which is not on the slides.",
+    "Student answers in the sandbox discussion are inaudible (about 25:18–25:45, 26:33–27:04 and 29:50–30:28); only the lecturer's restatements are in the transcript."
+   ],
+   "goals": [
+    "Classify an incident under the four threat models: malicious user, prompt injection, agent error, improper means",
+    "Explain how human and automatic red teaming feed supervised and RL safety training without encouraging over-refusal",
+    "Decide what goes inside and outside the sandbox for an evaluation or RL task, and compare running the agent inside vs. only its tools",
+    "Choose between Docker, Apptainer, a virtual machine and a cloud sandbox for a given setup",
+    "Apply least privilege, short-lived tokens and credential brokering to an agent deployment",
+    "Compare rule-based, model-based, tool-call and chain-of-thought monitoring, and explain the risk of training against a reasoning monitor"
+   ],
+   "units": [
+    {
+     "title": "Real incidents: what goes wrong with deployed agents",
+     "start": 0,
+     "end": 432,
+     "pages": [
+      1,
+      7
+     ],
+     "depth": "core",
+     "points": [
+      "An agent ignoring an approval instruction and deleting email",
+      "A staging task with a token that also reached production: database and backups deleted",
+      "Data exfiltration through hidden instructions in an attacker's email",
+      "Supply-chain compromise: an issue-triage agent poisons a CI cache and leaks a release token",
+      "Attackers using agents to break into shops and steal payment cards"
+     ],
+     "use": null
+    },
+    {
+     "title": "Four threat models",
+     "start": 432,
+     "end": 1010,
+     "pages": [
+      8,
+      12
+     ],
+     "depth": "core",
+     "points": [
+      "Malicious user: the user directly asks for harm",
+      "Prompt injection: untrusted text in email, web pages or tool results steers an agent acting with the user's permissions",
+      "Agent error: a well-meant action goes wrong, such as a wrong tool call or deleting the home directory",
+      "Improper means: reaching the goal by cheating or destructive shortcuts, as in reward hacking",
+      "A pragmatic stance: prioritize threats with concrete attack paths; safety as a capability traded against permissions",
+      "Q&A: threats cannot all be enumerated, so weigh irreversible harms most"
+     ],
+     "use": null
+    },
+    {
+     "title": "Red teaming and safety training",
+     "start": 1010,
+     "end": 1465,
+     "pages": [
+      13,
+      17
+     ],
+     "depth": "core",
+     "points": [
+      "Red teaming as penetration testing for models; human red-teaming arenas",
+      "An example attack: forged special tokens posing as a higher-priority system message",
+      "Automatic red teaming: an attacker model, the target and a policy judge in a refinement loop",
+      "Supervised safety training: refuse harmful requests, still help with legitimate ones, filter unsafe synthetic replies",
+      "Safety RL: reward rule-following, mine harder attack variants, avoid needless refusals, use a preference-trained reward model"
+     ],
+     "use": null
+    },
+    {
+     "title": "Sandboxing: what to isolate and where to draw the boundary",
+     "start": 1465,
+     "end": 2150,
+     "pages": [
+      18,
+      22
+     ],
+     "depth": "core",
+     "points": [
+      "Isolation boundaries: files and processes, network, compute and time limits",
+      "For evaluation or RL: task, starting repo state and terminal inside; answer files, future commits and API keys outside",
+      "Web access blurs the boundary: block the benchmark's own dataset, though copies may exist elsewhere",
+      "Agent inside the sandbox (simple, works for black-box agents) vs. only tools inside (keeps LM credentials out, harder with MCP and browsers)",
+      "Shared state such as caches or shared websites can outlive a discarded sandbox"
+     ],
+     "use": null
+    },
+    {
+     "title": "Sandbox requirements and technologies",
+     "start": 2150,
+     "end": 2422,
+     "pages": [
+      23,
+      25
+     ],
+     "depth": "core",
+     "points": [
+      "Requirements: fast startup, strong isolation, freeze and reload (also for branching RL rollouts), ease of use",
+      "Local sandboxes you manage vs. cloud sandboxes controlled through an API (Modal, E2B, Daytona)",
+      "Docker as the default; Apptainer for rootless use on HPC clusters; QEMU virtual machines for a full guest OS",
+      "Harbor as a common evaluation toolkit with pluggable sandbox backends"
+     ],
+     "use": "Assignment 2 · Eval used Harbor; knowing its backends (Docker, Apptainer/Singularity, Modal, E2B) tells you which one runs on your compute."
+    },
+    {
+     "title": "Credentials: least privilege, short-lived tokens, brokering",
+     "start": 2422,
+     "end": 2752,
+     "pages": [
+      26,
+      29
+     ],
+     "depth": "core",
+     "points": [
+      "Identity and authority: who acts, on which resource, with what permission",
+      "Coarse read/write API keys vs. fine-grained, per-repository tokens",
+      "Least privilege: low-privilege agents read untrusted text; high-privilege agents never see it",
+      "Ephemeral keys that expire when the job finishes",
+      "Credential brokering: the agent holds a temporary token and a broker checks each call before using the real key"
+     ],
+     "use": null
+    },
+    {
+     "title": "Monitoring and safety evaluation",
+     "start": 2752,
+     "end": 3251,
+     "pages": [
+      30,
+      43
+     ],
+     "depth": "core",
+     "points": [
+      "Checks during a run that block or pause vs. log review afterward",
+      "Rule-based checks for precise conditions; model-based checks against a rubric when context matters",
+      "Chain-of-thought monitoring catches cheating earlier and more often than tool calls alone",
+      "Optimizing against a reasoning monitor can teach agents to hide their intent",
+      "Just-in-time tool-call checks: user approval, small judge models, the agent's own risk report",
+      "Safety benchmarks per threat model, and outcome metrics: completion, needless refusal, unsafe attempt, completed harm"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l14": {
+   "summary": "Graham Neubig walks through OpenHands, the open-source coding agent he co-created, pairing a short history of coding agents with the design lessons built into its Software Agent SDK. It covers the SDK's pieces (agent, tools, conversation, persistence, condensation, sandboxed workspaces, confirmation), the case for one agent with general tools, skills and MCP over fixed multi-agent roles, where agents run and how people use them, and recurring automations whose review outcomes become a learning signal.",
+   "whyHard": null,
+   "difficulty": 2,
+   "duration": 4160,
+   "pages": 44,
+   "background": [
+    "The agent loop and tool calling (Lectures 1-2)",
+    "Context condensation for long runs (Lecture 3)",
+    "Skills and multi-agent coordination (Lectures 4-5)",
+    "Coding agents and SWE-bench (Lecture 6)",
+    "Sandboxing and approval of risky actions (Lecture 13)"
+   ],
+   "caveats": [
+    "The opening demo of the OpenHands app (about 0:48–4:30) has only placeholder slides (pages 2–3), so the transcript is the only record of what was shown.",
+    "The issue-triage and PR-review automation demo (about 51:40–55:40) also has only placeholder slides (pages 38 and 40); the transcript describes what was on screen.",
+    "Pages 42–43 (the SkillRefiner pipeline and its results table) are images with almost no text, so open the PDF for them."
+   ],
+   "goals": [
+    "Set up an OpenHands agent from a model, tools and a conversation, and add a custom tool as an Action, Observation and Executor",
+    "Explain how condensation summarizes older events while keeping the original instructions and recent work, and when it triggers",
+    "Compare running the agent inside a sandbox with sending its commands to a sandboxed workspace, and what a confirmation policy adds",
+    "Argue when one agent with general tools, skills and MCP beats a fixed multi-agent workflow, and name the cases where sub-agents pay off",
+    "Compare local and cloud execution and the IDE, GUI, CLI and integration interfaces",
+    "Describe an automation run from trigger to check, and how SkillRefiner turns reviewed outcomes into skill edits"
+   ],
+   "units": [
+    {
+     "title": "Live demo: the OpenHands app",
+     "start": 0,
+     "end": 340,
+     "pages": [
+      1,
+      3
+     ],
+     "depth": "skim",
+     "points": [
+      "Two modes: interactive chat tasks and recurring automations",
+      "Model-agnostic: switching providers mid-task, unlike vendor-tied coding agents",
+      "Customization through MCP servers, skills and plugins",
+      "Contrast with minimal, extensible harnesses such as pi"
+     ],
+     "use": null
+    },
+    {
+     "title": "History: from code completion to deployed coding agents",
+     "start": 340,
+     "end": 820,
+     "pages": [
+      4,
+      11
+     ],
+     "depth": "skim",
+     "points": [
+      "Through 2023: completion and single-function benchmarks like HumanEval",
+      "SWE-bench: real issues on repository snapshots, checked by the repo's tests",
+      "Devin's demo and the open reproduction that became OpenDevin, then SWE-agent and CodeAct",
+      "Agents became usable only with late-2024 models; scores reflect model plus agent system",
+      "2026 as the year of deployment: long runs, parallel tasks, scoped access, verification"
+     ],
+     "use": null
+    },
+    {
+     "title": "Software Agent SDK: agent, conversation and custom tools",
+     "start": 820,
+     "end": 1152,
+     "pages": [
+      12,
+      16
+     ],
+     "depth": "core",
+     "points": [
+      "Design philosophy: strong defaults whose parts can be swapped, vs. a bare core you extend",
+      "A working agent in a few lines: model plus terminal, file editor and task tracker tools",
+      "Conversation, workspace and the action-observation loop",
+      "A Python SDK used from code vs. TypeScript agents driven through the CLI",
+      "Custom tools as a typed Action, an Observation and an Executor"
+     ],
+     "use": "Assignment 1 · Harness had you build this loop and your own tools; the SDK's Action, Observation and Executor split is a reference design to compare against."
+    },
+    {
+     "title": "SDK features: persistence, condensation, sandboxing, confirmation",
+     "start": 1152,
+     "end": 1810,
+     "pages": [
+      17,
+      20
+     ],
+     "depth": "core",
+     "points": [
+      "Persisting and restoring conversations by ID",
+      "Condensation: summarize older events, keep the original instructions and recent work; trigger every N turns or near a token threshold",
+      "Sandboxing by running the agent in a container or by routing its commands to a Docker workspace",
+      "Confirmation policies and a security analyzer that gate risky actions",
+      "Choosing a research harness: full-featured OpenHands vs. minimal mini-SWE-agent",
+      "Q&A: why Python, and whether models overfit to one harness's tool set"
+     ],
+     "use": null
+    },
+    {
+     "title": "One agent with general tools, skills and MCP",
+     "start": 1810,
+     "end": 2205,
+     "pages": [
+      21,
+      27
+     ],
+     "depth": "core",
+     "points": [
+      "Fixed specialist pipelines (manager, reproducer, localizer, editor, verifier) vs. one agent following a staged prompt",
+      "Better instruction following made the single agent the more flexible choice for coding",
+      "A small general tool set: edit files, run commands, browse",
+      "Skills (formerly microagents) load instructions on demand, by keyword trigger or by the agent's choice",
+      "Skills and MCP tools as just-in-time replacements for role-specific agents",
+      "Generalist agents: code plus multimodal browsing across many task types"
+     ],
+     "use": "Assignment 1 · Harness includes loading skills; this contrasts keyword-triggered skills with letting the agent choose which skill to read."
+    },
+    {
+     "title": "When multiple agents help",
+     "start": 2205,
+     "end": 2618,
+     "pages": [
+      28,
+      28
+     ],
+     "depth": "core",
+     "points": [
+      "Parallel work on independent tasks",
+      "Independent review by an agent without the author's context is stricter",
+      "Cost control: sub-agents return only results, and cheaper models take suitable subtasks",
+      "Hard parts: passing the right context back, avoiding duplicate work, integrating results",
+      "Q&A: following multi-agent traces, benchmarks for software evolution"
+     ],
+     "use": null
+    },
+    {
+     "title": "Where agents run and how people use them",
+     "start": 2618,
+     "end": 3047,
+     "pages": [
+      29,
+      36
+     ],
+     "depth": "skim",
+     "points": [
+      "Local execution (existing files and context) vs. cloud workspaces (background work, laptop off)",
+      "Four interfaces: IDE, agent-native GUI, CLI, integrations in GitHub or Slack",
+      "User study: agent users finished more tasks in less time than Copilot users, but were bored and unsure how to verify",
+      "Interface goals that follow: support multitasking and verification"
+     ],
+     "use": null
+    },
+    {
+     "title": "Automations and learning from past runs",
+     "start": 3047,
+     "end": 3625,
+     "pages": [
+      37,
+      43
+     ],
+     "depth": "skim",
+     "points": [
+      "An automation run: trigger, gathered context, isolated run, artifact, check by a person or policy",
+      "Demo: issue triage that writes acceptance criteria; PR review against written guidelines",
+      "Software factory: triage, implementation, review, merge check",
+      "Recurring runs as a learning problem: later maintainer feedback labels successes and failures",
+      "SkillRefiner: cluster successful and failed traces, propose skill edits, gate them on evidence, merge",
+      "Better evaluation of underspecified tasks would allow training models, not just editing prompts"
+     ],
+     "use": null
+    },
+    {
+     "title": "Q&A: context, clusters, cost and tooling",
+     "start": 3625,
+     "end": 4160,
+     "pages": [
+      44,
+      44
+     ],
+     "depth": "skim",
+     "points": [
+      "Moving context between local and cloud agents; keeping state in GitHub and MCP-connected services",
+      "Risks of one agent with SSH access to every machine; running the agent on the cluster instead",
+      "Multi-agent runs can cost more tokens yet finish more work",
+      "Room for agent-native alternatives to GitHub-based review and verification"
+     ],
+     "use": null
+    }
+   ]
+  }
+ }
+}

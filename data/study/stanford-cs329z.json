@@ -1,0 +1,1729 @@
+{
+ "course": "stanford-cs329z",
+ "updated": "2026-11-17",
+ "overview": {
+  "summary": "The course starts from what an agent is (an LLM run in a loop with reasoning, memory, tools and an environment) and builds up to engineering one properly: retrieval and tools, frameworks and design patterns, memory and multi-agent systems, then optimization, data, evaluation and safety. It runs two lectures a week; lectures 1–7 feed HW1, a harness built from scratch, and the evaluation lectures in weeks 7–8 feed HW2. Lecture 2 is the steep one, a single pass over the whole LLM stack from sampling to inference, and the RL half of lecture 9 is the other dense stretch; most other lectures are a fast run of papers and systems rather than hard math.",
+  "approach": "Give lecture 2 two or three sittings (sampling and attention first; then training, inference, test-time scaling, structured output and context engineering), and make sure the KV cache and context engineering stick, because lectures 6 and 7 and HW1 build on them. Before HW1, study the units marked for it in lectures 3–7, above all function calling and MCP (4), ReAct, CodeAct and compaction (6) and memory stores and MemGPT (7): HW1 bans frameworks, so you write those pieces yourself, and lecture 5's harness comparison matters more for it than the DSPy and LangGraph demos. Before HW2, revisit pass^k and state-based checks (4) and the failure taxonomy (8), then study lectures 13 and 15 closely. Skim lecture 1's history, lecture 2's web-data pipeline (but learn cross-entropy loss there), skim units such as RAPTOR, ToolkenGPT, DyLAN and the memory benchmarks, and the guest talks.",
+  "background": [
+   {
+    "topic": "Conditional probability, log-probabilities and softmax",
+    "why": "Lecture 2 defines a sequence's probability and every sampling method with them, lecture 3 weights RAG answers by retrieval probability, and lecture 9's PPO and GRPO objectives are ratios of probabilities.",
+    "lectures": [
+     "l02",
+     "l03",
+     "l09"
+    ]
+   },
+   {
+    "topic": "Matrix multiplication and transformer attention (Q, K, V)",
+    "why": "Lecture 2 rebuilds a decoder-only transformer by tracking matrix shapes and derives linear attention from them; this is what makes it steep, so review a CS224N-level transformer lecture first if it is new. Lecture 3's cross-encoders and ColBERT assume it too.",
+    "lectures": [
+     "l02",
+     "l03"
+    ]
+   },
+   {
+    "topic": "Neural network training: cross-entropy loss, gradients, fine-tuning",
+    "why": "Lecture 2 covers pretraining and post-training at speed, lecture 4's Toolformer keeps an API call only if it lowers the loss on later tokens, and lecture 9 fine-tunes agents on trajectories.",
+    "lectures": [
+     "l02",
+     "l04",
+     "l09"
+    ]
+   },
+   {
+    "topic": "Embeddings, vector similarity, TF-IDF and BERT-style encoders",
+    "why": "Lecture 3's sparse and dense retrievers, rerankers and vector search are built on them, and lecture 7's memory stores retrieve with embeddings and BM25.",
+    "lectures": [
+     "l03",
+     "l07"
+    ]
+   },
+   {
+    "topic": "Reinforcement learning basics: policy, reward, rollouts, KL divergence",
+    "why": "Lecture 2 explains RLHF and RLVR, lecture 3's Search-R1 learns when to search from an outcome reward, and lecture 9 works through PPO, GRPO and on-policy distillation.",
+    "lectures": [
+     "l02",
+     "l03",
+     "l09"
+    ]
+   },
+   {
+    "topic": "Prompting: few-shot, in-context learning, chain-of-thought",
+    "why": "Lecture 1 assumes them when it introduces ReAct and self-consistency, lecture 6 builds its reasoning and acting patterns on them, and lecture 9 optimizes few-shot demos and instructions automatically.",
+    "lectures": [
+     "l01",
+     "l06",
+     "l09"
+    ]
+   },
+   {
+    "topic": "Train/test splits and evaluation metrics",
+    "why": "Lecture 3 scores retrievers with ranking metrics, lecture 5 optimizes a DSPy program against a metric on a held-out split, and lecture 9 assumes a metric worth optimizing.",
+    "lectures": [
+     "l03",
+     "l05",
+     "l09"
+    ]
+   },
+   {
+    "topic": "Python, JSON Schema, HTTP APIs and git",
+    "why": "Lecture 4 writes tools as JSON schemas and REST calls, lecture 5 live-codes Python classes with type hints, and lecture 8 isolates agents in git worktrees; HW1 needs all of these with no framework to lean on.",
+    "lectures": [
+     "l04",
+     "l05",
+     "l08"
+    ]
+   }
+  ],
+  "phases": [
+   {
+    "title": "Foundations: agents and the LLMs inside them",
+    "lectures": [
+     "l01",
+     "l02"
+    ],
+    "summary": "What an agent is, its five-part anatomy and workflows vs. agents (l01), then the LLM underneath: sampling, transformer attention, training, inference cost, structured output and context engineering (l02). Lecture 1 is light; lecture 2 is dense and needs several sittings."
+   },
+   {
+    "title": "Building blocks and agent design",
+    "lectures": [
+     "l03",
+     "l04",
+     "l05",
+     "l06"
+    ],
+    "summary": "The parts an agent is built from: retrieval and RAG (l03), tools, function calling and MCP (l04), frameworks and harnesses with live DSPy and LangGraph demos (l05), and the workflow, reasoning-and-acting and context-management patterns that tie them together (l06). This is the core of HW1."
+   },
+   {
+    "title": "Memory, multi-agent systems and optimization",
+    "lectures": [
+     "l07",
+     "l08",
+     "l09"
+    ],
+    "summary": "How agents remember across sessions (memory types, stores, MemGPT and other patterns), when several agents beat one and how they communicate and coordinate, and how to improve a system automatically by optimizing prompts (MIPROv2, GEPA) or weights (SFT, PPO, GRPO, distillation)."
+   },
+   {
+    "title": "Data and evaluation",
+    "lectures": [
+     "l10",
+     "l11",
+     "l12",
+     "l13",
+     "l14",
+     "l15",
+     "l16"
+    ],
+    "summary": "A guest talk on Terminal-Bench, then the data agents need (traces, feedback, flywheels, synthetic data, selection and annotation) and how to evaluate them (the 4-tuple framework, benchmark design, LLM-as-judge, pass@k vs. pass^k, harness design), with a fireside chat with Andrew Ng and a guest talk on SWE-bench. HW2 runs alongside it."
+   },
+   {
+    "title": "Safety and agents in practice",
+    "lectures": [
+     "l17",
+     "l18",
+     "l19"
+    ],
+    "summary": "Safety and guardrails (privacy, prompt injection, sandboxing and permissions, human-in-the-loop patterns), then two applications that pull the course together: coding agents (SWE-agent, Claude Code, OpenHands) and proactive personal agents."
+   }
+  ],
+  "assignments": [
+   {
+    "title": "HW1: Build an Agentic Harness",
+    "lectures": [
+     "l01",
+     "l02",
+     "l03",
+     "l04",
+     "l05",
+     "l06",
+     "l07"
+    ],
+    "note": "Weeks 3–6: an internal AI assistant built with no agent frameworks, from LLM pipelines over a corporate email archive to a harness with tools, a terminal, memory and a human in the loop. It uses the agent loop and workflows vs. agents (l01), structured output and context engineering (l02), indexing and retrieval (l03), tool schemas you validate and dispatch yourself (l04), harness choices (l05), ReAct, CodeAct and compaction (l06), and memory stores and MemGPT (l07)."
+   },
+   {
+    "title": "HW2: Evaluate an Agent",
+    "lectures": [
+     "l01",
+     "l04",
+     "l08",
+     "l13",
+     "l15"
+    ],
+    "note": "Weeks 6–9: an evaluation suite for a pre-built agent, with code-based graders, at least one LLM-as-judge eval, benchmark tasks written in the 4-tuple framework, and error analysis. The 4-tuple framework and benchmark design come from l13; grader types, judge prompts and their biases from l15; pass^k and state-based checks from l04; a failure taxonomy for error analysis from l08; and the reliability gaps that accuracy hides from l01."
+   },
+   {
+    "title": "Paper video (10–15 min)",
+    "lectures": [
+     "l01"
+    ],
+    "note": "A 10–15 minute video presenting an agent paper that is not covered in class, explained with the rest of the grading in lecture 1. Lecture 1's anatomy (LLM core, reasoning, memory, tools, environment) is a handy frame for placing the paper you choose."
+   },
+   {
+    "title": "Course project (teams of 1–3)",
+    "lectures": [
+     "l01",
+     "l03",
+     "l05",
+     "l07",
+     "l13",
+     "l15"
+    ],
+    "note": "Design, build and rigorously evaluate an agentic system of your own over the quarter, graded in stages and shown at Demo Day. Lecture 3 opens with the project guidelines, lecture 5 urges planning a domain-specific eval in the proposal, lecture 7 lists memory failure modes to design around, and lectures 13 and 15 supply the evaluation methods."
+   }
+  ]
+ },
+ "lectures": {
+  "l01": {
+   "summary": "A tour of what an agent is and where the idea came from, ending in the five-part anatomy the rest of the course fills in: an LLM core, planning and reasoning, memory, tools and an environment, run in a loop. It then separates workflows from agents, previews RAG, tool calls and MCP, and closes with the open problems of reliability, training, safety and evaluation.",
+   "whyHard": null,
+   "difficulty": 2,
+   "duration": 4176,
+   "pages": 71,
+   "background": [
+    "LLM basics the course assumes: pretraining, fine-tuning, prompting, in-context learning",
+    "Chain-of-thought prompting",
+    "What a context window is and why its size is limited"
+   ],
+   "caveats": [
+    "Page 14 has no text: it is the plot of homework scores vs. exam scores with and without AI that the lecturer walks through at 5:48-6:41.",
+    "From 52:16 to 53:29, with no slide, the lecturer tells of an agent (captioned \"OpenCloud\", likely OpenClaw) deleting a user's emails after memory compaction dropped the instruction to confirm first.",
+    "Auto-captions garble several names: \"parties\" is Pattie Maes, \"agent lists\" is Agentless, \"three agent\" is SWE-agent, \"Swiss miss\" is SWE-smith, \"reflection\" is Reflexion, \"synchronous\" is sycophancy."
+   ],
+   "goals": [
+    "Explain the agent loop: an LLM that reasons, acts through tools, observes its environment and carries memory across steps",
+    "Compare chain-of-thought, ReAct, self-consistency and Reflexion, and name the failure each one targets",
+    "Distinguish episodic, semantic and procedural memory by what they store and how they are written and read",
+    "Contrast a workflow, where code fixes the steps, with an agent, where the model chooses them",
+    "Trace one tool call from tool selection through schema validation and sandboxed execution, and say what MCP standardizes",
+    "List the main open challenges of agents (reliability, training, long horizons, safety, evaluation) with an example of each"
+   ],
+   "units": [
+    {
+     "title": "Course setup and why to use AI to learn",
+     "start": 0,
+     "end": 460,
+     "pages": [
+      1,
+      16
+     ],
+     "depth": "skim",
+     "points": [
+      "Course goal: combine the modeling and the systems view of agents",
+      "Topic map: foundations in weeks 1-5, optimization, data, evaluation and safety after",
+      "Grading: staged team project, homework-based oral quizzes, paper video, peer review",
+      "Studies showing AI help raises homework scores but lowers mastery",
+      "Prerequisites assumed (LLM training and prompting) and compute credits"
+     ],
+     "use": "Lays out how the Course project (teams of 1–3) is graded in stages and what the Paper video (10–15 min) asks: an agent paper not covered in class."
+    },
+    {
+     "title": "A short history of agents, up to the LLM agent boom",
+     "start": 460,
+     "end": 1305,
+     "pages": [
+      17,
+      27
+     ],
+     "depth": "skim",
+     "points": [
+      "Early agent ideas: actors, Contract Net task negotiation, Society of Mind",
+      "1990s definitions: autonomy, reactivity, proactivity; perceive through sensors, act through actuators",
+      "RL era: the agent-environment loop, DQN and other single-task agents",
+      "What LLMs added: in-context learning, step-by-step reasoning, routing requests to tools (MRKL)",
+      "ReAct's think-act-observe loop, then BabyAGI and AutoGPT",
+      "Base-model and agent benchmark gains; higher scores cost more tokens"
+     ],
+     "use": null
+    },
+    {
+     "title": "Anatomy of an agent: the five components",
+     "start": 1305,
+     "end": 1683,
+     "pages": [
+      28,
+      32
+     ],
+     "depth": "core",
+     "points": [
+      "Mapping a ReAct trace onto LLM core, reasoning, memory, tools and environment",
+      "Stronger base model means a better agent; training vs. harness improvements",
+      "Planning splits big tasks into subtasks, possibly for subagents",
+      "Tools supply facts and exact computation the model lacks",
+      "Agent actions: tool calls, interaction, replies to the user",
+      "Other taxonomies (Weng, cognitive language agents) describe the same loop"
+     ],
+     "use": "HW1: Build an Agentic Harness has you build this loop from scratch: an LLM core with tools, a terminal as its environment, and memory."
+    },
+    {
+     "title": "Planning and reasoning: ReAct, self-consistency, Reflexion, multi-agent",
+     "start": 1683,
+     "end": 2590,
+     "pages": [
+      33,
+      43
+     ],
+     "depth": "core",
+     "points": [
+      "Reasoning for agents: internal actions that update the agent's own state",
+      "Why explicit reasoning helps: makes observation-to-action steps explainable and transferable",
+      "ReAct vs. chain-of-thought on multi-hop QA: acting grounds reasoning and cuts hallucination",
+      "Self-consistency: sample many reasoning paths and take the majority answer",
+      "Reflexion: an evaluator's feedback turned into stored self-reflections, by prompting only",
+      "Multi-agent debate and an orchestrator delegating to specialist agents"
+     ],
+     "use": null
+    },
+    {
+     "title": "Memory, tools and the full agent skeleton",
+     "start": 2590,
+     "end": 3215,
+     "pages": [
+      44,
+      53
+     ],
+     "depth": "core",
+     "points": [
+      "Why memory: context cannot hold every event, and relevant ones get hard to find",
+      "Episodic (raw event log), semantic (synthesized summaries), procedural (skill library) memory",
+      "Toolformer: a model learns where to insert API calls during generation",
+      "Gorilla: retrieving among 1,600+ ML APIs to reduce hallucinated calls",
+      "Lossy memory compression can drop a user's safety instruction"
+     ],
+     "use": "HW1: Build an Agentic Harness adds tools and memory to an email assistant, where what memory keeps or drops is a real design choice."
+    },
+    {
+     "title": "Compound AI systems: workflows vs. agents, RAG, tool calls, MCP",
+     "start": 3215,
+     "end": 3665,
+     "pages": [
+      54,
+      59
+     ],
+     "depth": "core",
+     "points": [
+      "Three layers of agent engineering: system, data, evals; debug by asking which layer failed",
+      "Workflow (code fixes the steps) vs. agent (the LLM picks the next step)",
+      "Strong workflows: Agentless, AlphaCode 2 sampling and filtering many programs",
+      "RAG as retrieve, augment, generate",
+      "One tool call: select tool, fill arguments, validate against the schema, execute in a sandbox",
+      "MCP as a standard protocol between AI applications and tools or data sources"
+     ],
+     "use": "HW1: Build an Agentic Harness starts with fixed LLM pipelines (workflows) before the tool-using harness (agent)."
+    },
+    {
+     "title": "Key challenges: reliability, safety, privacy, collusion",
+     "start": 3665,
+     "end": 4176,
+     "pages": [
+      60,
+      71
+     ],
+     "depth": "skim",
+     "points": [
+      "Five challenges: reliability, training, long-horizon context, safety, evaluation",
+      "Capability-reliability gap: consistency, robustness, predictable failure",
+      "Task completion far ahead of safety compliance in harness audits",
+      "Missing collaboration: agents act on assumptions instead of asking the user",
+      "Pop-up distraction attacks and privacy leaks in agent output",
+      "Sycophancy, reward tampering, and agents colluding at scale"
+     ],
+     "use": "Background for HW2: Evaluate an Agent: accuracy alone hides gaps in consistency, robustness and safety."
+    }
+   ]
+  },
+  "l02": {
+   "summary": "How LLMs work, cut down to what an agent builder needs: what a language model computes and how text is sampled from it, how a decoder-only transformer and its linear-attention variants handle context, how models are pretrained and post-trained, and how inference runs on GPUs. The thread is that each design choice sets a limit (context length, cost, speed, output format) that agents have to work around, which the last two parts turn into structured output and context engineering.",
+   "whyHard": "It covers the whole LLM stack in one sitting, and the attention and linear-attention parts are taught as matrix shapes on animated diagrams that the later inference and context sections build on.",
+   "difficulty": 4,
+   "duration": 4673,
+   "pages": 176,
+   "background": [
+    "Conditional probability, the chain rule and logarithms",
+    "Matrix multiplication and how matrix shapes combine",
+    "Softmax and logits",
+    "Training a neural network: loss, gradients, backpropagation",
+    "Reinforcement learning basics: reward, policy, rollouts"
+   ],
+   "caveats": [
+    "Around 30:40-31:31 the lecturer misspeaks the linear-attention order (Q times V, then K); the slides on pages 67-72 have it right: K-transpose times V builds the state, and the query multiplies that state.",
+    "Captions garble a few names: \"Dee\" is Diyi Yang, attention done \"on latency\" is multi-head latent attention (MLA), and \"pie\" is the Pi coding-agent harness."
+   ],
+   "goals": [
+    "Compute a sequence's probability from next-token probabilities, and explain how greedy, top-k, top-p, temperature and beam search change what is generated",
+    "Trace one decoder-only transformer layer through embeddings, Q/K/V, causal mask, softmax, output projection and residual, keeping track of matrix shapes",
+    "Explain how linear attention trades long-context recall for constant memory, and why current models mix it with full attention",
+    "Describe the training pipeline from web-data filtering through midtraining, SFT, RLHF and RLVR, and how synthetic environments train coding agents",
+    "Explain why prefill is compute-bound and decode memory-bound, what the KV cache holds, and how speculative decoding and test-time scaling trade compute for speed or accuracy",
+    "Apply constrained decoding and context-engineering practices (few tools, retrieval, append-only context, careful compaction) when building an agent"
+   ],
+   "units": [
+    {
+     "title": "Language models, tokens and sampling strategies",
+     "start": 0,
+     "end": 963,
+     "pages": [
+      1,
+      23
+     ],
+     "depth": "core",
+     "points": [
+      "The LLM stack (engineering, adaptation, applications) and where this course sits",
+      "Sequence probability as a product of next-token probabilities, summed as log-probs in practice",
+      "Why language models count as generative: you can sample from them",
+      "Greedy, top-k and top-p (nucleus) sampling over a fixed token vocabulary",
+      "Temperature rescales logits to sharpen or flatten the distribution; beam search keeps several candidates",
+      "Choosing decoding settings by task (lower temperature for code and math) and by budget"
+     ],
+     "use": null
+    },
+    {
+     "title": "Inside a decoder-only transformer: self-attention step by step",
+     "start": 963,
+     "end": 1715,
+     "pages": [
+      24,
+      60
+     ],
+     "depth": "core",
+     "points": [
+      "Earlier LMs in brief (n-grams, RNNs, LSTMs); encoder-decoder vs. decoder-only",
+      "Token embeddings plus positional embeddings, because attention alone ignores order",
+      "Attention: Q, K, V projections, n-by-n scores, causal mask, scaling, softmax, weighted sum of values",
+      "Output projection and residual connection; the causal mask keeps training consistent with generation",
+      "Multi-head attention: several heads concatenated and projected back to model size",
+      "Transformer block (attention and feed-forward, each with norm and residual) stacked N times, then LM head and softmax"
+     ],
+     "use": null
+    },
+    {
+     "title": "Attention vs. recurrence, linear attention and context length",
+     "start": 1715,
+     "end": 2163,
+     "pages": [
+      61,
+      91
+     ],
+     "depth": "core",
+     "points": [
+      "Self-attention needs no sequential steps, so training parallelizes, but cost grows with n squared",
+      "Linear attention: drop the softmax and multiply K and V first, giving a fixed-size state",
+      "That state is updated token by token like an RNN: constant memory, faster processing",
+      "The trade-off: weaker recall on needle-in-a-haystack tests as context grows",
+      "Context limits come from the positional embeddings the model was trained on",
+      "Hybrids mixing linear with sliding-window or global attention (DeltaNet, Kimi K3), and choosing models for long-context agents"
+     ],
+     "use": null
+    },
+    {
+     "title": "Training I: cross-entropy loss, pretraining data, midtraining",
+     "start": 2163,
+     "end": 2647,
+     "pages": [
+      92,
+      111
+     ],
+     "depth": "core",
+     "points": [
+      "Cross-entropy loss: negative log-probability of the true next token",
+      "Web-data pipeline: HTML text extraction, language ID, rule filters, quality model, deduplication",
+      "How little survives filtering (DCLM keeps about 1.4%) and how messy the rest still is",
+      "Mixing sources (web, code, papers) with weights tuned on small proxy models",
+      "Midtraining: shifting the mix toward target domains such as math and code"
+     ],
+     "use": null
+    },
+    {
+     "title": "Training II: post-training, RLVR and agent training data",
+     "start": 2647,
+     "end": 3150,
+     "pages": [
+      112,
+      118
+     ],
+     "depth": "core",
+     "points": [
+      "Instruction tuning (SFT) on curated prompt-response pairs",
+      "RLHF: rank responses, fit a reward model, optimize the policy with RL",
+      "Limits of human feedback: inconsistent and diverse preferences, sycophancy, labor ethics",
+      "RLVR: rewards from checks such as unit tests, exact match or proofs",
+      "SWE-smith: synthesizing broken repos and task descriptions to train coding agents",
+      "Long-context extension and RL environments for long-horizon tasks; synthetic data as web data runs out"
+     ],
+     "use": null
+    },
+    {
+     "title": "Inference: prefill, decode, KV cache, speculative decoding",
+     "start": 3150,
+     "end": 3596,
+     "pages": [
+      119,
+      137
+     ],
+     "depth": "core",
+     "points": [
+      "GPUs trade control logic for massive parallel arithmetic",
+      "Roofline model: memory-bandwidth-bound vs. compute-bound work",
+      "Prefill runs the whole prompt in one pass and is compute-bound",
+      "Decode emits one token at a time, reusing stored keys and values (the KV cache), and is memory-bound",
+      "Latency metrics: time to first token, time per output token",
+      "Speculative decoding: a small draft model proposes tokens the large model checks in one pass"
+     ],
+     "use": null
+    },
+    {
+     "title": "Test-time scaling and reasoning models",
+     "start": 3596,
+     "end": 3898,
+     "pages": [
+      138,
+      148
+     ],
+     "depth": "core",
+     "points": [
+      "Chain-of-thought as spending more inference compute on a task",
+      "Reasoning models trained to think at length and correct their own mistakes",
+      "Cost-accuracy curves and user-set reasoning effort (low, medium, high)",
+      "Training effort levels: effort-dependent length penalties; budget-aware rewards plus multi-teacher distillation",
+      "Repeated sampling with a verifier: solve rate rises with the number of samples",
+      "Self-consistency majority voting when there is no verifier"
+     ],
+     "use": null
+    },
+    {
+     "title": "Structured I/O and constrained decoding",
+     "start": 3898,
+     "end": 4210,
+     "pages": [
+      149,
+      159
+     ],
+     "depth": "core",
+     "points": [
+      "Compound systems need a shared contract for inputs and outputs",
+      "Constrained decoding: a finite-state machine limits allowed tokens and skips forced ones (SGLang)",
+      "DSPy signatures: typed input and output fields compiled into a formatted prompt",
+      "Classifier heads and system-1 models that score a fixed set of options by embedding similarity",
+      "Tool calls must come out in a form the harness can parse"
+     ],
+     "use": "In HW1: Build an Agentic Harness your own code parses the model's pipeline outputs and tool calls, which is the problem structured output solves."
+    },
+    {
+     "title": "Context engineering, compaction and recursive LMs",
+     "start": 4210,
+     "end": 4673,
+     "pages": [
+      160,
+      176
+     ],
+     "depth": "core",
+     "points": [
+      "From prompt engineering to context engineering: system prompt, history, memories, tool results, files",
+      "Context rot: accuracy falls as context grows (OOLONG aggregation benchmark)",
+      "Avoid bloat: a few general tools, and retrieval of only the relevant files and memories",
+      "Append to the context rather than insert earlier, so the KV cache stays valid",
+      "Test context choices with evals; compaction risks dropping key instructions",
+      "Recursive LMs: the prompt sits in a code variable and the model calls itself on pieces"
+     ],
+     "use": "HW1: Build an Agentic Harness has you design your agent's context; these practices are the starting point."
+    }
+   ]
+  },
+  "l03": {
+   "summary": "Retrieval-augmented generation end to end: why fetching evidence at answer time beats memorizing it, how the original RAG model joins a dense retriever to a generator, then each stage in practice: chunking and indexing, approximate vector search, sparse, dense and late-interaction retrievers and how to score them, and retrieval as a decision inside an agent loop. It opens with course project guidance and closes with where RAG breaks.",
+   "whyHard": "Many retrieval techniques and metrics arrive in quick succession, several with formulas (RAG marginalization, BM25, nDCG), and the real lesson is the trade-offs between them.",
+   "difficulty": 3,
+   "duration": 4591,
+   "pages": 63,
+   "background": [
+    "Embeddings and cosine or dot-product similarity",
+    "TF-IDF term weighting",
+    "BERT-style encoders",
+    "Softmax and negative log-likelihood losses",
+    "Basic RL vocabulary: policy, rollout, outcome reward"
+   ],
+   "caveats": [
+    "At 16:17 the captions say the generator is BERT; the slide (page 19) and the RAG paper use BART, an encoder-decoder model.",
+    "The student's answer at 1:04:23 about the four matching designs on page 51 is inaudible; the lecturer's recap right after gives the point: separate encoding is fastest, full joint encoding slowest, late interaction in between.",
+    "The failure-mode table on page 63 gets only the last two minutes (1:14:29-1:16:20); lecture 4 opens by revisiting it.",
+    "Captions garble names: \"trunk\" is chunk, \"RPATOR\" is RAPTOR, \"graph rank\" is GraphRAG, \"Cobalt\" is ColBERT, \"maxim\" is MaxSim, \"reciprocal rank function\" is reciprocal rank fusion."
+   ],
+   "goals": [
+    "Explain why retrieval grounds answers, and how RAG combines a retriever and a generator by weighting answers over the top-k passages",
+    "Choose a chunking strategy and say when contextual retrieval, late chunking, RAPTOR or GraphRAG are worth their cost",
+    "Compare BM25, DPR, ColBERT and cross-encoders on precomputation, latency and the queries each misses, and combine them with hybrid search and reranking",
+    "Compute and interpret Hit@k, Failed@k, nDCG@k, MRR@k and Recall@k",
+    "Describe how Self-RAG, CRAG and Search-R1 make retrieval a decision inside an agent loop, and list the main RAG failure modes",
+    "Scope a course project with a clear task, data source and evaluation plan"
+   ],
+   "units": [
+    {
+     "title": "Course project guidelines",
+     "start": 0,
+     "end": 355,
+     "pages": [
+      1,
+      8
+     ],
+     "depth": "skim",
+     "points": [
+      "Project goal: design, build and evaluate an agentic system of your own",
+      "Rigorous evaluation: defined tasks and success criteria, graders, baselines, failure analysis",
+      "Example research topics and campus-life agent ideas",
+      "Check data, frameworks, compute and evaluation availability up front",
+      "Start early, get the data first, make results teach something"
+     ],
+     "use": "Sets the expectations for the Course project (teams of 1–3): a working demo alone is not enough without a rigorous evaluation."
+    },
+    {
+     "title": "Why retrieval, and the original RAG model",
+     "start": 355,
+     "end": 1408,
+     "pages": [
+      9,
+      21
+     ],
+     "depth": "core",
+     "points": [
+      "Retrieval grounds answers in checkable evidence; update the index, not the weights; citations",
+      "Retriever-reader QA: a sparse retriever narrows millions of documents, a reader extracts the answer",
+      "RAG: query encoder, inner-product search over a frozen document index, generator conditioned on each passage",
+      "Weighting each passage's answer by retrieval probability; RAG-Sequence vs. RAG-Token",
+      "Joint training of query encoder and generator on the marginal likelihood",
+      "Naive, advanced and modular RAG; RAG still needed for private data"
+     ],
+     "use": null
+    },
+    {
+     "title": "Indexing: embeddings, chunking, contextual retrieval, late chunking",
+     "start": 1408,
+     "end": 2190,
+     "pages": [
+      22,
+      31
+     ],
+     "depth": "core",
+     "points": [
+      "Embedding units (word, token, passage, multimodal, graph) plus a similarity metric",
+      "Fixed-size chunking: the size trade-off and 10-20% overlap",
+      "Semantic, metadata-enriched and LLM-detected chunk boundaries",
+      "Contextual retrieval: an LLM prepends document context to each chunk, indexed by both embeddings and BM25",
+      "Fewer retrieval failures from contextual embeddings plus BM25, at an LLM cost per chunk",
+      "Late chunking: embed the whole document, then pool token vectors per chunk; biggest gain for small chunks"
+     ],
+     "use": "The lecturer ties this lecture to HW1: Build an Agentic Harness, whose pipelines run over a corporate email archive that must be chunked and indexed."
+    },
+    {
+     "title": "Tree and graph indexes: RAPTOR and GraphRAG",
+     "start": 2190,
+     "end": 2708,
+     "pages": [
+      32,
+      35
+     ],
+     "depth": "skim",
+     "points": [
+      "RAPTOR: cluster and summarize chunks bottom-up into a tree, retrieve at every level",
+      "Detail questions match leaves, thematic questions match summary nodes",
+      "GraphRAG: LLM-extracted entity graph, community summaries give partial answers that are merged",
+      "Richer indexes serve high-level questions but cost more; production QA mostly uses simple chunking",
+      "Compounding errors: a bad early retrieval cannot be fixed downstream"
+     ],
+     "use": null
+    },
+    {
+     "title": "Vector search: ANN and HNSW",
+     "start": 2708,
+     "end": 2920,
+     "pages": [
+      36,
+      38
+     ],
+     "depth": "core",
+     "points": [
+      "Exact top-k search scans every vector, O(Nd) per query",
+      "Approximate nearest neighbor search trades a little recall for much speed",
+      "IVF probes only the nearest clusters; product quantization compresses vectors",
+      "HNSW: layered proximity graph searched greedily from a sparse top layer, about log N hops",
+      "Building HNSW: random top layer per node, nearest-neighbor links plus cross-cluster links"
+     ],
+     "use": null
+    },
+    {
+     "title": "Retrievers and metrics: BM25, DPR, hybrid search",
+     "start": 2920,
+     "end": 3742,
+     "pages": [
+      39,
+      49
+     ],
+     "depth": "core",
+     "points": [
+      "BM25: IDF rewards rare terms; term frequency saturates and is length-normalized; no training",
+      "DPR: separate passage and query encoders, passages embedded offline, dot-product top-k",
+      "Contrastive training with in-batch negatives and BM25 hard negatives",
+      "Retrieval metrics: Hit@k, Failed@k, nDCG@k, MRR@k, Recall@k",
+      "DPR beats BM25 on most datasets with as few as 1,000 labeled pairs",
+      "Hybrid search: BM25 misses paraphrases, dense misses rare literals; merge rankings with reciprocal rank fusion"
+     ],
+     "use": "For HW1: Build an Agentic Harness, these metrics are how you check retrieval over the email archive, and hybrid search catches exact names and IDs."
+    },
+    {
+     "title": "Bi-encoders, cross-encoders and ColBERT",
+     "start": 3742,
+     "end": 4100,
+     "pages": [
+      50,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "Bi-encoder: query and passage encoded separately, so passages can be precomputed",
+      "Cross-encoder: query and passage attend to each other; accurate but nothing precomputed, so used to rerank",
+      "Late interaction (ColBERT): one vector per token, MaxSim scores summed over query tokens",
+      "Choosing a retriever by precomputation, latency, and the queries each wins or breaks on"
+     ],
+     "use": null
+    },
+    {
+     "title": "Agentic RAG and RAG failure modes",
+     "start": 4100,
+     "end": 4591,
+     "pages": [
+      55,
+      63
+     ],
+     "depth": "core",
+     "points": [
+      "Retrieval as an agent action: whether to retrieve, what to query, when to stop",
+      "Self-RAG: reflection tokens trained into the generator to retrieve on demand and critique outputs",
+      "CRAG: a lightweight evaluator grades retrieved documents and triggers keep, re-search, or both",
+      "Search-R1: RL with an outcome reward learns when and what to search while reasoning",
+      "Retrieval-side failures: recall ceiling, stale index, permission leaks",
+      "Reader- and loop-side failures: lost in the middle, distraction, conflicting evidence, compounding error, prompt injection"
+     ],
+     "use": null
+    }
+   ]
+  },
+  "l04": {
+   "summary": "Closes out RAG with its reader-side limits (lost in the middle, saturation after a few documents, hallucinated citations), then makes the case for tools and traces how models learned to call them: Toolformer's self-supervised API calls, tools as tokens, synthetic data for thousands of APIs, and Gorilla's measure of API hallucination. The practical turn is from training models to fit tools to describing tools through standard interfaces (REST, function calling, MCP), and it ends with how tool use is benchmarked.",
+   "whyHard": "The Toolformer section frames tool use as loss-based filtering of sampled API calls, and several training approaches follow quickly before the practical interface material.",
+   "difficulty": 3,
+   "duration": 4756,
+   "pages": 68,
+   "background": [
+    "Cross-entropy loss and supervised fine-tuning",
+    "Token embeddings",
+    "JSON and JSON Schema",
+    "HTTP requests and REST APIs",
+    "Abstract syntax trees"
+   ],
+   "caveats": [
+    "The video ends after tau-bench's later versions (page 66); the failure-mode slide (page 67) and the summary (page 68) were never presented.",
+    "Captions garble names: Toolformer is from Meta (captioned \"Matlab\"), \"pass hat k\" is pass^k, \"Europe's proceedings\" is NeurIPS proceedings, \"Clause Desktop\" is Claude Desktop, \"precision bias\" is position bias."
+   ],
+   "goals": [
+    "Explain lost in the middle and hallucinated citations, and why retrieving more documents can hurt",
+    "Explain which LLM limits tools address: exact computation, knowledge the model never saw, and interfaces it cannot reach",
+    "Describe how Toolformer samples, executes and keeps API calls by their effect on the loss of the following tokens",
+    "Compare Toolformer, ToolkenGPT, ToolLLM and Gorilla on how calls are represented, labeled and trained, and how far they scale",
+    "Write a function-calling tool schema and explain MCP's host-client-server design, tools/list, tools/call and access control",
+    "Choose how to evaluate tool use: AST matching, execution, state checks, and pass^k for consistency"
+   ],
+   "units": [
+    {
+     "title": "RAG wrap-up: lost in the middle and hallucinated citations",
+     "start": 0,
+     "end": 1060,
+     "pages": [
+      1,
+      13
+     ],
+     "depth": "core",
+     "points": [
+      "Recap of RAG failure modes: permission leaks, distraction, conflicting evidence, compounding errors, prompt injection",
+      "Lost in the middle: accuracy is U-shaped in the position of the relevant document",
+      "Retriever recall keeps rising with more documents, but reader accuracy saturates after 10-20",
+      "Generated citations can themselves be hallucinated: low citation precision and recall despite high perceived usefulness",
+      "Needle-in-a-haystack tests: long-context models miss facts placed mid-context",
+      "Why it happens (long-range attention, position bias) and why RAG still needs ablations and checks"
+     ],
+     "use": null
+    },
+    {
+     "title": "Why LLMs need tools, and what a tool is",
+     "start": 1060,
+     "end": 1850,
+     "pages": [
+      14,
+      20
+     ],
+     "depth": "core",
+     "points": [
+      "Accuracy collapses as problems grow: multi-digit multiplication, puzzles, dynamic programming",
+      "Three gaps tools fill: computation, knowledge never seen in training, interfaces and live state out of reach",
+      "Tool use as a defining trait of agents",
+      "A tool as a function interface to an external program; the model writes the call and arguments",
+      "Kinds of tools: knowledge access, computation, world interaction, other modalities, specialized models",
+      "String-based calls lose type checking and can be hallucinated; models can also write their own tools"
+     ],
+     "use": "HW1: Build an Agentic Harness gives the assistant tools and a terminal; this unit is the reasoning behind each kind of tool."
+    },
+    {
+     "title": "Toolformer: a model teaches itself to call APIs",
+     "start": 1850,
+     "end": 2745,
+     "pages": [
+      21,
+      31
+     ],
+     "depth": "core",
+     "points": [
+      "Goal: learn which API, when, with what arguments, and how to use the result",
+      "Five tools (QA, calculator, search, translation, calendar); fine-tune GPT-J on API-augmented text",
+      "Step 1: pick positions where the model is likely to start a call and sample candidate calls",
+      "Step 2: execute the calls externally",
+      "Step 3: keep a call only if its result lowers weighted loss on the next tokens by a threshold, vs. no call or a call without result",
+      "A 6B Toolformer beats much larger GPT-3 on math and temporal tasks; calls inside generation vs. turn-level tool use today"
+     ],
+     "use": null
+    },
+    {
+     "title": "Tools as tokens and synthetic tool data: ToolkenGPT, ToolLLM",
+     "start": 2745,
+     "end": 3366,
+     "pages": [
+      32,
+      38
+     ],
+     "depth": "skim",
+     "points": [
+      "ToolkenGPT: each tool is a learned token embedding; loss only at tool positions",
+      "When a toolken fires, switch to tool mode, fill arguments from in-context demos, execute, resume",
+      "Multi-hop tool chains score far below single calls: huge search space, little training data",
+      "ToolLLM: 16k real APIs, ChatGPT simulates user requests and solution traces (ToolBench)",
+      "Distilling those traces into LLaMA (ToolLLaMA) with an API retriever"
+     ],
+     "use": null
+    },
+    {
+     "title": "Gorilla: API hallucination and AST matching",
+     "start": 3366,
+     "end": 3750,
+     "pages": [
+      39,
+      45
+     ],
+     "depth": "core",
+     "points": [
+      "Hallucinated APIs and arguments, and wrong but similar libraries",
+      "Gorilla: about 1,600 ML hub APIs with GPT-4 generated instructions",
+      "Retrieval-aware training with both correct and wrong docs so the model can ignore bad retrieval",
+      "AST sub-tree matching separates a hallucinated API from a wrong but real call",
+      "Comparing the four learning approaches by call format, labels, training and scale"
+     ],
+     "use": null
+    },
+    {
+     "title": "Standard interfaces: REST, function calling, MCP",
+     "start": 3750,
+     "end": 4520,
+     "pages": [
+      46,
+      56
+     ],
+     "depth": "core",
+     "points": [
+      "Shift from retraining the model per API to describing tools so any model can use them",
+      "REST: human-facing endpoints; the model must know URLs, parameters and response shapes",
+      "Function calling: tools as JSON schemas, the model emits a name and arguments, the harness validates and runs them",
+      "MCP: host, one client per server, servers exposing tools; write once, reuse across hosts",
+      "tools/list for discovery and tools/call for execution",
+      "Wrapping an existing API as an MCP server, with separate inbound and outbound auth"
+     ],
+     "use": "HW1: Build an Agentic Harness uses no agent frameworks, so you write the tool schemas and validate and dispatch the model's calls yourself."
+    },
+    {
+     "title": "Evaluating tool use: BFCL, ToolBench, tau-bench",
+     "start": 4520,
+     "end": 4756,
+     "pages": [
+      57,
+      68
+     ],
+     "depth": "core",
+     "points": [
+      "BFCL: AST-based, execution-based and state-based checks",
+      "Call types tested: multiple, parallel, and relevance detection when no tool fits",
+      "tau-bench: an agent serves a simulated customer under domain policies (airline, retail)",
+      "pass^k (all k tries succeed) vs. pass@k (any one succeeds) as a reliability measure",
+      "Failure modes by scope: single call, multi-step chain, conversation"
+     ],
+     "use": "For HW2: Evaluate an Agent, pass^k and state-based checks score whether an agent succeeds reliably, not just once."
+    }
+   ]
+  },
+  "l05": {
+   "summary": "A hands-on tour of the tools around agents, organized by where control flow lives: model APIs, workflow frameworks (DSPy signatures, modules and optimizers; LangGraph state graphs), prebuilt agent harnesses, and orchestration and observability tools such as Temporal. Most of the first hour is live coding against a toy calendar app; the closing advice is to start simple, design for failure, and let a domain-specific eval drive every decision.",
+   "whyHard": null,
+   "difficulty": 2,
+   "duration": 4634,
+   "pages": 132,
+   "background": [
+    "Python classes, type hints and docstrings",
+    "PyTorch-style modules with a forward method",
+    "The ReAct agent loop (lecture 1) and recursive LMs (lecture 2)",
+    "Train/test splits and evaluation metrics",
+    "State machines and directed graphs"
+   ],
+   "caveats": [
+    "Most of 10:04-40:48 (DSPy) and 43:43-54:22 (LangGraph) is a live notebook demo; the same code is on backup slides, pages 24-50 and 60-75, and in the course's lecture5-frameworks repository.",
+    "The Temporal code walkthrough was cut for time: from 1:03:46 to 1:06:12 the lecturer only shows the Temporal web UI, and backup pages 100-117 (durable workflows, retries, server timing) are skipped.",
+    "Captions garble a few names: \"D\" is Diyi Yang, \"long chain\" is LangChain, \"root\" is the route function behind a conditional edge, and \"cue\" is Temporal's task queue."
+   ],
+   "goals": [
+    "Place a system on the model-workflow-agent spectrum by where its control flow lives, and name a framework for each level",
+    "Write DSPy signatures and modules, compose them with Python logic, and explain how adapters turn them into prompts",
+    "Set up data, a metric and a train/test split to optimize a DSPy program, and judge when an optimized prompt can be trusted",
+    "Build a LangGraph workflow from state, nodes and conditional edges, and an agent from a model-tool loop",
+    "Compare agent harnesses (mini-SWE-agent, OpenHands, Pi, OpenClaw) by tools, context history, execution and memory",
+    "Apply engineering practices: start simple, trace and retry failures, and ground decisions in a domain-specific eval"
+   ],
+   "units": [
+    {
+     "title": "Engineering agents: three pillars and the framework landscape",
+     "start": 0,
+     "end": 545,
+     "pages": [
+      1,
+      18
+     ],
+     "depth": "core",
+     "points": [
+      "Frameworks as abstractions, like PyTorch over hand-written backprop; the course still expects the details underneath",
+      "Three pillars: data, the system, evaluation metrics; building needs only the system, engineering needs all three",
+      "Agency spectrum: model, workflow (control flow in your code), agent (control flow in the model)",
+      "Frameworks per level: model APIs, DSPy and LangGraph for workflows, dedicated agent libraries",
+      "Reliability tools recover from failures automatically; observability tools surface traces and errors to you"
+     ],
+     "use": null
+    },
+    {
+     "title": "DSPy signatures and modules (live demo)",
+     "start": 545,
+     "end": 1590,
+     "pages": [
+      19,
+      34
+     ],
+     "depth": "core",
+     "points": [
+      "DSPy's three ideas: signatures (what), modules (how), optimizers (improve)",
+      "String and typed signatures: literal labels, floats and optional fields for structured output",
+      "Adapters deterministically turn a signature into a formatted prompt and parse the reply, falling back to JSON",
+      "Class-based signatures: field names, types and descriptions, with the docstring as the instruction",
+      "Modules: Predict vs. ChainOfThought, which adds a reasoning field before the outputs",
+      "Composing modules with ordinary Python in a forward method to add email events to a calendar"
+     ],
+     "use": null
+    },
+    {
+     "title": "DSPy optimizers: data, metric, GEPA",
+     "start": 1590,
+     "end": 2145,
+     "pages": [
+      35,
+      44
+     ],
+     "depth": "core",
+     "points": [
+      "Data: 50 labeled synthetic emails split into train and test sets",
+      "An exact-match metric on date, start time and duration, with optional text feedback for the optimizer",
+      "Baseline: the larger API model scores 100%, a small open model 55%",
+      "GEPA rewrites the instructions from rollouts and reflection; the small model reaches 100% on the test set",
+      "Costs and cautions: many runs and tokens, train/test discipline, caching, odd prompts when the metric is hackable"
+     ],
+     "use": null
+    },
+    {
+     "title": "Agents in DSPy: ReAct and RLM",
+     "start": 2145,
+     "end": 2540,
+     "pages": [
+      45,
+      51
+     ],
+     "depth": "core",
+     "points": [
+      "dspy.ReAct turns a signature plus a list of tool functions into a tool-calling agent",
+      "The agent edits the calendar from one natural-language request and returns a summary",
+      "dspy.RLM answers questions over a long inbox by holding it as a variable in a code environment",
+      "Recap: signatures as contracts, modules as inference strategies, optimizers driven by data and a metric"
+     ],
+     "use": null
+    },
+    {
+     "title": "LangGraph: state, nodes and edges (live demo)",
+     "start": 2540,
+     "end": 3336,
+     "pages": [
+      52,
+      77
+     ],
+     "depth": "core",
+     "points": [
+      "State as a shared workspace; nodes read and write it; edges define control flow",
+      "Structured output from a typed schema in a one-node extraction graph",
+      "Conditional edges: a routing function returns the name of the next node",
+      "Agents via create_agent: a model-tool loop that runs until the model stops",
+      "DSPy vs. LangGraph: prompt programs and optimization vs. graph orchestration, and they compose",
+      "Recap: you design the control flow; improvement needs data and evaluation"
+     ],
+     "use": null
+    },
+    {
+     "title": "Open-source agent harnesses",
+     "start": 3336,
+     "end": 3735,
+     "pages": [
+      78,
+      89
+     ],
+     "depth": "core",
+     "points": [
+      "A harness is everything around the LLM except the environment: tools, memory, context, execution",
+      "Harnesses trade off task success, cost, latency and user control",
+      "mini-SWE-agent: bash only, linear history, every command in a fresh subprocess",
+      "OpenHands: event log rebuilt into context, persistent terminal, stuck detection; Pi: four tools, tree-shaped history",
+      "OpenClaw: scheduled heartbeat, identity and memory in Markdown files, nightly memory consolidation",
+      "The harness changes benchmark scores; Meta-Harness has the model write its own harness"
+     ],
+     "use": "HW1: Build an Agentic Harness has you build a harness from scratch, making the same choices these differ on: which tools, how context is kept, how commands run, how memory works."
+    },
+    {
+     "title": "Orchestration and telemetry: Temporal and observability tools",
+     "start": 3735,
+     "end": 4065,
+     "pages": [
+      90,
+      122
+     ],
+     "depth": "skim",
+     "points": [
+      "Agents take on longer tasks, so the infrastructure under them must be reliable and observable",
+      "Temporal: activities that can fail, workflows linking them, workers, server task queues and stored history",
+      "Automatic retries of a flaky activity, visible in the Temporal UI timeline",
+      "Observability tools (MLflow, LangSmith, Langfuse): traces, token counts, latency and eval scores over time"
+     ],
+     "use": null
+    },
+    {
+     "title": "Best practices and limits of frameworks",
+     "start": 4065,
+     "end": 4634,
+     "pages": [
+      123,
+      132
+     ],
+     "depth": "core",
+     "points": [
+      "Keep it simple: a workflow for narrow tasks, an agent for open-ended ones, a trained model when data allows",
+      "Make failures observable and recoverable: traces, timeouts, retry limits, budgets, errors fed back to the agent",
+      "Meta-agents (Shepherd) that watch a task agent and fork it on failure",
+      "Ground design decisions in evals; choose metrics including cost and latency; test edge cases",
+      "Build a custom domain eval instead of climbing general coding benchmarks",
+      "Framework limits: hidden details, hard failure attribution, dependence on maintained libraries"
+     ],
+     "use": "For the Course project (teams of 1–3), the lecturer urges designing a domain-specific evaluation first and planning it in the proposal."
+    }
+   ]
+  },
+  "l06": {
+   "summary": "A catalogue of design patterns for building agent systems. After a short review of workflows vs. agents, it covers Anthropic's five workflow patterns and how real systems (STORM, Archon) compose them, then patterns for how an agent reasons and acts (ReAct, Reflexion, CodeAct, plan-then-execute) and for managing its context window, and ends by dissecting the minimalist Pi harness.",
+   "whyHard": "Many papers go by quickly; the work is keeping straight which problem each pattern solves and which ones modern reasoning models and harnesses have already absorbed.",
+   "difficulty": 3,
+   "duration": 4611,
+   "pages": 86,
+   "background": [
+    "Workflows vs. agents: where the control flow lives (lecture 5)",
+    "The tool-calling loop and JSON function calling (lectures 1 and 4)",
+    "KV cache and prefill cost (lecture 2)",
+    "Long-context degradation, e.g. needle-in-a-haystack results"
+   ],
+   "caveats": [
+    "The Pi case study (pp. 76–86) is squeezed into the last five minutes from about 1:11:55, so the slides carry more detail than the talk.",
+    "A few audience questions are inaudible or garbled in the captions (around 2:28 and 22:19); rely on the lecturer's restatement of each question.",
+    "Captions write ReWOO as \"REWU\" (49:12), and \"Dee\" is co-instructor Diyi Yang."
+   ],
+   "goals": [
+    "Identify prompt chaining, routing, parallelization, orchestrator-workers and evaluator-optimizer inside a composed system such as STORM",
+    "Explain why ReAct puts a reasoning step before each action and what the original paper found about prompting vs. fine-tuning",
+    "Compare self-reflection (Reflexion) with external, tool-using verification (CRITIC) and decide when an explicit reflection step is worth adding",
+    "Contrast JSON tool calls, code actions and plan-then-execute in turns, tokens and latency",
+    "Choose among event logs, memory offloading, compaction, observation masking and context isolation for a given agent",
+    "Analyze the design decisions of a production harness such as Pi"
+   ],
+   "units": [
+    {
+     "title": "Why patterns, and workflows vs. agents review",
+     "start": 0,
+     "end": 407,
+     "pages": [
+      1,
+      12
+     ],
+     "depth": "skim",
+     "points": [
+      "Design patterns as starting points to adapt, not recipes",
+      "Control-flow spectrum: model, workflow, agent",
+      "Predictability vs. agency trade-off",
+      "Matching a task to a workflow or an agent (support-ticket example)"
+     ],
+     "use": null
+    },
+    {
+     "title": "Five workflow patterns",
+     "start": 407,
+     "end": 885,
+     "pages": [
+      13,
+      20
+     ],
+     "depth": "core",
+     "points": [
+      "Prompt chaining: decomposition trades latency for accuracy",
+      "Routing: classify the input, dispatch to a model or prompt; cheap models for easy cases",
+      "Parallelization: sectioning vs. voting",
+      "Orchestrator-workers: the LLM decides how many subtasks to dispatch",
+      "Evaluator-optimizer loop and its preconditions: articulable feedback, a capable evaluator"
+     ],
+     "use": "HW1: Build an Agentic Harness starts with LLM pipelines over an email archive, and these patterns are the vocabulary for structuring them."
+    },
+    {
+     "title": "Composing patterns: STORM and Archon",
+     "start": 885,
+     "end": 2022,
+     "pages": [
+      21,
+      30
+     ],
+     "depth": "skim",
+     "points": [
+      "Real systems are compositions of the basic patterns",
+      "STORM: perspective-guided question asking to research and outline an article",
+      "Labeling STORM's stages with the workflow patterns; diversity as the payoff",
+      "Archon: searching over inference-time building blocks (generator, fuser, critic, ranker, verifier) under a budget",
+      "A discovered multi-model math pipeline and how gains grow with token budget"
+     ],
+     "use": null
+    },
+    {
+     "title": "ReAct, Reflexion and the limits of self-correction",
+     "start": 2022,
+     "end": 2710,
+     "pages": [
+      31,
+      42
+     ],
+     "depth": "core",
+     "points": [
+      "Designing how the LLM reasons and acts, beyond choosing tools",
+      "ReAct: interleaving thoughts and actions vs. chain-of-thought only or acting only",
+      "Prompted ReAct lagged at scale until fine-tuned; agentic post-training today",
+      "Reflexion: evaluator plus self-reflection stored as memory for the next attempt",
+      "Intrinsic self-correction can hurt; reasoning models now reflect internally",
+      "CRITIC: giving the verifier external tools"
+     ],
+     "use": "The harness in HW1: Build an Agentic Harness is a reason-then-act tool loop, which is the ReAct pattern."
+    },
+    {
+     "title": "Code as action and plan-then-execute",
+     "start": 2710,
+     "end": 3337,
+     "pages": [
+      43,
+      54
+     ],
+     "depth": "core",
+     "points": [
+      "CodeAct: actions written as code that calls tools as functions",
+      "Loops and aggregation inside one action: higher success, fewer turns",
+      "ReWOO: plan all tool calls with variable references, then execute without observing",
+      "LLMCompiler: a DAG of calls run in parallel, with replanning on failure",
+      "Where these ideas live now: code generation, parallel tool calls, sub-agent workflows"
+     ],
+     "use": "HW1: Build an Agentic Harness gives the agent a terminal, and CodeAct explains why one code-running tool can replace many narrow JSON tools."
+    },
+    {
+     "title": "Context engineering, event logs and memory offloading",
+     "start": 3337,
+     "end": 3793,
+     "pages": [
+      55,
+      64
+     ],
+     "depth": "core",
+     "points": [
+      "A context manager builds every LLM call",
+      "Prompt engineering vs. context engineering; long contexts degrade",
+      "Principles: keep context focused, preserve continuity (and the KV cache)",
+      "Persistent event log (OpenHands): rebuild the input from an append-only log; hooks for observers",
+      "Memory offloading (MemGPT): store facts outside the window and retrieve them"
+     ],
+     "use": "HW1: Build an Agentic Harness adds memory to the harness, and an event log plus offloading is a natural way to organize its context."
+    },
+    {
+     "title": "Compaction, observation masking and context isolation",
+     "start": 3793,
+     "end": 4315,
+     "pages": [
+      65,
+      75
+     ],
+     "depth": "core",
+     "points": [
+      "Compaction: summarize old reasoning-action-observation turns, optionally agentically",
+      "Observation masking: truncate old tool outputs, which dominate coding-agent tokens",
+      "Masking vs. LLM summaries: similar solve rates, cheaper, but KV-cache invalidation",
+      "Context isolation: sub-agents that report back short summaries",
+      "Progressive disclosure with skill files; how skills differ from tools",
+      "Combining strategies; the write/select/compress/isolate taxonomy"
+     ],
+     "use": "Long runs over the email archive in HW1: Build an Agentic Harness will overflow the window without compaction or observation masking."
+    },
+    {
+     "title": "Case study: the Pi harness",
+     "start": 4315,
+     "end": 4611,
+     "pages": [
+      76,
+      86
+     ],
+     "depth": "core",
+     "points": [
+      "Minimal core extended by the community",
+      "Four default tools (read, bash, edit, write); bash as a code action",
+      "ReAct loop over a tree-structured context you can branch from",
+      "Event log, skill files and cutoff-point compaction",
+      "No permission checks: effectively always in auto mode",
+      "Strong models need simple harnesses; weaker models need more scaffolding"
+     ],
+     "use": "A reference design for HW1: Build an Agentic Harness, which also builds a harness without frameworks but, unlike Pi, keeps a human in the loop."
+    }
+   ]
+  },
+  "l07": {
+   "summary": "Why long-running, multi-session agents need memory and how to build it. The lecture defines working, episodic, semantic and procedural memory (CoALA) and parametric vs. context memory, compares filesystem, database and knowledge-graph stores, then walks through four architecture patterns with representative systems (Voyager and skill files, MemGPT, Generative Agents, sleep-time compute, Mem0) before surveying memory benchmarks and open problems.",
+   "whyHard": "Many systems in a row with overlapping vocabulary (working memory vs. MemGPT's working context, episodic vs. recall storage); the hard part is mapping each system onto the what, when and how of memory.",
+   "difficulty": 3,
+   "duration": 4735,
+   "pages": 103,
+   "background": [
+    "Context management patterns from lecture 6: compaction, memory offloading, skill files",
+    "Retrieval basics: embeddings, vector search and BM25 (lecture 3)",
+    "Reflexion's self-reflection loop (lecture 6)",
+    "KV cache and why rewriting earlier context costs a re-prefill (lecture 2)",
+    "Fine-tuning vs. in-context learning"
+   ],
+   "caveats": [
+    "LongMemEval-v2 (pp. 81–86) is skipped in the talk at about 1:11:33; study it from the slides alone.",
+    "From about 1:05:00 the lecture speeds up: A-Mem's method (pp. 61–62) is passed over and the pattern recap table (p. 66) is left to read offline.",
+    "Auto-captions garble names: \"Koala\" is CoALA, \"mem EBT\" and \"MGT\" are MemGPT, \"AMEM\" is A-Mem, \"Mem Zero\" is Mem0, \"Locomo\" is LoCoMo, \"Jeppa\" is GEPA."
+   ],
+   "goals": [
+    "Explain which failures of long-running, multi-session agents memory is meant to fix",
+    "Classify stored information as working, episodic, semantic or procedural memory, and as parametric or context memory",
+    "Compare filesystem, database and knowledge-graph memory stores and choose one for an application",
+    "Describe how MemGPT's tiers and memory tools move information in and out of the context window",
+    "Contrast the four memory patterns by what they store, when they write and read, and their main trade-off",
+    "Judge a memory benchmark by how realistic, long-context, challenging and verifiable it is"
+   ],
+   "units": [
+    {
+     "title": "Why agents need memory",
+     "start": 0,
+     "end": 404,
+     "pages": [
+      1,
+      13
+     ],
+     "depth": "skim",
+     "points": [
+      "Failures from forgotten instructions: ignored policies, an inbox deleted after compaction",
+      "Problems without memory: lost procedure, knowledge and progress",
+      "Benefits: personalization, learning from experience, statefulness",
+      "Examples: evolving food preferences, reusable web workflows, cross-session recall"
+     ],
+     "use": null
+    },
+    {
+     "title": "Memory types and parametric vs. context memory",
+     "start": 404,
+     "end": 1254,
+     "pages": [
+      14,
+      22
+     ],
+     "depth": "core",
+     "points": [
+      "CoALA: a cognitive architecture for language agents",
+      "Working memory is the context window",
+      "Episodic (raw trajectories), semantic (facts about user and world), procedural (skills and rules)",
+      "Why keep raw episodic logs when the other types are lossy abstractions of them",
+      "Memory still matters with million-token windows; memory is often built on RAG",
+      "Parametric vs. context memory: context usually wins conflicts; fine-tune for procedures, retrieve for facts"
+     ],
+     "use": "HW1: Build an Agentic Harness adds memory to the assistant, and these types frame what to persist: user facts, past conversations, procedures."
+    },
+    {
+     "title": "What, when and how: memory storage systems",
+     "start": 1254,
+     "end": 1858,
+     "pages": [
+      23,
+      28
+     ],
+     "depth": "core",
+     "points": [
+      "Design questions: what to store, when to read and write, how to store",
+      "Triggers: agent tools on demand, background workers, system events",
+      "Filesystem memory: one file per memory, folders as hierarchy, bash as the memory tools",
+      "Databases: vector search, SQLite over metadata, BM25 for exact terms",
+      "Knowledge graphs (Zep): episodes, entities, communities; graph traversal at lookup",
+      "Start with the filesystem; lookup latency is the trade-off"
+     ],
+     "use": "Choosing between files, a database or a graph is the first design decision for the memory in HW1: Build an Agentic Harness."
+    },
+    {
+     "title": "Pattern 1: learning procedures from experience",
+     "start": 1858,
+     "end": 2645,
+     "pages": [
+      29,
+      41
+     ],
+     "depth": "core",
+     "points": [
+      "Overview of four memory architecture patterns",
+      "Voyager: curriculum, code skills verified by environment feedback, embedding-indexed skill library",
+      "Skill library unlocks diamond tools in fewer iterations; near-duplicate skills",
+      "Agent Workflow Memory: induce reusable workflows from successful trajectories into the system prompt",
+      "Sample efficiency compared with RL",
+      "Skill files as procedural memory; stored procedures go stale in changing environments"
+     ],
+     "use": null
+    },
+    {
+     "title": "Pattern 2: tiered memory hierarchy (MemGPT)",
+     "start": 2645,
+     "end": 3251,
+     "pages": [
+      42,
+      49
+     ],
+     "depth": "core",
+     "points": [
+      "MemGPT: give the LLM tools to manage its own memory",
+      "Main context: system instructions, editable working context, FIFO message queue with eviction",
+      "Archival storage (vector search) vs. recall storage (exact lookup of evicted messages)",
+      "Write, replace and paged search functions; rewriting context invalidates the KV cache",
+      "Accuracy holds up as more documents are retrieved",
+      "MemoryOS: short, medium and long-term tiers, promoted by a workflow rather than the LLM"
+     ],
+     "use": "MemGPT's memory tools are a ready template for giving the HW1: Build an Agentic Harness agent memory beyond its context window."
+    },
+    {
+     "title": "Patterns 3-4: reflective consolidation and memory maintenance",
+     "start": 3251,
+     "end": 4019,
+     "pages": [
+      50,
+      66
+     ],
+     "depth": "core",
+     "points": [
+      "Reflexion refresher: stored reflections beat raw trajectories",
+      "Generative Agents: memory stream, retrieval by recency, importance and relevance, reflections written back",
+      "Ablation: reflection is key to believable agent behavior",
+      "Sleep-time compute: reason over memories offline to cut test-time tokens",
+      "A-Mem and Mem0: a dedicated memory manager with add, update, delete, no-op and conflict resolution",
+      "Comparing the four patterns by what they store, when they write and read, and their trade-off"
+     ],
+     "use": null
+    },
+    {
+     "title": "Evaluating agent memory",
+     "start": 4019,
+     "end": 4478,
+     "pages": [
+      67,
+      94
+     ],
+     "depth": "skim",
+     "points": [
+      "Desiderata: realistic, long-context, challenging, verifiable",
+      "LoCoMo: simulated user-to-user conversations; retrieving more can hurt answering",
+      "PersonaMem: evolving preferences tested by multiple choice with distractors",
+      "MemoryArena: group trip planning with accumulating constraints; memory agents scored worst"
+     ],
+     "use": null
+    },
+    {
+     "title": "Challenges and open problems",
+     "start": 4478,
+     "end": 4735,
+     "pages": [
+      95,
+      103
+     ],
+     "depth": "skim",
+     "points": [
+      "Deciding what to remember or forget when future relevance is unknown",
+      "Memory poisoning as an attack vector",
+      "Privacy leaks when agents act on personal memories",
+      "Over-personalization from misused memories"
+     ],
+     "use": "Teams putting memory into their Course project (teams of 1–3) should design around these failure modes."
+    }
+   ]
+  },
+  "l08": {
+   "summary": "When several agents beat one, and how to build multi-agent systems along three axes: orchestration (independent, orchestrator, swarm, hybrid, and learned teams such as DyLAN), communication (AutoGen conversations, handoffs vs. agents-as-tools, message boards, the A2A protocol) and coordination (task ledgers, shared memory, worktree isolation, emergent division of work). It closes with evidence on why multi-agent systems fail, often doing worse than a single agent.",
+   "whyHard": "No single mechanism is hard; the work is keeping orchestration, communication and coordination apart and remembering which system illustrates which.",
+   "difficulty": 2,
+   "duration": 4736,
+   "pages": 92,
+   "background": [
+    "Workflow patterns from lecture 6, especially parallelization and orchestrator-workers",
+    "Context isolation with sub-agents (lecture 6)",
+    "Memory types and knowledge-graph memory (lecture 7)",
+    "MCP and tool calling (lecture 4)",
+    "Git branches, worktrees and merge conflicts"
+   ],
+   "caveats": [
+    "The case study of an agent swarm building a C compiler (pp. 83–89) is skipped for time at about 1:17:35; the lecturer leaves it to the slides.",
+    "In the architecture comparison table (p. 22, about 22:30) the lecturer could not recall what the symbols d, n and k stand for.",
+    "Auto-captions garble names: \"metagbt\"/\"metagp\" is MetaGPT, \"Dylan\" is DyLAN, \"GM memory\" is G-Memory, \"molt book\"/\"multook\" is MoltBook, \"meter\" is METR, \"cooper bench\" is CooperBench, \"aent\" is agent."
+   ],
+   "goals": [
+    "Decide whether a task calls for a single agent or a multi-agent system, and how to test that decision",
+    "Compare independent, centralized, decentralized and hybrid orchestration in oversight, communication overhead and cost",
+    "Distinguish group chats, handoffs, agents-as-tools and message boards as communication channels, and explain what the A2A protocol standardizes",
+    "Explain how task ledgers, shared memory and worktree isolation support coordination",
+    "Classify multi-agent failures as system design, inter-agent, verification, coordination or behavioral problems"
+   ],
+   "units": [
+    {
+     "title": "Single vs. multi-agent systems",
+     "start": 0,
+     "end": 999,
+     "pages": [
+      1,
+      15
+     ],
+     "depth": "core",
+     "points": [
+      "Multi-agent systems as the next step after model, workflow and agent",
+      "Design axes: orchestration, communication, coordination",
+      "Multi-agent means control flow in several places, not just parallel tool calls",
+      "Benefits: parallelism, specialization, focused context, broader exploration",
+      "Drawbacks: coordination overhead, information loss, conflicting actions, error propagation",
+      "Single agents often win (agent-scaling study); start from a strong single-agent baseline"
+     ],
+     "use": null
+    },
+    {
+     "title": "Orchestration patterns and their costs",
+     "start": 999,
+     "end": 1494,
+     "pages": [
+      16,
+      24
+     ],
+     "depth": "core",
+     "points": [
+      "Independent agents with a final aggregator (e.g. role perspectives)",
+      "Centralized orchestrator: simple oversight, but a bottleneck",
+      "Decentralized swarm over shared state and all-to-all messaging",
+      "Hybrid: orchestrator plus direct peer messaging",
+      "The best architecture depends on the task (finance analysis vs. planning)",
+      "Cost order: single agent < orchestrated < swarm"
+     ],
+     "use": null
+    },
+    {
+     "title": "Learned agent teams: DyLAN",
+     "start": 1494,
+     "end": 1864,
+     "pages": [
+      25,
+      29
+     ],
+     "depth": "skim",
+     "points": [
+      "Picking a task-specific team from a pool of role agents",
+      "Forward pass where agents rate earlier answers, ending in a consensus vote",
+      "Backward credit assignment to agent importance scores",
+      "Pruning agents at inference and stopping early at two-thirds agreement",
+      "True decentralized swarms vs. the colloquial, hybrid sense of swarm"
+     ],
+     "use": null
+    },
+    {
+     "title": "Communication: conversations and handoffs",
+     "start": 1864,
+     "end": 2388,
+     "pages": [
+      30,
+      39
+     ],
+     "depth": "core",
+     "points": [
+      "Communication (exchanging information) vs. coordination (managing interdependent work)",
+      "AutoGen: conversable agents in sequential, nested, group and hierarchical chats",
+      "Fixed role-play setups fade as single models get stronger",
+      "Training models to collaborate; token pressure pushes agents toward compressed language",
+      "OpenAI Agents SDK: handoff passes control and history; agent-as-tool keeps control and sends bounded input"
+     ],
+     "use": null
+    },
+    {
+     "title": "Message boards and the A2A protocol",
+     "start": 2388,
+     "end": 3363,
+     "pages": [
+      40,
+      49
+     ],
+     "depth": "core",
+     "points": [
+      "MetaGPT: role agents with a structured publish-subscribe message pool",
+      "A fixed sequential workflow barely needs multiple agents",
+      "An unintended swarm: sandboxed agents built their own message board to collude",
+      "MoltBook and prompt injection between agents",
+      "Agent2Agent: agent cards, traceable tasks, push updates, result artifacts",
+      "A2A links agents to agents where MCP links agents to tools"
+     ],
+     "use": null
+    },
+    {
+     "title": "Coordination infrastructure and emergent patterns",
+     "start": 3363,
+     "end": 4150,
+     "pages": [
+      50,
+      68
+     ],
+     "depth": "core",
+     "points": [
+      "Infrastructure you build vs. coordination patterns agents fall into",
+      "Task ledgers: Magentic-One's task and progress ledgers; Symphony's issue tracker",
+      "G-Memory: insight, query and interaction graphs as shared memory",
+      "Git worktree isolation and the merge cost it defers",
+      "Emergent role division, resource division and negotiation (CooperBench)",
+      "Context growth with many agents: write logs and let agents search them"
+     ],
+     "use": null
+    },
+    {
+     "title": "Why multi-agent systems fail",
+     "start": 4150,
+     "end": 4736,
+     "pages": [
+      69,
+      92
+     ],
+     "depth": "core",
+     "points": [
+      "Failure taxonomy from annotated traces: system design, inter-agent misalignment, task verification",
+      "CooperBench: two coordinating agents lose to one agent doing both features",
+      "Coordination failures: expectation, commitment, communication",
+      "Conformity: models converge on the same ideas, branch names and jokes",
+      "Incompatible goals settled by force, passivity or truce"
+     ],
+     "use": "HW2: Evaluate an Agent includes error analysis, and this unit's failure taxonomy shows how to build one by annotating agent traces."
+    }
+   ]
+  },
+  "l09": {
+   "summary": "How to improve an AI system automatically once it has data, a system and a metric. The lecture covers context optimization (ordering and bootstrapping few-shot examples, OPRO, MIPROv2, TextGrad, GEPA), weight optimization (SFT on teacher rollouts, RL with PPO and GRPO, on-policy distillation), agents that optimize their own harness or a codebase (Darwin Gödel Machine, Meta-Harness, autoresearch), and how to choose between context and weight methods.",
+   "whyHard": "The weight-optimization half is dense and fast: PPO's four models and per-token advantages, GRPO's clipped objective with a KL term, and the reverse-KL distillation loss, after a long MIPROv2 walkthrough.",
+   "difficulty": 4,
+   "duration": 4834,
+   "pages": 125,
+   "background": [
+    "Cross-entropy loss, log-probabilities and instruction fine-tuning (lecture 2)",
+    "DSPy programs, metrics and optimizers (lecture 5)",
+    "Few-shot and chain-of-thought prompting",
+    "Reflexion-style reflection on trajectories (lecture 6)",
+    "KL divergence and the basic idea of policy-gradient RL"
+   ],
+   "caveats": [
+    "The final part is rushed: agents as optimizers (pp. 105–116) gets about three minutes from 1:15:43, and choosing a strategy (pp. 117–122) about 1.5 minutes from 1:18:52.",
+    "On-policy distillation (from 1:09:26) is also sped up, and its comparison table (p. 104) is only pointed to as a reference sheet.",
+    "Auto-captions garble names: \"Meepro\" is MIPROv2, \"Jeepa\"/\"Jeppa\" is GEPA, \"DSPI\" is DSPy, \"PO\" is PPO, \"paro\" is Pareto, \"Beijian\" is Bayesian, \"papalon\" is PAPILLON, \"Quen\" is Qwen."
+   ],
+   "goals": [
+    "Decide whether a system is ready to optimize by checking for data, a system and a metric",
+    "Explain how bootstrapped few-shot search and MIPROv2's grounded instruction proposal and Bayesian search build a better prompt",
+    "Describe how GEPA evolves prompts through reflective mutation, merging and a per-task Pareto frontier",
+    "Compare SFT, RL and on-policy distillation by where trajectories come from and how dense the learning signal is",
+    "Explain how GRPO's group-normalized advantage removes the value model PPO needs",
+    "Choose between context and weight optimization given model access, budget, rollout cost and data size"
+   ],
+   "units": [
+    {
+     "title": "When and why to optimize",
+     "start": 0,
+     "end": 608,
+     "pages": [
+      1,
+      11
+     ],
+     "depth": "core",
+     "points": [
+      "The best prompt is hard to predict; evals decide (the deep-breath poll)",
+      "Optimization specifies intent through data and evals",
+      "Three pillars, all required: data, system, metric",
+      "Context optimization as last-mile adaptation, not prompt fiddling",
+      "When to optimize: domain evals, unstated requirements, many components",
+      "Benefits: reliability, domain adaptation, cost and latency, re-optimizing for new models"
+     ],
+     "use": null
+    },
+    {
+     "title": "Few-shot optimization and bootstrapped reasoning",
+     "start": 608,
+     "end": 1305,
+     "pages": [
+      12,
+      22
+     ],
+     "depth": "core",
+     "points": [
+      "Few-shot prompting recap",
+      "Order sensitivity; choosing orderings by global and local entropy on an unlabeled probing set",
+      "STaR: rejection-sample rationales, hint with the answer on failures, fine-tune",
+      "DSPy bootstrapping: keep metric-passing traces as demos, no fine-tuning",
+      "Random search over demo combinations on a dev set beats human-written reasoning"
+     ],
+     "use": null
+    },
+    {
+     "title": "Reflective prompt optimization: OPRO and MIPROv2",
+     "start": 1305,
+     "end": 2284,
+     "pages": [
+      23,
+      63
+     ],
+     "depth": "core",
+     "points": [
+      "Reflective optimization: run the system, reflect, revise",
+      "OPRO: a meta-prompt of past instructions and their scores asks for a better one",
+      "Why model-written prompts helped then; last-mile specification now",
+      "MIPROv2 step 1: bootstrapped demonstrations",
+      "Step 2: instruction proposals grounded in the program, the data, successful traces and tips",
+      "Step 3: Bayesian (TPE) search over instruction-demo pairs with minibatch evals"
+     ],
+     "use": null
+    },
+    {
+     "title": "TextGrad and GEPA",
+     "start": 2284,
+     "end": 3070,
+     "pages": [
+      64,
+      69
+     ],
+     "depth": "core",
+     "points": [
+      "TextGrad: LLM feedback passed backward through a chain of prompts",
+      "GEPA: keep only candidates on the per-task Pareto frontier",
+      "Reflective mutation from minibatch rollouts and metric feedback",
+      "System-aware merge of modules from two candidates",
+      "PAPILLON privacy-delegation example and gains across benchmarks",
+      "Takeaway: bootstrapped few-shot and reflective evolution are the patterns that last"
+     ],
+     "use": null
+    },
+    {
+     "title": "Supervised fine-tuning on agent trajectories",
+     "start": 3070,
+     "end": 3491,
+     "pages": [
+      70,
+      79
+     ],
+     "depth": "core",
+     "points": [
+      "Cross-entropy and instruction fine-tuning recap",
+      "SFT for agents: train a student on teacher trajectories across diverse tasks",
+      "OpenThoughts-Agent pipeline: source tasks, pick a teacher close to the student, filter rollouts",
+      "Accuracy keeps rising with more SFT data",
+      "FireAct: Llama 2 fine-tuned on GPT-4 rollouts from several reasoning patterns",
+      "SFT as hard distillation"
+     ],
+     "use": null
+    },
+    {
+     "title": "Reinforcement learning: PPO and GRPO",
+     "start": 3491,
+     "end": 4166,
+     "pages": [
+      80,
+      95
+     ],
+     "depth": "core",
+     "points": [
+      "RL for agents: student rollouts, verifiable or judge rewards, varied environments",
+      "PPO: policy, reference, reward and value models; per-token advantages via GAE",
+      "PPO's costs: four models in memory, two trained, expensive per-token steps",
+      "GRPO: sample a group, z-score the rewards as the advantage, drop the value model",
+      "GRPO objective: probability ratio, clipping, KL to the reference model",
+      "DeepSeek-R1: alternating SFT and RL; SFT bootstraps, RL extends"
+     ],
+     "use": null
+    },
+    {
+     "title": "On-policy distillation",
+     "start": 4166,
+     "end": 4543,
+     "pages": [
+      96,
+      104
+     ],
+     "depth": "skim",
+     "points": [
+      "Learning from your own games vs. watching experts (chess analogy)",
+      "Sampling and signal: SFT off-policy and dense, RL on-policy and sparse, distillation on-policy and dense",
+      "Reverse-KL loss on teacher log-probs for student-sampled tokens; needs a white-box teacher",
+      "Per-token penalties locate where the student went wrong",
+      "Qwen3 small models: better results than RL for fewer GPU hours"
+     ],
+     "use": null
+    },
+    {
+     "title": "Agents as optimizers and choosing a strategy",
+     "start": 4543,
+     "end": 4834,
+     "pages": [
+      105,
+      125
+     ],
+     "depth": "core",
+     "points": [
+      "Darwin Gödel Machine: agents edit their own harness, exploring from an archive",
+      "Meta-Harness: a meta-agent iterates on harness code using all past attempts",
+      "Autoresearch: propose a change, run it, keep or revert, log",
+      "With agents as optimizers, the metric is the part you must control",
+      "Prompt and weight optimization combined (BetterTogether); prompts are sample-efficient, weights scale with data",
+      "Context methods for API-only models, frequent re-runs, costly rollouts; weights for small models, cheap students, context bloat"
+     ],
+     "use": null
+    }
+   ]
+  }
+ }
+}
